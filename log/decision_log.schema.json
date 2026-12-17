@@ -1,0 +1,151 @@
+{
+ "$defs": {
+  "Kept": {
+   "description": "One kept event, redacted.",
+   "properties": {
+    "time": {
+     "description": "ISO timestamp",
+     "title": "Time",
+     "type": "string"
+    },
+    "session": {
+     "description": "Session id in the full log",
+     "title": "Session",
+     "type": "string"
+    },
+    "event": {
+     "description": "Event id in the full log",
+     "title": "Event",
+     "type": "string"
+    },
+    "role": {
+     "description": "decision, check, or contribution",
+     "title": "Role",
+     "type": "string"
+    },
+    "text": {
+     "description": "The event's description, redacted",
+     "title": "Text",
+     "type": "string"
+    },
+    "proposed_by": {
+     "default": "",
+     "description": "For a decision: ai or human",
+     "title": "Proposed By",
+     "type": "string"
+    },
+    "resolution": {
+     "default": "",
+     "description": "For a decision: accepted or revised, by a person",
+     "title": "Resolution",
+     "type": "string"
+    },
+    "note": {
+     "default": "",
+     "description": "For a revised decision: the person's revision note, redacted",
+     "title": "Note",
+     "type": "string"
+    }
+   },
+   "required": [
+    "time",
+    "session",
+    "event",
+    "role",
+    "text"
+   ],
+   "title": "Kept",
+   "type": "object"
+  },
+  "StepLog": {
+   "description": "The kept events of one step and the count of alternatives set aside.",
+   "properties": {
+    "step": {
+     "description": "The step's name",
+     "title": "Step",
+     "type": "string"
+    },
+    "set_aside": {
+     "description": "Decisions rejected or replaced by a later decision",
+     "minimum": 0,
+     "title": "Set Aside",
+     "type": "integer"
+    },
+    "events": {
+     "description": "Kept events in time order",
+     "items": {
+      "$ref": "#/$defs/Kept"
+     },
+     "title": "Events",
+     "type": "array"
+    }
+   },
+   "required": [
+    "step",
+    "set_aside"
+   ],
+   "title": "StepLog",
+   "type": "object"
+  }
+ },
+ "description": "A curated log: the rule, the source, the steps, and what was left out.",
+ "properties": {
+  "log": {
+   "description": "chapter1, chapter2, or dissertation",
+   "title": "Log",
+   "type": "string"
+  },
+  "rule": {
+   "description": "The selection rule",
+   "title": "Rule",
+   "type": "string"
+  },
+  "source_projects": {
+   "description": "TRACE projects of the full log",
+   "items": {
+    "type": "string"
+   },
+   "title": "Source Projects",
+   "type": "array"
+  },
+  "source_sessions": {
+   "description": "Sessions in the full log",
+   "minimum": 0,
+   "title": "Source Sessions",
+   "type": "integer"
+  },
+  "source_events": {
+   "description": "Events in the full log",
+   "minimum": 0,
+   "title": "Source Events",
+   "type": "integer"
+  },
+  "left_out": {
+   "additionalProperties": {
+    "type": "integer"
+   },
+   "description": "Counts of what the rule left out, by reason",
+   "title": "Left Out",
+   "type": "object"
+  },
+  "steps": {
+   "description": "The spine's steps in order",
+   "items": {
+    "$ref": "#/$defs/StepLog"
+   },
+   "title": "Steps",
+   "type": "array"
+  }
+ },
+ "required": [
+  "log",
+  "rule",
+  "source_projects",
+  "source_sessions",
+  "source_events",
+  "left_out",
+  "steps"
+ ],
+ "title": "CuratedLog",
+ "type": "object"
+}
