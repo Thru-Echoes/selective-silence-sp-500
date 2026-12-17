@@ -1,0 +1,6 @@
+part,passages_nothing_found_checked,environmental_first_reader,environmental_second_reader,environmental_both_readers
+calls,100,0,0,0
+reports,100,2,5,2
+pres_speech,100,0,0,0
+pres_written,100,2,3,2
+all sources,400,4,8,4

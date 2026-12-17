@@ -1,0 +1,50 @@
+{
+ "company_id": "SLB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.slb.com/sustainability/reporting-center",
+   "https://www.slb.com/zh-cn/sustainability/reporting-center"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://www.slb.com/-/media/files/sustainability/2020/2020-slb-sustainability-report.pdf",
+    "title": "2020 Sustainability Report ([slb.com](https://www.slb.com/zh-cn/sustainability/reporting-center))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.slb.com/-/media/files/sustainability/2021/2021-slb-sustainability-report.pdf",
+    "title": "2021 Sustainability Report ([slb.com](https://www.slb.com/-/media/files/sustainability/2021/2021-slb-sustainability-report.ashx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.slb.com/-/media/files/sustainability/2022/sustainability-report-2022.pdf",
+    "title": "2022 Sustainability Report ([slb.com](https://www.slb.com/zh-cn/sustainability/reporting-center))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.slb.com/-/media/files/sustainability/2023/sustainability-report-2023.pdf",
+    "title": "2023 Sustainability Report ([slb.com](https://www.slb.com/newsroom/features/2024/the-slb-2023-sustainability-report))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.slb.com/-/media/files/sustainability/2024/sustainability-report-2024.pdf",
+    "title": "2024 Sustainability Report ([slb.com](https://www.slb.com/-/media/files/sustainability/2024/sustainability-report-2024.ashx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.slb.com/-/media/files/sustainability/2025/sustainability-report-2025.pdf",
+    "title": "2025 Sustainability Report ([slb.com](https://www.slb.com/zh-cn/sustainability/reporting-center))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 81030,
+  "output_tokens": 2253,
+  "web_search_calls": 15
+ },
+ "seconds": 75.1,
+ "error": "",
+ "at": "2026-11-19T10:02:40+00:00"
+}

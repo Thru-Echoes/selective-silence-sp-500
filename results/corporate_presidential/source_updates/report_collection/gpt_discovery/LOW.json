@@ -1,0 +1,75 @@
+{
+ "company_id": "LOW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.lowes.com/our-responsibilities/corporate-responsibility-reports-policies?page=0",
+   "https://corporate.lowes.com/our-responsibilities/corporate-responsibility-reports-policies?page=1"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.lowes.com/sites/lowes-corp/files/2026-09/lowes-2025-crr-9-21-26.pdf",
+    "title": "2025 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://corporate.lowes.com/sites/lowes-corp/files/2025-09/Lowes_2024_CRR_6.30.25_1_0.pdf",
+    "title": "2024 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://corporate.lowes.com/sites/lowes-corp/files/2024-11/Lowes_2023_CRR_Tagged_0.pdf",
+    "title": "2023 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://corporate.lowes.com/sites/lowes-corp/files/2025-03/CR/lowes-2022-crr.03.04.25.pdf",
+    "title": "2022 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://corporate.lowes.com/sites/lowes-corp/files/2025-03/CR/Lowes_2021_CSR_03.04.25_Final.pdf",
+    "title": "2021 Corporate Responsibility Report: The Next 100 Years"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://corporate.lowes.com/sites/lowes-corp/files/2025-03/CR/Lowes_2020CSR_FINAL_3.04.25.pdf",
+    "title": "2020 Corporate Responsibility Report: Finding New Ways Forward, Together"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://corporate.lowes.com/sites/lowes-corp/files/CSR-reports/Lowes_2019CRReport_r2%20Folder_Lowes_2019CRReport_r12.pdf",
+    "title": "2019 Corporate Responsibility Report: Building a Stronger Tomorrow, Today"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://corporate.lowes.com/sites/lowes-corp/files/CSR-reports/lowes-2018cr-report.pdf",
+    "title": "2018 Corporate Responsibility Report: Building a Sustainable Foundation"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://corporate.lowes.com/sites/lowes-corp/files/CSR-reports/Lowes_2017CRReport_FramingOurFuture.pdf",
+    "title": "2017 Corporate Responsibility Report: Framing Our Future"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://corporate.lowes.com/sites/lowes-corp/files/2023-06/lowes-2016-csr.pdf",
+    "title": "2016 Social Responsibility Report: Serving with Purpose"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://corporate.lowes.com/sites/lowes-corp/files/CSR-reports/lowes-2015-social-responsibility.pdf",
+    "title": "2015 Social Responsibility Report: Building Momentum"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 49203,
+  "output_tokens": 1851,
+  "web_search_calls": 7
+ },
+ "seconds": 39.2,
+ "error": "",
+ "at": "2026-11-19T07:20:42+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "company_id": "BBWI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.bbwinc.com/about-us/sustainability-and-impact/sustainability-and-impact-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://investors.bbwinc.com/static-files/6355b4c5-7ace-4c89-88b2-122e07c54b1c",
+    "title": "L Brands, Inc. CDP Climate Change Questionnaire 2021 ([investors.bbwinc.com](https://investors.bbwinc.com/static-files/6355b4c5-7ace-4c89-88b2-122e07c54b1c))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://d27yqnus3zuzeu.cloudfront.net/bbw-staging/files/bath-%26-body-works-climate-change-2022-disclosure---cdp-download-10.19.22.pdf",
+    "title": "Bath & Body Works CDP Climate Change Disclosure 2022 ([d27yqnus3zuzeu.cloudfront.net](https://d27yqnus3zuzeu.cloudfront.net/bbw-staging/files/bath-%26-body-works-climate-change-2022-disclosure---cdp-download-10.19.22.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 58670,
+  "output_tokens": 1561,
+  "web_search_calls": 7
+ },
+ "seconds": 33.7,
+ "error": "",
+ "at": "2026-11-19T10:23:42+00:00"
+}

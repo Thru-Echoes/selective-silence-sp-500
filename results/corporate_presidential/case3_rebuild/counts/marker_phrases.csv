@@ -1,0 +1,1519 @@
+phrase,kind,period_kind,period,documents,documents_with_phrase
+climate change,calls,year,2013,1073,5
+climate change,calls,year,2014,1362,3
+climate change,calls,year,2015,1431,2
+climate change,calls,year,2016,1456,7
+climate change,calls,year,2017,1476,7
+climate change,calls,year,2018,1482,18
+climate change,calls,year,2019,1534,37
+climate change,calls,year,2020,1548,66
+climate change,calls,year,2021,1546,129
+climate change,calls,year,2022,1533,97
+climate change,calls,year,2023,1512,59
+climate change,calls,year,2024,1552,40
+climate change,calls,year,2025,1009,10
+climate change,calls,year,2026,670,6
+climate change,pres_speech,year,2013,229,32
+climate change,pres_speech,year,2014,263,58
+climate change,pres_speech,year,2015,268,71
+climate change,pres_speech,year,2016,240,87
+climate change,pres_speech,year,2017,335,2
+climate change,pres_speech,year,2018,286,1
+climate change,pres_speech,year,2019,271,3
+climate change,pres_speech,year,2020,311,2
+climate change,pres_speech,year,2021,277,64
+climate change,pres_speech,year,2022,286,42
+climate change,pres_speech,year,2023,274,59
+climate change,pres_speech,year,2024,258,34
+climate change,pres_speech,year,2025,371,7
+climate change,pres_speech,year,2026,223,8
+climate change,pres_written,year,2013,220,3
+climate change,pres_written,year,2014,225,4
+climate change,pres_written,year,2015,219,8
+climate change,pres_written,year,2016,276,11
+climate change,pres_written,year,2017,264,3
+climate change,pres_written,year,2018,265,0
+climate change,pres_written,year,2019,256,0
+climate change,pres_written,year,2020,353,0
+climate change,pres_written,year,2021,337,16
+climate change,pres_written,year,2022,384,20
+climate change,pres_written,year,2023,375,18
+climate change,pres_written,year,2024,370,8
+climate change,pres_written,year,2025,494,8
+climate change,pres_written,year,2026,241,1
+climate change,reports,year,2015,92,77
+climate change,reports,year,2016,108,86
+climate change,reports,year,2017,128,107
+climate change,reports,year,2018,151,123
+climate change,reports,year,2019,185,158
+climate change,reports,year,2020,228,202
+climate change,reports,year,2021,255,238
+climate change,reports,year,2022,269,256
+climate change,reports,year,2023,285,272
+climate change,reports,year,2024,281,254
+climate change,reports,year,2025,276,236
+climate change,calls,term,biden,6148,324
+climate change,calls,term,obama,5345,17
+climate change,calls,term,trump_1,6032,129
+climate change,calls,term,trump_2,1659,16
+climate change,pres_speech,term,biden,1105,201
+climate change,pres_speech,term,obama,1009,249
+climate change,pres_speech,term,trump_1,1199,7
+climate change,pres_speech,term,trump_2,579,13
+climate change,pres_written,term,biden,1481,64
+climate change,pres_written,term,obama,985,28
+climate change,pres_written,term,trump_1,1120,1
+climate change,pres_written,term,trump_2,693,7
+climate change,reports,term,biden,1090,1020
+climate change,reports,term,obama,200,163
+climate change,reports,term,trump_1,692,590
+climate change,reports,term,trump_2,276,236
+global warming,calls,year,2013,1073,0
+global warming,calls,year,2014,1362,2
+global warming,calls,year,2015,1431,4
+global warming,calls,year,2016,1456,3
+global warming,calls,year,2017,1476,6
+global warming,calls,year,2018,1482,3
+global warming,calls,year,2019,1534,2
+global warming,calls,year,2020,1548,11
+global warming,calls,year,2021,1546,8
+global warming,calls,year,2022,1533,5
+global warming,calls,year,2023,1512,9
+global warming,calls,year,2024,1552,4
+global warming,calls,year,2025,1009,0
+global warming,calls,year,2026,670,1
+global warming,pres_speech,year,2013,229,0
+global warming,pres_speech,year,2014,263,4
+global warming,pres_speech,year,2015,268,2
+global warming,pres_speech,year,2016,240,0
+global warming,pres_speech,year,2017,335,1
+global warming,pres_speech,year,2018,286,2
+global warming,pres_speech,year,2019,271,2
+global warming,pres_speech,year,2020,311,2
+global warming,pres_speech,year,2021,277,21
+global warming,pres_speech,year,2022,286,18
+global warming,pres_speech,year,2023,274,17
+global warming,pres_speech,year,2024,258,6
+global warming,pres_speech,year,2025,371,7
+global warming,pres_speech,year,2026,223,10
+global warming,pres_written,year,2013,220,0
+global warming,pres_written,year,2014,225,0
+global warming,pres_written,year,2015,219,0
+global warming,pres_written,year,2016,276,0
+global warming,pres_written,year,2017,264,0
+global warming,pres_written,year,2018,265,0
+global warming,pres_written,year,2019,256,0
+global warming,pres_written,year,2020,353,0
+global warming,pres_written,year,2021,337,0
+global warming,pres_written,year,2022,384,0
+global warming,pres_written,year,2023,375,0
+global warming,pres_written,year,2024,370,0
+global warming,pres_written,year,2025,494,0
+global warming,pres_written,year,2026,241,0
+global warming,reports,year,2015,92,17
+global warming,reports,year,2016,108,19
+global warming,reports,year,2017,128,29
+global warming,reports,year,2018,151,34
+global warming,reports,year,2019,185,65
+global warming,reports,year,2020,228,88
+global warming,reports,year,2021,255,107
+global warming,reports,year,2022,269,118
+global warming,reports,year,2023,285,132
+global warming,reports,year,2024,281,118
+global warming,reports,year,2025,276,125
+global warming,calls,term,biden,6148,26
+global warming,calls,term,obama,5345,9
+global warming,calls,term,trump_1,6032,22
+global warming,calls,term,trump_2,1659,1
+global warming,pres_speech,term,biden,1105,63
+global warming,pres_speech,term,obama,1009,6
+global warming,pres_speech,term,trump_1,1199,7
+global warming,pres_speech,term,trump_2,579,16
+global warming,pres_written,term,biden,1481,0
+global warming,pres_written,term,obama,985,0
+global warming,pres_written,term,trump_1,1120,0
+global warming,pres_written,term,trump_2,693,0
+global warming,reports,term,biden,1090,475
+global warming,reports,term,obama,200,36
+global warming,reports,term,trump_1,692,216
+global warming,reports,term,trump_2,276,125
+net zero,calls,year,2013,1073,2
+net zero,calls,year,2014,1362,6
+net zero,calls,year,2015,1431,3
+net zero,calls,year,2016,1456,4
+net zero,calls,year,2017,1476,3
+net zero,calls,year,2018,1482,2
+net zero,calls,year,2019,1534,9
+net zero,calls,year,2020,1548,36
+net zero,calls,year,2021,1546,146
+net zero,calls,year,2022,1533,147
+net zero,calls,year,2023,1512,90
+net zero,calls,year,2024,1552,56
+net zero,calls,year,2025,1009,11
+net zero,calls,year,2026,670,4
+net zero,pres_speech,year,2013,229,0
+net zero,pres_speech,year,2014,263,0
+net zero,pres_speech,year,2015,268,0
+net zero,pres_speech,year,2016,240,0
+net zero,pres_speech,year,2017,335,0
+net zero,pres_speech,year,2018,286,0
+net zero,pres_speech,year,2019,271,0
+net zero,pres_speech,year,2020,311,2
+net zero,pres_speech,year,2021,277,18
+net zero,pres_speech,year,2022,286,6
+net zero,pres_speech,year,2023,274,2
+net zero,pres_speech,year,2024,258,2
+net zero,pres_speech,year,2025,371,0
+net zero,pres_speech,year,2026,223,0
+net zero,pres_written,year,2013,220,0
+net zero,pres_written,year,2014,225,0
+net zero,pres_written,year,2015,219,0
+net zero,pres_written,year,2016,276,0
+net zero,pres_written,year,2017,264,0
+net zero,pres_written,year,2018,265,0
+net zero,pres_written,year,2019,256,0
+net zero,pres_written,year,2020,353,0
+net zero,pres_written,year,2021,337,2
+net zero,pres_written,year,2022,384,3
+net zero,pres_written,year,2023,375,2
+net zero,pres_written,year,2024,370,0
+net zero,pres_written,year,2025,494,0
+net zero,pres_written,year,2026,241,0
+net zero,reports,year,2015,92,4
+net zero,reports,year,2016,108,5
+net zero,reports,year,2017,128,9
+net zero,reports,year,2018,151,13
+net zero,reports,year,2019,185,27
+net zero,reports,year,2020,228,97
+net zero,reports,year,2021,255,169
+net zero,reports,year,2022,269,177
+net zero,reports,year,2023,285,183
+net zero,reports,year,2024,281,184
+net zero,reports,year,2025,276,175
+net zero,calls,term,biden,6148,439
+net zero,calls,term,obama,5345,15
+net zero,calls,term,trump_1,6032,50
+net zero,calls,term,trump_2,1659,15
+net zero,pres_speech,term,biden,1105,28
+net zero,pres_speech,term,obama,1009,0
+net zero,pres_speech,term,trump_1,1199,2
+net zero,pres_speech,term,trump_2,579,0
+net zero,pres_written,term,biden,1481,7
+net zero,pres_written,term,obama,985,0
+net zero,pres_written,term,trump_1,1120,0
+net zero,pres_written,term,trump_2,693,0
+net zero,reports,term,biden,1090,713
+net zero,reports,term,obama,200,9
+net zero,reports,term,trump_1,692,146
+net zero,reports,term,trump_2,276,175
+carbon neutral,calls,year,2013,1073,0
+carbon neutral,calls,year,2014,1362,0
+carbon neutral,calls,year,2015,1431,0
+carbon neutral,calls,year,2016,1456,0
+carbon neutral,calls,year,2017,1476,0
+carbon neutral,calls,year,2018,1482,1
+carbon neutral,calls,year,2019,1534,4
+carbon neutral,calls,year,2020,1548,32
+carbon neutral,calls,year,2021,1546,88
+carbon neutral,calls,year,2022,1533,41
+carbon neutral,calls,year,2023,1512,26
+carbon neutral,calls,year,2024,1552,18
+carbon neutral,calls,year,2025,1009,4
+carbon neutral,calls,year,2026,670,0
+carbon neutral,pres_speech,year,2013,229,1
+carbon neutral,pres_speech,year,2014,263,0
+carbon neutral,pres_speech,year,2015,268,0
+carbon neutral,pres_speech,year,2016,240,0
+carbon neutral,pres_speech,year,2017,335,0
+carbon neutral,pres_speech,year,2018,286,0
+carbon neutral,pres_speech,year,2019,271,0
+carbon neutral,pres_speech,year,2020,311,0
+carbon neutral,pres_speech,year,2021,277,0
+carbon neutral,pres_speech,year,2022,286,0
+carbon neutral,pres_speech,year,2023,274,0
+carbon neutral,pres_speech,year,2024,258,0
+carbon neutral,pres_speech,year,2025,371,0
+carbon neutral,pres_speech,year,2026,223,0
+carbon neutral,pres_written,year,2013,220,0
+carbon neutral,pres_written,year,2014,225,0
+carbon neutral,pres_written,year,2015,219,0
+carbon neutral,pres_written,year,2016,276,0
+carbon neutral,pres_written,year,2017,264,0
+carbon neutral,pres_written,year,2018,265,0
+carbon neutral,pres_written,year,2019,256,0
+carbon neutral,pres_written,year,2020,353,0
+carbon neutral,pres_written,year,2021,337,0
+carbon neutral,pres_written,year,2022,384,0
+carbon neutral,pres_written,year,2023,375,0
+carbon neutral,pres_written,year,2024,370,0
+carbon neutral,pres_written,year,2025,494,0
+carbon neutral,pres_written,year,2026,241,0
+carbon neutral,reports,year,2015,92,10
+carbon neutral,reports,year,2016,108,8
+carbon neutral,reports,year,2017,128,20
+carbon neutral,reports,year,2018,151,25
+carbon neutral,reports,year,2019,185,46
+carbon neutral,reports,year,2020,228,77
+carbon neutral,reports,year,2021,255,100
+carbon neutral,reports,year,2022,269,101
+carbon neutral,reports,year,2023,285,95
+carbon neutral,reports,year,2024,281,78
+carbon neutral,reports,year,2025,276,59
+carbon neutral,calls,term,biden,6148,173
+carbon neutral,calls,term,obama,5345,0
+carbon neutral,calls,term,trump_1,6032,37
+carbon neutral,calls,term,trump_2,1659,4
+carbon neutral,pres_speech,term,biden,1105,0
+carbon neutral,pres_speech,term,obama,1009,1
+carbon neutral,pres_speech,term,trump_1,1199,0
+carbon neutral,pres_speech,term,trump_2,579,0
+carbon neutral,pres_written,term,biden,1481,0
+carbon neutral,pres_written,term,obama,985,0
+carbon neutral,pres_written,term,trump_1,1120,0
+carbon neutral,pres_written,term,trump_2,693,0
+carbon neutral,reports,term,biden,1090,374
+carbon neutral,reports,term,obama,200,18
+carbon neutral,reports,term,trump_1,692,168
+carbon neutral,reports,term,trump_2,276,59
+ESG,calls,year,2013,1073,3
+ESG,calls,year,2014,1362,6
+ESG,calls,year,2015,1431,2
+ESG,calls,year,2016,1456,8
+ESG,calls,year,2017,1476,12
+ESG,calls,year,2018,1482,29
+ESG,calls,year,2019,1534,67
+ESG,calls,year,2020,1548,189
+ESG,calls,year,2021,1546,422
+ESG,calls,year,2022,1533,389
+ESG,calls,year,2023,1512,173
+ESG,calls,year,2024,1552,64
+ESG,calls,year,2025,1009,14
+ESG,calls,year,2026,670,4
+ESG,pres_speech,year,2013,229,0
+ESG,pres_speech,year,2014,263,0
+ESG,pres_speech,year,2015,268,0
+ESG,pres_speech,year,2016,240,0
+ESG,pres_speech,year,2017,335,0
+ESG,pres_speech,year,2018,286,0
+ESG,pres_speech,year,2019,271,0
+ESG,pres_speech,year,2020,311,0
+ESG,pres_speech,year,2021,277,0
+ESG,pres_speech,year,2022,286,0
+ESG,pres_speech,year,2023,274,0
+ESG,pres_speech,year,2024,258,0
+ESG,pres_speech,year,2025,371,4
+ESG,pres_speech,year,2026,223,0
+ESG,pres_written,year,2013,220,0
+ESG,pres_written,year,2014,225,0
+ESG,pres_written,year,2015,219,0
+ESG,pres_written,year,2016,276,0
+ESG,pres_written,year,2017,264,0
+ESG,pres_written,year,2018,265,0
+ESG,pres_written,year,2019,256,0
+ESG,pres_written,year,2020,353,0
+ESG,pres_written,year,2021,337,0
+ESG,pres_written,year,2022,384,0
+ESG,pres_written,year,2023,375,0
+ESG,pres_written,year,2024,370,0
+ESG,pres_written,year,2025,494,0
+ESG,pres_written,year,2026,241,0
+ESG,reports,year,2015,92,22
+ESG,reports,year,2016,108,31
+ESG,reports,year,2017,128,47
+ESG,reports,year,2018,151,78
+ESG,reports,year,2019,185,133
+ESG,reports,year,2020,228,201
+ESG,reports,year,2021,255,244
+ESG,reports,year,2022,269,262
+ESG,reports,year,2023,285,257
+ESG,reports,year,2024,281,196
+ESG,reports,year,2025,276,169
+ESG,calls,term,biden,6148,1044
+ESG,calls,term,obama,5345,19
+ESG,calls,term,trump_1,6032,301
+ESG,calls,term,trump_2,1659,18
+ESG,pres_speech,term,biden,1105,0
+ESG,pres_speech,term,obama,1009,0
+ESG,pres_speech,term,trump_1,1199,0
+ESG,pres_speech,term,trump_2,579,4
+ESG,pres_written,term,biden,1481,0
+ESG,pres_written,term,obama,985,0
+ESG,pres_written,term,trump_1,1120,0
+ESG,pres_written,term,trump_2,693,0
+ESG,reports,term,biden,1090,959
+ESG,reports,term,obama,200,53
+ESG,reports,term,trump_1,692,459
+ESG,reports,term,trump_2,276,169
+sustainability,calls,year,2013,1073,500
+sustainability,calls,year,2014,1362,616
+sustainability,calls,year,2015,1431,635
+sustainability,calls,year,2016,1456,678
+sustainability,calls,year,2017,1476,706
+sustainability,calls,year,2018,1482,724
+sustainability,calls,year,2019,1534,804
+sustainability,calls,year,2020,1548,870
+sustainability,calls,year,2021,1546,1067
+sustainability,calls,year,2022,1533,984
+sustainability,calls,year,2023,1512,902
+sustainability,calls,year,2024,1552,871
+sustainability,calls,year,2025,1009,519
+sustainability,calls,year,2026,670,357
+sustainability,pres_speech,year,2013,229,15
+sustainability,pres_speech,year,2014,263,9
+sustainability,pres_speech,year,2015,268,22
+sustainability,pres_speech,year,2016,240,27
+sustainability,pres_speech,year,2017,335,3
+sustainability,pres_speech,year,2018,286,1
+sustainability,pres_speech,year,2019,271,1
+sustainability,pres_speech,year,2020,311,10
+sustainability,pres_speech,year,2021,277,15
+sustainability,pres_speech,year,2022,286,22
+sustainability,pres_speech,year,2023,274,11
+sustainability,pres_speech,year,2024,258,8
+sustainability,pres_speech,year,2025,371,14
+sustainability,pres_speech,year,2026,223,0
+sustainability,pres_written,year,2013,220,11
+sustainability,pres_written,year,2014,225,13
+sustainability,pres_written,year,2015,219,8
+sustainability,pres_written,year,2016,276,15
+sustainability,pres_written,year,2017,264,4
+sustainability,pres_written,year,2018,265,5
+sustainability,pres_written,year,2019,256,6
+sustainability,pres_written,year,2020,353,11
+sustainability,pres_written,year,2021,337,13
+sustainability,pres_written,year,2022,384,19
+sustainability,pres_written,year,2023,375,12
+sustainability,pres_written,year,2024,370,9
+sustainability,pres_written,year,2025,494,10
+sustainability,pres_written,year,2026,241,4
+sustainability,reports,year,2015,92,92
+sustainability,reports,year,2016,108,107
+sustainability,reports,year,2017,128,128
+sustainability,reports,year,2018,151,151
+sustainability,reports,year,2019,185,184
+sustainability,reports,year,2020,228,228
+sustainability,reports,year,2021,255,255
+sustainability,reports,year,2022,269,268
+sustainability,reports,year,2023,285,285
+sustainability,reports,year,2024,281,279
+sustainability,reports,year,2025,276,274
+sustainability,calls,term,biden,6148,3829
+sustainability,calls,term,obama,5345,2441
+sustainability,calls,term,trump_1,6032,3100
+sustainability,calls,term,trump_2,1659,863
+sustainability,pres_speech,term,biden,1105,56
+sustainability,pres_speech,term,obama,1009,74
+sustainability,pres_speech,term,trump_1,1199,14
+sustainability,pres_speech,term,trump_2,579,14
+sustainability,pres_written,term,biden,1481,51
+sustainability,pres_written,term,obama,985,47
+sustainability,pres_written,term,trump_1,1120,28
+sustainability,pres_written,term,trump_2,693,14
+sustainability,reports,term,biden,1090,1087
+sustainability,reports,term,obama,200,199
+sustainability,reports,term,trump_1,692,691
+sustainability,reports,term,trump_2,276,274
+energy transition,calls,year,2013,1073,0
+energy transition,calls,year,2014,1362,4
+energy transition,calls,year,2015,1431,2
+energy transition,calls,year,2016,1456,1
+energy transition,calls,year,2017,1476,0
+energy transition,calls,year,2018,1482,1
+energy transition,calls,year,2019,1534,11
+energy transition,calls,year,2020,1548,39
+energy transition,calls,year,2021,1546,106
+energy transition,calls,year,2022,1533,121
+energy transition,calls,year,2023,1512,108
+energy transition,calls,year,2024,1552,103
+energy transition,calls,year,2025,1009,32
+energy transition,calls,year,2026,670,16
+energy transition,pres_speech,year,2013,229,0
+energy transition,pres_speech,year,2014,263,0
+energy transition,pres_speech,year,2015,268,0
+energy transition,pres_speech,year,2016,240,0
+energy transition,pres_speech,year,2017,335,0
+energy transition,pres_speech,year,2018,286,0
+energy transition,pres_speech,year,2019,271,0
+energy transition,pres_speech,year,2020,311,0
+energy transition,pres_speech,year,2021,277,1
+energy transition,pres_speech,year,2022,286,7
+energy transition,pres_speech,year,2023,274,7
+energy transition,pres_speech,year,2024,258,2
+energy transition,pres_speech,year,2025,371,0
+energy transition,pres_speech,year,2026,223,0
+energy transition,pres_written,year,2013,220,0
+energy transition,pres_written,year,2014,225,0
+energy transition,pres_written,year,2015,219,0
+energy transition,pres_written,year,2016,276,0
+energy transition,pres_written,year,2017,264,0
+energy transition,pres_written,year,2018,265,0
+energy transition,pres_written,year,2019,256,0
+energy transition,pres_written,year,2020,353,0
+energy transition,pres_written,year,2021,337,1
+energy transition,pres_written,year,2022,384,1
+energy transition,pres_written,year,2023,375,2
+energy transition,pres_written,year,2024,370,0
+energy transition,pres_written,year,2025,494,1
+energy transition,pres_written,year,2026,241,0
+energy transition,reports,year,2015,92,3
+energy transition,reports,year,2016,108,0
+energy transition,reports,year,2017,128,3
+energy transition,reports,year,2018,151,7
+energy transition,reports,year,2019,185,14
+energy transition,reports,year,2020,228,33
+energy transition,reports,year,2021,255,60
+energy transition,reports,year,2022,269,73
+energy transition,reports,year,2023,285,95
+energy transition,reports,year,2024,281,78
+energy transition,reports,year,2025,276,89
+energy transition,calls,term,biden,6148,438
+energy transition,calls,term,obama,5345,7
+energy transition,calls,term,trump_1,6032,51
+energy transition,calls,term,trump_2,1659,48
+energy transition,pres_speech,term,biden,1105,17
+energy transition,pres_speech,term,obama,1009,0
+energy transition,pres_speech,term,trump_1,1199,0
+energy transition,pres_speech,term,trump_2,579,0
+energy transition,pres_written,term,biden,1481,5
+energy transition,pres_written,term,obama,985,0
+energy transition,pres_written,term,trump_1,1120,0
+energy transition,pres_written,term,trump_2,693,0
+energy transition,reports,term,biden,1090,306
+energy transition,reports,term,obama,200,3
+energy transition,reports,term,trump_1,692,57
+energy transition,reports,term,trump_2,276,89
+clean energy,calls,year,2013,1073,13
+clean energy,calls,year,2014,1362,14
+clean energy,calls,year,2015,1431,21
+clean energy,calls,year,2016,1456,25
+clean energy,calls,year,2017,1476,21
+clean energy,calls,year,2018,1482,34
+clean energy,calls,year,2019,1534,47
+clean energy,calls,year,2020,1548,78
+clean energy,calls,year,2021,1546,123
+clean energy,calls,year,2022,1533,139
+clean energy,calls,year,2023,1512,113
+clean energy,calls,year,2024,1552,97
+clean energy,calls,year,2025,1009,51
+clean energy,calls,year,2026,670,27
+clean energy,pres_speech,year,2013,229,37
+clean energy,pres_speech,year,2014,263,46
+clean energy,pres_speech,year,2015,268,60
+clean energy,pres_speech,year,2016,240,52
+clean energy,pres_speech,year,2017,335,0
+clean energy,pres_speech,year,2018,286,0
+clean energy,pres_speech,year,2019,271,1
+clean energy,pres_speech,year,2020,311,0
+clean energy,pres_speech,year,2021,277,35
+clean energy,pres_speech,year,2022,286,64
+clean energy,pres_speech,year,2023,274,58
+clean energy,pres_speech,year,2024,258,44
+clean energy,pres_speech,year,2025,371,4
+clean energy,pres_speech,year,2026,223,0
+clean energy,pres_written,year,2013,220,1
+clean energy,pres_written,year,2014,225,1
+clean energy,pres_written,year,2015,219,1
+clean energy,pres_written,year,2016,276,0
+clean energy,pres_written,year,2017,264,1
+clean energy,pres_written,year,2018,265,0
+clean energy,pres_written,year,2019,256,0
+clean energy,pres_written,year,2020,353,0
+clean energy,pres_written,year,2021,337,8
+clean energy,pres_written,year,2022,384,12
+clean energy,pres_written,year,2023,375,18
+clean energy,pres_written,year,2024,370,15
+clean energy,pres_written,year,2025,494,7
+clean energy,pres_written,year,2026,241,0
+clean energy,reports,year,2015,92,33
+clean energy,reports,year,2016,108,33
+clean energy,reports,year,2017,128,47
+clean energy,reports,year,2018,151,57
+clean energy,reports,year,2019,185,62
+clean energy,reports,year,2020,228,93
+clean energy,reports,year,2021,255,132
+clean energy,reports,year,2022,269,135
+clean energy,reports,year,2023,285,149
+clean energy,reports,year,2024,281,140
+clean energy,reports,year,2025,276,138
+clean energy,calls,term,biden,6148,472
+clean energy,calls,term,obama,5345,73
+clean energy,calls,term,trump_1,6032,180
+clean energy,calls,term,trump_2,1659,78
+clean energy,pres_speech,term,biden,1105,205
+clean energy,pres_speech,term,obama,1009,195
+clean energy,pres_speech,term,trump_1,1199,1
+clean energy,pres_speech,term,trump_2,579,0
+clean energy,pres_written,term,biden,1481,56
+clean energy,pres_written,term,obama,985,4
+clean energy,pres_written,term,trump_1,1120,0
+clean energy,pres_written,term,trump_2,693,4
+clean energy,reports,term,biden,1090,556
+clean energy,reports,term,obama,200,66
+clean energy,reports,term,trump_1,692,259
+clean energy,reports,term,trump_2,276,138
+renewable,calls,year,2013,1073,69
+renewable,calls,year,2014,1362,80
+renewable,calls,year,2015,1431,95
+renewable,calls,year,2016,1456,96
+renewable,calls,year,2017,1476,110
+renewable,calls,year,2018,1482,125
+renewable,calls,year,2019,1534,141
+renewable,calls,year,2020,1548,185
+renewable,calls,year,2021,1546,300
+renewable,calls,year,2022,1533,288
+renewable,calls,year,2023,1512,247
+renewable,calls,year,2024,1552,214
+renewable,calls,year,2025,1009,108
+renewable,calls,year,2026,670,57
+renewable,pres_speech,year,2013,229,22
+renewable,pres_speech,year,2014,263,8
+renewable,pres_speech,year,2015,268,13
+renewable,pres_speech,year,2016,240,18
+renewable,pres_speech,year,2017,335,3
+renewable,pres_speech,year,2018,286,1
+renewable,pres_speech,year,2019,271,1
+renewable,pres_speech,year,2020,311,0
+renewable,pres_speech,year,2021,277,10
+renewable,pres_speech,year,2022,286,17
+renewable,pres_speech,year,2023,274,6
+renewable,pres_speech,year,2024,258,2
+renewable,pres_speech,year,2025,371,1
+renewable,pres_speech,year,2026,223,1
+renewable,pres_written,year,2013,220,3
+renewable,pres_written,year,2014,225,2
+renewable,pres_written,year,2015,219,1
+renewable,pres_written,year,2016,276,3
+renewable,pres_written,year,2017,264,4
+renewable,pres_written,year,2018,265,0
+renewable,pres_written,year,2019,256,1
+renewable,pres_written,year,2020,353,3
+renewable,pres_written,year,2021,337,1
+renewable,pres_written,year,2022,384,1
+renewable,pres_written,year,2023,375,2
+renewable,pres_written,year,2024,370,0
+renewable,pres_written,year,2025,494,1
+renewable,pres_written,year,2026,241,1
+renewable,reports,year,2015,92,77
+renewable,reports,year,2016,108,91
+renewable,reports,year,2017,128,112
+renewable,reports,year,2018,151,133
+renewable,reports,year,2019,185,165
+renewable,reports,year,2020,228,214
+renewable,reports,year,2021,255,246
+renewable,reports,year,2022,269,262
+renewable,reports,year,2023,285,274
+renewable,reports,year,2024,281,270
+renewable,reports,year,2025,276,265
+renewable,calls,term,biden,6148,1049
+renewable,calls,term,obama,5345,342
+renewable,calls,term,trump_1,6032,560
+renewable,calls,term,trump_2,1659,164
+renewable,pres_speech,term,biden,1105,35
+renewable,pres_speech,term,obama,1009,62
+renewable,pres_speech,term,trump_1,1199,4
+renewable,pres_speech,term,trump_2,579,2
+renewable,pres_written,term,biden,1481,5
+renewable,pres_written,term,obama,985,10
+renewable,pres_written,term,trump_1,1120,7
+renewable,pres_written,term,trump_2,693,1
+renewable,reports,term,biden,1090,1052
+renewable,reports,term,obama,200,168
+renewable,reports,term,trump_1,692,624
+renewable,reports,term,trump_2,276,265
+fossil fuel,calls,year,2013,1073,4
+fossil fuel,calls,year,2014,1362,1
+fossil fuel,calls,year,2015,1431,3
+fossil fuel,calls,year,2016,1456,7
+fossil fuel,calls,year,2017,1476,8
+fossil fuel,calls,year,2018,1482,5
+fossil fuel,calls,year,2019,1534,8
+fossil fuel,calls,year,2020,1548,29
+fossil fuel,calls,year,2021,1546,32
+fossil fuel,calls,year,2022,1533,43
+fossil fuel,calls,year,2023,1512,16
+fossil fuel,calls,year,2024,1552,16
+fossil fuel,calls,year,2025,1009,9
+fossil fuel,calls,year,2026,670,3
+fossil fuel,pres_speech,year,2013,229,3
+fossil fuel,pres_speech,year,2014,263,6
+fossil fuel,pres_speech,year,2015,268,6
+fossil fuel,pres_speech,year,2016,240,7
+fossil fuel,pres_speech,year,2017,335,0
+fossil fuel,pres_speech,year,2018,286,0
+fossil fuel,pres_speech,year,2019,271,1
+fossil fuel,pres_speech,year,2020,311,1
+fossil fuel,pres_speech,year,2021,277,8
+fossil fuel,pres_speech,year,2022,286,9
+fossil fuel,pres_speech,year,2023,274,11
+fossil fuel,pres_speech,year,2024,258,2
+fossil fuel,pres_speech,year,2025,371,3
+fossil fuel,pres_speech,year,2026,223,0
+fossil fuel,pres_written,year,2013,220,0
+fossil fuel,pres_written,year,2014,225,1
+fossil fuel,pres_written,year,2015,219,0
+fossil fuel,pres_written,year,2016,276,1
+fossil fuel,pres_written,year,2017,264,0
+fossil fuel,pres_written,year,2018,265,0
+fossil fuel,pres_written,year,2019,256,0
+fossil fuel,pres_written,year,2020,353,0
+fossil fuel,pres_written,year,2021,337,2
+fossil fuel,pres_written,year,2022,384,2
+fossil fuel,pres_written,year,2023,375,1
+fossil fuel,pres_written,year,2024,370,1
+fossil fuel,pres_written,year,2025,494,3
+fossil fuel,pres_written,year,2026,241,0
+fossil fuel,reports,year,2015,92,32
+fossil fuel,reports,year,2016,108,29
+fossil fuel,reports,year,2017,128,47
+fossil fuel,reports,year,2018,151,51
+fossil fuel,reports,year,2019,185,56
+fossil fuel,reports,year,2020,228,87
+fossil fuel,reports,year,2021,255,101
+fossil fuel,reports,year,2022,269,127
+fossil fuel,reports,year,2023,285,138
+fossil fuel,reports,year,2024,281,106
+fossil fuel,reports,year,2025,276,110
+fossil fuel,calls,term,biden,6148,107
+fossil fuel,calls,term,obama,5345,15
+fossil fuel,calls,term,trump_1,6032,50
+fossil fuel,calls,term,trump_2,1659,12
+fossil fuel,pres_speech,term,biden,1105,30
+fossil fuel,pres_speech,term,obama,1009,22
+fossil fuel,pres_speech,term,trump_1,1199,2
+fossil fuel,pres_speech,term,trump_2,579,3
+fossil fuel,pres_written,term,biden,1481,7
+fossil fuel,pres_written,term,obama,985,2
+fossil fuel,pres_written,term,trump_1,1120,0
+fossil fuel,pres_written,term,trump_2,693,2
+fossil fuel,reports,term,biden,1090,472
+fossil fuel,reports,term,obama,200,61
+fossil fuel,reports,term,trump_1,692,241
+fossil fuel,reports,term,trump_2,276,110
+energy independence,calls,year,2013,1073,3
+energy independence,calls,year,2014,1362,1
+energy independence,calls,year,2015,1431,4
+energy independence,calls,year,2016,1456,1
+energy independence,calls,year,2017,1476,3
+energy independence,calls,year,2018,1482,2
+energy independence,calls,year,2019,1534,0
+energy independence,calls,year,2020,1548,9
+energy independence,calls,year,2021,1546,5
+energy independence,calls,year,2022,1533,12
+energy independence,calls,year,2023,1512,6
+energy independence,calls,year,2024,1552,8
+energy independence,calls,year,2025,1009,10
+energy independence,calls,year,2026,670,5
+energy independence,pres_speech,year,2013,229,8
+energy independence,pres_speech,year,2014,263,9
+energy independence,pres_speech,year,2015,268,3
+energy independence,pres_speech,year,2016,240,0
+energy independence,pres_speech,year,2017,335,3
+energy independence,pres_speech,year,2018,286,2
+energy independence,pres_speech,year,2019,271,6
+energy independence,pres_speech,year,2020,311,15
+energy independence,pres_speech,year,2021,277,0
+energy independence,pres_speech,year,2022,286,7
+energy independence,pres_speech,year,2023,274,0
+energy independence,pres_speech,year,2024,258,0
+energy independence,pres_speech,year,2025,371,0
+energy independence,pres_speech,year,2026,223,3
+energy independence,pres_written,year,2013,220,1
+energy independence,pres_written,year,2014,225,1
+energy independence,pres_written,year,2015,219,0
+energy independence,pres_written,year,2016,276,1
+energy independence,pres_written,year,2017,264,2
+energy independence,pres_written,year,2018,265,0
+energy independence,pres_written,year,2019,256,0
+energy independence,pres_written,year,2020,353,2
+energy independence,pres_written,year,2021,337,3
+energy independence,pres_written,year,2022,384,1
+energy independence,pres_written,year,2023,375,0
+energy independence,pres_written,year,2024,370,1
+energy independence,pres_written,year,2025,494,2
+energy independence,pres_written,year,2026,241,1
+energy independence,reports,year,2015,92,1
+energy independence,reports,year,2016,108,1
+energy independence,reports,year,2017,128,0
+energy independence,reports,year,2018,151,1
+energy independence,reports,year,2019,185,5
+energy independence,reports,year,2020,228,4
+energy independence,reports,year,2021,255,4
+energy independence,reports,year,2022,269,6
+energy independence,reports,year,2023,285,7
+energy independence,reports,year,2024,281,10
+energy independence,reports,year,2025,276,11
+energy independence,calls,term,biden,6148,31
+energy independence,calls,term,obama,5345,10
+energy independence,calls,term,trump_1,6032,13
+energy independence,calls,term,trump_2,1659,15
+energy independence,pres_speech,term,biden,1105,7
+energy independence,pres_speech,term,obama,1009,20
+energy independence,pres_speech,term,trump_1,1199,26
+energy independence,pres_speech,term,trump_2,579,3
+energy independence,pres_written,term,biden,1481,4
+energy independence,pres_written,term,obama,985,3
+energy independence,pres_written,term,trump_1,1120,5
+energy independence,pres_written,term,trump_2,693,3
+energy independence,reports,term,biden,1090,27
+energy independence,reports,term,obama,200,2
+energy independence,reports,term,trump_1,692,10
+energy independence,reports,term,trump_2,276,11
+energy dominance,calls,year,2013,1073,0
+energy dominance,calls,year,2014,1362,0
+energy dominance,calls,year,2015,1431,0
+energy dominance,calls,year,2016,1456,0
+energy dominance,calls,year,2017,1476,0
+energy dominance,calls,year,2018,1482,0
+energy dominance,calls,year,2019,1534,0
+energy dominance,calls,year,2020,1548,0
+energy dominance,calls,year,2021,1546,0
+energy dominance,calls,year,2022,1533,0
+energy dominance,calls,year,2023,1512,0
+energy dominance,calls,year,2024,1552,0
+energy dominance,calls,year,2025,1009,9
+energy dominance,calls,year,2026,670,3
+energy dominance,pres_speech,year,2013,229,0
+energy dominance,pres_speech,year,2014,263,0
+energy dominance,pres_speech,year,2015,268,0
+energy dominance,pres_speech,year,2016,240,0
+energy dominance,pres_speech,year,2017,335,5
+energy dominance,pres_speech,year,2018,286,0
+energy dominance,pres_speech,year,2019,271,3
+energy dominance,pres_speech,year,2020,311,1
+energy dominance,pres_speech,year,2021,277,0
+energy dominance,pres_speech,year,2022,286,0
+energy dominance,pres_speech,year,2023,274,0
+energy dominance,pres_speech,year,2024,258,0
+energy dominance,pres_speech,year,2025,371,2
+energy dominance,pres_speech,year,2026,223,9
+energy dominance,pres_written,year,2013,220,0
+energy dominance,pres_written,year,2014,225,0
+energy dominance,pres_written,year,2015,219,0
+energy dominance,pres_written,year,2016,276,0
+energy dominance,pres_written,year,2017,264,0
+energy dominance,pres_written,year,2018,265,0
+energy dominance,pres_written,year,2019,256,0
+energy dominance,pres_written,year,2020,353,0
+energy dominance,pres_written,year,2021,337,1
+energy dominance,pres_written,year,2022,384,0
+energy dominance,pres_written,year,2023,375,0
+energy dominance,pres_written,year,2024,370,0
+energy dominance,pres_written,year,2025,494,12
+energy dominance,pres_written,year,2026,241,2
+energy dominance,reports,year,2015,92,0
+energy dominance,reports,year,2016,108,0
+energy dominance,reports,year,2017,128,0
+energy dominance,reports,year,2018,151,0
+energy dominance,reports,year,2019,185,0
+energy dominance,reports,year,2020,228,0
+energy dominance,reports,year,2021,255,0
+energy dominance,reports,year,2022,269,0
+energy dominance,reports,year,2023,285,1
+energy dominance,reports,year,2024,281,2
+energy dominance,reports,year,2025,276,0
+energy dominance,calls,term,biden,6148,0
+energy dominance,calls,term,obama,5345,0
+energy dominance,calls,term,trump_1,6032,0
+energy dominance,calls,term,trump_2,1659,12
+energy dominance,pres_speech,term,biden,1105,0
+energy dominance,pres_speech,term,obama,1009,0
+energy dominance,pres_speech,term,trump_1,1199,9
+energy dominance,pres_speech,term,trump_2,579,11
+energy dominance,pres_written,term,biden,1481,0
+energy dominance,pres_written,term,obama,985,0
+energy dominance,pres_written,term,trump_1,1120,1
+energy dominance,pres_written,term,trump_2,693,14
+energy dominance,reports,term,biden,1090,3
+energy dominance,reports,term,obama,200,0
+energy dominance,reports,term,trump_1,692,0
+energy dominance,reports,term,trump_2,276,0
+energy security,calls,year,2013,1073,1
+energy security,calls,year,2014,1362,1
+energy security,calls,year,2015,1431,3
+energy security,calls,year,2016,1456,2
+energy security,calls,year,2017,1476,4
+energy security,calls,year,2018,1482,2
+energy security,calls,year,2019,1534,5
+energy security,calls,year,2020,1548,5
+energy security,calls,year,2021,1546,6
+energy security,calls,year,2022,1533,48
+energy security,calls,year,2023,1512,23
+energy security,calls,year,2024,1552,21
+energy security,calls,year,2025,1009,26
+energy security,calls,year,2026,670,22
+energy security,pres_speech,year,2013,229,4
+energy security,pres_speech,year,2014,263,6
+energy security,pres_speech,year,2015,268,1
+energy security,pres_speech,year,2016,240,2
+energy security,pres_speech,year,2017,335,4
+energy security,pres_speech,year,2018,286,4
+energy security,pres_speech,year,2019,271,0
+energy security,pres_speech,year,2020,311,2
+energy security,pres_speech,year,2021,277,1
+energy security,pres_speech,year,2022,286,14
+energy security,pres_speech,year,2023,274,5
+energy security,pres_speech,year,2024,258,0
+energy security,pres_speech,year,2025,371,0
+energy security,pres_speech,year,2026,223,0
+energy security,pres_written,year,2013,220,1
+energy security,pres_written,year,2014,225,1
+energy security,pres_written,year,2015,219,1
+energy security,pres_written,year,2016,276,0
+energy security,pres_written,year,2017,264,1
+energy security,pres_written,year,2018,265,1
+energy security,pres_written,year,2019,256,0
+energy security,pres_written,year,2020,353,4
+energy security,pres_written,year,2021,337,5
+energy security,pres_written,year,2022,384,6
+energy security,pres_written,year,2023,375,3
+energy security,pres_written,year,2024,370,2
+energy security,pres_written,year,2025,494,2
+energy security,pres_written,year,2026,241,1
+energy security,reports,year,2015,92,8
+energy security,reports,year,2016,108,6
+energy security,reports,year,2017,128,9
+energy security,reports,year,2018,151,9
+energy security,reports,year,2019,185,12
+energy security,reports,year,2020,228,8
+energy security,reports,year,2021,255,18
+energy security,reports,year,2022,269,33
+energy security,reports,year,2023,285,36
+energy security,reports,year,2024,281,30
+energy security,reports,year,2025,276,48
+energy security,calls,term,biden,6148,99
+energy security,calls,term,obama,5345,7
+energy security,calls,term,trump_1,6032,16
+energy security,calls,term,trump_2,1659,47
+energy security,pres_speech,term,biden,1105,20
+energy security,pres_speech,term,obama,1009,13
+energy security,pres_speech,term,trump_1,1199,10
+energy security,pres_speech,term,trump_2,579,0
+energy security,pres_written,term,biden,1481,15
+energy security,pres_written,term,obama,985,3
+energy security,pres_written,term,trump_1,1120,7
+energy security,pres_written,term,trump_2,693,3
+energy security,reports,term,biden,1090,117
+energy security,reports,term,obama,200,14
+energy security,reports,term,trump_1,692,38
+energy security,reports,term,trump_2,276,48
+drilling,calls,year,2013,1073,211
+drilling,calls,year,2014,1362,243
+drilling,calls,year,2015,1431,262
+drilling,calls,year,2016,1456,237
+drilling,calls,year,2017,1476,224
+drilling,calls,year,2018,1482,223
+drilling,calls,year,2019,1534,218
+drilling,calls,year,2020,1548,215
+drilling,calls,year,2021,1546,200
+drilling,calls,year,2022,1533,210
+drilling,calls,year,2023,1512,199
+drilling,calls,year,2024,1552,216
+drilling,calls,year,2025,1009,149
+drilling,calls,year,2026,670,88
+drilling,pres_speech,year,2013,229,3
+drilling,pres_speech,year,2014,263,0
+drilling,pres_speech,year,2015,268,0
+drilling,pres_speech,year,2016,240,2
+drilling,pres_speech,year,2017,335,5
+drilling,pres_speech,year,2018,286,4
+drilling,pres_speech,year,2019,271,4
+drilling,pres_speech,year,2020,311,3
+drilling,pres_speech,year,2021,277,3
+drilling,pres_speech,year,2022,286,6
+drilling,pres_speech,year,2023,274,4
+drilling,pres_speech,year,2024,258,8
+drilling,pres_speech,year,2025,371,36
+drilling,pres_speech,year,2026,223,24
+drilling,pres_written,year,2013,220,0
+drilling,pres_written,year,2014,225,0
+drilling,pres_written,year,2015,219,0
+drilling,pres_written,year,2016,276,2
+drilling,pres_written,year,2017,264,0
+drilling,pres_written,year,2018,265,0
+drilling,pres_written,year,2019,256,1
+drilling,pres_written,year,2020,353,1
+drilling,pres_written,year,2021,337,2
+drilling,pres_written,year,2022,384,0
+drilling,pres_written,year,2023,375,1
+drilling,pres_written,year,2024,370,2
+drilling,pres_written,year,2025,494,1
+drilling,pres_written,year,2026,241,2
+drilling,reports,year,2015,92,25
+drilling,reports,year,2016,108,21
+drilling,reports,year,2017,128,27
+drilling,reports,year,2018,151,28
+drilling,reports,year,2019,185,38
+drilling,reports,year,2020,228,45
+drilling,reports,year,2021,255,58
+drilling,reports,year,2022,269,57
+drilling,reports,year,2023,285,70
+drilling,reports,year,2024,281,70
+drilling,reports,year,2025,276,68
+drilling,calls,term,biden,6148,827
+drilling,calls,term,obama,5345,956
+drilling,calls,term,trump_1,6032,881
+drilling,calls,term,trump_2,1659,231
+drilling,pres_speech,term,biden,1105,22
+drilling,pres_speech,term,obama,1009,5
+drilling,pres_speech,term,trump_1,1199,16
+drilling,pres_speech,term,trump_2,579,59
+drilling,pres_written,term,biden,1481,6
+drilling,pres_written,term,obama,985,2
+drilling,pres_written,term,trump_1,1120,2
+drilling,pres_written,term,trump_2,693,2
+drilling,reports,term,biden,1090,255
+drilling,reports,term,obama,200,46
+drilling,reports,term,trump_1,692,138
+drilling,reports,term,trump_2,276,68
+carbon capture,calls,year,2013,1073,2
+carbon capture,calls,year,2014,1362,3
+carbon capture,calls,year,2015,1431,1
+carbon capture,calls,year,2016,1456,1
+carbon capture,calls,year,2017,1476,3
+carbon capture,calls,year,2018,1482,3
+carbon capture,calls,year,2019,1534,7
+carbon capture,calls,year,2020,1548,27
+carbon capture,calls,year,2021,1546,73
+carbon capture,calls,year,2022,1533,63
+carbon capture,calls,year,2023,1512,42
+carbon capture,calls,year,2024,1552,57
+carbon capture,calls,year,2025,1009,19
+carbon capture,calls,year,2026,670,5
+carbon capture,pres_speech,year,2013,229,1
+carbon capture,pres_speech,year,2014,263,0
+carbon capture,pres_speech,year,2015,268,0
+carbon capture,pres_speech,year,2016,240,0
+carbon capture,pres_speech,year,2017,335,0
+carbon capture,pres_speech,year,2018,286,0
+carbon capture,pres_speech,year,2019,271,0
+carbon capture,pres_speech,year,2020,311,0
+carbon capture,pres_speech,year,2021,277,6
+carbon capture,pres_speech,year,2022,286,6
+carbon capture,pres_speech,year,2023,274,0
+carbon capture,pres_speech,year,2024,258,0
+carbon capture,pres_speech,year,2025,371,0
+carbon capture,pres_speech,year,2026,223,0
+carbon capture,pres_written,year,2013,220,0
+carbon capture,pres_written,year,2014,225,0
+carbon capture,pres_written,year,2015,219,0
+carbon capture,pres_written,year,2016,276,0
+carbon capture,pres_written,year,2017,264,0
+carbon capture,pres_written,year,2018,265,0
+carbon capture,pres_written,year,2019,256,0
+carbon capture,pres_written,year,2020,353,0
+carbon capture,pres_written,year,2021,337,0
+carbon capture,pres_written,year,2022,384,0
+carbon capture,pres_written,year,2023,375,0
+carbon capture,pres_written,year,2024,370,0
+carbon capture,pres_written,year,2025,494,0
+carbon capture,pres_written,year,2026,241,0
+carbon capture,reports,year,2015,92,5
+carbon capture,reports,year,2016,108,5
+carbon capture,reports,year,2017,128,6
+carbon capture,reports,year,2018,151,4
+carbon capture,reports,year,2019,185,15
+carbon capture,reports,year,2020,228,35
+carbon capture,reports,year,2021,255,48
+carbon capture,reports,year,2022,269,62
+carbon capture,reports,year,2023,285,68
+carbon capture,reports,year,2024,281,63
+carbon capture,reports,year,2025,276,51
+carbon capture,calls,term,biden,6148,236
+carbon capture,calls,term,obama,5345,7
+carbon capture,calls,term,trump_1,6032,40
+carbon capture,calls,term,trump_2,1659,23
+carbon capture,pres_speech,term,biden,1105,12
+carbon capture,pres_speech,term,obama,1009,1
+carbon capture,pres_speech,term,trump_1,1199,0
+carbon capture,pres_speech,term,trump_2,579,0
+carbon capture,pres_written,term,biden,1481,0
+carbon capture,pres_written,term,obama,985,0
+carbon capture,pres_written,term,trump_1,1120,0
+carbon capture,pres_written,term,trump_2,693,0
+carbon capture,reports,term,biden,1090,241
+carbon capture,reports,term,obama,200,10
+carbon capture,reports,term,trump_1,692,60
+carbon capture,reports,term,trump_2,276,51
+hydrogen,calls,year,2013,1073,11
+hydrogen,calls,year,2014,1362,9
+hydrogen,calls,year,2015,1431,13
+hydrogen,calls,year,2016,1456,10
+hydrogen,calls,year,2017,1476,8
+hydrogen,calls,year,2018,1482,11
+hydrogen,calls,year,2019,1534,16
+hydrogen,calls,year,2020,1548,56
+hydrogen,calls,year,2021,1546,122
+hydrogen,calls,year,2022,1533,108
+hydrogen,calls,year,2023,1512,86
+hydrogen,calls,year,2024,1552,71
+hydrogen,calls,year,2025,1009,16
+hydrogen,calls,year,2026,670,7
+hydrogen,pres_speech,year,2013,229,0
+hydrogen,pres_speech,year,2014,263,0
+hydrogen,pres_speech,year,2015,268,0
+hydrogen,pres_speech,year,2016,240,1
+hydrogen,pres_speech,year,2017,335,0
+hydrogen,pres_speech,year,2018,286,0
+hydrogen,pres_speech,year,2019,271,0
+hydrogen,pres_speech,year,2020,311,0
+hydrogen,pres_speech,year,2021,277,3
+hydrogen,pres_speech,year,2022,286,14
+hydrogen,pres_speech,year,2023,274,6
+hydrogen,pres_speech,year,2024,258,3
+hydrogen,pres_speech,year,2025,371,5
+hydrogen,pres_speech,year,2026,223,1
+hydrogen,pres_written,year,2013,220,0
+hydrogen,pres_written,year,2014,225,0
+hydrogen,pres_written,year,2015,219,0
+hydrogen,pres_written,year,2016,276,0
+hydrogen,pres_written,year,2017,264,0
+hydrogen,pres_written,year,2018,265,0
+hydrogen,pres_written,year,2019,256,0
+hydrogen,pres_written,year,2020,353,0
+hydrogen,pres_written,year,2021,337,1
+hydrogen,pres_written,year,2022,384,1
+hydrogen,pres_written,year,2023,375,0
+hydrogen,pres_written,year,2024,370,0
+hydrogen,pres_written,year,2025,494,1
+hydrogen,pres_written,year,2026,241,0
+hydrogen,reports,year,2015,92,8
+hydrogen,reports,year,2016,108,9
+hydrogen,reports,year,2017,128,10
+hydrogen,reports,year,2018,151,14
+hydrogen,reports,year,2019,185,22
+hydrogen,reports,year,2020,228,47
+hydrogen,reports,year,2021,255,58
+hydrogen,reports,year,2022,269,78
+hydrogen,reports,year,2023,285,94
+hydrogen,reports,year,2024,281,78
+hydrogen,reports,year,2025,276,64
+hydrogen,calls,term,biden,6148,387
+hydrogen,calls,term,obama,5345,43
+hydrogen,calls,term,trump_1,6032,91
+hydrogen,calls,term,trump_2,1659,23
+hydrogen,pres_speech,term,biden,1105,26
+hydrogen,pres_speech,term,obama,1009,1
+hydrogen,pres_speech,term,trump_1,1199,0
+hydrogen,pres_speech,term,trump_2,579,6
+hydrogen,pres_written,term,biden,1481,2
+hydrogen,pres_written,term,obama,985,0
+hydrogen,pres_written,term,trump_1,1120,0
+hydrogen,pres_written,term,trump_2,693,1
+hydrogen,reports,term,biden,1090,308
+hydrogen,reports,term,obama,200,17
+hydrogen,reports,term,trump_1,692,93
+hydrogen,reports,term,trump_2,276,64
+electric vehicle,calls,year,2013,1073,8
+electric vehicle,calls,year,2014,1362,14
+electric vehicle,calls,year,2015,1431,16
+electric vehicle,calls,year,2016,1456,30
+electric vehicle,calls,year,2017,1476,49
+electric vehicle,calls,year,2018,1482,84
+electric vehicle,calls,year,2019,1534,98
+electric vehicle,calls,year,2020,1548,109
+electric vehicle,calls,year,2021,1546,186
+electric vehicle,calls,year,2022,1533,225
+electric vehicle,calls,year,2023,1512,241
+electric vehicle,calls,year,2024,1552,188
+electric vehicle,calls,year,2025,1009,99
+electric vehicle,calls,year,2026,670,56
+electric vehicle,pres_speech,year,2013,229,2
+electric vehicle,pres_speech,year,2014,263,2
+electric vehicle,pres_speech,year,2015,268,0
+electric vehicle,pres_speech,year,2016,240,0
+electric vehicle,pres_speech,year,2017,335,0
+electric vehicle,pres_speech,year,2018,286,0
+electric vehicle,pres_speech,year,2019,271,0
+electric vehicle,pres_speech,year,2020,311,0
+electric vehicle,pres_speech,year,2021,277,33
+electric vehicle,pres_speech,year,2022,286,53
+electric vehicle,pres_speech,year,2023,274,32
+electric vehicle,pres_speech,year,2024,258,11
+electric vehicle,pres_speech,year,2025,371,17
+electric vehicle,pres_speech,year,2026,223,8
+electric vehicle,pres_written,year,2013,220,0
+electric vehicle,pres_written,year,2014,225,0
+electric vehicle,pres_written,year,2015,219,0
+electric vehicle,pres_written,year,2016,276,0
+electric vehicle,pres_written,year,2017,264,0
+electric vehicle,pres_written,year,2018,265,0
+electric vehicle,pres_written,year,2019,256,0
+electric vehicle,pres_written,year,2020,353,0
+electric vehicle,pres_written,year,2021,337,5
+electric vehicle,pres_written,year,2022,384,6
+electric vehicle,pres_written,year,2023,375,1
+electric vehicle,pres_written,year,2024,370,3
+electric vehicle,pres_written,year,2025,494,5
+electric vehicle,pres_written,year,2026,241,1
+electric vehicle,reports,year,2015,92,23
+electric vehicle,reports,year,2016,108,27
+electric vehicle,reports,year,2017,128,40
+electric vehicle,reports,year,2018,151,46
+electric vehicle,reports,year,2019,185,64
+electric vehicle,reports,year,2020,228,96
+electric vehicle,reports,year,2021,255,133
+electric vehicle,reports,year,2022,269,158
+electric vehicle,reports,year,2023,285,182
+electric vehicle,reports,year,2024,281,163
+electric vehicle,reports,year,2025,276,167
+electric vehicle,calls,term,biden,6148,839
+electric vehicle,calls,term,obama,5345,68
+electric vehicle,calls,term,trump_1,6032,341
+electric vehicle,calls,term,trump_2,1659,155
+electric vehicle,pres_speech,term,biden,1105,129
+electric vehicle,pres_speech,term,obama,1009,4
+electric vehicle,pres_speech,term,trump_1,1199,0
+electric vehicle,pres_speech,term,trump_2,579,25
+electric vehicle,pres_written,term,biden,1481,15
+electric vehicle,pres_written,term,obama,985,0
+electric vehicle,pres_written,term,trump_1,1120,0
+electric vehicle,pres_written,term,trump_2,693,6
+electric vehicle,reports,term,biden,1090,636
+electric vehicle,reports,term,obama,200,50
+electric vehicle,reports,term,trump_1,692,246
+electric vehicle,reports,term,trump_2,276,167
+data center,calls,year,2013,1073,71
+data center,calls,year,2014,1362,115
+data center,calls,year,2015,1431,111
+data center,calls,year,2016,1456,119
+data center,calls,year,2017,1476,151
+data center,calls,year,2018,1482,153
+data center,calls,year,2019,1534,163
+data center,calls,year,2020,1548,184
+data center,calls,year,2021,1546,210
+data center,calls,year,2022,1533,219
+data center,calls,year,2023,1512,218
+data center,calls,year,2024,1552,364
+data center,calls,year,2025,1009,283
+data center,calls,year,2026,670,212
+data center,pres_speech,year,2013,229,0
+data center,pres_speech,year,2014,263,0
+data center,pres_speech,year,2015,268,0
+data center,pres_speech,year,2016,240,0
+data center,pres_speech,year,2017,335,0
+data center,pres_speech,year,2018,286,0
+data center,pres_speech,year,2019,271,0
+data center,pres_speech,year,2020,311,0
+data center,pres_speech,year,2021,277,0
+data center,pres_speech,year,2022,286,1
+data center,pres_speech,year,2023,274,0
+data center,pres_speech,year,2024,258,6
+data center,pres_speech,year,2025,371,5
+data center,pres_speech,year,2026,223,9
+data center,pres_written,year,2013,220,0
+data center,pres_written,year,2014,225,0
+data center,pres_written,year,2015,219,0
+data center,pres_written,year,2016,276,0
+data center,pres_written,year,2017,264,0
+data center,pres_written,year,2018,265,0
+data center,pres_written,year,2019,256,0
+data center,pres_written,year,2020,353,0
+data center,pres_written,year,2021,337,0
+data center,pres_written,year,2022,384,0
+data center,pres_written,year,2023,375,1
+data center,pres_written,year,2024,370,0
+data center,pres_written,year,2025,494,8
+data center,pres_written,year,2026,241,5
+data center,reports,year,2015,92,27
+data center,reports,year,2016,108,28
+data center,reports,year,2017,128,38
+data center,reports,year,2018,151,40
+data center,reports,year,2019,185,52
+data center,reports,year,2020,228,68
+data center,reports,year,2021,255,87
+data center,reports,year,2022,269,90
+data center,reports,year,2023,285,110
+data center,reports,year,2024,281,115
+data center,reports,year,2025,276,129
+data center,calls,term,biden,6148,1014
+data center,calls,term,obama,5345,418
+data center,calls,term,trump_1,6032,652
+data center,calls,term,trump_2,1659,489
+data center,pres_speech,term,biden,1105,7
+data center,pres_speech,term,obama,1009,0
+data center,pres_speech,term,trump_1,1199,0
+data center,pres_speech,term,trump_2,579,14
+data center,pres_written,term,biden,1481,1
+data center,pres_written,term,obama,985,0
+data center,pres_written,term,trump_1,1120,0
+data center,pres_written,term,trump_2,693,13
+data center,reports,term,biden,1090,402
+data center,reports,term,obama,200,55
+data center,reports,term,trump_1,692,198
+data center,reports,term,trump_2,276,129
+Inflation Reduction Act,calls,year,2013,1073,0
+Inflation Reduction Act,calls,year,2014,1362,0
+Inflation Reduction Act,calls,year,2015,1431,0
+Inflation Reduction Act,calls,year,2016,1456,0
+Inflation Reduction Act,calls,year,2017,1476,0
+Inflation Reduction Act,calls,year,2018,1482,0
+Inflation Reduction Act,calls,year,2019,1534,0
+Inflation Reduction Act,calls,year,2020,1548,0
+Inflation Reduction Act,calls,year,2021,1546,0
+Inflation Reduction Act,calls,year,2022,1533,74
+Inflation Reduction Act,calls,year,2023,1512,81
+Inflation Reduction Act,calls,year,2024,1552,28
+Inflation Reduction Act,calls,year,2025,1009,19
+Inflation Reduction Act,calls,year,2026,670,6
+Inflation Reduction Act,pres_speech,year,2013,229,0
+Inflation Reduction Act,pres_speech,year,2014,263,0
+Inflation Reduction Act,pres_speech,year,2015,268,0
+Inflation Reduction Act,pres_speech,year,2016,240,0
+Inflation Reduction Act,pres_speech,year,2017,335,0
+Inflation Reduction Act,pres_speech,year,2018,286,0
+Inflation Reduction Act,pres_speech,year,2019,271,0
+Inflation Reduction Act,pres_speech,year,2020,311,0
+Inflation Reduction Act,pres_speech,year,2021,277,0
+Inflation Reduction Act,pres_speech,year,2022,286,51
+Inflation Reduction Act,pres_speech,year,2023,274,58
+Inflation Reduction Act,pres_speech,year,2024,258,18
+Inflation Reduction Act,pres_speech,year,2025,371,5
+Inflation Reduction Act,pres_speech,year,2026,223,0
+Inflation Reduction Act,pres_written,year,2013,220,0
+Inflation Reduction Act,pres_written,year,2014,225,0
+Inflation Reduction Act,pres_written,year,2015,219,0
+Inflation Reduction Act,pres_written,year,2016,276,0
+Inflation Reduction Act,pres_written,year,2017,264,0
+Inflation Reduction Act,pres_written,year,2018,265,0
+Inflation Reduction Act,pres_written,year,2019,256,0
+Inflation Reduction Act,pres_written,year,2020,353,0
+Inflation Reduction Act,pres_written,year,2021,337,0
+Inflation Reduction Act,pres_written,year,2022,384,14
+Inflation Reduction Act,pres_written,year,2023,375,16
+Inflation Reduction Act,pres_written,year,2024,370,11
+Inflation Reduction Act,pres_written,year,2025,494,3
+Inflation Reduction Act,pres_written,year,2026,241,0
+Inflation Reduction Act,reports,year,2015,92,0
+Inflation Reduction Act,reports,year,2016,108,0
+Inflation Reduction Act,reports,year,2017,128,0
+Inflation Reduction Act,reports,year,2018,151,0
+Inflation Reduction Act,reports,year,2019,185,0
+Inflation Reduction Act,reports,year,2020,228,0
+Inflation Reduction Act,reports,year,2021,255,0
+Inflation Reduction Act,reports,year,2022,269,34
+Inflation Reduction Act,reports,year,2023,285,41
+Inflation Reduction Act,reports,year,2024,281,23
+Inflation Reduction Act,reports,year,2025,276,8
+Inflation Reduction Act,calls,term,biden,6148,184
+Inflation Reduction Act,calls,term,obama,5345,0
+Inflation Reduction Act,calls,term,trump_1,6032,0
+Inflation Reduction Act,calls,term,trump_2,1659,24
+Inflation Reduction Act,pres_speech,term,biden,1105,128
+Inflation Reduction Act,pres_speech,term,obama,1009,0
+Inflation Reduction Act,pres_speech,term,trump_1,1199,0
+Inflation Reduction Act,pres_speech,term,trump_2,579,4
+Inflation Reduction Act,pres_written,term,biden,1481,42
+Inflation Reduction Act,pres_written,term,obama,985,0
+Inflation Reduction Act,pres_written,term,trump_1,1120,0
+Inflation Reduction Act,pres_written,term,trump_2,693,2
+Inflation Reduction Act,reports,term,biden,1090,98
+Inflation Reduction Act,reports,term,obama,200,0
+Inflation Reduction Act,reports,term,trump_1,692,0
+Inflation Reduction Act,reports,term,trump_2,276,8
+Paris agreement,calls,year,2013,1073,0
+Paris agreement,calls,year,2014,1362,0
+Paris agreement,calls,year,2015,1431,0
+Paris agreement,calls,year,2016,1456,0
+Paris agreement,calls,year,2017,1476,2
+Paris agreement,calls,year,2018,1482,3
+Paris agreement,calls,year,2019,1534,1
+Paris agreement,calls,year,2020,1548,7
+Paris agreement,calls,year,2021,1546,26
+Paris agreement,calls,year,2022,1533,18
+Paris agreement,calls,year,2023,1512,9
+Paris agreement,calls,year,2024,1552,1
+Paris agreement,calls,year,2025,1009,0
+Paris agreement,calls,year,2026,670,0
+Paris agreement,pres_speech,year,2013,229,0
+Paris agreement,pres_speech,year,2014,263,0
+Paris agreement,pres_speech,year,2015,268,2
+Paris agreement,pres_speech,year,2016,240,22
+Paris agreement,pres_speech,year,2017,335,13
+Paris agreement,pres_speech,year,2018,286,2
+Paris agreement,pres_speech,year,2019,271,5
+Paris agreement,pres_speech,year,2020,311,7
+Paris agreement,pres_speech,year,2021,277,16
+Paris agreement,pres_speech,year,2022,286,3
+Paris agreement,pres_speech,year,2023,274,7
+Paris agreement,pres_speech,year,2024,258,3
+Paris agreement,pres_speech,year,2025,371,11
+Paris agreement,pres_speech,year,2026,223,1
+Paris agreement,pres_written,year,2013,220,0
+Paris agreement,pres_written,year,2014,225,0
+Paris agreement,pres_written,year,2015,219,0
+Paris agreement,pres_written,year,2016,276,1
+Paris agreement,pres_written,year,2017,264,0
+Paris agreement,pres_written,year,2018,265,0
+Paris agreement,pres_written,year,2019,256,1
+Paris agreement,pres_written,year,2020,353,0
+Paris agreement,pres_written,year,2021,337,3
+Paris agreement,pres_written,year,2022,384,0
+Paris agreement,pres_written,year,2023,375,1
+Paris agreement,pres_written,year,2024,370,1
+Paris agreement,pres_written,year,2025,494,1
+Paris agreement,pres_written,year,2026,241,0
+Paris agreement,reports,year,2015,92,8
+Paris agreement,reports,year,2016,108,13
+Paris agreement,reports,year,2017,128,31
+Paris agreement,reports,year,2018,151,25
+Paris agreement,reports,year,2019,185,48
+Paris agreement,reports,year,2020,228,93
+Paris agreement,reports,year,2021,255,115
+Paris agreement,reports,year,2022,269,126
+Paris agreement,reports,year,2023,285,106
+Paris agreement,reports,year,2024,281,72
+Paris agreement,reports,year,2025,276,56
+Paris agreement,calls,term,biden,6148,54
+Paris agreement,calls,term,obama,5345,0
+Paris agreement,calls,term,trump_1,6032,13
+Paris agreement,calls,term,trump_2,1659,0
+Paris agreement,pres_speech,term,biden,1105,28
+Paris agreement,pres_speech,term,obama,1009,24
+Paris agreement,pres_speech,term,trump_1,1199,28
+Paris agreement,pres_speech,term,trump_2,579,12
+Paris agreement,pres_written,term,biden,1481,5
+Paris agreement,pres_written,term,obama,985,1
+Paris agreement,pres_written,term,trump_1,1120,1
+Paris agreement,pres_written,term,trump_2,693,1
+Paris agreement,reports,term,biden,1090,419
+Paris agreement,reports,term,obama,200,21
+Paris agreement,reports,term,trump_1,692,197
+Paris agreement,reports,term,trump_2,276,56
+Green New Deal,calls,year,2013,1073,0
+Green New Deal,calls,year,2014,1362,0
+Green New Deal,calls,year,2015,1431,0
+Green New Deal,calls,year,2016,1456,0
+Green New Deal,calls,year,2017,1476,0
+Green New Deal,calls,year,2018,1482,0
+Green New Deal,calls,year,2019,1534,1
+Green New Deal,calls,year,2020,1548,1
+Green New Deal,calls,year,2021,1546,1
+Green New Deal,calls,year,2022,1533,0
+Green New Deal,calls,year,2023,1512,0
+Green New Deal,calls,year,2024,1552,0
+Green New Deal,calls,year,2025,1009,0
+Green New Deal,calls,year,2026,670,0
+Green New Deal,pres_speech,year,2013,229,0
+Green New Deal,pres_speech,year,2014,263,0
+Green New Deal,pres_speech,year,2015,268,0
+Green New Deal,pres_speech,year,2016,240,0
+Green New Deal,pres_speech,year,2017,335,0
+Green New Deal,pres_speech,year,2018,286,0
+Green New Deal,pres_speech,year,2019,271,4
+Green New Deal,pres_speech,year,2020,311,8
+Green New Deal,pres_speech,year,2021,277,0
+Green New Deal,pres_speech,year,2022,286,0
+Green New Deal,pres_speech,year,2023,274,0
+Green New Deal,pres_speech,year,2024,258,0
+Green New Deal,pres_speech,year,2025,371,27
+Green New Deal,pres_speech,year,2026,223,13
+Green New Deal,pres_written,year,2013,220,0
+Green New Deal,pres_written,year,2014,225,0
+Green New Deal,pres_written,year,2015,219,0
+Green New Deal,pres_written,year,2016,276,0
+Green New Deal,pres_written,year,2017,264,0
+Green New Deal,pres_written,year,2018,265,0
+Green New Deal,pres_written,year,2019,256,0
+Green New Deal,pres_written,year,2020,353,0
+Green New Deal,pres_written,year,2021,337,0
+Green New Deal,pres_written,year,2022,384,0
+Green New Deal,pres_written,year,2023,375,0
+Green New Deal,pres_written,year,2024,370,0
+Green New Deal,pres_written,year,2025,494,2
+Green New Deal,pres_written,year,2026,241,0
+Green New Deal,reports,year,2015,92,0
+Green New Deal,reports,year,2016,108,0
+Green New Deal,reports,year,2017,128,0
+Green New Deal,reports,year,2018,151,0
+Green New Deal,reports,year,2019,185,1
+Green New Deal,reports,year,2020,228,0
+Green New Deal,reports,year,2021,255,0
+Green New Deal,reports,year,2022,269,0
+Green New Deal,reports,year,2023,285,1
+Green New Deal,reports,year,2024,281,1
+Green New Deal,reports,year,2025,276,0
+Green New Deal,calls,term,biden,6148,1
+Green New Deal,calls,term,obama,5345,0
+Green New Deal,calls,term,trump_1,6032,2
+Green New Deal,calls,term,trump_2,1659,0
+Green New Deal,pres_speech,term,biden,1105,0
+Green New Deal,pres_speech,term,obama,1009,0
+Green New Deal,pres_speech,term,trump_1,1199,12
+Green New Deal,pres_speech,term,trump_2,579,40
+Green New Deal,pres_written,term,biden,1481,0
+Green New Deal,pres_written,term,obama,985,0
+Green New Deal,pres_written,term,trump_1,1120,0
+Green New Deal,pres_written,term,trump_2,693,2
+Green New Deal,reports,term,biden,1090,2
+Green New Deal,reports,term,obama,200,0
+Green New Deal,reports,term,trump_1,692,1
+Green New Deal,reports,term,trump_2,276,0
+tariff,calls,year,2013,1073,36
+tariff,calls,year,2014,1362,37
+tariff,calls,year,2015,1431,40
+tariff,calls,year,2016,1456,46
+tariff,calls,year,2017,1476,77
+tariff,calls,year,2018,1482,367
+tariff,calls,year,2019,1534,443
+tariff,calls,year,2020,1548,175
+tariff,calls,year,2021,1546,89
+tariff,calls,year,2022,1533,51
+tariff,calls,year,2023,1512,32
+tariff,calls,year,2024,1552,137
+tariff,calls,year,2025,1009,727
+tariff,calls,year,2026,670,300
+tariff,pres_speech,year,2013,229,2
+tariff,pres_speech,year,2014,263,1
+tariff,pres_speech,year,2015,268,8
+tariff,pres_speech,year,2016,240,7
+tariff,pres_speech,year,2017,335,7
+tariff,pres_speech,year,2018,286,58
+tariff,pres_speech,year,2019,271,89
+tariff,pres_speech,year,2020,311,45
+tariff,pres_speech,year,2021,277,3
+tariff,pres_speech,year,2022,286,2
+tariff,pres_speech,year,2023,274,1
+tariff,pres_speech,year,2024,258,4
+tariff,pres_speech,year,2025,371,198
+tariff,pres_speech,year,2026,223,92
+tariff,pres_written,year,2013,220,2
+tariff,pres_written,year,2014,225,2
+tariff,pres_written,year,2015,219,3
+tariff,pres_written,year,2016,276,5
+tariff,pres_written,year,2017,264,4
+tariff,pres_written,year,2018,265,19
+tariff,pres_written,year,2019,256,11
+tariff,pres_written,year,2020,353,14
+tariff,pres_written,year,2021,337,6
+tariff,pres_written,year,2022,384,7
+tariff,pres_written,year,2023,375,6
+tariff,pres_written,year,2024,370,10
+tariff,pres_written,year,2025,494,52
+tariff,pres_written,year,2026,241,27
+tariff,reports,year,2015,92,4
+tariff,reports,year,2016,108,7
+tariff,reports,year,2017,128,7
+tariff,reports,year,2018,151,13
+tariff,reports,year,2019,185,22
+tariff,reports,year,2020,228,32
+tariff,reports,year,2021,255,36
+tariff,reports,year,2022,269,49
+tariff,reports,year,2023,285,57
+tariff,reports,year,2024,281,89
+tariff,reports,year,2025,276,100
+tariff,calls,term,biden,6148,316
+tariff,calls,term,obama,5345,162
+tariff,calls,term,trump_1,6032,1059
+tariff,calls,term,trump_2,1659,1020
+tariff,pres_speech,term,biden,1105,9
+tariff,pres_speech,term,obama,1009,18
+tariff,pres_speech,term,trump_1,1199,200
+tariff,pres_speech,term,trump_2,579,290
+tariff,pres_written,term,biden,1481,27
+tariff,pres_written,term,obama,985,12
+tariff,pres_written,term,trump_1,1120,51
+tariff,pres_written,term,trump_2,693,78
+tariff,reports,term,biden,1090,231
+tariff,reports,term,obama,200,11
+tariff,reports,term,trump_1,692,74
+tariff,reports,term,trump_2,276,100

@@ -1,0 +1,25 @@
+{
+ "company_id": "SEE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.sealedair.com/company/environmental-social-governance",
+   "https://www.sealedair.com/ap/company/environmental-social-governance"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sealedair.com/content/dam/corporate/values-and-purpose/SustainabilityReport.pdf",
+    "title": "Annual Sustainability Report (issued 2019)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 69680,
+  "output_tokens": 1497,
+  "web_search_calls": 9
+ },
+ "seconds": 51.5,
+ "error": "",
+ "at": "2026-11-19T16:54:02+00:00"
+}

@@ -1,0 +1,74 @@
+{
+ "company_id": "FDX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.fedex.com/en-us/sustainability/reports.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2026_CR_Report.pdf",
+    "title": "2026 Corporate Responsibility Report — newest available ([fedex.com](https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2026_CR_Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2025_CR_Report.pdf",
+    "title": "2025 Corporate Responsibility Report ([fedex.com](https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2025_CR_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2024_ESG_Report.pdf",
+    "title": "2024 ESG Report ([images.fedex.com](https://images.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2024_ESG_Report_Index.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2023_ESG_Report.pdf",
+    "title": "2023 ESG Report ([newsroom.fedex.com](https://newsroom.fedex.com/newsroom/global-english/2023-esg-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2022_ESG_Report.pdf",
+    "title": "2022 ESG Report ([fedex.com](https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2022_ESG_Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2021_ESG_Report.pdf",
+    "title": "2021 ESG Report ([fedex.com](https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2021_ESG_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2020_Global_Citizenship_Report.pdf",
+    "title": "2020 Global Citizenship Report ([fedex.com](https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2020_Global_Citizenship_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_GCR_FINAL_4.17.19_144dpi.pdf",
+    "title": "2019 Global Citizenship Report ([fedex.com](https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_GCR_FINAL_4.17.19_144dpi.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2018_Global_Citizenship_Report.pdf",
+    "title": "2018 Global Citizenship Report ([fedex.com](https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2018_Global_Citizenship_Report.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2017_Global_Citizenship_Report.pdf",
+    "title": "2017 Global Citizenship Report ([fedex.com](https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2017_Global_Citizenship_Report.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2016_Global_Citizenship_Report_Single.pdf",
+    "title": "2016 Global Citizenship Report ([fedex.com](https://www.fedex.com/content/dam/fedex/us-united-states/sustainability/gcrs/FedEx_2016_Global_Citizenship_Report_Single.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 40394,
+  "output_tokens": 1779,
+  "web_search_calls": 6
+ },
+ "seconds": 38.0,
+ "error": "",
+ "at": "2026-11-19T06:41:19+00:00"
+}

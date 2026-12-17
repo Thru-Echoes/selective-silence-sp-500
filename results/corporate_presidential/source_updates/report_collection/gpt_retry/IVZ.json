@@ -1,0 +1,37 @@
+{
+ "company_id": "IVZ",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.invesco.co.uk/uk/dam/jcr%3Abb45eb25-ccf4-4e72-bd76-26b0c15ef96e/invesco-investment-stewardship-proxy-voting-report-2016.pdf",
+    "title": "Invesco 2016 Investment Stewardship and Proxy Voting Annual Report ([invesco.co.uk](https://www.invesco.co.uk/uk/dam/jcr%3Abb45eb25-ccf4-4e72-bd76-26b0c15ef96e/invesco-investment-stewardship-proxy-voting-report-2016.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://me.invesco.com/insti-middle-east/dam/jcr%3Ac8e05eb2-fdba-4bec-8367-d529707100ad/Invesco%20Investment%20Stewardship%20%26%20Proxy%20Voting%20Report%202018.pdf",
+    "title": "Invesco 2018 Investment Stewardship and Proxy Voting Annual Report ([me.invesco.com](https://me.invesco.com/insti-middle-east/dam/jcr%3Ac8e05eb2-fdba-4bec-8367-d529707100ad/Invesco%20Investment%20Stewardship%20%26%20Proxy%20Voting%20Report%202018.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.invesco.com/content/dam/invesco/emea/en/pdf/Invesco-climate-change-report-2019.pdf",
+    "title": "2019 Invesco Climate Change Report ([invesco.com](https://www.invesco.com/content/dam/invesco/emea/en/pdf/Invesco-climate-change-report-2019.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.invesco.com/content/dam/invesco/corporate/en/pdfs/reports/2023_ESG_Investment_Stewardship_Report.pdf",
+    "title": "2023 Stewardship Report ([invesco.com](https://www.invesco.com/content/dam/invesco/corporate/en/pdfs/reports/2023_ESG_Investment_Stewardship_Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 88196,
+  "output_tokens": 2516,
+  "web_search_calls": 12
+ },
+ "seconds": 82.7,
+ "error": "",
+ "at": "2026-11-19T16:52:49+00:00"
+}

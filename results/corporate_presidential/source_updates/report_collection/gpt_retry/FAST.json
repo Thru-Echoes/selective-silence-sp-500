@@ -1,0 +1,24 @@
+{
+ "company_id": "FAST",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.fastenal.com/fast/esg"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.fastenal.com/fast/esg",
+    "title": "2026 Impact Report (report access page) ([investor.fastenal.com](https://investor.fastenal.com/news/news-details/2026/Fastenal-Releases-its-2026-Impact-Report/default.aspx?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42161,
+  "output_tokens": 881,
+  "web_search_calls": 5
+ },
+ "seconds": 27.9,
+ "error": "",
+ "at": "2026-11-19T16:55:51+00:00"
+}

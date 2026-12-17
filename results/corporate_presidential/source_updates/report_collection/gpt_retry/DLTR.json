@@ -1,0 +1,29 @@
+{
+ "company_id": "DLTR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.dollartree.com/investors/governance/governance-documents"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://corporate.dollartree.com/_assets/_9608b4b145634afd9d79707d524c8d44/dollartreeinfo/files/pages/dollartreeinfo/db/983/description/DTFD_Environmental_and_Social_Sustainability_Report_2023_FINAL_%28spreads%29.pdf",
+    "title": "2023 Environmental and Social Sustainability Update ([corporate.dollartree.com](https://corporate.dollartree.com/_assets/_9608b4b145634afd9d79707d524c8d44/dollartreeinfo/files/pages/dollartreeinfo/db/983/description/DTFD_Environmental_and_Social_Sustainability_Report_2023_FINAL_%28spreads%29.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://corporate.dollartree.com/_assets/_c3783a91fbc9dacf112990b7edd10a75/dollartreeinfo/db/867/10606/file/2024%2BSustainability%2BReport%2B%28FINAL%29.pdf",
+    "title": "2024 Sustainability and Social Impact Report: Rooted in Progress ([corporate.dollartree.com](https://corporate.dollartree.com/_assets/_c3783a91fbc9dacf112990b7edd10a75/dollartreeinfo/db/867/10606/file/2024%2BSustainability%2BReport%2B%28FINAL%29.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51837,
+  "output_tokens": 1699,
+  "web_search_calls": 7
+ },
+ "seconds": 35.4,
+ "error": "",
+ "at": "2026-11-19T10:27:59+00:00"
+}

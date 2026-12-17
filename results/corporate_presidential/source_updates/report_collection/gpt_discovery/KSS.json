@@ -1,0 +1,69 @@
+{
+ "company_id": "KSS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.kohls.com/reports-and-policies"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.kohls.com/s/KCReport_2025.pdf",
+    "title": "2025 Kohl’s Cares Report ([static1.squarespace.com](https://static1.squarespace.com/static/64027b95e98f20265f6f7323/t/6a91ae5bcf23556e1922d7d9/1787932253276/KCReport_2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s204.q4cdn.com/271435555/files/doc_downloads/esg/2025/08/2024-Kohl-s-Cares-Report-FINAL.pdf",
+    "title": "2024 Kohl’s Cares Report ([s204.q4cdn.com](https://s204.q4cdn.com/271435555/files/doc_downloads/esg/2025/08/2024-Kohl-s-Cares-Report-FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s204.q4cdn.com/271435555/files/doc_downloads/esg/2024/08/kohl-s-cares-2023-report-final.pdf",
+    "title": "2023 Kohl’s Cares Report ([corporate.kohls.com](https://corporate.kohls.com/reports-and-policies))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://corporate.kohls.com/s/2022_Kohls_ESG_Report-FINAL_SML-compressed.pdf",
+    "title": "2022 ESG Report ([static1.squarespace.com](https://static1.squarespace.com/static/64027b95e98f20265f6f7323/t/670d3f16eb54a126cd7a914f/1728921377103/2022_Kohls_ESG_Report-FINAL_SML-compressed.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://corporate.kohls.com/s/2021-Kohls-ESG-Report-FINAL_SML.pdf",
+    "title": "2021 ESG Report ([corporate.kohls.com](https://corporate.kohls.com/reports-and-policies))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://cdn.companiesmarketcap.com/esg-reports/269.esg.en.2020.pdf",
+    "title": "2020 ESG Report — third-party PDF ([cdn.companiesmarketcap.com](https://cdn.companiesmarketcap.com/kohls/esg-reports/))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.sustainabilityreports.com/kohls/2020/csr-report",
+    "title": "2019 Corporate Social Responsibility Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/kohls/2020/csr-report))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sustainabilityreports.com/kohls/2019/csr-report",
+    "title": "2018 Corporate Social Responsibility Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/kohls/2019/csr-report))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sustainabilityreports.com/kohls/2018/corporate-social-responsibility-report",
+    "title": "2017 Corporate Social Responsibility Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/kohls/2018/corporate-social-responsibility-report))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sustainabilityreports.com/kohls/2016/corporate-social-responsibility-report",
+    "title": "2015 Corporate Social Responsibility Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/kohls/2016/corporate-social-responsibility-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 75625,
+  "output_tokens": 2701,
+  "web_search_calls": 9
+ },
+ "seconds": 60.2,
+ "error": "",
+ "at": "2026-11-19T06:22:53+00:00"
+}

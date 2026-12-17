@@ -1,0 +1,57 @@
+source,term,part,share,environmental,lo95,hi95
+calls,biden,Climate change as a global problem,0.01294,0.03668,0.02914,0.04496
+calls,biden,Clean-energy investment and jobs,0.00671,0.03668,0.02914,0.04496
+calls,biden,Unscripted talk on the environment,0.0031,0.03668,0.02914,0.04496
+calls,biden,Executive-order and regulatory language,0.00161,0.03668,0.02914,0.04496
+calls,biden,Conservation and public lands,0.0012,0.03668,0.02914,0.04496
+calls,biden,the seven other clusters,0.0012900000000000001,0.03668,0.02914,0.04496
+calls,biden,"environmental, not projected",0.00982,0.03668,0.02914,0.04496
+calls,obama,Climate change as a global problem,0.00112,0.00887,0.00622,0.01205
+calls,obama,Clean-energy investment and jobs,0.00132,0.00887,0.00622,0.01205
+calls,obama,Unscripted talk on the environment,0.00236,0.00887,0.00622,0.01205
+calls,obama,Executive-order and regulatory language,0.0004,0.00887,0.00622,0.01205
+calls,obama,Conservation and public lands,0.00014,0.00887,0.00622,0.01205
+calls,obama,the seven other clusters,0.00054,0.00887,0.00622,0.01205
+calls,obama,"environmental, not projected",0.00299,0.00887,0.00622,0.01205
+calls,trump_1,Climate change as a global problem,0.0044,0.01982,0.01448,0.02593
+calls,trump_1,Clean-energy investment and jobs,0.0029,0.01982,0.01448,0.02593
+calls,trump_1,Unscripted talk on the environment,0.00397,0.01982,0.01448,0.02593
+calls,trump_1,Executive-order and regulatory language,0.00147,0.01982,0.01448,0.02593
+calls,trump_1,Conservation and public lands,0.00034,0.01982,0.01448,0.02593
+calls,trump_1,the seven other clusters,0.00072,0.01982,0.01448,0.02593
+calls,trump_1,"environmental, not projected",0.00601,0.01982,0.01448,0.02593
+calls,trump_2,Climate change as a global problem,0.00377,0.01874,0.0136,0.02508
+calls,trump_2,Clean-energy investment and jobs,0.00338,0.01874,0.0136,0.02508
+calls,trump_2,Unscripted talk on the environment,0.00304,0.01874,0.0136,0.02508
+calls,trump_2,Executive-order and regulatory language,0.00077,0.01874,0.0136,0.02508
+calls,trump_2,Conservation and public lands,0.00063,0.01874,0.0136,0.02508
+calls,trump_2,the seven other clusters,0.00115,0.01874,0.0136,0.02508
+calls,trump_2,"environmental, not projected",0.006,0.01874,0.0136,0.02508
+reports,biden,Climate change as a global problem,0.07759,0.47926,0.45369,0.5013
+reports,biden,Clean-energy investment and jobs,0.06381,0.47926,0.45369,0.5013
+reports,biden,Unscripted talk on the environment,0.04203,0.47926,0.45369,0.5013
+reports,biden,Executive-order and regulatory language,0.05366,0.47926,0.45369,0.5013
+reports,biden,Conservation and public lands,0.02084,0.47926,0.45369,0.5013
+reports,biden,the seven other clusters,0.02504,0.47926,0.45369,0.5013
+reports,biden,"environmental, not projected",0.19628,0.47926,0.45369,0.5013
+reports,obama,Climate change as a global problem,0.056,0.43609,0.40046,0.47352
+reports,obama,Clean-energy investment and jobs,0.06213,0.43609,0.40046,0.47352
+reports,obama,Unscripted talk on the environment,0.06962,0.43609,0.40046,0.47352
+reports,obama,Executive-order and regulatory language,0.03336,0.43609,0.40046,0.47352
+reports,obama,Conservation and public lands,0.01821,0.43609,0.40046,0.47352
+reports,obama,the seven other clusters,0.03268,0.43609,0.40046,0.47352
+reports,obama,"environmental, not projected",0.16408,0.43609,0.40046,0.47352
+reports,trump_1,Climate change as a global problem,0.06576,0.43405,0.40481,0.46281
+reports,trump_1,Clean-energy investment and jobs,0.06304,0.43405,0.40481,0.46281
+reports,trump_1,Unscripted talk on the environment,0.04885,0.43405,0.40481,0.46281
+reports,trump_1,Executive-order and regulatory language,0.04122,0.43405,0.40481,0.46281
+reports,trump_1,Conservation and public lands,0.02879,0.43405,0.40481,0.46281
+reports,trump_1,the seven other clusters,0.024730000000000002,0.43405,0.40481,0.46281
+reports,trump_1,"environmental, not projected",0.16166,0.43405,0.40481,0.46281
+reports,trump_2,Climate change as a global problem,0.07671,0.49917,0.47583,0.52468
+reports,trump_2,Clean-energy investment and jobs,0.05901,0.49917,0.47583,0.52468
+reports,trump_2,Unscripted talk on the environment,0.04151,0.49917,0.47583,0.52468
+reports,trump_2,Executive-order and regulatory language,0.06988,0.49917,0.47583,0.52468
+reports,trump_2,Conservation and public lands,0.01988,0.49917,0.47583,0.52468
+reports,trump_2,the seven other clusters,0.02495,0.49917,0.47583,0.52468
+reports,trump_2,"environmental, not projected",0.20724,0.49917,0.47583,0.52468

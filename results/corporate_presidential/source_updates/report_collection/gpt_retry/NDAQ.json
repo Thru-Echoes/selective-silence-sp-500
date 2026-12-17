@@ -1,0 +1,34 @@
+{
+ "company_id": "NDAQ",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.nasdaq.com/sustainability/resource-center"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://www.nasdaq.com/sustainability-report",
+    "title": "Nasdaq 2019 Sustainability Report ([nasdaq.com](https://www.nasdaq.com/sustainability-report))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.nasdaq.com/nasdaq-esg-sustainability-report-2021",
+    "title": "Nasdaq 2021 Sustainability Report ([nasdaq.com](https://www.nasdaq.com/nasdaq-esg-sustainability-report-2021))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.nasdaq.com/nasdaq-2024-sustainability-report",
+    "title": "Nasdaq 2024 Sustainability Report and TCFD Report ([nasdaq.com](https://www.nasdaq.com/nasdaq-2024-sustainability-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46685,
+  "output_tokens": 1277,
+  "web_search_calls": 6
+ },
+ "seconds": 28.3,
+ "error": "",
+ "at": "2026-11-19T10:09:23+00:00"
+}

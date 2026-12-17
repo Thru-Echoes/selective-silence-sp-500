@@ -1,0 +1,59 @@
+{
+ "company_id": "CL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.colgatepalmolive.com/en-us/impact/sustainability/reports-and-downloads-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/reports/2015/sustainability-report-colgate-palmolive-2015.pdf",
+    "title": "Colgate-Palmolive Annual Sustainability Report 2015"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/reports/2016/sustainability-report-colgate-palmolive-2016.pdf",
+    "title": "Colgate-Palmolive Annual Sustainability Report 2016"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/en_us/corp/locale-assets/pdf/colgate-corporate-social-responsibility-sustainability-report-2017.pdf",
+    "title": "Colgate Corporate Social Responsibility and Sustainability Report 2017"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/en_us/corp/locale-assets/pdf/sustainability-report-2018.pdf",
+    "title": "Colgate Corporate Social Responsibility and Sustainability Report 2018"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/en_us/corp/locale-assets/pdf/sustainability-report-colgate-palmolive-2019.pdf",
+    "title": "Colgate-Palmolive Annual Sustainability Report 2019"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/en_us/corp/locale-assets/pdf/colgate-sustainability-and-social-impact-report-2020.pdf",
+    "title": "Colgate-Palmolive Sustainability and Social Impact Report 2020"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/common/pdf/sustainability/colgate-palmolive-sustainability-and-social-impact-final-report-2021.pdf",
+    "title": "Colgate-Palmolive Sustainability and Social Impact Report 2021"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/common/pdf/sustainability/colgate-palmolive-sustainability-and-social-impact-final-report-2022.pdf",
+    "title": "Colgate-Palmolive Sustainability and Social Impact Report 2022"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 21985,
+  "output_tokens": 1287,
+  "web_search_calls": 3
+ },
+ "seconds": 22.0,
+ "error": "",
+ "at": "2026-11-19T10:15:54+00:00"
+}

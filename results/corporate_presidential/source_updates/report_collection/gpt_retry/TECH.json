@@ -1,0 +1,39 @@
+{
+ "company_id": "TECH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.bio-techne.com/about/corporate-and-social-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/bio-techne-sustainability-report-2022.pdf",
+    "title": "2022 Corporate Sustainability Report ([investors.bio-techne.com](https://investors.bio-techne.com/press-releases/detail/326/bio-techne-issues-2022-corporate-sustainability-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/bio-techne-sustainability-report-2023.pdf",
+    "title": "2023 Corporate Sustainability Report ([investors.bio-techne.com](https://investors.bio-techne.com/press-releases/detail/383/bio-techne-issues-2023-corporate-sustainability-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/bio-techne-sustainability-report-2024.pdf",
+    "title": "2024 Corporate Sustainability Report ([resources.bio-techne.com](https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/bio-techne-sustainability-report-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/biotechne-sustainability-report-2025.pdf",
+    "title": "2025 Corporate Sustainability Report ([resources.bio-techne.com](https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/biotechne-sustainability-report-2025.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 53501,
+  "output_tokens": 1850,
+  "web_search_calls": 8
+ },
+ "seconds": 41.8,
+ "error": "",
+ "at": "2026-11-19T10:25:54+00:00"
+}

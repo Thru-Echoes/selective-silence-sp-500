@@ -1,0 +1,36 @@
+cluster,kind,president_of_the_cluster,words,passages,share_climate,share_environmental_other,pres_speech,pres_written,calls_prepared,calls_answers,calls_questions,reports,presidential_obama,presidential_trump_1,presidential_biden,presidential_trump_2,company_obama,company_trump_1,company_biden,company_trump_2,companies,largest_sectors
+0,shared,biden,"pits, burn, burn pits, veterans, toxic, iraq, cancer",95,0.147,0.853,36,4,10,6,3,36,2,1,37,0,16,13,17,9,41,Utilities 12; Energy 8; Consumer Cyclical 8
+1,companies,,"iceland, trade, whaling, cites, convention, whale, totoaba",108,0.259,0.741,0,26,2,1,0,79,13,3,8,2,15,16,43,8,59,Consumer Cyclical 30; Consumer Defensive 20; Healthcare 8
+2,presidents,biden,"lead, pipes, lead pipes, water, lakes, drinking, america",404,0.213,0.787,125,4,33,9,2,231,14,1,107,7,35,68,98,74,112,Industrials 66; Utilities 56; Consumer Cyclical 33
+3,companies,,"monument, proclamation, management, objects, shall, marine, lands",350,0.169,0.831,1,116,11,5,2,215,40,12,43,22,40,53,80,60,117,Consumer Cyclical 46; Basic Materials 40; Energy 32
+4,shared,biden,"national, lands, forests, protect, parks, today, conservation",1409,0.322,0.678,155,52,64,31,5,1102,41,32,112,22,115,367,436,284,285,Consumer Cyclical 289; Consumer Defensive 210; Basic Materials 157
+5,companies,,"canyon, area, grand, grand canyon, landscape, region, plateau",113,0.31,0.69,0,61,2,1,0,49,5,5,49,2,6,9,23,14,44,Energy 14; Technology 8; Utilities 6
+6,presidents,trump,"forest, trees, forest management, forests, fires, leaves, management",99,0.303,0.697,36,0,6,2,5,50,1,23,7,5,15,13,19,16,45,Consumer Cyclical 22; Utilities 11; Consumer Defensive 9
+7,presidents,biden,"change, climate, climate change, drill, warming, global warming, global",249,0.735,0.265,75,3,9,8,9,145,25,3,35,15,13,44,86,28,83,Financial Services 98; Energy 17; Basic Materials 10
+8,companies,,"area, desert, species, mountains, habitat, chuckwalla, mojave",127,0.346,0.654,0,36,1,0,0,90,5,0,31,0,23,19,26,23,59,Utilities 17; Technology 16; Basic Materials 15
+9,companies,,"san, california, area, expansion area, molok, molok luyuk, luyuk",122,0.377,0.623,0,28,1,0,0,93,15,0,13,0,13,22,35,24,69,Consumer Cyclical 18; Industrials 16; Utilities 12
+10,companies,,"shall, secretary, administrator, fishing, agencies, iuu, iuu fishing",551,0.423,0.577,7,110,15,7,4,408,15,31,20,51,53,95,148,138,166,Consumer Cyclical 71; Basic Materials 61; Consumer Defensive 60
+11,presidents,obama,"energy, oil, power, solar, production, wind, doubled",216,0.921,0.079,90,1,8,13,1,103,82,3,6,0,17,38,51,19,93,Industrials 22; Utilities 18; Energy 15
+12,presidents,biden,"burned, extreme, jersey, state, weather, entire state, burned ground",364,0.832,0.168,98,2,22,10,1,231,13,1,86,0,10,48,122,84,156,Utilities 56; Real Estate 41; Industrials 37
+13,presidents,biden,"communities, delaware, fenceline, slick, oil slick, cancer, infrastructure",75,0.587,0.413,36,1,3,2,1,32,6,0,31,0,2,11,17,8,32,Financial Services 9; Utilities 8; Energy 6
+14,presidents,trump,"electric, mandate, car, paris, accord, scam, insane",292,0.784,0.216,66,3,14,16,6,187,4,18,5,42,15,46,87,75,124,Consumer Cyclical 49; Industrials 36; Basic Materials 28
+15,companies,,"shall, invasive species, invasive, agencies, federal, resilience, council",976,0.556,0.444,4,137,30,25,4,776,84,21,13,23,60,173,303,299,277,Financial Services 141; Consumer Cyclical 112; Industrials 103
+16,presidents,biden,"climate, history, history world, investment, significant, billion, world",132,0.811,0.189,67,0,7,4,1,53,1,0,66,0,9,15,34,7,54,Financial Services 15; Industrials 13; Real Estate 11
+17,presidents,biden,"rail, buses, diesel, bus, electric, school, point",260,0.835,0.165,38,0,12,11,2,197,1,0,37,0,43,71,63,45,108,Industrials 81; Technology 28; Consumer Cyclical 21
+18,presidents,obama,"countries, change, climate change, climate, carbon, china, issue",160,0.713,0.287,42,0,6,15,1,96,31,0,11,0,7,34,49,28,75,Consumer Defensive 31; Consumer Cyclical 19; Basic Materials 16
+19,presidents,trump,"water, pacific, dam, california, land, millions, nile",777,0.188,0.812,79,1,20,30,7,640,4,28,3,45,120,191,220,166,223,Basic Materials 116; Industrials 107; Consumer Cyclical 100
+20,presidents,biden,"electric, vehicles, electric vehicles, jobs, workers, stations, charging",734,0.835,0.165,111,1,56,27,8,531,6,5,100,1,58,135,263,166,199,Industrials 158; Consumer Cyclical 151; Utilities 97
+21,presidents,biden,"energy, wind, tax, clean energy, solar, clean, jobs",971,0.788,0.212,140,0,79,43,16,693,9,1,130,0,116,209,291,215,235,Utilities 201; Industrials 126; Consumer Cyclical 119
+22,presidents,obama,"energy, jobs, carbon, power, clean energy, clean, economy",776,0.903,0.097,108,0,57,51,18,542,73,1,34,0,77,166,235,190,241,Utilities 133; Industrials 88; Consumer Cyclical 65
+23,shared,biden,"energy, clean, clean energy, jobs, communities, infrastructure, america",935,0.776,0.224,50,111,39,15,2,718,25,4,130,2,51,173,361,189,236,Industrials 134; Technology 129; Utilities 121
+24,companies,,"federal, environmental, review, infrastructure, permitting, emissions, communities",597,0.905,0.095,3,37,17,2,0,538,5,9,25,1,21,94,245,197,235,Technology 95; Industrials 73; Financial Services 69
+25,presidents,obama,"climate, climate change, change, planet, energy, environment, science",257,0.712,0.288,113,0,18,6,4,116,71,0,42,0,14,42,68,20,104,Industrials 21; Consumer Cyclical 20; Basic Materials 19
+26,shared,obama,"change, climate change, climate, antarctic, arctic, threat, changing",348,0.902,0.098,73,11,21,8,10,225,54,2,28,0,7,45,127,85,155,Industrials 48; Financial Services 38; Consumer Cyclical 30
+27,presidents,trump,"cleanest, air, clean air, clean, water, cleanest air, clean water",107,0.346,0.654,40,0,6,12,1,48,16,20,1,3,15,23,17,12,51,Industrials 17; Basic Materials 15; Consumer Cyclical 8
+28,companies,,"shall, sustainability, order, climate, federal, secretary, national climate",189,0.841,0.159,0,29,8,1,0,151,0,0,29,0,4,23,80,53,113,Financial Services 37; Industrials 24; Technology 22
+29,companies,,"justice, environmental justice, environmental, council, interagency council, order, agency",172,0.384,0.616,0,41,6,3,3,119,0,0,38,3,11,37,56,27,95,Industrials 21; Utilities 20; Real Estate 18
+30,presidents,biden,"emissions, united, climate, united states, nations, states, world",533,0.891,0.109,52,1,49,17,2,412,11,0,42,0,13,63,247,157,195,Financial Services 93; Consumer Cyclical 57; Energy 55
+31,presidents,obama,"agreement, paris, world, climate, countries, global, work",421,0.727,0.273,111,5,37,16,8,244,77,0,39,0,34,80,110,81,155,Financial Services 60; Consumer Cyclical 56; Industrials 52
+32,shared,biden,"africa, energy, countries, partnership, climate, infrastructure, global",412,0.633,0.367,81,14,28,18,6,265,29,2,63,1,30,60,140,87,173,Financial Services 56; Industrials 56; Consumer Cyclical 41
+33,presidents,trump,"windmills, wind, kill, kill birds, birds, doesn, windmill",215,0.651,0.349,51,0,11,17,9,127,1,8,14,28,27,51,53,33,90,Consumer Cyclical 33; Utilities 27; Industrials 26
+34,presidents,trump,"coal, environmental, beautiful, clean beautiful, environmentally, water, quickly",521,0.202,0.798,121,5,30,39,15,311,11,72,7,36,76,99,127,93,174,Consumer Cyclical 69; Basic Materials 66; Industrials 57

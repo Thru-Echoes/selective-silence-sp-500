@@ -1,0 +1,18 @@
+{
+ "inputs": {
+  "draw": "sample_ids.csv",
+  "codes": "codes.csv",
+  "passages": 83402
+ },
+ "bootstrap_reps": 1000,
+ "seed": 7,
+ "interval": "2.5 and 97.5 percentiles of a bootstrap over documents within each cell",
+ "weights": "inverse inclusion probability",
+ "versions": {
+  "share_all": "share of all passages with the label and the stance",
+  "within_label": "share of the label's passages with the stance",
+  "net": "within the label: pro-environmental minus anti-environmental minus non-environmental framing"
+ },
+ "code_commit": "9a15b09899e87bdce32ec566341e2d8e1e6ca69f",
+ "finished_at_utc": "2026-11-23T18:16:48+00:00"
+}

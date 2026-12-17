@@ -1,0 +1,35 @@
+{
+ "company_id": "UA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.underarmour.com/en/Purpose/Sustainability/strategy.html",
+   "https://about.underarmour.com/en/Purpose/Sustainability/2023-sustainability-and-impact-report.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://about.underarmour.com/sites/default/files/2018-12/2017%20Sustainability%20Report.pdf",
+    "title": "Sustainability at Under Armour — original PDF link; availability unverified. ([sec.gov](https://www.sec.gov/Archives/edgar/data/1336917/000119312521298920/filename1.htm?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://about.underarmour.com/content/dam/ua/sustainability/sustainability-report/UA_2021SustainabilityImpactReport.pdf",
+    "title": "2021 Sustainability & Impact Report. ([about.underarmour.com](https://about.underarmour.com/en/Purpose/Sustainability/2021SustainabilityImpactReport.html))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://about.underarmour.com/content/dam/ua/sustainability/FINAL_FY2023_SIR_09.08.23.pdf",
+    "title": "FY2023 Sustainability & Impact Report. ([about.underarmour.com](https://about.underarmour.com/en/Purpose/Sustainability/2023-sustainability-and-impact-report.html))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 63309,
+  "output_tokens": 2011,
+  "web_search_calls": 7
+ },
+ "seconds": 55.2,
+ "error": "",
+ "at": "2026-11-19T16:57:33+00:00"
+}

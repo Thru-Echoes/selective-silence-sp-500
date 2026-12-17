@@ -1,0 +1,18 @@
+{
+ "company_id": "MXIM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.maximintegrated.com/corporate-responsibility/default.aspx"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 55937,
+  "output_tokens": 1272,
+  "web_search_calls": 7
+ },
+ "seconds": 35.6,
+ "error": "",
+ "at": "2026-11-19T06:41:16+00:00"
+}

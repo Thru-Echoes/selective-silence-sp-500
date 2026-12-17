@@ -1,0 +1,34 @@
+{
+ "company_id": "MBC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://masterbrand.com/about-us/csr/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://s201.q4cdn.com/943623151/files/doc_downloads/2025/06/MasterBrand_2024-CSR-Report_final.pdf",
+    "title": "Corporate Sustainability & Responsibility Report — newest found; no 2025 report found. ([masterbrand.com](https://masterbrand.com/about-us/csr/default.aspx))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s201.q4cdn.com/943623151/files/doc_downloads/2024/07/2023_masterbrand_csr_report_final.pdf",
+    "title": "Corporate Sustainability & Responsibility Report. ([s201.q4cdn.com](https://s201.q4cdn.com/943623151/files/doc_downloads/2024/07/2023_masterbrand_csr_report_final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.sustainabilityreports.com/masterbrand/2022/esg-report",
+    "title": "ESG Report — third-party report page, not a direct PDF. This was MasterBrand's inaugural report; no earlier reports were found for 2015–2021. ([sustainabilityreports.com](https://www.sustainabilityreports.com/masterbrand/2022/esg-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38519,
+  "output_tokens": 1230,
+  "web_search_calls": 5
+ },
+ "seconds": 27.6,
+ "error": "",
+ "at": "2026-11-19T06:38:03+00:00"
+}

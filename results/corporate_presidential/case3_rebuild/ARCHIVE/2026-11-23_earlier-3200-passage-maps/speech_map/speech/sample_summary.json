@@ -1,0 +1,61 @@
+{
+ "schema_version": "1.0",
+ "name": "speech",
+ "label_source": "production",
+ "per_group_and_subject": 400,
+ "min_words": 25,
+ "salt_position": 36,
+ "pool": {
+  "calls_answers|climate": 1157,
+  "calls_answers|energy_only": 10851,
+  "calls_prepared|climate": 1965,
+  "calls_prepared|energy_only": 8554,
+  "calls_questions|climate": 304,
+  "calls_questions|energy_only": 5968,
+  "pres_speech|climate": 1376,
+  "pres_speech|energy_only": 1694
+ },
+ "sample": {
+  "calls_answers|climate": 400,
+  "calls_answers|energy_only": 400,
+  "calls_prepared|climate": 400,
+  "calls_prepared|energy_only": 400,
+  "calls_questions|climate": 304,
+  "calls_questions|energy_only": 496,
+  "pres_speech|climate": 400,
+  "pres_speech|energy_only": 400
+ },
+ "sample_by_term": {
+  "calls_answers|biden": 302,
+  "calls_answers|obama": 175,
+  "calls_answers|trump_1": 201,
+  "calls_answers|trump_2": 122,
+  "calls_prepared|biden": 297,
+  "calls_prepared|obama": 162,
+  "calls_prepared|trump_1": 211,
+  "calls_prepared|trump_2": 130,
+  "calls_questions|biden": 329,
+  "calls_questions|obama": 180,
+  "calls_questions|trump_1": 189,
+  "calls_questions|trump_2": 102,
+  "pres_speech|biden": 265,
+  "pres_speech|obama": 254,
+  "pres_speech|trump_1": 140,
+  "pres_speech|trump_2": 141
+ },
+ "documents": {
+  "calls_answers": 743,
+  "calls_prepared": 741,
+  "calls_questions": 683,
+  "pres_speech": 685
+ },
+ "companies": {
+  "calls_answers": 91,
+  "calls_prepared": 82,
+  "calls_questions": 81,
+  "pres_speech": 1
+ },
+ "table_built_at_utc": "2026-11-21T22:11:48+00:00",
+ "built_at_utc": "2026-11-21T22:25:31+00:00",
+ "code_commit": "610064512045c5f4895f6a6cf2dfe1fa14fff32e"
+}

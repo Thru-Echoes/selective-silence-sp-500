@@ -1,0 +1,69 @@
+{
+ "company_id": "HBAN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.huntington.com/corporate-responsibility/resource-library-data-table"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_8d7c4042c51d0f62440be0c70c20e7c5/huntington/db/2873/28680/file/2025HuntingtonCRSReport.pdf",
+    "title": "2025 Corporate Responsibility & Sustainability Report ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/_8d7c4042c51d0f62440be0c70c20e7c5/huntington/db/2873/28680/file/2025HuntingtonCRSReport.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_8d7c4042c51d0f62440be0c70c20e7c5/huntington/db/2873/28872/file/2024HuntingtonCorporateResponsibilityReport_FINAL_ADA.pdf",
+    "title": "2024 Corporate Responsibility Report ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/_8d7c4042c51d0f62440be0c70c20e7c5/huntington/db/2873/28872/file/2024HuntingtonCorporateResponsibilityReport_FINAL_ADA.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_8d7c4042c51d0f62440be0c70c20e7c5/huntington/db/2873/28467/file/Huntington_2023_ESG_Report_ADA.pdf",
+    "title": "2023 ESG Report ([ir.huntington.com](https://ir.huntington.com/corporate-responsibility/resource-library-data-table))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.huntington.com/-/media/investor-relations/documents/environmental-social-government/huntington-2022-esg-report-final.pdf?rev=cd8ec310898a46e09ad90a9e43561f6b",
+    "title": "2022 ESG Report ([huntington.com](https://www.huntington.com/-/media/investor-relations/documents/environmental-social-government/huntington-2022-esg-report-final.pdf?rev=cd8ec310898a46e09ad90a9e43561f6b&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.huntington.com/-/media/investor-relations/documents/environmental-social-government/Huntington_2021ESGReport_FINAL.pdf?rev=0733db607c9d41deaa8facdabfc06cd6",
+    "title": "2021 ESG Report ([huntington.com](https://www.huntington.com/-/media/investor-relations/documents/environmental-social-government/Huntington_2021ESGReport_FINAL.pdf?rev=0733db607c9d41deaa8facdabfc06cd6&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_8d7c4042c51d0f62440be0c70c20e7c5/huntington/db/2873/28473/file/Huntington_2020ESGReport_8-11-21.pdf",
+    "title": "2020 Environmental, Social, and Governance Report ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/_8d7c4042c51d0f62440be0c70c20e7c5/huntington/db/2873/28473/file/Huntington_2020ESGReport_8-11-21.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.huntington.com/-/media/investor-relations/documents/environmental-social-government/huntington-2019-esg-report.pdf?rev=d24be207b81442859c7d60a00d6e05ff",
+    "title": "2019 ESG Report ([huntington.com](https://www.huntington.com/-/media/investor-relations/documents/environmental-social-government/huntington-2019-esg-report.pdf?rev=d24be207b81442859c7d60a00d6e05ff&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_8d7c4042c51d0f62440be0c70c20e7c5/huntington/db/2873/28476/file/Huntington_2018ESGReport_5-8-2019FINAL%2B%281%29.pdf",
+    "title": "2018 Environmental, Social, and Governance Report ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/_8d7c4042c51d0f62440be0c70c20e7c5/huntington/db/2873/28476/file/Huntington_2018ESGReport_5-8-2019FINAL%2B(1).pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.huntington.com/-/media/pdf/2017ESGReport.pdf?la=en",
+    "title": "2017 Environmental, Social and Governance Report ([huntington.com](https://www.huntington.com/-/media/pdf/2017ESGReport.pdf?la=en&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.huntington.com/-/media/investor-relations/documents/environmental-social-government/environmental-social-and-governance-report--2016min.pdf?rev=aa8300a1f1e94d75a190ce81735410de",
+    "title": "2016 ESG Report ([huntington.com](https://www.huntington.com/-/media/investor-relations/documents/environmental-social-government/environmental-social-and-governance-report--2016min.pdf?rev=aa8300a1f1e94d75a190ce81735410de&utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38054,
+  "output_tokens": 2120,
+  "web_search_calls": 5
+ },
+ "seconds": 33.6,
+ "error": "",
+ "at": "2026-11-19T07:21:30+00:00"
+}

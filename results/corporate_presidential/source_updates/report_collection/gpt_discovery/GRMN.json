@@ -1,0 +1,59 @@
+{
+ "company_id": "GRMN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.garmin.com/en-US/sustainability/reports-policies/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www8.garmin.com/sustainability/reports-policies/corp-responsibility/Corporate_Impact_Report_2025.pdf",
+    "title": "2025 Corporate Impact Report — newest available ([www8.garmin.com](https://www8.garmin.com/sustainability/reports-policies/corp-responsibility/Corporate_Impact_Report_2025.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www8.garmin.com/sustainability/reports-policies/corp-responsibility/Corporate_Impact_Report_2024.pdf",
+    "title": "2024 Corporate Impact Report ([www8.garmin.com](https://www8.garmin.com/sustainability/reports-policies/corp-responsibility/Corporate_Impact_Report_2024.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www8.garmin.com/sustainability/reports-policies/corp-responsibility/Corporate_Impact_Report_2023.pdf",
+    "title": "2023 Corporate Impact Report ([www8.garmin.com](https://www8.garmin.com/sustainability/reports-policies/corp-responsibility/Corporate_Impact_Report_2023.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www8.garmin.com/sustainability/reports-policies/corp-responsibility/Corporate_Sustainability_Report_2022.pdf",
+    "title": "2022 Corporate Sustainability Report ([crea.ujaen.es](https://crea.ujaen.es/server/api/core/bitstreams/52c02a0a-cc0f-49a8-b04c-1df1edec68ff/content?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www8.garmin.com/sustainability/reports-policies/corp-responsibility/Corp_Responsibility_Report_2021.pdf",
+    "title": "2021 Corporate Sustainability Report ([garmin.com](https://www.garmin.com/en-US/blog/general/garmin-releases-annual-corporate-sustainability-report/))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www8.garmin.com/sustainability/reports-policies/corp-responsibility/Corp_Responsibility_Report_2020.pdf",
+    "title": "2020 Corporate Sustainability Report ([www8.garmin.com](https://www8.garmin.com/sustainability/reports-policies/corp-responsibility/Corp_Responsibility_Report_2020.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www8.garmin.com/aboutGarmin/invRelations/documents/Corporate_Responsibility_Report_2019.pdf",
+    "title": "2019 Corporate Sustainability Report ([www8.garmin.com](https://www8.garmin.com/aboutGarmin/invRelations/documents/Corporate_Responsibility_Report_2019.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www8.garmin.com/aboutGarmin/invRelations/documents/Corporate_Responsibility_Report_2016.pdf",
+    "title": "2016 Corporate Responsibility Report ([www8.garmin.com](https://www8.garmin.com/aboutGarmin/invRelations/documents/Corporate_Responsibility_Report_2016.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46796,
+  "output_tokens": 1932,
+  "web_search_calls": 8
+ },
+ "seconds": 38.9,
+ "error": "",
+ "at": "2026-11-19T06:41:20+00:00"
+}

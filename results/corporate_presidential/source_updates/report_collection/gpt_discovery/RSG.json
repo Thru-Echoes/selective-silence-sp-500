@@ -1,0 +1,74 @@
+{
+ "company_id": "RSG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.republicservices.com/international-sustainability-reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://investor.republicservices.com/static-files/3d6750e4-3ffc-4f88-b43b-d7ed8854c501",
+    "title": "2025 Sustainability Report ([investor.republicservices.com](https://investor.republicservices.com/static-files/3d6750e4-3ffc-4f88-b43b-d7ed8854c501?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.republicservices.com/sites/default/files/legacy_documents/sustainability_reports/2024-Republic-Services-Sustainability-Report.pdf",
+    "title": "2024 Sustainability Report ([republicservices.com](https://www.republicservices.com/sites/default/files/legacy_documents/sustainability_reports/2024-Republic-Services-Sustainability-Report.pdf?_sp=f138c81b-9c69-4fc4-9195-10e4d12f99b7&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://investor.republicservices.com/static-files/ebb983a3-0340-41c3-9aea-ba8dfca53e3d",
+    "title": "2023 Sustainability Report ([investor.republicservices.com](https://investor.republicservices.com/static-files/ebb983a3-0340-41c3-9aea-ba8dfca53e3d))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://investor.republicservices.com/static-files/24010725-16c0-445f-a5d6-bab0c897a41f",
+    "title": "2022 Sustainability Report ([investor.republicservices.com](https://investor.republicservices.com/static-files/24010725-16c0-445f-a5d6-bab0c897a41f?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://investor.republicservices.com/static-files/eecafa72-37ac-48ea-9596-63d9ba1e78bc",
+    "title": "2021 Sustainability Report ([investor.republicservices.com](https://investor.republicservices.com/international-sustainability-reports/))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://investor.republicservices.com/static-files/51753a7e-4543-42e6-9b51-7a4099f96eac",
+    "title": "2020 Sustainability Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.republicservices.com/cms/documents/sustainability_reports/2019SustainabilityReport.pdf",
+    "title": "2019 Sustainability Report ([republicservices.com](https://www.republicservices.com/cms/documents/sustainability_reports/2019SustainabilityReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://investor.republicservices.com/static-files/8f1be64e-d465-416b-8e57-e51eee53e546",
+    "title": "2018 Sustainability Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://investor.republicservices.com/static-files/d75a253b-4afe-40e1-b532-09a75deed0c6",
+    "title": "2017 Sustainability Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://investor.republicservices.com/static-files/f12d17ca-eab5-43fe-9080-a79cc8e7c43a",
+    "title": "2016 Sustainability Report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://investor.republicservices.com/static-files/340aae1e-2b89-477a-99af-539c7fb6f414",
+    "title": "2015 Sustainability Report ([investor.republicservices.com](https://investor.republicservices.com/static-files/340aae1e-2b89-477a-99af-539c7fb6f414?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 36402,
+  "output_tokens": 1756,
+  "web_search_calls": 5
+ },
+ "seconds": 36.2,
+ "error": "",
+ "at": "2026-11-19T07:18:53+00:00"
+}

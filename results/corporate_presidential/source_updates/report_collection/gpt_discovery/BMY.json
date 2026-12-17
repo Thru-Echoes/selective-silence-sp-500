@@ -1,0 +1,59 @@
+{
+ "company_id": "BMY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.bms.com/our-commitments/transparency-and-reporting/transparency.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.esg.bms.com/assets/bms-esg/us/documents/BMS-Impact-Report-2025.pdf",
+    "title": "2025 Impact Report: Building a Better Future — newest available ([esg.bms.com](https://www.esg.bms.com/assets/bms-esg/us/documents/BMS-Impact-Report-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.esg.bms.com/assets/bms-esg/us/documents/BMS-Building-a-Better-Future-Report-2024.pdf",
+    "title": "2024 Building a Better Future Report ([esg.bms.com](https://www.esg.bms.com/2024.html))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.esg.bms.com/assets/bms-esg/us/documents/BMS-ESG-Report-2023.pdf",
+    "title": "2023 ESG Report: Building a Better Future ([esg.bms.com](https://www.esg.bms.com/assets/bms-esg/us/documents/BMS-ESG-Report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.bms.com/assets/bms/us/en-us/pdf/bmy-2022-esg-report.pdf",
+    "title": "2022 Environmental, Social and Governance Report ([bms.com](https://www.bms.com/assets/bms/us/en-us/pdf/bmy-2022-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.bms.com/assets/bms/us/en-us/pdf/bmy-2021-esg-report.pdf",
+    "title": "2021 Environmental, Social and Governance Report ([bms.com](https://www.bms.com/assets/bms/us/en-us/pdf/bmy-2021-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.esg.bms.com/assets/bms/us/en-us/pdf/BMY-2020-ESG-Report.pdf",
+    "title": "2020 Environmental, Social and Governance Report ([esg.bms.com](https://www.esg.bms.com/assets/bms/us/en-us/pdf/BMY-2020-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.bms.com/assets/bms/us/en-us/pdf/2018-global-citizenship-report.pdf",
+    "title": "2018 Global Citizenship Report — catalogued as covering 2017; also discusses 2018 events ([sustainabilityreports.com](https://www.sustainabilityreports.com/bristol-myers-squibb/2018/global-citizenship-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.bms.com/assets/bms/us/en-us/pdf/2016-bms-global-citizenship-report1.pdf",
+    "title": "2016 Global Citizenship Report — catalogued as covering 2015; also discusses 2016 events ([sustainabilityreports.com](https://www.sustainabilityreports.com/bristol-myers-squibb/2016/global-citizenship-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 48976,
+  "output_tokens": 1857,
+  "web_search_calls": 6
+ },
+ "seconds": 38.6,
+ "error": "",
+ "at": "2026-11-19T06:20:56+00:00"
+}

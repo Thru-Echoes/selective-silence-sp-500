@@ -1,0 +1,24 @@
+{
+ "company_id": "PODD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.insulet.com/esg/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://s201.q4cdn.com/452214269/files/doc_downloads/esg_reports/Insulet-Sustainability-Report_FINAL.pdf",
+    "title": "Insulet Sustainability Report — May 2020; includes 2019 results, but does not specify a reporting period"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 53926,
+  "output_tokens": 1531,
+  "web_search_calls": 9
+ },
+ "seconds": 41.5,
+ "error": "",
+ "at": "2026-11-19T10:30:59+00:00"
+}

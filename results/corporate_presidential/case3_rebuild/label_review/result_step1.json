@@ -1,0 +1,14 @@
+{
+ "step": "1 (blind own labels); step 2 not yet filled",
+ "reads_as": {
+  "one subject": 7,
+  "one kind of document": 3,
+  "one speaker": 1,
+  "mixed": 1
+ },
+ "clusters": 12,
+ "reader": "Author",
+ "date": "Nov 25, 2026",
+ "workbook_sha256": "2928f6eb45c311f248f38f227033bc372079002f901328fa69a820c282c3d377",
+ "counted_at_utc": "2026-11-26T00:08:23+00:00"
+}

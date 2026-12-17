@@ -1,0 +1,79 @@
+{
+ "company_id": "BBY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.bestbuy.com/reports-and-resources/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://corporate.bestbuy.com/wp-content/uploads/2020/02/2026-BestBuy_CorporateResponsibilityandSustainabilityReport.pdf",
+    "title": "Fiscal 2026 Corporate Responsibility & Sustainability Report — newest available, published September 2, 2026 ([corporate.bestbuy.com](https://corporate.bestbuy.com/2026/fy26-corporate-responsibility-and-sustainability-report/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.bestbuy.com/wp-content/uploads/2025/07/BestBuy-CRS-Report-2025.pdf",
+    "title": "Fiscal 2025 Corporate Responsibility & Sustainability Report ([corporate.bestbuy.com](https://corporate.bestbuy.com/wp-content/uploads/2025/07/BestBuy-CRS-Report-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://corporate.bestbuy.com/wp-content/uploads/2024/07/BBY-CRS-Report-July2024.pdf",
+    "title": "Fiscal 2024 Corporate Responsibility & Sustainability Report ([corporate.bestbuy.com](https://corporate.bestbuy.com/wp-content/uploads/2024/07/BBY-CRS-Report-July2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://corporate.bestbuy.com/wp-content/uploads/2023/07/FY23_CRS_Report.pdf",
+    "title": "Fiscal 2023 Corporate Responsibility & Sustainability Report ([corporate.bestbuy.com](https://corporate.bestbuy.com/wp-content/uploads/2023/07/FY23_CRS_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://corporate.bestbuy.com/wp-content/uploads/2022/07/FY22-ESG-Report.pdf",
+    "title": "Fiscal 2022 ESG Report ([corporate.bestbuy.com](https://corporate.bestbuy.com/wp-content/uploads/2022/07/FY22-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://corporate.bestbuy.com/wp-content/uploads/2021/07/ESG_Report_FY21_final.pdf",
+    "title": "Fiscal 2021 ESG Report ([corporate.bestbuy.com](https://corporate.bestbuy.com/wp-content/uploads/2021/07/ESG_Report_FY21_final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://corporate.bestbuy.com/wp-content/uploads/2020/06/Best-Buy-Fiscal-2020-ESG-Report.pdf",
+    "title": "Fiscal 2020 ESG Report: Doing a World of Good ([corporate.bestbuy.com](https://corporate.bestbuy.com/2020/best-buy-celebrates-decade-on-dow-jones-sustainability-index/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://corporate.bestbuy.com/wp-content/uploads/2019/06/FY19-full-report-FINAL.pdf",
+    "title": "Fiscal 2019 Corporate Responsibility & Sustainability Report ([corporate.bestbuy.com](https://corporate.bestbuy.com/wp-content/uploads/2019/06/FY19-full-report-FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://corporate.bestbuy.com/wp-content/uploads/2018/06/FY18-full-report-FINAL.pdf",
+    "title": "Fiscal 2018 Corporate Responsibility & Sustainability Report ([corporate.bestbuy.com](https://corporate.bestbuy.com/wp-content/uploads/2018/06/FY18-full-report-FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://corporate.bestbuy.com/wp-content/uploads/2017/06/FY17-full-report-FINAL.pdf",
+    "title": "Fiscal 2017 Corporate Responsibility & Sustainability Report ([corporate.bestbuy.com](https://corporate.bestbuy.com/wp-content/uploads/2017/06/FY17-full-report-FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://manuals.plus/m/d6826d3419bc469fb163e61b4d9e01f1af41419f7205f377fd8d257fc9a20158.pdf",
+    "title": "Fiscal 2016 Corporate Responsibility & Sustainability Report — third-party copy ([manuals.plus](https://manuals.plus/m/d6826d3419bc469fb163e61b4d9e01f1af41419f7205f377fd8d257fc9a20158.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://corporate.bestbuy.com/wp-content/uploads/2017/11/FY15-Full-Report-FINAL.pdf",
+    "title": "Fiscal 2015 Corporate Responsibility & Sustainability Report ([corporate.bestbuy.com](https://corporate.bestbuy.com/wp-content/uploads/2017/11/FY15-Full-Report-FINAL.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46181,
+  "output_tokens": 2118,
+  "web_search_calls": 9
+ },
+ "seconds": 45.5,
+ "error": "",
+ "at": "2026-11-19T07:29:18+00:00"
+}

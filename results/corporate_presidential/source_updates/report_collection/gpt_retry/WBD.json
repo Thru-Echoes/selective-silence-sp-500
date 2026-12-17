@@ -1,0 +1,19 @@
+{
+ "company_id": "WBD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.wbd.com/impact/resources",
+   "https://cms-corp.paramount.com/about/sustainability/reporting-archive"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 55086,
+  "output_tokens": 1263,
+  "web_search_calls": 6
+ },
+ "seconds": 36.7,
+ "error": "",
+ "at": "2026-11-19T10:02:42+00:00"
+}

@@ -1,0 +1,42 @@
+{
+ "company_id": "NWSA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://newscorp.com/wp-content/uploads/2017/04/newscorp_carbonfootprint_fy16.pdf",
+    "title": "News Corp’s Carbon Footprint - FY2016"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://newscorp.com/wp-content/uploads/2018/04/newscorp_carbonfootprintfy17.pdf",
+    "title": "News Corp’s Carbon Footprint - FY2017"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://newscorp.com/wp-content/uploads/2020/06/newscorp_carbonfootprintfy19-2.pdf",
+    "title": "News Corp’s Carbon Footprint - FY2019"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://newscorp.com/wp-content/uploads/2021/07/NewsCorp_CarbonFootprintFY20.pdf",
+    "title": "News Corp’s Carbon Footprint – Fiscal 2020"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://newscorp.com/wp-content/uploads/2022/10/News-Corp-2022-ESG-Report.pdf",
+    "title": "Environmental, Social and Governance Report 2022"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 64335,
+  "output_tokens": 1692,
+  "web_search_calls": 9
+ },
+ "seconds": 39.4,
+ "error": "",
+ "at": "2026-11-19T10:14:14+00:00"
+}

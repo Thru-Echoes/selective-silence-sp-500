@@ -1,0 +1,54 @@
+{
+ "company_id": "AON",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.aon.com/en/about/our-impact"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://assets.aon.com/-/media/files/aon/about/impact/2025/aon-2025-impact-report.pdf",
+    "title": "Impact Report 2025 ([assets.aon.com](https://assets.aon.com/-/media/files/aon/about/impact/2025/aon-2025-impact-report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://assets.aon.com/-/media/files/aon/about/impact/2024/aon-2024-impact-report.pdf",
+    "title": "Impact Report 2024 ([assets.aon.com](https://assets.aon.com/-/media/files/aon/about/impact/2024/aon-2024-impact-report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://assets.aon.com/-/media/files/aon/about/impact/2023/aon-2023-impact-report.pdf",
+    "title": "Impact Report 2023 ([assets.aon.com](https://assets.aon.com/-/media/files/aon/about/impact/2023/aon-2023-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://assets.aon.com/-/media/files/aon/about/impact/aon-2022-esg-impact-report.pdf",
+    "title": "2022 ESG Impact Report ([assets.aon.com](https://assets.aon.com/-/media/files/aon/about/impact/aon-2022-esg-impact-report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://assets.aon.com/-/media/files/aon/about/impact/aon-2021-esg-impact-report.pdf",
+    "title": "2021 ESG Impact Report ([assets.aon.com](https://assets.aon.com/-/media/files/aon/about/impact/aon-2021-esg-impact-report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.aon.com/getmedia/cc4af9e5-b0fd-4d58-bb38-fd54b5e94964/2020-aon-impact-report.aspx",
+    "title": "2020 Aon Impact Report ([aon.com](https://www.aon.com/getmedia/cc4af9e5-b0fd-4d58-bb38-fd54b5e94964/2020-aon-impact-report.aspx))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.aon.com/getmedia/483cc376-42d0-43f1-8f6c-267309d5ccd1/Aon-Impact-Report-Feb-2020.aspx",
+    "title": "2019 Aon Impact Report ([aon.com](https://www.aon.com/getmedia/483cc376-42d0-43f1-8f6c-267309d5ccd1/Aon-Impact-Report-Feb-2020.aspx))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42019,
+  "output_tokens": 1651,
+  "web_search_calls": 5
+ },
+ "seconds": 32.6,
+ "error": "",
+ "at": "2026-11-19T06:13:04+00:00"
+}

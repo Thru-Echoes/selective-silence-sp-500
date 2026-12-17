@@ -1,0 +1,55 @@
+{
+ "company_id": "CVX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.chevron.com/newsroom/media/publications",
+   "https://www.chevron.com/investors/esg/reports-and-statements"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://www.chevron.com/-/media/shared-media/documents/climate-risk-perspective.pdf",
+    "title": "Managing Climate Change Risks: A Perspective for Investors. ([chevron.com](https://www.chevron.com/-/media/shared-media/documents/climate-risk-perspective.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.chevron.com/-/media/shared-media/documents/climate-change-resilience.pdf",
+    "title": "Climate Change Resilience: A Framework for Decision Making. ([chevron.com](https://www.chevron.com/-/media/shared-media/documents/climate-change-resilience.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.chevron.com/-/media/shared-media/documents/2019-corporate-sustainability-report.pdf",
+    "title": "2019 Corporate Sustainability Report. ([chevron.com](https://www.chevron.com/-/media/shared-media/documents/2019-corporate-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.chevron.com/-/media/shared-media/documents/chevron-sustainability-report-2020.pdf",
+    "title": "2020 Corporate Sustainability Report. ([chevron.com](https://www.chevron.com/-/media/shared-media/documents/chevron-sustainability-report-2020.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://indonesia.chevron.com/-/media/shared-media/documents/chevron-sustainability-report-2021.pdf",
+    "title": "2021 Corporate Sustainability Report. ([indonesia.chevron.com](https://indonesia.chevron.com/-/media/shared-media/documents/chevron-sustainability-report-2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.chevron.com/-/media/shared-media/documents/chevron-sustainability-report-2022.pdf",
+    "title": "2022 Corporate Sustainability Report. ([chevron.com](https://www.chevron.com/-/media/shared-media/documents/chevron-sustainability-report-2022.pdf?trk=public_post-text&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.chevron.com/-/media/shared-media/documents/chevron-sustainability-report-2023.pdf",
+    "title": "2023 Corporate Sustainability Report. ([chevron.com](https://www.chevron.com/-/media/shared-media/documents/chevron-sustainability-report-2023.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 63040,
+  "output_tokens": 2102,
+  "web_search_calls": 7
+ },
+ "seconds": 44.9,
+ "error": "",
+ "at": "2026-11-19T10:08:13+00:00"
+}

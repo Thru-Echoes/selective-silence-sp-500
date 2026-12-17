@@ -1,0 +1,44 @@
+{
+ "company_id": "FBIN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.fbin.com/corporate-responsibility/reporting/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://www.fbin.com/app/uploads/2025/07/2024-FBIN-ESG-Report-Final.pdf",
+    "title": "2024 ESG Report — latest full report found ([fbin.com](https://www.fbin.com/app/uploads/2025/07/2024-FBIN-ESG-Report-Final.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://device.report/m/83626e467d2d3dc32758b741e1811707dc447b3f9b77fc386b868cf8bfc81310.pdf",
+    "title": "2023 ESG Report — third-party PDF copy ([device.report](https://device.report/m/83626e467d2d3dc32758b741e1811707dc447b3f9b77fc386b868cf8bfc81310))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://manuals.plus/m/7b2b36d1b0ff6db99dd405f52c231b83baeced06d592ee09edbdbcac1dfcf7b2.pdf",
+    "title": "2022 ESG Report — third-party PDF copy ([manuals.plus](https://manuals.plus/m/7b2b36d1b0ff6db99dd405f52c231b83baeced06d592ee09edbdbcac1dfcf7b2.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://device.report/m/b16b91be6ca932cb34b5164182106f48e4555f5f92536909b2a3d0048bce52e6.pdf",
+    "title": "2021 ESG Report — third-party PDF copy ([device.report](https://device.report/m/b16b91be6ca932cb34b5164182106f48e4555f5f92536909b2a3d0048bce52e6))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.readkong.com/page/esg-report-2020-environmental-social-governance-fortune-8768452",
+    "title": "2020 ESG Report — third-party HTML transcription ([readkong.com](https://www.readkong.com/page/esg-report-2020-environmental-social-governance-fortune-8768452?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 64581,
+  "output_tokens": 1960,
+  "web_search_calls": 8
+ },
+ "seconds": 41.9,
+ "error": "",
+ "at": "2026-11-19T06:46:57+00:00"
+}

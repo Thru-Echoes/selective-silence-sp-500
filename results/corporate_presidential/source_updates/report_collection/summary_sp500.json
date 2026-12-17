@@ -1,0 +1,117 @@
+{
+  "companies": 630,
+  "companies_with_at_least": {
+    "1": 533,
+    "3": 451,
+    "6": 274,
+    "8": 151,
+    "10": 77
+  },
+  "company_years_covered": 3078,
+  "accepted_reports_in_range": 3378,
+  "by_reporting_year": {
+    "2015": 125,
+    "2016": 157,
+    "2017": 174,
+    "2018": 203,
+    "2019": 245,
+    "2020": 306,
+    "2021": 348,
+    "2022": 366,
+    "2023": 394,
+    "2024": 391,
+    "2025": 369
+  },
+  "by_method": {
+    "gpt_search": {
+      "pdf_links": 3932,
+      "fetched": 3108,
+      "accepted": 2865
+    },
+    "page_harvest": {
+      "pdf_links": 7198,
+      "fetched": 6516,
+      "accepted": 2136
+    },
+    "claude_search": {
+      "pdf_links": 54,
+      "fetched": 46,
+      "accepted": 39
+    },
+    "gpt_retry": {
+      "pdf_links": 1165,
+      "fetched": 516,
+      "accepted": 269
+    },
+    "year_probe": {
+      "pdf_links": 433,
+      "fetched": 431,
+      "accepted": 405
+    },
+    "manual_download": {
+      "pdf_links": 25,
+      "fetched": 25,
+      "accepted": 24
+    }
+  },
+  "company_years_by_method": {
+    "claude_search": 38,
+    "gpt_retry": 262,
+    "gpt_search": 2797,
+    "manual_download": 24,
+    "page_harvest": 1478,
+    "year_probe": 120
+  },
+  "company_years_only_this_method": {
+    "claude_search": 5,
+    "gpt_retry": 115,
+    "gpt_search": 1300,
+    "manual_download": 0,
+    "page_harvest": 90,
+    "year_probe": 49
+  },
+  "model_calls": {
+    "discover": {
+      "calls": 630,
+      "failed": 0,
+      "input_tokens": 33652826,
+      "output_tokens": 1194254,
+      "web_search_calls": 4680,
+      "seconds": 28607.4,
+      "token_cost_usd": 39.62
+    },
+    "retry": {
+      "calls": 569,
+      "failed": 11,
+      "input_tokens": 28752298,
+      "output_tokens": 865070,
+      "web_search_calls": 3999,
+      "seconds": 22978.4,
+      "token_cost_usd": 34.06
+    },
+    "verify": {
+      "calls": 7070,
+      "failed": 0,
+      "input_tokens": 19764474,
+      "output_tokens": 875898,
+      "web_search_calls": 0,
+      "seconds": 21962.6,
+      "token_cost_usd": 24.14
+    }
+  },
+  "estimated_token_cost_usd": 97.83,
+  "price_note": "token cost at listed prices per million tokens (gpt-6.1-terra 1 in / 5 out; gpt-6.1-sol and gpt-6.2-sol 2 in / 10 out, the latter assumed); web-search fees excluded",
+  "fetch_status": {
+    "http_error": 480,
+    "ok": 8620,
+    "not_pdf": 137,
+    "blocked_by_robots": 863,
+    "network_error": 9,
+    "too_large": 4
+  },
+  "fetch_via": {
+    "wayback": 342,
+    "live": 8253,
+    "manual": 25
+  }
+}

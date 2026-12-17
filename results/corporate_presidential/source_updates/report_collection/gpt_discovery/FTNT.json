@@ -1,0 +1,44 @@
+{
+ "company_id": "FTNT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.fortinet.com/corporate/about-us/corporate-social-responsibility/esg-resource-center"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.fortinet.com/content/dam/fortinet/assets/reports/fortinet-2025-sustainability-report.pdf",
+    "title": "2025 Sustainability Report ([fortinet.com](https://www.fortinet.com/content/dam/fortinet/assets/reports/fortinet-2025-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.fortinet.com/content/dam/fortinet/assets/reports/fortinet-2024-sustainability-report.pdf",
+    "title": "2024 Sustainability Report ([fortinet.com](https://www.fortinet.com/content/dam/fortinet/assets/reports/fortinet-2024-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.fortinet.com/content/dam/fortinet/assets/reports/fortinet-2023-sustainability-report.pdf",
+    "title": "2023 Sustainability Report ([fortinet.com](https://www.fortinet.com/content/dam/fortinet/assets/reports/fortinet-2023-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.fortinet.com/content/dam/fortinet/assets/reports/fortinet-2022-sustainability-report.pdf",
+    "title": "2022 Sustainability Report ([fortinet.com](https://www.fortinet.com/content/dam/fortinet/assets/reports/fortinet-2022-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.fortinet.com/content/dam/fortinet/assets/reports/fortinet-sustainability-report-2021.pdf",
+    "title": "2021 Sustainability Report ([fortinet.com](https://www.fortinet.com/content/dam/fortinet/assets/reports/fortinet-sustainability-report-2021.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 25355,
+  "output_tokens": 959,
+  "web_search_calls": 3
+ },
+ "seconds": 18.4,
+ "error": "",
+ "at": "2026-11-19T06:24:20+00:00"
+}

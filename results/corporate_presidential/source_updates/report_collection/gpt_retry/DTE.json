@@ -1,0 +1,29 @@
+{
+ "company_id": "DTE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://empoweringmichigan.com/dte-impact/performance/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://empoweringmichigan.com/wp-content/uploads/2018/04/ESG_Sustainability_Report.pdf",
+    "title": "2018 Environmental, Social, Governance, and Sustainability Report ([empoweringmichigan.com](https://empoweringmichigan.com/wp-content/uploads/2018/04/ESG_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://empoweringmichigan.com/wp-content/uploads/2020-21-EEI-AGA-report.pdf",
+    "title": "2021 Environmental, Social and Governance Sustainability Report ([empoweringmichigan.com](https://empoweringmichigan.com/wp-content/uploads/2020-21-EEI-AGA-report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59521,
+  "output_tokens": 1967,
+  "web_search_calls": 9
+ },
+ "seconds": 47.4,
+ "error": "",
+ "at": "2026-11-19T10:26:13+00:00"
+}

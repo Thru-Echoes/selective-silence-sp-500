@@ -1,0 +1,64 @@
+{
+ "company_id": "CPB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.thecampbellscompany.com/our-impact/reports-and-policies/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.thecampbellscompany.com/wp-content/uploads/2026/04/The-Campbells-Company-2026-Corporate-Responsibility-Report.pdf",
+    "title": "2026 Corporate Responsibility Report — newest available ([thecampbellscompany.com](https://www.thecampbellscompany.com/wp-content/uploads/2026/04/The-Campbells-Company-2026-Corporate-Responsibility-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.campbellsoupcompany.com/wp-content/uploads/2024/04/2024-Corporate-Responsibility-Report.pdf",
+    "title": "2024 Corporate Responsibility Report ([campbellsoupcompany.com](https://www.campbellsoupcompany.com/wp-content/uploads/2024/04/2024-Corporate-Responsibility-Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.thecampbellscompany.com/wp-content/uploads/2022/03/2022-Corporate-Responsibility-Report.pdf",
+    "title": "2022 Corporate Responsibility Report ([campbellsoupcompany.com](https://campbellsoupcompany.com/wp-content/uploads/2022/03/2022-Corporate-Responsibility-Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.thecampbellscompany.com/wp-content/uploads/2022/03/2021_Campbells_CRR.pdf",
+    "title": "2021 Corporate Responsibility Report Update"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.thecampbellscompany.com/wp-content/uploads/2022/03/2020_Campbells_CRR.pdf",
+    "title": "2020 Corporate Responsibility Report ([thecampbellscompany.com](https://www.thecampbellscompany.com/newsroom/press-releases/campbell-soup-company-releases-2020-corporate-responsibility-report/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.thecampbellscompany.com/wp-content/uploads/2022/03/2019_Campbells_CRR.pdf",
+    "title": "2019 Corporate Responsibility Report ([thecampbellscompany.com](https://www.thecampbellscompany.com/wp-content/uploads/2022/03/2019_Campbells_CRR.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.thecampbellscompany.com/wp-content/uploads/2022/03/2018_Campbells_CR.pdf",
+    "title": "2018 Corporate Responsibility Report ([thecampbellscompany.com](https://www.thecampbellscompany.com/wp-content/uploads/2022/03/2018_Campbells_CR.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.thecampbellscompany.com/wp-content/uploads/2022/03/Campbells_2017_CSR_Report.pdf",
+    "title": "2017 Corporate Responsibility Report ([thecampbellscompany.com](https://www.thecampbellscompany.com/wp-content/uploads/2022/03/Campbells_2017_CSR_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.thecampbellscompany.com/wp-content/uploads/2022/03/Campbells_2016_CSR_Report.pdf",
+    "title": "2016 Corporate Responsibility Report ([thecampbellscompany.com](https://www.thecampbellscompany.com/wp-content/uploads/2022/03/Campbells_2016_CSR_Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42146,
+  "output_tokens": 1901,
+  "web_search_calls": 6
+ },
+ "seconds": 40.7,
+ "error": "",
+ "at": "2026-11-19T05:55:22+00:00"
+}

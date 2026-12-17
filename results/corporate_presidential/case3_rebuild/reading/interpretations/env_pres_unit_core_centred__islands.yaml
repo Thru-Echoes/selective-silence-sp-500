@@ -1,0 +1,139 @@
+# Reader's interpretation of the core environmental-unit map at the HDBSCAN cut with the smallest
+# cluster at 2% of the map. EXPLORATORY: one reader's judgment, not a validation. No passage text;
+# quotes of at most 8 words. Joined with the map's committed metrics by
+# scripts/get_case3_cluster_reading.py.
+map: env_pres_unit_core_centred
+cut: islands
+reader: Claude (AI model), reading inline; not yet checked by a person
+read_on: "2026-11-23"
+coverage: all_clusters
+coverage_note: The 160 map passages HDBSCAN leaves unassigned were not read as a group; company passages are never placed among them, since placement votes among assigned map passages only.
+draw:
+  presidential_per_cluster: 6
+  presidential_rule: up to 3 spoken and 3 written map passages per cluster, in the order of a salted hash of the id
+  company_per_source: {calls_prepared: 3, calls_answers: 3, calls_questions: 3, reports: 3}
+  trim_words_presidential: 70
+  trim_words_company: 70
+  seed: null
+  draw_salt: c3-reading-env_pres_unit_core_centred-islands
+  drawn_ids: review/env_pres_unit_core_centred/reading_islands_ids.csv
+  passages_read_approx: 253
+  text_read: the environmental-unit text the map was built from
+  pack_kept_local: true
+  regenerable_from_committed_code: true
+clusters:
+  - cluster: 0
+    presidential_content: "Biden on lead pipes, Great Lakes clean-up and drinking water; Trump second-term memoranda on invasive carp. Same as two-level cluster 17."
+    company_content: PFAS remediation capital, a water system brought back into compliance, water infrastructure orders, lead service lines, water treatment, a PFAS settlement question; reports on wastewater reuse, fracturing-fluid chemicals and water transport.
+    fit: topic
+    fit_basis: subject
+  - cluster: 1
+    presidential_content: Monument proclamations describing landscapes, species and archaeology. Same as two-level cluster 9.
+    company_content: A gas leak at a canyon site, sustainable aviation fuel flights, avian conservation partnerships; calls on a carbon-storage project, fuel-tank upgrades, blockchain storage demand and a nuclear plant.
+    fit: partial
+    fit_basis: mixed
+    fit_note: Avian conservation fits; several others share no visible subject, two of them name sites with landscape words.
+    untested_hypotheses:
+      - Place names containing landscape words (canyon, creek) may weigh on the encoder. Not tested; placement uses no keywords.
+  - cluster: 2
+    presidential_content: "Monument proclamations and management provisions, including Trump reopening marine monuments to commercial fishing. Same as two-level clusters 15 and 16 together."
+    company_content: Renewable power purchases, an energy and water stewardship standard, tailings inventory; CO2 reinjection, a clean-energy investment page, a plant licence under coastal-zone and Clean Water Act review, NOx limits, offshore wind permits, renewables RFP questions.
+    fit: partial
+    fit_basis: register
+    fit_note: Licence and permit passages fit the management-and-permits subject; the rest match on management register.
+  - cluster: 3
+    presidential_content: "National lands, forests and conservation from all four terms: Trillion Trees, lands and waters as climate solutions, monument designations, Arbor Day, outdoor recreation. Same as two-level clusters 10 and 11 together."
+    company_content: Renewable gas from farm methane, zero-waste goals, packaging take-back; calls on waste elimination, carbon markets, an Earth Day tree-planting pledge, a sustainability report, a carbon-neutral product, ESG commitments; questions on wildfire tree damage, RIN markets and offshore wind.
+    fit: partial
+    fit_basis: mixed
+    fit_note: Tree planting and tree-damage passages fit; most others share only sustainability in general.
+  - cluster: 4
+    presidential_content: "Global climate and the transition: Paris, carbon limits on power plants, Arctic warming and stewardship, corporate efficiency pledges (Obama and Biden). Same as two-level cluster 8."
+    company_content: Sustainable supply chains, climate policy engagement, transition risk to carbon-intensive assets; custom climate indexes, efficient lighting, renewables tax-credit and landfill-gas questions, bioplastics, nuclear's clean benefits, climate as a market opportunity.
+    fit: topic
+    fit_basis: subject_broad
+    fit_note: Topic only at the broad level of climate and the energy transition; the 2% cut leaves this cluster whole.
+  - cluster: 5
+    presidential_content: "Extreme weather: wildfires, year-round firefighting, resilience funding, storms (Biden, some Obama). Same as two-level cluster 18."
+    company_content: Flood and subsidence risk modelling, drought and water-stress assessment, utility wildfire planning, infrastructure for changing climate conditions, water systems under extreme weather; also EPA rules, coal ash and PFAS questions.
+    fit: topic
+    fit_basis: subject
+  - cluster: 6
+    presidential_content: "Climate as a political fight (Biden on Trump and oil companies, Trump on warming as a con) and ESG in investing: a Biden veto message defending ESG in retirement plans and a Trump order on ESG proxy advisers. Same as two-level cluster 3."
+    stance_note: Denial and rebuttal of denial share the cluster, as do defence of and attacks on ESG in investing.
+    company_content: ESG governance and stakeholder channels, low-carbon transition risk, climate risk to investment portfolios, ESG investing as a lasting trend, ESG advisory demand, ESG questions to index providers and airlines; LNG and blue hydrogen.
+    fit: partial
+    fit_basis: subject
+    fit_note: Company passages on ESG in investing share the subject of the presidential ESG statements; none matches the denial speech.
+  - cluster: 7
+    presidential_content: "Regulatory orders: EPA permitting and modelling, Army Corps approvals, illegal fishing, fisheries data; one Obama speech on the ozone rule. Same as two-level cluster 13."
+    company_content: Hazardous-waste regulatory records, renewable-attribute accounting, Scope 1 emissions accounting; calls on resource plans, regulatory frameworks, EPA consultation, coming emission rules, environmental rules on backup generation, biofuel tax credits, coal-ash recovery; ESG fund flows.
+    fit: topic
+    fit_basis: subject
+    fit_note: Call passages share the regulatory subject closely; report passages match partly on accounting and compliance register.
+  - cluster: 8
+    presidential_content: "Trump against the Paris accord, the EV mandate and California's emissions waiver; a Trump order pausing EV-charger funds. Same as two-level cluster 6."
+    company_content: Vehicle emission standards, plastics producer-responsibility rules, emissions recalculation; questions on green ammonia, green hydrogen and the EV mandate's reversal; octane and fuel-economy standards, ethanol, low-carbon products; recycling and landfill volumes.
+    fit: partial
+    fit_basis: mixed
+    fit_note: Vehicle-standard and EV-mandate passages fit; hydrogen and recycling passages share no visible subject.
+  - cluster: 9
+    presidential_content: "Biden's environmental justice orders, IRA manufacturing, climate preparedness orders, grid hardening, a fair auto transition. Same as two-level clusters 14 and 1 together."
+    company_content: Corporate emissions goals and climate governance, net-zero targets, efficient locomotives, support for the IRA; plastic-waste associations, landfill gas, sustainability goals; questions on state clean-energy law, renewables investment and retrofits.
+    fit: topic
+    fit_basis: subject_broad
+    fit_note: Shared subject is clean-energy policy and emissions goals; environmental justice has no company counterpart in the passages read.
+  - cluster: 10
+    presidential_content: "Written agency task lists (shall provisions): climate preparedness, invasive species, Bering Sea resilience, corridor planning. Same as two-level cluster 12."
+    company_content: Sustainable highway design services, marine conservation funding, data quality for sustainability metrics; ESG investors, lower-carbon chemical processes, ESG funds, state clean-energy policy, ethanol, capacity planning, advanced recycling and water treatment questions.
+    fit: partial
+    fit_basis: register
+    fit_note: Marine conservation and resilience-design passages fit loosely; most match on procedural and planning register. The cluster follows document form.
+  - cluster: 11
+    presidential_content: "Biden's lists of achievements naming the largest climate investment in history beside other promises kept; praise of allies' climate records. A 43-passage part of two-level cluster 0."
+    company_content: Sustainability awards and rankings (a DOE award, a sustainable-loan award, a CDP A list, an index listing beside a veteran-hiring goal), sustainability capital spending, coal-mining credit standards; calls on federal hydrogen and carbon-capture money and on carbon-reduction capital scenarios.
+    fit: partial
+    fit_basis: register
+    fit_note: Company passages share the form of an achievement or recognition claim more than any subject; the capital-scenario passages share clean-energy investment.
+  - cluster: 12
+    presidential_content: "Trump on clean air and water, coal, windmills killing birds and the EPA blocking approvals; Obama and Trump written statements on California water. Same as two-level clusters 4 and 7 together."
+    stance_note: Trump's claims and Obama's water statement share the cluster.
+    company_content: Recycled fibre, scrap and glass recycling, single-use plastics, water intensity, a low-emission airship; approvals for mines and renewables RFPs, a carbon-tax question, oil-spill litigation, wind-project sales.
+    fit: poor
+    fit_basis: none_visible
+    fit_note: Approval, carbon-tax and spill passages fit loosely; most passages read (recycling above all) share no visible subject.
+  - cluster: 13
+    presidential_content: "Trump on water: California water flows, dishwasher and faucet standards, wetland rules applied to puddles, blame for the Los Angeles fires. Same as two-level cluster 5."
+    company_content: A coal-ash basin appeal, drought in farm regions, waterless cooling, net-positive water goals, mine closure, water stress tools; calls on a pipeline's environmental-impact ruling, water handling and treatment, and an environmental pause in construction.
+    fit: topic
+    fit_basis: subject
+    fit_note: Shared subjects are water and environmental permitting.
+  - cluster: 14
+    presidential_content: "Electric vehicles, school buses, charging and clean-energy jobs (mostly Biden). Mostly two-level cluster 2."
+    company_content: Fleet electrification, long-haul EV charging, transport emissions, flaring reduction, EV manufacturing, clean generation; questions on a charging programme, ZEV credits and a solar queue.
+    fit: topic
+    fit_basis: subject
+  - cluster: 15
+    presidential_content: "Clean-energy investment and tax credits: rebates, heat pumps, rooftop solar, offshore wind vessels (Biden); one Trump visit to a recycled-paper plant. Same as two-level cluster 0."
+    company_content: Customer efficiency and decarbonisation programmes, tax-credit housing finance, renewable operations; rate settlements for cleaner energy, renewables RFPs, green hydrogen credits, advanced recycling; questions on renewable tax credits and electrification.
+    fit: topic
+    fit_basis: subject
+findings:
+  - kind: observation
+    statement: "Almost every 2% HDBSCAN cluster is one two-level cluster or the union of two; HDBSCAN adds no subject the two-level cut lacks, except that it lifts a small cluster of Biden achievement lists out of two-level cluster 0."
+    clusters: [2, 3, 9, 11, 12]
+  - kind: observation
+    statement: The broad climate cluster stays whole at 2%, so this cut does not resolve its breadth.
+    clusters: [4]
+  - kind: observation
+    statement: The ESG cluster shares a subject with company passages after all; the presidential side includes ESG policy statements, not only climate denial. This changes the reader's grade of the matching two-level cluster from poor to partial.
+    clusters: [6]
+  - kind: observation
+    statement: Achievement lists match company award and ranking passages, a match on register rather than subject.
+    clusters: [11]
+  - kind: observation
+    statement: "Clusters still follow subject and president more than stance: denial and rebuttal, and defence of and attacks on ESG, share a cluster."
+    clusters: [6]
+  - kind: limitation
+    statement: HDBSCAN leaves 7.4% of map passages unassigned, and its seed agreement is the lowest of the cuts. The draw is small, so grades are rough.
+    clusters: []

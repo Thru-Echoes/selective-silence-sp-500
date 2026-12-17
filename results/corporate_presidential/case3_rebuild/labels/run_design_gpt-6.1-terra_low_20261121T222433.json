@@ -1,0 +1,25 @@
+{
+ "schema_version": "1.0",
+ "rule": "c3-relevance-v2.1",
+ "model": "gpt-6.1-terra",
+ "reasoning_effort": "low",
+ "select": "design",
+ "groups": [],
+ "tiers": [],
+ "batch_size": 40,
+ "workers": 12,
+ "selected": 95686,
+ "already_stored": 93175,
+ "labelled": 4188,
+ "failed": 0,
+ "requests": 105,
+ "seconds": 222.3,
+ "tokens": {
+  "prompt_tokens": 1175303,
+  "completion_tokens": 196297,
+  "reasoning_tokens": 9088
+ },
+ "batch_order_position": 35,
+ "finished_at_utc": "2026-11-21T22:24:33+00:00",
+ "code_commit": "610064512045c5f4895f6a6cf2dfe1fa14fff32e"
+}

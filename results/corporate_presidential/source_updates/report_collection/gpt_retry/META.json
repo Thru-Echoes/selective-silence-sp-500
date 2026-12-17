@@ -1,0 +1,19 @@
+{
+ "company_id": "META",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://sustainability.atmeta.com/resources/",
+   "https://investor.atmeta.com/responsible-business-resources/"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 26234,
+  "output_tokens": 1195,
+  "web_search_calls": 3
+ },
+ "seconds": 27.0,
+ "error": "",
+ "at": "2026-11-19T10:03:52+00:00"
+}

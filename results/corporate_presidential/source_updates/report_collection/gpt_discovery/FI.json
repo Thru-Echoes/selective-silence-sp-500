@@ -1,0 +1,50 @@
+{
+ "company_id": "FI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.fiserv.com/en/about-fiserv/corporate-social-responsibility.html",
+   "https://investors.fiserv.com/news-events/media-assets"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/documents-handouts-flyers/2025-sustainability-and-impact-report-0926.pdf",
+    "title": "2025 Sustainability and Impact Report ([fiserv.com](https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/documents-handouts-flyers/2025-sustainability-and-impact-report-0926.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://investors.fiserv.com/static-files/e084162f-a55a-4332-ac76-8ce4f2d1b1ed",
+    "title": "2024 Corporate Social Responsibility Report ([investors.fiserv.com](https://investors.fiserv.com/static-files/e084162f-a55a-4332-ac76-8ce4f2d1b1ed))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/documents-handouts-flyers/2023-csr-report-0424.pdf",
+    "title": "2023 Corporate Social Responsibility Report ([fiserv.com](https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/documents-handouts-flyers/2023-csr-report-0424.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/documents-handouts-flyers/2022-csr-report-tabloid-0523.pdf",
+    "title": "2022 Corporate Social Responsibility Report ([fiserv.com](https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/documents-handouts-flyers/2022-csr-report-tabloid-0523.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.fiserv.com/content/dam/fiserv-com/csr-report/pdf/Fiserv-2021CSR.pdf",
+    "title": "2021 Corporate Social Responsibility Report ([fiserv.com](https://www.fiserv.com/content/dam/fiserv-com/csr-report/pdf/Fiserv-2021CSR.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/other-marketing-collateral/2020_Corporate_Social_Responsibility_Annual_Report.pdf",
+    "title": "2020 Corporate Social Responsibility Annual Report ([fiserv.com](https://www.fiserv.com/content/dam/fiserv-ent/final-files/marketing-collateral/other-marketing-collateral/2020_Corporate_Social_Responsibility_Annual_Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42344,
+  "output_tokens": 1509,
+  "web_search_calls": 5
+ },
+ "seconds": 29.7,
+ "error": "",
+ "at": "2026-11-19T06:38:33+00:00"
+}

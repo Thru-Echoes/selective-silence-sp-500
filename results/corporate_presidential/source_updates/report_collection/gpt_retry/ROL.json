@@ -1,0 +1,24 @@
+{
+ "company_id": "ROL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.rollins.com/investors/events-presentations"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_73c346019abe6a0334d9d7e716c50d02/rollins/db/957/10254/pdf/2020-sustainability-report-final.pdf",
+    "title": "Rollins, Inc. 2019 Sustainability Report ([rollins.com](https://www.rollins.com/investors/events-presentations))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30105,
+  "output_tokens": 701,
+  "web_search_calls": 4
+ },
+ "seconds": 17.6,
+ "error": "",
+ "at": "2026-11-19T10:37:15+00:00"
+}

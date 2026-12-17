@@ -1,0 +1,119 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "P2",
+  "run_id": "corporate_presidential/call_pilot/relevance/full",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "2572dcfdc79de62b7401bcd9e909de1cb40371c9",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "pool_outside_repository",
+      "path": "reap_data:call_pilot/input_pool/pool.jsonl",
+      "sha256": "8e1da25e47c30ab28f269fc0afee1eef79ba1f48a1beffd6986dcccf97d7abfa",
+      "n_rows": 39810
+    },
+    {
+      "role": "codebook_v0",
+      "path": "results/corporate_presidential/call_pilot/pl_labels/codebook_v0.json",
+      "sha256": "5b1eb316b60771fff77c8e400706e4b111dfe920f9433011bc23eae70c25c602",
+      "n_rows": null
+    },
+    {
+      "role": "earlier_labels",
+      "path": "results/corporate_presidential/call_pilot/relevance/full/labels.csv.gz",
+      "sha256": "8d5d958651ded0432f1e5647a88bb31404ecb330b84848050d197c0c4c453f47",
+      "n_rows": null
+    },
+    {
+      "role": "earlier_result",
+      "path": "results/corporate_presidential/call_pilot/relevance/full/result.json",
+      "sha256": "8773ae8a2f534e38b0aa24a05be3e1f28507a559142459a6a59ecb0de7579138",
+      "n_rows": null
+    }
+  ],
+  "outputs": [
+    {
+      "role": "labels",
+      "path": "results/corporate_presidential/call_pilot/relevance/full/labels.csv.gz",
+      "sha256": "ceb9a54f73a9f799c2957e8500aa7815a6cbb3981997895e6189483123767e53",
+      "n_rows": 26132
+    },
+    {
+      "role": "result",
+      "path": "results/corporate_presidential/call_pilot/relevance/full/result.json",
+      "sha256": "45e6b3963e911002990174433846c830a995d789c62e54affcecaf3e7da85c5d",
+      "n_rows": null
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/relevance/full/README.md",
+      "sha256": "b3a81ba8a077033c435f28d7a8cdd9a7dfa3ab93604c30e1034c91ab86480403",
+      "n_rows": null
+    }
+  ],
+  "config": {
+    "stage": "full",
+    "models": [
+      "gpt-6.1-terra"
+    ],
+    "reasoning_effort": "low",
+    "batch_size": 50,
+    "relevant_values": [
+      "both",
+      "climate",
+      "energy"
+    ],
+    "agreement_gate": 0.9,
+    "token_gate": 15000000,
+    "resume": true,
+    "short_ids_in_prompts": true,
+    "pilot_sample": {
+      "white_house": 100,
+      "sp500_call_turns": 100,
+      "sp500_transcripts": 50,
+      "fool_transcripts": 50
+    },
+    "pilot_salt": "relevance-pilot-v0",
+    "pre_cap_per_parent": 10,
+    "pre_cap_salt": "relevance-cap-v0",
+    "passages_after_pre_cap": 26132
+  },
+  "seeds": [],
+  "models": [
+    {
+      "provider": "openai",
+      "requested_model": "gpt-6.1-terra",
+      "reported_models": [
+        "gpt-6.1-terra"
+      ],
+      "settings": {
+        "reasoning_effort": "low",
+        "batch_size": 50,
+        "response_format": "strict json_schema"
+      },
+      "n_calls": 1,
+      "prompt_tokens": 12748,
+      "completion_tokens": 692,
+      "reasoning_tokens": 150
+    }
+  ],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T05:33:54.089529Z",
+  "finished_at": "2026-11-20T05:34:05.105551Z"
+}

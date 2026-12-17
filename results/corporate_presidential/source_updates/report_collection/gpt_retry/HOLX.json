@@ -1,0 +1,18 @@
+{
+ "company_id": "HOLX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.hologic.com/sustainability"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 13310,
+  "output_tokens": 387,
+  "web_search_calls": 1
+ },
+ "seconds": 9.7,
+ "error": "",
+ "at": "2026-11-19T10:18:13+00:00"
+}

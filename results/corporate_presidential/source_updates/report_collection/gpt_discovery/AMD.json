@@ -1,0 +1,59 @@
+{
+ "company_id": "AMD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.amd.com/en/corporate/corporate-responsibility/esg-disclosures.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/corporate-responsibility-report.pdf",
+    "title": "2025-26 Corporate Responsibility Report (newest available) ([amd.com](https://www.amd.com/content/dam/amd/en/documents/corporate/cr/corporate-responsibility-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/2024-25-amd-cr-report.pdf",
+    "title": "2024-25 Corporate Responsibility Report ([amd.com](https://www.amd.com/en/corporate/corporate-responsibility/esg-disclosures.html))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/2023-24-amd-cr-report.pdf",
+    "title": "2023-24 Corporate Responsibility Report ([amd.com](https://www.amd.com/en/newsroom/press-releases/2024-8-21-amd-2023-24-corporate-responsibility-report-advan.html?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/2022-23-amd-cr-report.pdf",
+    "title": "2022-23 Corporate Responsibility Report ([amd.com](https://www.amd.com/en/corporate/corporate-responsibility/esg-disclosures.html))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/2021-22-cr-report-full.pdf",
+    "title": "2021-22 Corporate Responsibility Report — full report ([amd.com](https://www.amd.com/content/dam/amd/en/documents/corporate/cr/2021-22-cr-report-full.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/2020-21-cr-report-full.pdf",
+    "title": "2020-21 Corporate Responsibility Report — full report ([amd.com](https://www.amd.com/content/dam/amd/en/documents/corporate/cr/2020-21-cr-report-full.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/2020-cr-download.pdf",
+    "title": "Corporate Responsibility Website Download, updated June 2020 ([amd.com](https://www.amd.com/content/dam/amd/en/documents/corporate/cr/2020-cr-download.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/2019-corporate-responsibility-download.pdf",
+    "title": "Corporate Responsibility Website Download, updated October 2019 ([amd.com](https://www.amd.com/content/dam/amd/en/documents/corporate/cr/2019-corporate-responsibility-download.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 60184,
+  "output_tokens": 2011,
+  "web_search_calls": 8
+ },
+ "seconds": 45.7,
+ "error": "",
+ "at": "2026-11-19T07:28:52+00:00"
+}

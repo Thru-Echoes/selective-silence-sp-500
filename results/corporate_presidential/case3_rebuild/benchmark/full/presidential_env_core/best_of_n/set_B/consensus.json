@@ -1,0 +1,39 @@
+{
+  "method": "best_of_n",
+  "description": "Cherry-pick the seed with highest silhouette score",
+  "n_seeds": 30,
+  "runtime_seconds": 174.76564041618258,
+  "peak_memory_mb": 91.18127155303955,
+  "consensus": {
+    "k": 11,
+    "silhouette_cell_D": 0.4673934280872345,
+    "trustworthiness": 0.9551445873359858,
+    "continuity": 0.9283082072037124,
+    "davies_bouldin": 0.7747632596269753,
+    "calinski_harabasz": 2087.2594182772737
+  },
+  "headline_summary": {
+    "silhouette": 0.4673934280872345,
+    "silhouette_std": 0.0,
+    "trustworthiness": 0.9551445873359858,
+    "trustworthiness_std": 0.0,
+    "best_k": 11,
+    "best_k_std": 0.0
+  },
+  "s2s_summary": {
+    "ari_mean": 0.8360724863122777,
+    "ari_std": 0.08615615384292633,
+    "ami_mean": 0.8766257650895785,
+    "ami_std": 0.04756968044181519,
+    "nmi_mean": 0.8777071692659392,
+    "nmi_std": 0.047257840539448245
+  },
+  "s2c_summary": {
+    "ari_mean": 0.8828154948901091,
+    "ari_std": 0.08226249574902808,
+    "ami_mean": 0.9058673447440209,
+    "ami_std": 0.04788289395424725,
+    "nmi_mean": 0.9067361814511743,
+    "nmi_std": 0.0475547749804107
+  }
+}

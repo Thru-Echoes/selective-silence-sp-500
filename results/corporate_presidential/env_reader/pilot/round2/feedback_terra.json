@@ -1,0 +1,35 @@
+[
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "p015: Whether mentioning energy prices only to define an inflation measure constitutes an energy statement.",
+   "p028: Whether identifying emissions rules by title permits assigning climate without naming greenhouse gases.",
+   "p030: Whether a reference to civil nuclear activities without substantive detail constitutes an energy statement."
+  ]
+ },
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "p002: Stance is ambiguous when an environmental order is revoked alongside claims of continued protection.",
+   "p011: Broad claims of sustainable operation do not specify an environmental benefit.",
+   "p014: It is unclear whether ordinary pesticide sales count absent an environmental pathway or impact.",
+   "p029: Unspecified environmental program standards do not clearly fit a resource or reporting subtopic."
+  ]
+ },
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "p008: Rental rates in energy markets may not describe the energy business itself.",
+   "p023: Undergrounding suggests power lines, but the passage does not explicitly identify them.",
+   "p005: EPA fuel economy testing is an energy statement, but its environmental regulatory status is unclear."
+  ]
+ },
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": []
+ }
+]

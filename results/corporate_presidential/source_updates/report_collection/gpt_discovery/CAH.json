@@ -1,0 +1,59 @@
+{
+ "company_id": "CAH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cardinalhealth.ca/en/pdf/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.cardinalhealth.ca/wp-content/uploads/2026/02/cardinal-health-fy25-sustainable-business-report.pdf",
+    "title": "Fiscal 2025 Sustainable Business Report ([cardinalhealth.ca](https://www.cardinalhealth.ca/wp-content/uploads/2026/02/cardinal-health-fy25-sustainable-business-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.cardinalhealth.ca/wp-content/uploads/2025/02/cardinal-health-fy24-ESG-report.pdf",
+    "title": "Fiscal 2024 Environmental, Social and Governance Report ([cardinalhealth.ca](https://www.cardinalhealth.ca/wp-content/uploads/2025/02/cardinal-health-fy24-ESG-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.cardinalhealth.ca/wp-content/uploads/2024/02/cardinal-health-fy23-ESG-report.pdf",
+    "title": "Fiscal 2023 Environmental, Social and Governance Report ([cardinalhealth.ca](https://www.cardinalhealth.ca/wp-content/uploads/2024/02/cardinal-health-fy23-ESG-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.cardinalhealth.ca/wp-content/uploads/2023/01/cardinal-health-fy22-ESG-report-1.pdf",
+    "title": "Fiscal 2022 Environmental, Social and Governance Report ([cardinalhealth.ca](https://www.cardinalhealth.ca/wp-content/uploads/2023/01/cardinal-health-fy22-ESG-report-1.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.cardinalhealth.ca/wp-content/uploads/2021/09/cardinal-health-fy21-corporate-citizenship-report.pdf",
+    "title": "FY21 Corporate Citizenship Report ([cardinalhealth.ca](https://www.cardinalhealth.ca/wp-content/uploads/2021/09/cardinal-health-fy21-corporate-citizenship-report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.cardinalhealth.ca/wp-content/uploads/2021/07/cardinal-health-fy20-corporate-citizenship-report.pdf",
+    "title": "FY20 Interim Corporate Citizenship Report ([cardinalhealth.ca](https://www.cardinalhealth.ca/wp-content/uploads/2021/07/cardinal-health-fy20-corporate-citizenship-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.cardinalhealth.com/content/dam/corp/web/documents/Report/cardinal-health-corporate-citizenship-report-2019.pdf",
+    "title": "2019 Corporate Citizenship Report — historical link; current availability could not be verified ([labrador-transparency.com](https://www.labrador-transparency.com/wp-content/uploads/2025/05/a-benchmark-of-letters-from-leadership-across1-4.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.cardinalhealth.com/content/dam/corp/web/documents/Report/cardinal-health-corporate-citizenship-report-2018.pdf",
+    "title": "2018 Corporate Citizenship Report — historical link; current availability could not be verified ([vwir.dissercat.com](https://vwir.dissercat.com/content/vzaimodeistvie-gosudarstva-i-transnatsionalnogo-biznesa-v-realizatsii-tselei-ustoichivogo?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 94871,
+  "output_tokens": 2638,
+  "web_search_calls": 13
+ },
+ "seconds": 66.0,
+ "error": "",
+ "at": "2026-11-19T06:43:26+00:00"
+}

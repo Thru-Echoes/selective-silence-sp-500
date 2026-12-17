@@ -1,0 +1,49 @@
+{
+ "company_id": "REGN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.regeneron.com/financials/annual-reports-and-proxy-statements/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.regeneron.com/downloads/regn_2016_environmental_sustainability_report.pdf",
+    "title": "2016 Environmental Sustainability Report ([regeneron.com](https://www.regeneron.com/downloads/regn_2016_environmental_sustainability_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://investor.regeneron.com/static-files/7d12ba37-65af-4207-b220-66377ea7df1b",
+    "title": "2018 Responsibility Report ([investor.regeneron.com](https://investor.regeneron.com/static-files/7d12ba37-65af-4207-b220-66377ea7df1b))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://investor.regeneron.com/2019RR",
+    "title": "2019 Responsibility Report ([investor.regeneron.com](https://investor.regeneron.com/static-files/505870bd-852a-4698-a414-98ba5ee066dd?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://investor.regeneron.com/2020RR",
+    "title": "2020 Responsibility Report ([investor.regeneron.com](https://investor.regeneron.com/2020RR?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://investor.regeneron.com/2021RR",
+    "title": "2021 Responsibility Report ([investor.regeneron.com](https://investor.regeneron.com/static-files/872c0727-055f-4df9-9ba9-dec6a565d711?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://investor.regeneron.com/pdf/2022RR",
+    "title": "2022 Responsibility Report ([investor.regeneron.com](https://investor.regeneron.com/pdf/2022RR?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59606,
+  "output_tokens": 1631,
+  "web_search_calls": 8
+ },
+ "seconds": 37.2,
+ "error": "",
+ "at": "2026-11-19T10:22:09+00:00"
+}

@@ -1,0 +1,24 @@
+{
+ "company_id": "FTV",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://fortive.com/archived-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://fortive.com/sites/default/files/files/Fortive_CSR_Report_2019.pdf",
+    "title": "2019 Corporate Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 25276,
+  "output_tokens": 602,
+  "web_search_calls": 3
+ },
+ "seconds": 16.8,
+ "error": "",
+ "at": "2026-11-19T16:47:40+00:00"
+}

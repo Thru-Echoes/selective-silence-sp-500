@@ -1,0 +1,49 @@
+{
+ "company_id": "LHX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.l3harris.com/company/sustainability-and-governance"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.l3harris.com/sites/default/files/2026-05/L3Harris%202025%20Sustainability%20Report.pdf",
+    "title": "L3Harris 2025 Sustainability Report — newest available. ([l3harris.com](https://www.l3harris.com/sites/default/files/2026-05/L3Harris%202025%20Sustainability%20Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.l3harris.com/sites/default/files/2025-04/L3Harris-2024-Sustainability-Report.pdf",
+    "title": "L3Harris 2024 Sustainability Report. ([l3harris.com](https://www.l3harris.com/sites/default/files/2025-04/L3Harris-2024-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.l3harris.com/sites/default/files/2024-03/L3Harris-2023-Sustainability-Report.pdf",
+    "title": "L3Harris 2023 Sustainability Report. ([l3harris.com](https://www.l3harris.com/sites/default/files/2024-03/L3Harris-2023-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.sustainabilityreports.com/l3harris-technologies/2022/sustainability-report",
+    "title": "L3Harris 2022 Sustainability Report — third-party report page; a direct PDF link was not verified. ([sustainabilityreports.com](https://www.sustainabilityreports.com/l3harris-technologies/2022/sustainability-report))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/19583712/48799734.pdf",
+    "title": "L3Harris Sustainability Report 2021 — third-party PDF copy. ([wikirate-production-storage.fra1.cdn.digitaloceanspaces.com](https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/19583712/48799734.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.l3harris.com/sites/default/files/2021-03/L3Harris-SustainabilityReport-2020.pdf",
+    "title": "L3Harris Sustainability Report 2020 — the company's inaugural sustainability report. ([l3harris.com](https://www.l3harris.com/sites/default/files/2021-03/L3Harris-SustainabilityReport-2020.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 61957,
+  "output_tokens": 2066,
+  "web_search_calls": 9
+ },
+ "seconds": 42.5,
+ "error": "",
+ "at": "2026-11-19T06:47:41+00:00"
+}

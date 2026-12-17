@@ -1,0 +1,74 @@
+{
+ "company_id": "DGX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.questdiagnostics.com/our-company/corporate-responsibility/responsibility-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.questdiagnostics.com/content/dam/corporate/restricted/images/our-company/2025-corporate-responsibility-report/Quest-Diagnostics-2025-Corporate-Responsibility-Report.pdf",
+    "title": "2025 Corporate Responsibility Report — newest available ([ir.questdiagnostics.com](https://ir.questdiagnostics.com/press-releases/press-release-details/2026/Quest-Diagnostics-Unveils-Achievements-in-Healthcare-Access-Employee-Engagement-and-Environmental-Sustainability-in-2025-Corporate-Responsibility-Report/default.aspx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.questdiagnostics.com/content/dam/corporate/restricted/images/our-company/2024-corporate-responsiblity-report/Quest-Diagnostics-Corporate-Responsibility-Report-2024.pdf",
+    "title": "2024 Corporate Responsibility Report ([questdiagnostics.com](https://www.questdiagnostics.com/content/dam/corporate/restricted/images/our-company/2024-corporate-responsiblity-report/Quest-Diagnostics-Corporate-Responsibility-Report-2024.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.questdiagnostics.com/content/dam/corporate/unrestricted/images/our-company/responsibility-report-thumbnails/Quest-Diagnostics-Corporate-Responsibility-Report-2023.pdf",
+    "title": "2023 Corporate Responsibility Report ([questdiagnostics.com](https://www.questdiagnostics.com/content/dam/corporate/unrestricted/images/our-company/responsibility-report-thumbnails/Quest-Diagnostics-Corporate-Responsibility-Report-2023.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.questdiagnostics.com/content/dam/corporate/unrestricted/documents/our-company/corporate-responsibility/Quest-Corporate-Responsibility-Report-2022.pdf",
+    "title": "Corporate Responsibility Report 2022 ([questdiagnostics.com](https://www.questdiagnostics.com/content/dam/corporate/unrestricted/documents/our-company/corporate-responsibility/Quest-Corporate-Responsibility-Report-2022.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.questdiagnostics.com/content/dam/corporate/unrestricted/documents/our-company/corporate-responsibility/quest-cr-report-2021.pdf",
+    "title": "Corporate Responsibility Report 2021 ([questdiagnostics.com](https://www.questdiagnostics.com/content/dam/corporate/unrestricted/documents/our-company/corporate-responsibility/quest-cr-report-2021.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.questdiagnostics.com/content/dam/corporate/unrestricted/documents/other/csr/quest_cr_2020/Quest_CR_2020.pdf",
+    "title": "Corporate Responsibility Report 2020 ([questdiagnostics.com](https://www.questdiagnostics.com/content/dam/corporate/unrestricted/documents/other/csr/quest_cr_2020/Quest_CR_2020.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.questdiagnostics.com/content/dam/corporate/unrestricted/documents/other/csr/2019_esgreport/2019_ESGReport.pdf",
+    "title": "Environmental, Social, and Governance Annual Report 2019 ([questdiagnostics.com](https://www.questdiagnostics.com/content/dam/corporate/unrestricted/documents/other/csr/2019_esgreport/2019_ESGReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.questdiagnostics.com/content/dam/corporate/unrestricted/documents/other/csr/2018_inclusion_diversity_csr_report/2018_Inclusion_Diversity_CSR_Report_1004.pdf",
+    "title": "Inclusion, Diversity & Corporate Social Responsibility Annual Report 2018 ([questdiagnostics.com](https://www.questdiagnostics.com/content/dam/corporate/unrestricted/documents/other/csr/2018_inclusion_diversity_csr_report/2018_Inclusion_Diversity_CSR_Report_1004.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.questdiagnostics.com/content/dam/corporate/unrestricted/documents/other/csr/dgx_csr_2017_0629/DGX_CSR_2017_0629.pdf",
+    "title": "Global Inclusion & Corporate Social Responsibility Annual Report 2017 ([questdiagnostics.com](https://www.questdiagnostics.com/our-company/corporate-responsibility/responsibility-report))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.questdiagnostics.com/content/dam/corporate/unrestricted/documents/other/csr/2016_corporate_gicsr/2016_Corporate_GICSR.pdf",
+    "title": "Global Inclusion & Corporate Social Responsibility Annual Report 2016 ([questdiagnostics.com](https://www.questdiagnostics.com/content/dam/corporate/unrestricted/documents/other/csr/2016_corporate_gicsr/2016_Corporate_GICSR.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.questdiagnostics.com/content/dam/corporate/unrestricted/documents/other/csr/2015_corporate_gicsr/2015_Corporate_GICSR.pdf",
+    "title": "Global Inclusion and Corporate Social Responsibility Annual Report 2015 ([questdiagnostics.com](https://www.questdiagnostics.com/content/dam/corporate/unrestricted/documents/other/csr/2015_corporate_gicsr/2015_Corporate_GICSR.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38362,
+  "output_tokens": 1952,
+  "web_search_calls": 6
+ },
+ "seconds": 35.3,
+ "error": "",
+ "at": "2026-11-19T06:46:08+00:00"
+}

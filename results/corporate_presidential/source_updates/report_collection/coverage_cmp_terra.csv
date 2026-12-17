@@ -1,0 +1,7 @@
+company_id,name,sector,years_covered,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
+IQV,IQVIA Holdings Inc.,Healthcare,9,1,0,0,1,1,1,1,1,1,1,1
+DIS,The Walt Disney Company,Communication Services,7,0,0,1,0,0,1,1,1,1,1,1
+EMN,Eastman Chemical Company,Basic Materials,6,1,1,1,0,2,0,0,0,1,0,1
+MU,"Micron Technology, Inc.",Technology,5,0,1,0,2,0,1,0,0,2,0,2
+RF,Regions Financial Corporation,Financial Services,5,1,1,0,1,0,0,0,0,0,1,1
+REG,Regency Centers Corporation,Real Estate,4,0,0,0,1,0,0,0,0,1,1,1

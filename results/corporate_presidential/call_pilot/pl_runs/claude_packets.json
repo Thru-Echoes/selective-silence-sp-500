@@ -1,0 +1,44 @@
+{
+  "packets": [
+    {
+      "files": {
+        "INSTRUCTIONS.md": "4f3936d5104ff80586373716cd72c0f40375a234af4cd7754b7c7570e59c793a",
+        "passages.jsonl": "c6f29b311ab46514883576bed6e8f43e5a82c29c25f4c9a2ecf91b584ea8a3ab",
+        "schema.json": "a82ba1114689880af73b5f8cb89a5a5066284977270b7d5a5eb57aacdd687990"
+      },
+      "folder": "developer:reap-blind-c0-dummy",
+      "kind": "dummy",
+      "lens": null
+    },
+    {
+      "files": {
+        "INSTRUCTIONS.md": "147e5d97f4cfb097b158c0c325de82cf103023b0687ef7c836acc6cc9080a3a5",
+        "passages.jsonl": "1c5b3cf2abdf9a500cbc28be13c0e52050fb88c3a0c40ed82b0d230e83ed3e7b",
+        "schema.json": "a82ba1114689880af73b5f8cb89a5a5066284977270b7d5a5eb57aacdd687990"
+      },
+      "folder": "developer:reap-blind-c1-gen-taxonomy",
+      "kind": "generation",
+      "lens": "taxonomy"
+    },
+    {
+      "files": {
+        "INSTRUCTIONS.md": "0a7150f2c6fdaec514979ac88ad5b7b0cbbcd09275f54873223275d73f641f81",
+        "passages.jsonl": "a0aeefb360fbe670da44c20d9916e20f09e766ba66a4f1ecb894e179f86dc665",
+        "schema.json": "a82ba1114689880af73b5f8cb89a5a5066284977270b7d5a5eb57aacdd687990"
+      },
+      "folder": "developer:reap-blind-c2-gen-topic-direction",
+      "kind": "generation",
+      "lens": "topic_direction"
+    },
+    {
+      "files": {
+        "INSTRUCTIONS.md": "f1d3317c1ac1cd8ffb27f3b5dbe9f8499eef303d27e0a4348bb5a502c5499872",
+        "passages.jsonl": "ba64ce1b646af62aacca0be68ebd2c1bdae81a1266218a2ae15ecb30dc2092b5",
+        "schema.json": "c24145117ad12fb8154f02299a0dd627f6e98f2310f9141ec2eca91dcc2ffc3d"
+      },
+      "folder": "developer:reap-blind-c3-ours-v0",
+      "kind": "labelling",
+      "lens": null
+    }
+  ]
+}

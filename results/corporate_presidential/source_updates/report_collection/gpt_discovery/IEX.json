@@ -1,0 +1,39 @@
+{
+ "company_id": "IEX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://idexcorp.com/about-idex/idex-sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://sustainability-report.idexcorp.com/wp-content/uploads/2025/04/2024_IDEX_Report.pdf",
+    "title": "2024 Sustainability Report — latest full report; covers 2023–2024 ([sustainability-report.idexcorp.com](https://sustainability-report.idexcorp.com/wp-content/uploads/2025/04/2024_IDEX_Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://investors.idexcorp.com/files/doc_financials/2022/esg/IDEX_SustainabilityReport2022_accessible_version.pdf",
+    "title": "2022 Sustainability Report — covers 2021–2022 ([investors.idexcorp.com](https://investors.idexcorp.com/files/doc_financials/2022/esg/IDEX_SustainabilityReport2022_accessible_version.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://investors.idexcorp.com/files/doc_financials/2020/esg/2020_IDEX_CSR_Report.pdf",
+    "title": "2020 Corporate Social Responsibility Report — includes quantitative data for 2018–2020 ([investors.idexcorp.com](https://investors.idexcorp.com/files/doc_financials/2020/esg/2020_IDEX_CSR_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://investors.idexcorp.com/files/doc_financials/2018/esg/IDEX_CSRReport_2018_FINAL_LowRes.pdf",
+    "title": "2018 Corporate Social Responsibility Report ([investors.idexcorp.com](https://investors.idexcorp.com/files/doc_financials/2018/esg/IDEX_CSRReport_2018_FINAL_LowRes.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51346,
+  "output_tokens": 1656,
+  "web_search_calls": 7
+ },
+ "seconds": 44.0,
+ "error": "",
+ "at": "2026-11-19T06:07:49+00:00"
+}

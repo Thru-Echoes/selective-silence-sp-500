@@ -1,0 +1,69 @@
+{
+ "company_id": "CAG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.conagrabrands.com/our-company/corporate-social-responsibility/citizenship-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2025",
+    "title": "Conagra Brands Citizenship Report 2025 ([conagrabrands.com](https://www.conagrabrands.com/news-room/news-conagra-brands-releases-fiscal-2025-citizenship-report-detailing-progress-across-key-sustainability-priorities-prn-122952?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2024",
+    "title": "Conagra Brands Citizenship Report 2024 ([conagrabrands.com](https://www.conagrabrands.com/news-room/news-conagra-brands-releases-2024-citizenship-report-showcasing-initiatives-supporting-a-more-sustainable-future-prn-122918?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2023",
+    "title": "Conagra Brands Citizenship Report 2023 ([conagrabrands.com](https://www.conagrabrands.com/news-room/news-conagra-brands-releases-fiscal-year-2023-citizenship-report-prn-122883?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2022",
+    "title": "Conagra Brands Citizenship Report 2022 ([conagrabrands.com](https://www.conagrabrands.com/our-company/corporate-social-responsibility/citizenship-reports))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2021",
+    "title": "Conagra Brands Citizenship Report 2021 ([conagrabrands.com](https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2021?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.conagrabrands.com/sites/g/files/qyyrlu371/files/2021-06/Conagra%20Brands%20Citizenship%20Report%202020.pdf",
+    "title": "Conagra Brands Citizenship Report 2020 ([conagrabrands.com](https://www.conagrabrands.com/sites/g/files/qyyrlu371/files/2021-06/Conagra%20Brands%20Citizenship%20Report%202020.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.conagrabrands.com/sites/g/files/qyyrlu371/files/2020-01/2018_Conagra_Brands_Citizenship_Report.pdf",
+    "title": "Conagra Brands Citizenship Report 2018 ([conagrabrands.com](https://www.conagrabrands.com/sites/g/files/qyyrlu371/files/2020-01/2018_Conagra_Brands_Citizenship_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.conagrabrands.com/sites/g/files/qyyrlu371/files/2018-04/2017_ConagraBrands_CitizenshipReport_FINAL-2.pdf",
+    "title": "Conagra Brands Citizenship Report 2017 ([conagrabrands.com](https://www.conagrabrands.com/sites/g/files/qyyrlu371/files/2018-04/2017_ConagraBrands_CitizenshipReport_FINAL-2.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.conagrabrands.com/sites/g/files/qyyrlu371/files/2017-02/2016_ConAgra_Foods_Citizenship_Report_Updated_2.15.17.pdf",
+    "title": "ConAgra Foods Citizenship Report 2016 ([conagrabrands.com](https://www.conagrabrands.com/sites/g/files/qyyrlu371/files/2017-02/2016_ConAgra_Foods_Citizenship_Report_Updated_2.15.17.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.conagrabrands.com/sites/g/files/qyyrlu371/files/2016-10/ConAgra_Foods_Citizenship_Report_2015.pdf",
+    "title": "ConAgra Foods 2015 Citizenship Report ([conagrabrands.com](https://www.conagrabrands.com/sites/g/files/qyyrlu371/files/2016-10/ConAgra_Foods_Citizenship_Report_2015.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 61176,
+  "output_tokens": 2367,
+  "web_search_calls": 7
+ },
+ "seconds": 50.0,
+ "error": "",
+ "at": "2026-11-19T04:21:47+00:00"
+}

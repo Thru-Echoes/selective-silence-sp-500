@@ -1,0 +1,1079 @@
+{
+ "schema_version": "1.0",
+ "rule": "c3-relevance-v2",
+ "coders": {
+  "production": [
+   "gpt-6.1-terra",
+   "low"
+  ],
+  "reference": [
+   "gpt-6.2-sol",
+   "high"
+  ],
+  "inline": "blind codes by the assistant on two passages per group and tier, written before the model runs",
+  "hand": "the researcher's codes, when present"
+ },
+ "checks": {
+  "production": {
+   "n": 2800,
+   "in_scope": 711,
+   "evidence_not_found": 1,
+   "inconsistent": 0,
+   "boilerplate": 153
+  },
+  "reference": {
+   "n": 2800,
+   "in_scope": 774,
+   "evidence_not_found": 1,
+   "inconsistent": 0,
+   "boilerplate": 200
+  },
+  "inline": {
+   "n": 60,
+   "in_scope": 16,
+   "evidence_not_found": 0,
+   "inconsistent": 0,
+   "boilerplate": 2
+  }
+ },
+ "pairs": {
+  "production|reference": {
+   "n": 2800,
+   "in_scope_agreement": 0.9718,
+   "in_scope_kappa": 0.9277,
+   "in_scope_share_a": 0.2539,
+   "in_scope_share_b": 0.2764,
+   "both_in_scope": 703,
+   "climate_agreement_among_both": 0.9929,
+   "extent_agreement_among_both": 0.8364,
+   "kind_agreement_among_both": 0.909,
+   "other_environment_agreement": 0.9632,
+   "boilerplate_agreement": 0.9718
+  },
+  "production|inline": {
+   "n": 60,
+   "in_scope_agreement": 0.9833,
+   "in_scope_kappa": 0.9582,
+   "in_scope_share_a": 0.2833,
+   "in_scope_share_b": 0.2667,
+   "both_in_scope": 16,
+   "climate_agreement_among_both": 0.9375,
+   "extent_agreement_among_both": 0.6875,
+   "kind_agreement_among_both": 0.8125,
+   "other_environment_agreement": 0.9167,
+   "boilerplate_agreement": 0.9667
+  },
+  "reference|inline": {
+   "n": 60,
+   "in_scope_agreement": 0.9667,
+   "in_scope_kappa": 0.918,
+   "in_scope_share_a": 0.3,
+   "in_scope_share_b": 0.2667,
+   "both_in_scope": 16,
+   "climate_agreement_among_both": 0.9375,
+   "extent_agreement_among_both": 0.6875,
+   "kind_agreement_among_both": 0.9375,
+   "other_environment_agreement": 0.8833,
+   "boilerplate_agreement": 0.95
+  }
+ },
+ "production_vs_reference_by_group": {
+  "calls_answers": {
+   "n": 500,
+   "in_scope_agreement": 0.95,
+   "in_scope_kappa": 0.8921,
+   "in_scope_share_a": 0.34,
+   "in_scope_share_b": 0.386,
+   "both_in_scope": 169,
+   "climate_agreement_among_both": 0.9941,
+   "extent_agreement_among_both": 0.7988,
+   "kind_agreement_among_both": 0.9053,
+   "other_environment_agreement": 0.976,
+   "boilerplate_agreement": 0.994
+  },
+  "calls_prepared": {
+   "n": 500,
+   "in_scope_agreement": 0.982,
+   "in_scope_kappa": 0.9567,
+   "in_scope_share_a": 0.286,
+   "in_scope_share_b": 0.304,
+   "both_in_scope": 143,
+   "climate_agreement_among_both": 0.986,
+   "extent_agreement_among_both": 0.7343,
+   "kind_agreement_among_both": 0.8671,
+   "other_environment_agreement": 0.97,
+   "boilerplate_agreement": 0.984
+  },
+  "calls_questions": {
+   "n": 500,
+   "in_scope_agreement": 0.94,
+   "in_scope_kappa": 0.8602,
+   "in_scope_share_a": 0.284,
+   "in_scope_share_b": 0.336,
+   "both_in_scope": 140,
+   "climate_agreement_among_both": 0.9929,
+   "extent_agreement_among_both": 0.8786,
+   "kind_agreement_among_both": 0.9643,
+   "other_environment_agreement": 0.984,
+   "boilerplate_agreement": 1.0
+  },
+  "pres_speech": {
+   "n": 500,
+   "in_scope_agreement": 1.0,
+   "in_scope_kappa": 1.0,
+   "in_scope_share_a": 0.214,
+   "in_scope_share_b": 0.214,
+   "both_in_scope": 107,
+   "climate_agreement_among_both": 0.9907,
+   "extent_agreement_among_both": 0.8785,
+   "kind_agreement_among_both": 0.8879,
+   "other_environment_agreement": 0.962,
+   "boilerplate_agreement": 0.996
+  },
+  "pres_written": {
+   "n": 300,
+   "in_scope_agreement": 0.9767,
+   "in_scope_kappa": 0.9077,
+   "in_scope_share_a": 0.1433,
+   "in_scope_share_b": 0.1533,
+   "both_in_scope": 41,
+   "climate_agreement_among_both": 1.0,
+   "extent_agreement_among_both": 0.9756,
+   "kind_agreement_among_both": 0.9024,
+   "other_environment_agreement": 0.9667,
+   "boilerplate_agreement": 0.88
+  },
+  "reports": {
+   "n": 500,
+   "in_scope_agreement": 0.984,
+   "in_scope_kappa": 0.9524,
+   "in_scope_share_a": 0.212,
+   "in_scope_share_b": 0.216,
+   "both_in_scope": 103,
+   "climate_agreement_among_both": 1.0,
+   "extent_agreement_among_both": 0.8835,
+   "kind_agreement_among_both": 0.9223,
+   "other_environment_agreement": 0.922,
+   "boilerplate_agreement": 0.94
+  }
+ },
+ "cells": {
+  "calls_answers|keyword": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 90,
+    "climate": 9,
+    "other_environment": 3,
+    "share_low": 0.8256,
+    "share_high": 0.9448
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 90,
+    "climate": 10,
+    "other_environment": 6,
+    "share_low": 0.8256,
+    "share_high": 0.9448
+   },
+   "passages_in_table": 11027
+  },
+  "calls_answers|next_to_a_match": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 44,
+    "climate": 1,
+    "other_environment": 4,
+    "share_low": 0.3467,
+    "share_high": 0.5377
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 58,
+    "climate": 1,
+    "other_environment": 5,
+    "share_low": 0.4821,
+    "share_high": 0.672
+   },
+   "passages_in_table": 4578
+  },
+  "calls_answers|no_route": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 2,
+    "climate": 0,
+    "other_environment": 1,
+    "share_low": 0.0055,
+    "share_high": 0.07
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 9,
+    "climate": 0,
+    "other_environment": 3,
+    "share_low": 0.0481,
+    "share_high": 0.1623
+   },
+   "passages_in_table": 155247
+  },
+  "calls_answers|other_environment": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 5,
+    "climate": 0,
+    "other_environment": 47,
+    "share_low": 0.0215,
+    "share_high": 0.1118
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 5,
+    "climate": 0,
+    "other_environment": 48,
+    "share_low": 0.0215,
+    "share_high": 0.1118
+   },
+   "passages_in_table": 2666
+  },
+  "calls_answers|wider_energy": {
+   "n": 53,
+   "production": {
+    "n": 53,
+    "in_scope": 24,
+    "climate": 0,
+    "other_environment": 3,
+    "share_low": 0.3266,
+    "share_high": 0.5855
+   },
+   "reference": {
+    "n": 53,
+    "in_scope": 25,
+    "climate": 0,
+    "other_environment": 5,
+    "share_low": 0.3438,
+    "share_high": 0.6034
+   },
+   "passages_in_table": 10931
+  },
+  "calls_answers|wider_other": {
+   "n": 47,
+   "production": {
+    "n": 47,
+    "in_scope": 5,
+    "climate": 0,
+    "other_environment": 13,
+    "share_low": 0.0463,
+    "share_high": 0.2259
+   },
+   "reference": {
+    "n": 47,
+    "in_scope": 6,
+    "climate": 0,
+    "other_environment": 14,
+    "share_low": 0.0598,
+    "share_high": 0.2517
+   },
+   "passages_in_table": 9724
+  },
+  "calls_prepared|keyword": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 95,
+    "climate": 15,
+    "other_environment": 18,
+    "share_low": 0.8882,
+    "share_high": 0.9785
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 95,
+    "climate": 17,
+    "other_environment": 23,
+    "share_low": 0.8882,
+    "share_high": 0.9785
+   },
+   "passages_in_table": 13742
+  },
+  "calls_prepared|next_to_a_match": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 19,
+    "climate": 0,
+    "other_environment": 4,
+    "share_low": 0.1251,
+    "share_high": 0.2778
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 24,
+    "climate": 0,
+    "other_environment": 6,
+    "share_low": 0.1669,
+    "share_high": 0.3323
+   },
+   "passages_in_table": 3693
+  },
+  "calls_prepared|no_route": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 1,
+    "climate": 0,
+    "other_environment": 1,
+    "share_low": 0.0018,
+    "share_high": 0.0545
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 1,
+    "climate": 0,
+    "other_environment": 1,
+    "share_low": 0.0018,
+    "share_high": 0.0545
+   },
+   "passages_in_table": 32861
+  },
+  "calls_prepared|other_environment": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 2,
+    "climate": 0,
+    "other_environment": 24,
+    "share_low": 0.0055,
+    "share_high": 0.07
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 3,
+    "climate": 0,
+    "other_environment": 28,
+    "share_low": 0.0103,
+    "share_high": 0.0845
+   },
+   "passages_in_table": 1128
+  },
+  "calls_prepared|wider_energy": {
+   "n": 41,
+   "production": {
+    "n": 41,
+    "in_scope": 25,
+    "climate": 0,
+    "other_environment": 8,
+    "share_low": 0.4573,
+    "share_high": 0.7434
+   },
+   "reference": {
+    "n": 41,
+    "in_scope": 26,
+    "climate": 0,
+    "other_environment": 9,
+    "share_low": 0.4812,
+    "share_high": 0.7641
+   },
+   "passages_in_table": 8522
+  },
+  "calls_prepared|wider_other": {
+   "n": 59,
+   "production": {
+    "n": 59,
+    "in_scope": 1,
+    "climate": 0,
+    "other_environment": 5,
+    "share_low": 0.003,
+    "share_high": 0.09
+   },
+   "reference": {
+    "n": 59,
+    "in_scope": 3,
+    "climate": 0,
+    "other_environment": 6,
+    "share_low": 0.0174,
+    "share_high": 0.1392
+   },
+   "passages_in_table": 12676
+  },
+  "calls_questions|keyword": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 90,
+    "climate": 12,
+    "other_environment": 6,
+    "share_low": 0.8256,
+    "share_high": 0.9448
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 89,
+    "climate": 10,
+    "other_environment": 6,
+    "share_low": 0.8137,
+    "share_high": 0.9375
+   },
+   "passages_in_table": 5091
+  },
+  "calls_questions|next_to_a_match": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 21,
+    "climate": 0,
+    "other_environment": 5,
+    "share_low": 0.1417,
+    "share_high": 0.2998
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 38,
+    "climate": 1,
+    "other_environment": 7,
+    "share_low": 0.291,
+    "share_high": 0.4779
+   },
+   "passages_in_table": 4697
+  },
+  "calls_questions|no_route": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 1,
+    "climate": 0,
+    "other_environment": 0,
+    "share_low": 0.0018,
+    "share_high": 0.0545
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 5,
+    "climate": 0,
+    "other_environment": 0,
+    "share_low": 0.0215,
+    "share_high": 0.1118
+   },
+   "passages_in_table": 117575
+  },
+  "calls_questions|other_environment": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 6,
+    "climate": 0,
+    "other_environment": 54,
+    "share_low": 0.0278,
+    "share_high": 0.1248
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 6,
+    "climate": 0,
+    "other_environment": 55,
+    "share_low": 0.0278,
+    "share_high": 0.1248
+   },
+   "passages_in_table": 1185
+  },
+  "calls_questions|wider_energy": {
+   "n": 57,
+   "production": {
+    "n": 57,
+    "in_scope": 20,
+    "climate": 0,
+    "other_environment": 0,
+    "share_low": 0.24,
+    "share_high": 0.4806
+   },
+   "reference": {
+    "n": 57,
+    "in_scope": 24,
+    "climate": 0,
+    "other_environment": 1,
+    "share_low": 0.3019,
+    "share_high": 0.5502
+   },
+   "passages_in_table": 6318
+  },
+  "calls_questions|wider_other": {
+   "n": 43,
+   "production": {
+    "n": 43,
+    "in_scope": 4,
+    "climate": 0,
+    "other_environment": 9,
+    "share_low": 0.0368,
+    "share_high": 0.216
+   },
+   "reference": {
+    "n": 43,
+    "in_scope": 6,
+    "climate": 0,
+    "other_environment": 11,
+    "share_low": 0.0656,
+    "share_high": 0.2726
+   },
+   "passages_in_table": 4912
+  },
+  "pres_speech|keyword": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 91,
+    "climate": 34,
+    "other_environment": 17,
+    "share_low": 0.8377,
+    "share_high": 0.9519
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 91,
+    "climate": 35,
+    "other_environment": 19,
+    "share_low": 0.8377,
+    "share_high": 0.9519
+   },
+   "passages_in_table": 3961
+  },
+  "pres_speech|next_to_a_match": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 2,
+    "climate": 0,
+    "other_environment": 6,
+    "share_low": 0.0055,
+    "share_high": 0.07
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 2,
+    "climate": 0,
+    "other_environment": 8,
+    "share_low": 0.0055,
+    "share_high": 0.07
+   },
+   "passages_in_table": 2796
+  },
+  "pres_speech|no_route": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 2,
+    "climate": 0,
+    "other_environment": 2,
+    "share_low": 0.0055,
+    "share_high": 0.07
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 2,
+    "climate": 0,
+    "other_environment": 4,
+    "share_low": 0.0055,
+    "share_high": 0.07
+   },
+   "passages_in_table": 62286
+  },
+  "pres_speech|other_environment": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 2,
+    "climate": 0,
+    "other_environment": 36,
+    "share_low": 0.0055,
+    "share_high": 0.07
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 2,
+    "climate": 0,
+    "other_environment": 44,
+    "share_low": 0.0055,
+    "share_high": 0.07
+   },
+   "passages_in_table": 922
+  },
+  "pres_speech|wider_energy": {
+   "n": 49,
+   "production": {
+    "n": 49,
+    "in_scope": 7,
+    "climate": 0,
+    "other_environment": 2,
+    "share_low": 0.071,
+    "share_high": 0.2667
+   },
+   "reference": {
+    "n": 49,
+    "in_scope": 7,
+    "climate": 0,
+    "other_environment": 3,
+    "share_low": 0.071,
+    "share_high": 0.2667
+   },
+   "passages_in_table": 2320
+  },
+  "pres_speech|wider_other": {
+   "n": 51,
+   "production": {
+    "n": 51,
+    "in_scope": 3,
+    "climate": 1,
+    "other_environment": 18,
+    "share_low": 0.0202,
+    "share_high": 0.1592
+   },
+   "reference": {
+    "n": 51,
+    "in_scope": 3,
+    "climate": 1,
+    "other_environment": 20,
+    "share_low": 0.0202,
+    "share_high": 0.1592
+   },
+   "passages_in_table": 2195
+  },
+  "pres_written|keyword": {
+   "n": 60,
+   "production": {
+    "n": 60,
+    "in_scope": 39,
+    "climate": 11,
+    "other_environment": 17,
+    "share_low": 0.5236,
+    "share_high": 0.7583
+   },
+   "reference": {
+    "n": 60,
+    "in_scope": 37,
+    "climate": 10,
+    "other_environment": 19,
+    "share_low": 0.4902,
+    "share_high": 0.7291
+   },
+   "passages_in_table": 964
+  },
+  "pres_written|next_to_a_match": {
+   "n": 60,
+   "production": {
+    "n": 60,
+    "in_scope": 0,
+    "climate": 0,
+    "other_environment": 11,
+    "share_low": 0.0,
+    "share_high": 0.0602
+   },
+   "reference": {
+    "n": 60,
+    "in_scope": 2,
+    "climate": 1,
+    "other_environment": 12,
+    "share_low": 0.0092,
+    "share_high": 0.1136
+   },
+   "passages_in_table": 635
+  },
+  "pres_written|no_route": {
+   "n": 60,
+   "production": {
+    "n": 60,
+    "in_scope": 0,
+    "climate": 0,
+    "other_environment": 2,
+    "share_low": 0.0,
+    "share_high": 0.0602
+   },
+   "reference": {
+    "n": 60,
+    "in_scope": 0,
+    "climate": 0,
+    "other_environment": 3,
+    "share_low": 0.0,
+    "share_high": 0.0602
+   },
+   "passages_in_table": 9626
+  },
+  "pres_written|other_environment": {
+   "n": 60,
+   "production": {
+    "n": 60,
+    "in_scope": 1,
+    "climate": 0,
+    "other_environment": 37,
+    "share_low": 0.0029,
+    "share_high": 0.0886
+   },
+   "reference": {
+    "n": 60,
+    "in_scope": 1,
+    "climate": 0,
+    "other_environment": 40,
+    "share_low": 0.0029,
+    "share_high": 0.0886
+   },
+   "passages_in_table": 336
+  },
+  "pres_written|wider_energy": {
+   "n": 18,
+   "production": {
+    "n": 18,
+    "in_scope": 3,
+    "climate": 0,
+    "other_environment": 2,
+    "share_low": 0.0584,
+    "share_high": 0.3922
+   },
+   "reference": {
+    "n": 18,
+    "in_scope": 3,
+    "climate": 0,
+    "other_environment": 2,
+    "share_low": 0.0584,
+    "share_high": 0.3922
+   },
+   "passages_in_table": 305
+  },
+  "pres_written|wider_other": {
+   "n": 42,
+   "production": {
+    "n": 42,
+    "in_scope": 0,
+    "climate": 0,
+    "other_environment": 10,
+    "share_low": 0.0,
+    "share_high": 0.0838
+   },
+   "reference": {
+    "n": 42,
+    "in_scope": 3,
+    "climate": 1,
+    "other_environment": 11,
+    "share_low": 0.0246,
+    "share_high": 0.1901
+   },
+   "passages_in_table": 865
+  },
+  "reports|keyword": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 86,
+    "climate": 65,
+    "other_environment": 42,
+    "share_low": 0.7786,
+    "share_high": 0.9147
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 86,
+    "climate": 65,
+    "other_environment": 47,
+    "share_low": 0.7786,
+    "share_high": 0.9147
+   },
+   "passages_in_table": 48097
+  },
+  "reports|next_to_a_match": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 7,
+    "climate": 3,
+    "other_environment": 20,
+    "share_low": 0.0343,
+    "share_high": 0.1375
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 9,
+    "climate": 4,
+    "other_environment": 24,
+    "share_low": 0.0481,
+    "share_high": 0.1623
+   },
+   "passages_in_table": 6285
+  },
+  "reports|no_route": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 2,
+    "climate": 0,
+    "other_environment": 4,
+    "share_low": 0.0055,
+    "share_high": 0.07
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 2,
+    "climate": 0,
+    "other_environment": 8,
+    "share_low": 0.0055,
+    "share_high": 0.07
+   },
+   "passages_in_table": 28558
+  },
+  "reports|other_environment": {
+   "n": 100,
+   "production": {
+    "n": 100,
+    "in_scope": 3,
+    "climate": 0,
+    "other_environment": 63,
+    "share_low": 0.0103,
+    "share_high": 0.0845
+   },
+   "reference": {
+    "n": 100,
+    "in_scope": 3,
+    "climate": 0,
+    "other_environment": 68,
+    "share_low": 0.0103,
+    "share_high": 0.0845
+   },
+   "passages_in_table": 2772
+  },
+  "reports|wider_energy": {
+   "n": 26,
+   "production": {
+    "n": 26,
+    "in_scope": 8,
+    "climate": 0,
+    "other_environment": 10,
+    "share_low": 0.165,
+    "share_high": 0.4999
+   },
+   "reference": {
+    "n": 26,
+    "in_scope": 8,
+    "climate": 0,
+    "other_environment": 11,
+    "share_low": 0.165,
+    "share_high": 0.4999
+   },
+   "passages_in_table": 7386
+  },
+  "reports|wider_other": {
+   "n": 74,
+   "production": {
+    "n": 74,
+    "in_scope": 0,
+    "climate": 0,
+    "other_environment": 14,
+    "share_low": 0.0,
+    "share_high": 0.0494
+   },
+   "reference": {
+    "n": 74,
+    "in_scope": 0,
+    "climate": 0,
+    "other_environment": 30,
+    "share_low": 0.0,
+    "share_high": 0.0494
+   },
+   "passages_in_table": 29900
+  }
+ },
+ "estimates_note": "audit share of each route times the passages of that route in the table; rough, from 100 or fewer passages per cell",
+ "estimates": {
+  "calls_answers": {
+   "production": {
+    "in_scope": 21161,
+    "in_scope_by_route": {
+     "keyword": 9924,
+     "wider_energy": 4950,
+     "wider_other": 1034,
+     "next_to_a_match": 2014,
+     "other_environment": 133,
+     "no_route": 3105
+    },
+    "share_found_by_keyword_list": 0.469,
+    "share_found_by_any_route": 0.8533,
+    "climate": 1038,
+    "climate_share_found_by_keyword_list": 0.9559
+   },
+   "reference": {
+    "in_scope": 33083,
+    "in_scope_by_route": {
+     "keyword": 9924,
+     "wider_energy": 5156,
+     "wider_other": 1241,
+     "next_to_a_match": 2655,
+     "other_environment": 133,
+     "no_route": 13972
+    },
+    "share_found_by_keyword_list": 0.3,
+    "share_found_by_any_route": 0.5777,
+    "climate": 1148,
+    "climate_share_found_by_keyword_list": 0.9601
+   }
+  },
+  "calls_prepared": {
+   "production": {
+    "in_scope": 19519,
+    "in_scope_by_route": {
+     "keyword": 13055,
+     "wider_energy": 5196,
+     "wider_other": 215,
+     "next_to_a_match": 702,
+     "other_environment": 23,
+     "no_route": 329
+    },
+    "share_found_by_keyword_list": 0.6688,
+    "share_found_by_any_route": 0.9832,
+    "climate": 2061,
+    "climate_share_found_by_keyword_list": 1.0
+   },
+   "reference": {
+    "in_scope": 20352,
+    "in_scope_by_route": {
+     "keyword": 13055,
+     "wider_energy": 5404,
+     "wider_other": 645,
+     "next_to_a_match": 886,
+     "other_environment": 34,
+     "no_route": 329
+    },
+    "share_found_by_keyword_list": 0.6414,
+    "share_found_by_any_route": 0.9839,
+    "climate": 2336,
+    "climate_share_found_by_keyword_list": 1.0
+   }
+  },
+  "calls_questions": {
+   "production": {
+    "in_scope": 9489,
+    "in_scope_by_route": {
+     "keyword": 4582,
+     "wider_energy": 2217,
+     "wider_other": 457,
+     "next_to_a_match": 986,
+     "other_environment": 71,
+     "no_route": 1176
+    },
+    "share_found_by_keyword_list": 0.4829,
+    "share_found_by_any_route": 0.8761,
+    "climate": 611,
+    "climate_share_found_by_keyword_list": 1.0
+   },
+   "reference": {
+    "in_scope": 15611,
+    "in_scope_by_route": {
+     "keyword": 4531,
+     "wider_energy": 2660,
+     "wider_other": 685,
+     "next_to_a_match": 1785,
+     "other_environment": 71,
+     "no_route": 5879
+    },
+    "share_found_by_keyword_list": 0.2902,
+    "share_found_by_any_route": 0.6234,
+    "climate": 556,
+    "climate_share_found_by_keyword_list": 0.9155
+   }
+  },
+  "pres_speech": {
+   "production": {
+    "in_scope": 5385,
+    "in_scope_by_route": {
+     "keyword": 3605,
+     "wider_energy": 331,
+     "wider_other": 129,
+     "next_to_a_match": 56,
+     "other_environment": 18,
+     "no_route": 1246
+    },
+    "share_found_by_keyword_list": 0.6693,
+    "share_found_by_any_route": 0.7687,
+    "climate": 1390,
+    "climate_share_found_by_keyword_list": 0.969
+   },
+   "reference": {
+    "in_scope": 5385,
+    "in_scope_by_route": {
+     "keyword": 3605,
+     "wider_energy": 331,
+     "wider_other": 129,
+     "next_to_a_match": 56,
+     "other_environment": 18,
+     "no_route": 1246
+    },
+    "share_found_by_keyword_list": 0.6693,
+    "share_found_by_any_route": 0.7687,
+    "climate": 1429,
+    "climate_share_found_by_keyword_list": 0.9699
+   }
+  },
+  "pres_written": {
+   "production": {
+    "in_scope": 683,
+    "in_scope_by_route": {
+     "keyword": 627,
+     "wider_energy": 51,
+     "wider_other": 0,
+     "next_to_a_match": 0,
+     "other_environment": 6,
+     "no_route": 0
+    },
+    "share_found_by_keyword_list": 0.9174,
+    "share_found_by_any_route": 1.0,
+    "climate": 177,
+    "climate_share_found_by_keyword_list": 1.0
+   },
+   "reference": {
+    "in_scope": 734,
+    "in_scope_by_route": {
+     "keyword": 594,
+     "wider_energy": 51,
+     "wider_other": 62,
+     "next_to_a_match": 21,
+     "other_environment": 6,
+     "no_route": 0
+    },
+    "share_found_by_keyword_list": 0.8101,
+    "share_found_by_any_route": 1.0,
+    "climate": 192,
+    "climate_share_found_by_keyword_list": 0.8375
+   }
+  },
+  "reports": {
+   "production": {
+    "in_scope": 44730,
+    "in_scope_by_route": {
+     "keyword": 41363,
+     "wider_energy": 2273,
+     "wider_other": 0,
+     "next_to_a_match": 440,
+     "other_environment": 83,
+     "no_route": 571
+    },
+    "share_found_by_keyword_list": 0.9247,
+    "share_found_by_any_route": 0.9872,
+    "climate": 31452,
+    "climate_share_found_by_keyword_list": 0.994
+   },
+   "reference": {
+    "in_scope": 44856,
+    "in_scope_by_route": {
+     "keyword": 41363,
+     "wider_energy": 2273,
+     "wider_other": 0,
+     "next_to_a_match": 566,
+     "other_environment": 83,
+     "no_route": 571
+    },
+    "share_found_by_keyword_list": 0.9221,
+    "share_found_by_any_route": 0.9873,
+    "climate": 31514,
+    "climate_share_found_by_keyword_list": 0.992
+   }
+  }
+ },
+ "built_at_utc": "2026-11-21T20:44:06+00:00",
+ "code_commit": "537e598524fb8e2db719e39d658db30a6eb6702b"
+}

@@ -1,0 +1,42 @@
+{
+ "company_id": "WYND",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://web.archive.org/web/20180121021126/http://wyndhamworldwide.com/sites/pdfs/green/Wyndham-Worldwide-CSR-Report-2016-2017-FINAL.pdf",
+    "title": "Wyndham Worldwide 2016–2017 Corporate Social Responsibility Report ([commons.wikimedia.org](https://commons.wikimedia.org/wiki/File:Dolce_Hotels_and_Resorts_logo.svg))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.wyndhamdestinations.com/content/dam/wyndham/wynd-investor-site/corporate-social-responsibility/overview-and-performance/social-responsibility-report-2019-sr-report.pdf",
+    "title": "Wyndham Destinations 2018–2019 Social Responsibility Report ([wyndhamdestinations.com](https://www.wyndhamdestinations.com/content/dam/wyndham/wynd-investor-site/corporate-social-responsibility/overview-and-performance/social-responsibility-report-2019-sr-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.wyndhamdestinations.com/content/dam/wyndham/wynd-investor-site/corporate-social-responsibility/overview-and-performance/social-responsibility-report-2020.pdf",
+    "title": "Wyndham Destinations 2019–2020 Social Responsibility Report ([wyndhamdestinations.com](https://www.wyndhamdestinations.com/content/dam/wyndham/wynd-investor-site/corporate-social-responsibility/overview-and-performance/social-responsibility-report-2020.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.wyndhamdestinations.com/content/dam/travel-and-leisure/social-responsibility/overview/social-responsibility-report/090921-social-responsibility-report.pdf",
+    "title": "Travel + Leisure Co. 2020–2021 Social Responsibility Report ([wyndhamdestinations.com](https://www.wyndhamdestinations.com/content/dam/travel-and-leisure/social-responsibility/overview/social-responsibility-report/090921-social-responsibility-report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.travelandleisureco.com/content/dam/travel-and-leisure/social-responsibility/overview/2021-2022-esg-report-072922.pdf",
+    "title": "Travel + Leisure Co. 2021–2022 Environmental, Social, and Governance Report — the company link currently returned a redirect error when checked ([investor.travelandleisureco.com](https://investor.travelandleisureco.com/news-events/press-releases/detail/790/travel-leisure-co-renews-commitment-to-responsible-tourism-with-release-of-new-esg-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 73044,
+  "output_tokens": 2606,
+  "web_search_calls": 9
+ },
+ "seconds": 59.5,
+ "error": "",
+ "at": "2026-11-19T10:34:29+00:00"
+}

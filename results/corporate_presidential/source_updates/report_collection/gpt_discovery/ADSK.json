@@ -1,0 +1,79 @@
+{
+ "company_id": "ADSK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.autodesk.com/sustainability/impact-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://damassets.autodesk.net/content/dam/autodesk/www/pdfs/fy26-autodesk-impact-report.pdf",
+    "title": "FY26 Impact Report — newest available ([damassets.autodesk.net](https://damassets.autodesk.net/content/dam/autodesk/www/pdfs/fy26-autodesk-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://damassets.autodesk.net/content/dam/autodesk/www/pdfs/fy25-autodesk-impact-report.pdf",
+    "title": "FY25 Impact Report ([autodesk.com](https://www.autodesk.com/sustainability/impact-report))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://damassets.autodesk.net/content/dam/autodesk/www/pdfs/autodesk-fy24-impact-report.pdf",
+    "title": "FY24 Impact Report ([damassets.autodesk.net](https://damassets.autodesk.net/content/dam/autodesk/www/pdfs/autodesk-fy24-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://damassets.autodesk.com/content/dam/autodesk/www/pdfs/fy23-autodesk-impact-report-en.pdf",
+    "title": "FY23 Impact Report ([autodesk.com](https://www.autodesk.com/sustainability/impact-report))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://damassets.autodesk.net/content/dam/autodesk/www/sustainability/docs/pdf/autodesk-fy2022-impact-report.pdf",
+    "title": "FY22 Impact Report ([damassets.autodesk.net](https://damassets.autodesk.net/content/dam/autodesk/www/sustainability/docs/pdf/autodesk-fy2022-impact-report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://damassets.autodesk.net/content/dam/autodesk/www/sustainability/docs/pdf/autodesk-fy2021-impact-report.pdf",
+    "title": "FY21 Impact Report ([autodesk.com](https://www.autodesk.com/sustainability/impact-report))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://damassets.autodesk.net/content/dam/autodesk/www/pdfs/autodesk-fy2020-sustainability-report-Edit-Final.pdf",
+    "title": "FY2020 Sustainability Report ([damassets.autodesk.net](https://damassets.autodesk.net/content/dam/autodesk/www/pdfs/autodesk-fy2020-sustainability-report-Edit-Final.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://damassets.autodesk.net/content/dam/autodesk/www/sustainability/docs/pdf/autodesk-fy2019-sustainability-report.pdf",
+    "title": "FY2019 Sustainability Report ([damassets.autodesk.net](https://damassets.autodesk.net/content/dam/autodesk/www/sustainability/docs/pdf/autodesk-fy2019-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://damassets.autodesk.net/content/dam/autodesk/www/sustainability/docs/pdf/autodesk-fy2018-sustainability-report.pdf",
+    "title": "FY2018 Sustainability Report ([damassets.autodesk.net](https://damassets.autodesk.net/content/dam/autodesk/www/sustainability/docs/pdf/autodesk-fy2018-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://damassets.autodesk.net/content/dam/autodesk/www/sustainability/docs/pdf/autodesk-fy2017-sustainability-report-updated.pdf",
+    "title": "FY2017 Sustainability Report ([damassets.autodesk.net](https://damassets.autodesk.net/content/dam/autodesk/www/sustainability/docs/pdf/autodesk-fy2017-sustainability-report-updated.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://damassets.autodesk.net/content/dam/autodesk/www/sustainability/docs/pdf/autodesk-fy2016-sustainability-disclosures.pdf",
+    "title": "FY2016 Sustainability Disclosures ([damassets.autodesk.net](https://damassets.autodesk.net/content/dam/autodesk/www/sustainability/docs/pdf/autodesk-fy2016-sustainability-disclosures.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://damassets.autodesk.net/content/dam/autodesk/www/sustainability/docs/pdf/sustainability_report_2015_FINAL.pdf",
+    "title": "Sustainability in Action: Progress Report FY2015 ([damassets.autodesk.net](https://damassets.autodesk.net/content/dam/autodesk/www/sustainability/docs/pdf/sustainability_report_2015_FINAL.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33362,
+  "output_tokens": 1662,
+  "web_search_calls": 5
+ },
+ "seconds": 29.6,
+ "error": "",
+ "at": "2026-11-19T06:09:33+00:00"
+}

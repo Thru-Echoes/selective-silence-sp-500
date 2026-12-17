@@ -1,0 +1,17 @@
+source,sector_group,term,passages,documents,companies,share,lo95,hi95
+calls,high_exposure,obama,3335,93,93,0.02118,0.01456,0.02951
+calls,high_exposure,trump_1,3292,100,100,0.04059,0.02758,0.05559
+calls,high_exposure,biden,3184,95,95,0.07987,0.06203,0.10042
+calls,high_exposure,trump_2,3203,101,101,0.04096,0.02845,0.05501
+calls,other,obama,4502,212,212,0.00267,0.0015,0.00429
+calls,other,trump_1,4506,220,220,0.00955,0.00619,0.01369
+calls,other,biden,4558,210,210,0.01729,0.01291,0.02217
+calls,other,trump_2,4605,219,219,0.00659,0.00408,0.00997
+reports,high_exposure,obama,1101,41,41,0.46872,0.41441,0.51924
+reports,high_exposure,trump_1,2841,91,91,0.50611,0.47513,0.53454
+reports,high_exposure,biden,3945,107,107,0.54128,0.50913,0.56921
+reports,high_exposure,trump_2,2748,83,83,0.53243,0.49692,0.56297
+reports,other,obama,1962,85,85,0.41987,0.37355,0.47294
+reports,other,trump_1,4325,190,190,0.39622,0.35471,0.4374
+reports,other,biden,7698,248,248,0.44841,0.41714,0.4781
+reports,other,trump_2,5678,192,192,0.48358,0.45312,0.51652

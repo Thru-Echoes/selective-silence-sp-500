@@ -1,0 +1,16 @@
+{
+ "company_id": "ETFC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 29814,
+  "output_tokens": 476,
+  "web_search_calls": 3
+ },
+ "seconds": 14.9,
+ "error": "",
+ "at": "2026-11-19T10:24:14+00:00"
+}

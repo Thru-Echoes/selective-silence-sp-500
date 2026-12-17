@@ -1,0 +1,24 @@
+{
+ "company_id": "NBR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.nabors.com/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.nabors.com/wp-content/uploads/2022/07/Nabors-2021-ESG-Report.pdf",
+    "title": "Environmental, Social and Governance Report 2021"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 61323,
+  "output_tokens": 1510,
+  "web_search_calls": 9
+ },
+ "seconds": 42.2,
+ "error": "",
+ "at": "2026-11-19T10:12:16+00:00"
+}

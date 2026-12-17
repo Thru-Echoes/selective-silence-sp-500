@@ -1,0 +1,45 @@
+{
+ "company_id": "WTW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.wtwco.com/en-us/about-us/sustainability",
+   "https://www.wtwco.com/en-us/about-us/sustainability-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.wtwco.com/-/media/wtw/about-us/2025-wtw-sustainability-report.pdf",
+    "title": "2025 WTW Sustainability Report — newest available; WTW links to this PDF from its report page ([wtwco.com](https://www.wtwco.com/en-ca/about-us/sustainability-report))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.wtwco.com/-/media/wtw/about-us/sustainability-report-2024.pdf?modified=00010101000000",
+    "title": "2024 WTW Sustainability Report ([wtwco.com](https://www.wtwco.com/-/media/wtw/about-us/sustainability-report-2024.pdf?modified=00010101000000))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.wtwco.com/-/media/wtw/about-us/wtw-2023-sustainability-report.pdf?modified=20240627225049",
+    "title": "2023 WTW Sustainability Report ([wtwco.com](https://www.wtwco.com/-/media/wtw/about-us/wtw-2023-sustainability-report.pdf?modified=20240627225049))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.wtwco.com/-/media/wtw/about-us/2022-wtw-esg-report-v2.pdf?modified=20240115122409",
+    "title": "2022 WTW ESG Report ([wtwco.com](https://www.wtwco.com/-/media/wtw/about-us/2022-wtw-esg-report-v2.pdf?modified=20240115122409))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.wtwco.com/-/media/wtw/about-us/tcfd-disclosure-2022final.pdf",
+    "title": "2022 Taskforce on Climate-related Financial Disclosures Statement — published May 2022 and indexed as a 2021 disclosure; the document does not specify a formal reporting period ([wtwco.com](https://www.wtwco.com/-/media/wtw/about-us/tcfd-disclosure-2022final.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 36161,
+  "output_tokens": 1449,
+  "web_search_calls": 4
+ },
+ "seconds": 27.9,
+ "error": "",
+ "at": "2026-11-19T07:22:12+00:00"
+}

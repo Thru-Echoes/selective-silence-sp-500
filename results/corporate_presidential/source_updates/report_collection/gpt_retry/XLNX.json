@@ -1,0 +1,39 @@
+{
+ "company_id": "XLNX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.amd.com/en/corporate/corporate-responsibility/esg-disclosures.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/2022-23-amd-cr-report.pdf",
+    "title": "AMD 2022–23 Corporate Responsibility Report (parent company)"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/2023-24-amd-cr-report.pdf",
+    "title": "AMD 2023–24 Corporate Responsibility Report (parent company)"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/2024-25-amd-cr-report.pdf",
+    "title": "AMD 2024–25 Corporate Responsibility Report (parent company)"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/corporate-responsibility-report.pdf",
+    "title": "AMD 2025–26 Corporate Responsibility Report (parent company)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 36709,
+  "output_tokens": 1352,
+  "web_search_calls": 4
+ },
+ "seconds": 33.1,
+ "error": "",
+ "at": "2026-11-19T10:07:37+00:00"
+}

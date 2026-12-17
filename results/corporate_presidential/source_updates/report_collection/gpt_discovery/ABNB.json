@@ -1,0 +1,39 @@
+{
+ "company_id": "ABNB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.airbnb.com/governance/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://s26.q4cdn.com/656283129/files/doc_governance/2025/dec/Airbnb-2025-Sustainability-Update.pdf",
+    "title": "2025 Sustainability Update — published December 2025; includes 2025 activities and emissions data through 2024. Newest report found. ([s26.q4cdn.com](https://s26.q4cdn.com/656283129/files/doc_governance/2025/dec/Airbnb-2025-Sustainability-Update.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s26.q4cdn.com/656283129/files/doc_downloads/governance_doc_updated/2025/03/Airbnb-2024-Sustainability-and-Community-Update.pdf",
+    "title": "2024 Sustainability and Community Update — published December 2024; includes 2024 activities and emissions data through 2023. ([s26.q4cdn.com](https://s26.q4cdn.com/656283129/files/doc_downloads/governance_doc_updated/2025/03/Airbnb-2024-Sustainability-and-Community-Update.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s26.q4cdn.com/656283129/files/doc_downloads/governance_doc_updated/2023/Airbnb-SustainabilityandCommunityUpdate-2023-111623.pdf",
+    "title": "2023 Sustainability and Community Update — published November 2023; includes emissions data through 2022. ([s26.q4cdn.com](https://s26.q4cdn.com/656283129/files/doc_downloads/governance_doc_updated/2023/Airbnb-SustainabilityandCommunityUpdate-2023-111623.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s26.q4cdn.com/656283129/files/doc_downloads/governance_doc_updated/2022/Airbnb-Corporate-Sustainability-Update_September-2022.pdf",
+    "title": "Airbnb Corporate Sustainability Update — published September 2022; includes emissions data through 2021. ([s26.q4cdn.com](https://s26.q4cdn.com/656283129/files/doc_downloads/governance_doc_updated/2022/Airbnb-Corporate-Sustainability-Update_September-2022.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 52182,
+  "output_tokens": 1648,
+  "web_search_calls": 7
+ },
+ "seconds": 39.8,
+ "error": "",
+ "at": "2026-11-19T06:11:31+00:00"
+}

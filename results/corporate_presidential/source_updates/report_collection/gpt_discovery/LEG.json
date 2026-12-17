@@ -1,0 +1,47 @@
+{
+ "company_id": "LEG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/276.sar.en.2025.pdf",
+    "title": "2026 Sustainability Progress Report ([companiesmarketcap.com](https://www.companiesmarketcap.com/leggett-and-platt/sustainability-reports/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://leggett.com/document/load/2025-leggett-platt-sustainability-progress-report.pdf",
+    "title": "2025 Sustainability Progress Report ([leggett.com](https://leggett.com/document/load/2025-leggett-platt-sustainability-progress-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/276.sar.en.2023.pdf",
+    "title": "2024 Sustainability Report ([companiesmarketcap.com](https://www.companiesmarketcap.com/sustainability-reports/276.sar.en.2023.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://device.report/m/c6acee71edc8442cd06b4f7d54cf3273bbe49702b484eae89ba30b1423230fda.pdf",
+    "title": "2023 Sustainability Report ([device.report](https://device.report/m/c6acee71edc8442cd06b4f7d54cf3273bbe49702b484eae89ba30b1423230fda.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://device.report/m/20f507ffe067b3d469271794b052b2f5aad4e6bdb213b036fc6e045df54268b5.pdf",
+    "title": "2022 Sustainability Report ([device.report](https://device.report/m/20f507ffe067b3d469271794b052b2f5aad4e6bdb213b036fc6e045df54268b5.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/276.sar.en.2020.pdf",
+    "title": "2021 Sustainability Report ([companiesmarketcap.com](https://www.companiesmarketcap.com/sustainability-reports/276.sar.en.2020.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 70108,
+  "output_tokens": 2784,
+  "web_search_calls": 9
+ },
+ "seconds": 68.7,
+ "error": "",
+ "at": "2026-11-19T07:22:52+00:00"
+}

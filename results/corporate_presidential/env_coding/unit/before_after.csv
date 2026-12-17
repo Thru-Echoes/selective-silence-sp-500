@@ -1,0 +1,8 @@
+source,set,passages,kept,boilerplate,no_environmental_sentence,kept_central,kept_partial,kept_passing,words_before_median,words_after_median,words_after_p10,words_after_p90,under_25_words_after
+calls_answers,out_of_sample,695,611,0,84,170,205,236,173,87,45,183,5
+calls_prepared,out_of_sample,940,901,0,39,89,294,518,235,90,51,195,5
+calls_questions,out_of_sample,225,212,0,13,130,42,40,75,61,34,99,1
+pres_speech,map,1500,1355,0,145,292,398,665,160,71,34,140,45
+pres_speech,validation,1186,1116,0,70,443,331,342,159,94,42,184,19
+pres_written,map,1121,934,128,103,503,212,219,175,132,58,224,10
+reports,out_of_sample,14985,13175,1597,246,8465,2711,1999,158,132,58,222,28

@@ -1,0 +1,13 @@
+{
+ "encoder": "intfloat/e5-large-v2",
+ "revision": "f169b11e22de13617baa190a028a32f3493550b6",
+ "prefix": "query: ",
+ "cached": 0,
+ "encoded": 3200,
+ "device": "mps",
+ "seconds": 427.5,
+ "passages": 3200,
+ "dimensions": 1024,
+ "ids_sha256": "4320d8bce904422d78a0394c904238b7e3e20af0b7d3af719bb5b2c63b06dd05",
+ "built_at_utc": "2026-11-21T20:47:38+00:00"
+}

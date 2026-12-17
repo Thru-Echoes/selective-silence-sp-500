@@ -1,0 +1,70 @@
+{
+ "company_id": "FLR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.fluor.com/about-fluor/approach/sustainability-reporting",
+   "https://investor.fluor.com/financials/annual-reports/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.fluor.com/sitecollectiondocuments/fluor-integrated-report-2025.pdf",
+    "title": "Driven to Deliver: 2025 Integrated Report ([fluor.com](https://www.fluor.com/about-fluor/approach/corporate-reporting))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s203.q4cdn.com/957337755/files/doc_financials/2024/ar/47034_Fluor_IAR_AW5-DC-SinglePages.pdf",
+    "title": "Platform for Growth: 2024 Integrated Report ([s203.q4cdn.com](https://s203.q4cdn.com/957337755/files/doc_financials/2024/ar/47034_Fluor_IAR_AW5-DC-SinglePages.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s203.q4cdn.com/957337755/files/doc_financials/2023/ar/GV20240449-001-for-web.pdf",
+    "title": "Repositioned: 2023 Integrated Report ([s203.q4cdn.com](https://s203.q4cdn.com/957337755/files/doc_financials/2023/ar/GV20240449-001-for-web.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.fluor.com/sitecollectiondocuments/2021-fluor-sustainability-report.pdf",
+    "title": "2021 Sustainability Report ([fluor.com](https://www.fluor.com/sitecollectiondocuments/2021-fluor-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.fluor.com/sitecollectiondocuments/2020-fluor-sustainability-report.pdf",
+    "title": "2020 Sustainability Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.fluor.com/sitecollectiondocuments/2019-fluor-sustainability-report.pdf",
+    "title": "2019 Sustainability Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.fluor.com/sitecollectiondocuments/2018-fluor-sustainability-report.pdf",
+    "title": "2018 Sustainability Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.fluor.com/sitecollectiondocuments/2017-fluor-sustainability-report.pdf",
+    "title": "2017 Sustainability Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.fluor.com/sitecollectiondocuments/2016-fluor-sustainability-report.pdf",
+    "title": "2016 Sustainability Report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.fluor.com/sitecollectiondocuments/2015-fluor-sustainability-report-pdf.pdf",
+    "title": "2015 Sustainability Report ([fluor.com](https://www.fluor.com/about-fluor/approach/sustainability-reporting))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 71665,
+  "output_tokens": 2528,
+  "web_search_calls": 13
+ },
+ "seconds": 60.3,
+ "error": "",
+ "at": "2026-11-19T06:27:32+00:00"
+}

@@ -1,0 +1,64 @@
+{
+ "company_id": "IBM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ibm.com/impact/reports-and-policies"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://esgdistrict.tijd.be/media/IBM-2023-ENG-1.pdf",
+    "title": "2023 ESG Report — latest full report located ([esgdistrict.tijd.be](https://esgdistrict.tijd.be/media/IBM-2023-ENG-1.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://device.report/m/2bffe96068cc638f1ebd0bf65a1042c01215805089abed12ef6ce828b15164ae.pdf",
+    "title": "2022 ESG Report ([device.report](https://device.report/m/2bffe96068cc638f1ebd0bf65a1042c01215805089abed12ef6ce828b15164ae.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://relayto.com/explore/esg-report-ibm-yvh9a63j8pjlq",
+    "title": "2021 ESG Report — online copy ([relayto.com](https://relayto.com/explore/esg-report-ibm-yvh9a63j8pjlq))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://ibmorg-public.s3.us-east.cloud-object-storage.appdomain.cloud/responsibility/cr/pdfs/IBM-2020-CRR.pdf",
+    "title": "2020 Corporate Responsibility Report ([ibmorg-public.s3.us-east.cloud-object-storage.appdomain.cloud](https://ibmorg-public.s3.us-east.cloud-object-storage.appdomain.cloud/responsibility/cr/pdfs/IBM-2020-CRR.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.sustainabilityreports.com/international-business-machines/2019/csr-report",
+    "title": "2019 Corporate Responsibility Report — download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/international-business-machines/2019/csr-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://ibmorg-public.s3.us-east.cloud-object-storage.appdomain.cloud/responsibility/reports-and-policies/Corporate%20Responsibility/IBM-2018-CRR.pdf",
+    "title": "2018 Corporate Responsibility Report ([ibmorg-public.s3.us-east.cloud-object-storage.appdomain.cloud](https://ibmorg-public.s3.us-east.cloud-object-storage.appdomain.cloud/responsibility/reports-and-policies/Corporate%20Responsibility/IBM-2018-CRR.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://ibmorg-public.s3.us-east.cloud-object-storage.appdomain.cloud/responsibility/reports-and-policies/Corporate%20Responsibility/IBM-2017-CRR.pdf",
+    "title": "2017 Corporate Responsibility Report ([ibmorg-public.s3.us-east.cloud-object-storage.appdomain.cloud](https://ibmorg-public.s3.us-east.cloud-object-storage.appdomain.cloud/responsibility/reports-and-policies/Corporate%20Responsibility/IBM-2017-CRR.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sustainabilityreports.com/international-business-machines/2016/corporate-responsibility-report",
+    "title": "2016 Corporate Responsibility Report — download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/international-business-machines/2016/corporate-responsibility-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://device.report/m/114eb4c210547080e695d873305df769a4d93df49a41dc4ed7003085b4c5aa7e.pdf",
+    "title": "2015 Corporate Responsibility Report ([device.report](https://device.report/m/114eb4c210547080e695d873305df769a4d93df49a41dc4ed7003085b4c5aa7e.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 102827,
+  "output_tokens": 2782,
+  "web_search_calls": 15
+ },
+ "seconds": 86.8,
+ "error": "",
+ "at": "2026-11-19T07:32:06+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "company_id": "MSI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.motorolasolutions.com/en_us/about/environmental-social-corporate-governance-esg.html",
+   "https://aem-qa-publish.motorolasolutions.com/en_xl/about/environmental-social-corporate-governance-esg.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://www.motorolasolutions.com/content/dam/msi/docs/about-us/cr/2017-corporate-responsibility-report.pdf",
+    "title": "2017 Corporate Responsibility Report ([motorolasolutions.com](https://www.motorolasolutions.com/content/dam/msi/docs/about-us/cr/2017-corporate-responsibility-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42345,
+  "output_tokens": 1053,
+  "web_search_calls": 5
+ },
+ "seconds": 36.9,
+ "error": "",
+ "at": "2026-11-19T16:43:45+00:00"
+}

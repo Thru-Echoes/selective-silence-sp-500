@@ -1,0 +1,54 @@
+{
+ "company_id": "ILMN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.illumina.com/company/about-us/corporate-social-responsibility/environmental-social-governance.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.illumina.com/content/dam/illumina-marketing/documents/company/2025-cr-report/illumina-2025-cr-report-en.pdf",
+    "title": "Illumina Corporate Responsibility Report 2025 ([illumina.com](https://www.illumina.com/company/about-us/corporate-social-responsibility/environmental-social-governance.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.illumina.com/content/dam/illumina-marketing/documents/company/2024-csr-report/illumina-2024-csr-report-en.pdf",
+    "title": "Illumina Corporate Social Responsibility Report 2024 ([assets.illumina.com](https://assets.illumina.com/content/dam/illumina-marketing/documents/company/2024-csr-report/illumina-2024-csr-report-en.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.illumina.com/content/dam/illumina/gcs/assembled-assets/marketing-literature/illumina-csr-report-2023/illumina-csr-report-2023-english.pdf",
+    "title": "Illumina Corporate Social Responsibility Report 2023 ([illumina.com](https://www.illumina.com/company/about-us/corporate-social-responsibility/environmental-social-governance.html))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.illumina.com/content/dam/illumina/gcs/assembled-assets/marketing-literature/illumina-csr-report-cy22/illumina-csr-report-cy22.pdf",
+    "title": "Illumina Corporate Social Responsibility Report 2022 ([illumina.com](https://www.illumina.com/downloads/csr-2022-report-download.html))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.illumina.com/content/dam/illumina-marketing/documents/company/2021-csr-report/illumina-csr-report-2021.pdf",
+    "title": "Illumina Corporate Social Responsibility Report 2021 ([illumina.com](https://www.illumina.com/downloads/csr-2021-report-download.html))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.illumina.com/content/dam/illumina-marketing/documents/company/2020-csr-report/illumina-csr-report-2020.pdf",
+    "title": "Illumina Corporate Social Responsibility Report 2020 ([illumina.com](https://www.illumina.com/downloads/csr-2020-report-download.html))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.illumina.com/content/dam/illumina-marketing/documents/company/illumina-csr-report-2020.pdf",
+    "title": "Illumina Corporate Social Responsibility Report 2019 — published in 2020; Illumina’s first comprehensive CSR report ([illumina.com](https://www.illumina.com/content/dam/illumina-marketing/documents/company/illumina-csr-report-2020.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 32981,
+  "output_tokens": 1361,
+  "web_search_calls": 4
+ },
+ "seconds": 23.5,
+ "error": "",
+ "at": "2026-11-19T06:27:23+00:00"
+}

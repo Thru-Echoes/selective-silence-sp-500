@@ -1,0 +1,39 @@
+{
+ "company_id": "AXON",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.axon.com/responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://a.storyblok.com/f/198504/x/52ac897b64/axon_responsibility_report_2026-2.pdf",
+    "title": "2026 Responsibility Report — covers fiscal 2025 ([a.storyblok.com](https://a.storyblok.com/f/198504/x/52ac897b64/axon_responsibility_report_2026-2.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://vault.axon.com/usva/axon/LLSfgJ4NLEeGpeuf4TmQXQ/WnTfxqaJZ06Y4dYtRaBCKw/Original/Axon%20Responsibility%20Report%202025%20EN_US.pdf",
+    "title": "2025 Responsibility Report — covers fiscal 2024 ([vault.axon.com](https://vault.axon.com/usva/axon/LLSfgJ4NLEeGpeuf4TmQXQ/WnTfxqaJZ06Y4dYtRaBCKw/Original/Axon%20Responsibility%20Report%202025%20EN_US.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://investor.axon.com/image/Axon_ForceForGood_Report_Nov2023.pdf",
+    "title": "Force for Good: 2021–2023 Responsibility Report — covers progress across 2021–2023 ([investor.axon.com](https://investor.axon.com/2023-11-07-Axon-reports-Q3-2023-revenue-up-33-to-414-million%2C-raises-outlook?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://investor.axon.com/image/AXON_ESGReport_Feb2021.pdf",
+    "title": "2021 Environmental, Social & Governance + Corporate Social Responsibility Report — primarily covers 2020 accomplishments ([investor.axon.com](https://investor.axon.com/2021-03-04-Axon-Releases-2021-Environmental,-Social-and-Governance-Report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42105,
+  "output_tokens": 1191,
+  "web_search_calls": 5
+ },
+ "seconds": 26.9,
+ "error": "",
+ "at": "2026-11-19T07:29:21+00:00"
+}

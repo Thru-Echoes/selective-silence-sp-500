@@ -1,0 +1,89 @@
+{
+ "directions": {
+  "pres_speech_to_pres_written": {
+   "train_units": 1459,
+   "test_units": 715,
+   "vote_size": 10,
+   "clusters_left_out": [
+    3,
+    5,
+    6,
+    10
+   ],
+   "vote": {
+    "units_scored": 159,
+    "units_left_out": 556,
+    "in_own_cluster": 0.6037735849056604,
+    "adjusted_rand": 0.2575294518738203
+   },
+   "head": {
+    "units_scored": 159,
+    "units_left_out": 556,
+    "in_own_cluster": 0.5031446540880503,
+    "adjusted_rand": 0.20316996973105253
+   },
+   "neighbour_position": {
+    "units_scored": 159,
+    "units_left_out": 556,
+    "in_own_cluster": 0.5974842767295597,
+    "adjusted_rand": 0.24764329035583835
+   },
+   "same_register_check_on_these_units": {
+    "vote": {
+     "in_own_cluster": 0.8742138364779874,
+     "adjusted_rand": 0.7702346576014736
+    },
+    "head": {
+     "in_own_cluster": 0.7610062893081762,
+     "adjusted_rand": 0.5916162674147925
+    }
+   }
+  },
+  "pres_written_to_pres_speech": {
+   "train_units": 715,
+   "test_units": 1459,
+   "vote_size": 10,
+   "clusters_left_out": [
+    7,
+    8,
+    9,
+    11
+   ],
+   "vote": {
+    "units_scored": 1238,
+    "units_left_out": 221,
+    "in_own_cluster": 0.2964458804523425,
+    "adjusted_rand": 0.13198083741215447
+   },
+   "head": {
+    "units_scored": 1238,
+    "units_left_out": 221,
+    "in_own_cluster": 0.2245557350565428,
+    "adjusted_rand": 0.10729973489821108
+   },
+   "neighbour_position": {
+    "units_scored": 1238,
+    "units_left_out": 221,
+    "in_own_cluster": 0.32067851373182554,
+    "adjusted_rand": 0.13277459176111622
+   },
+   "same_register_check_on_these_units": {
+    "vote": {
+     "in_own_cluster": 0.9458804523424879,
+     "adjusted_rand": 0.8756203474085078
+    },
+    "head": {
+     "in_own_cluster": 0.8610662358642972,
+     "adjusted_rand": 0.7256814399298057
+    }
+   }
+  }
+ },
+ "schema_version": "1.0",
+ "map": "env_pres_unit_core_centred",
+ "cut": "kmeans_12 (rule_now)",
+ "head_setting": "reap_1024_256_d0.1",
+ "code_commit": "d074b6b991ed830afd2c68719fcda8e1f13ff086",
+ "code_dirty": false,
+ "created_at_utc": "2026-11-25T21:00:16+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "company_id": "QRVO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.qorvo.com/about/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://www.qorvo.com/-/media/files/qorvopublic/corporate/qorvo-corporate-social-responsibility-report-cy19.pdf",
+    "title": "Corporate Social Responsibility 2019 Brief"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.qorvo.com/-/media/files/qorvopublic/corporate/qorvo-sustainability-report-fy25.pdf",
+    "title": "FY25 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 68913,
+  "output_tokens": 2042,
+  "web_search_calls": 10
+ },
+ "seconds": 57.7,
+ "error": "",
+ "at": "2026-11-19T17:03:52+00:00"
+}

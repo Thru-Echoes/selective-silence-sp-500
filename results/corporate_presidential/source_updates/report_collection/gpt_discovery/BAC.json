@@ -1,0 +1,39 @@
+{
+ "company_id": "BAC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.bankofamerica.com/en/making-an-impact/report-center"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://about.bankofamerica.com/content/dam/about/report-center/esg/2026/2026_Sustainability-at-BankofAmerica.pdf",
+    "title": "2026 Sustainability at Bank of America — newest report; includes 2025 environmental data. ([about.bankofamerica.com](https://about.bankofamerica.com/en/making-an-impact/report-center))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://about.bankofamerica.com/content/dam/about/report-center/esg/2025/SustainabilityatBofA2025_WCAG2.2_121625.pdf",
+    "title": "2025 Sustainability at Bank of America — quantitative data primarily covers 2024. ([about.bankofamerica.com](https://about.bankofamerica.com/content/dam/about/report-center/esg/2025/SustainabilityatBofA2025_WCAG2.2_121625.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://about.bankofamerica.com/content/dam/about/report-center/esg/2024/Sustainability_at_Bank_of_America_2024_Report.pdf",
+    "title": "2024 Sustainability at Bank of America — GRI reporting covers 2023. ([about.bankofamerica.com](https://about.bankofamerica.com/content/dam/about/report-center/esg/2024/Sustainability_at_Bank_of_America_2024_Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://about.bankofamerica.com/content/dam/about/report-center/esg/2023/2023_TCFD_Report.pdf",
+    "title": "2023 Task Force on Climate-related Financial Disclosures Report — quantitative information is generally as of year-end 2022. ([about.bankofamerica.com](https://about.bankofamerica.com/content/dam/about/report-center/esg/2023/2023_TCFD_Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 84321,
+  "output_tokens": 2354,
+  "web_search_calls": 11
+ },
+ "seconds": 68.7,
+ "error": "",
+ "at": "2026-11-19T06:30:05+00:00"
+}

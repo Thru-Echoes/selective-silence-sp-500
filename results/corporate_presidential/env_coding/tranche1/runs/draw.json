@@ -1,0 +1,36 @@
+{
+ "tranche": "tranche1",
+ "settings": {
+  "company_share": 0.4,
+  "pres_doc_share": 0.5,
+  "unmatched_p": 0.05,
+  "report_matched_p": 0.1
+ },
+ "seed_positions": {
+  "company": 59,
+  "call": 60,
+  "pres_doc": 61,
+  "report": 62,
+  "passage": 63
+ },
+ "seed_set": "rr-analysis-v2",
+ "documents": 5791,
+ "passages_in_documents": 286650,
+ "passages_drawn": 48679,
+ "by_part": {
+  "calls": 16418,
+  "pres_speech": 12297,
+  "pres_written": 4131,
+  "reports": 15833
+ },
+ "lists": [
+  "claude_backwards_inline",
+  "claude_knowledge_inline",
+  "gpt_backwards_gpt-6.2-sol_high_20261122T230602",
+  "gpt_knowledge_gpt-6.2-sol_high_20261122T230618"
+ ],
+ "terms": 1386,
+ "seconds": 738.8,
+ "code_commit": "efdbeba6fe309aac1630d369ff61310dae833053",
+ "finished_at_utc": "2026-11-23T00:59:31+00:00"
+}

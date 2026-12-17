@@ -1,0 +1,24 @@
+{
+ "company_id": "GWW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://invest.grainger.com/corporate-citizenship/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s1.q4cdn.com/422144722/files/doc_downloads/ESG/2025/Grainger-Impact-Report-2025.pdf",
+    "title": "2025 Impact Report ([s1.q4cdn.com](https://s1.q4cdn.com/422144722/files/doc_downloads/ESG/2025/Grainger-Impact-Report-2025.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 65230,
+  "output_tokens": 1640,
+  "web_search_calls": 8
+ },
+ "seconds": 52.8,
+ "error": "",
+ "at": "2026-11-19T16:41:58+00:00"
+}

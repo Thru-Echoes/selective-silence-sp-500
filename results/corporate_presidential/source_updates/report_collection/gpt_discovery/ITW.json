@@ -1,0 +1,74 @@
+{
+ "company_id": "ITW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.itw.com/sustainability/reports-and-downloads/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.itw.com/media/cwbkuwfa/itw_2025sustainabilityreport_final.pdf",
+    "title": "2025 Sustainability Report ([itw.com](https://www.itw.com/media/cwbkuwfa/itw_2025sustainabilityreport_final.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.itw.com/media/mqznkf1s/itw_sr_2024_final.pdf",
+    "title": "2024 Sustainability Report ([itw.com](https://www.itw.com/media/mqznkf1s/itw_sr_2024_final.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.itw.com/media/cu2gtpfn/itw-2023-sustainability-report.pdf",
+    "title": "2023 Sustainability Report ([itw.com](https://www.itw.com/media/cu2gtpfn/itw-2023-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.itw.com/media/g43hzfpx/itw_2022sustainabilityreport_final.pdf",
+    "title": "2022 Sustainability Report ([itw.com](https://www.itw.com/media/g43hzfpx/itw_2022sustainabilityreport_final.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.itw.com/media/vxydp12l/itw_2021sustainabilityreport_final.pdf",
+    "title": "2021 Sustainability Report ([itw.com](https://www.itw.com/media/vxydp12l/itw_2021sustainabilityreport_final.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.itw.com/media/y4ffzbuq/itw_2020corporatesocialresponsibilityreport_final.pdf",
+    "title": "2020 Corporate Social Responsibility Report ([itw.com](https://www.itw.com/media/y4ffzbuq/itw_2020corporatesocialresponsibilityreport_final.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.itw.com/media/fjbce3ip/itw_2019corporatesocialresponsibilityreport_final.pdf",
+    "title": "2019 Corporate Social Responsibility Report ([itw.com](https://www.itw.com/media/fjbce3ip/itw_2019corporatesocialresponsibilityreport_final.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.itw.com/media/ku2pnasv/itw_2018corporatesocialresponsibilityreport_final.pdf",
+    "title": "2018 Corporate Social Responsibility Report ([itw.com](https://www.itw.com/sustainability/reports-and-downloads/))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.itw.com/media/xidbgqvy/itw_2017corporatesocialresponsibilityreport_final.pdf",
+    "title": "2017 Corporate Social Responsibility Report ([itw.com](https://www.itw.com/media/xidbgqvy/itw_2017corporatesocialresponsibilityreport_final.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.itw.com/media/juijplz2/itw_2016corporatesocialresponsibilityreport_final.pdf",
+    "title": "2016 Corporate Social Responsibility Report ([itw.com](https://www.itw.com/media/juijplz2/itw_2016corporatesocialresponsibilityreport_final.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.itw.com/media/qfmhdk5j/itw_2015corporatesocialresponsibilityreport_final.pdf",
+    "title": "2015 Corporate Social Responsibility Report ([itw.com](https://www.itw.com/media/qfmhdk5j/itw_2015corporatesocialresponsibilityreport_final.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 18842,
+  "output_tokens": 1451,
+  "web_search_calls": 3
+ },
+ "seconds": 23.3,
+ "error": "",
+ "at": "2026-11-19T05:55:39+00:00"
+}

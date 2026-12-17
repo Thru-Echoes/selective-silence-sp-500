@@ -1,0 +1,45 @@
+{
+ "company_id": "PAYX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.paychex.com/corporate/corporate-responsibility",
+   "https://investor.paychex.com/news-events/presentations?page=2"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://www.paychex.com/sites/default/files/2026-09/paychex-corporate-responsibility-report-2026.pdf",
+    "title": "2026 Corporate Responsibility Report — newest available. ([paychex.com](https://www.paychex.com/corporate/corporate-responsibility))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.paychex.com/sites/default/files/2025-09/fy25-paychex-cr-report-sept-25.pdf",
+    "title": "2025 Corporate Responsibility Report. ([paychex.com](https://www.paychex.com/sites/default/files/2025-09/fy25-paychex-cr-report-sept-25.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/30035/2024/RNS/30035_rns_2024-09-26_7cc32e31-9553-400e-9c66-2723c0e00363.pdf",
+    "title": "2024 Corporate Responsibility Report: Working for a Better World — third-party PDF copy. ([cdn.financialreports.eu](https://cdn.financialreports.eu/financialreports/media/filings/30035/2024/RNS/30035_rns_2024-09-26_7cc32e31-9553-400e-9c66-2723c0e00363.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.sustainabilityreports.com/paychex/2023/esg-report",
+    "title": "2023 ESG Report — third-party report page with PDF download. ([sustainabilityreports.com](https://www.sustainabilityreports.com/paychex/2023/esg-report))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.paychex.com/sites/default/files/2024-05/Paychex-CSR-Report-2020.pdf",
+    "title": "Corporate Social Responsibility Report: Putting Good to Work. ([paychex.com](https://www.paychex.com/sites/default/files/2024-05/Paychex-CSR-Report-2020.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 82405,
+  "output_tokens": 2469,
+  "web_search_calls": 11
+ },
+ "seconds": 64.8,
+ "error": "",
+ "at": "2026-11-19T07:25:58+00:00"
+}

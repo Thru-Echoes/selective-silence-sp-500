@@ -1,0 +1,29 @@
+{
+ "company_id": "BMY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.bms.com/our-commitments/transparency-and-reporting/transparency.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.bms.com/assets/bms/us/en-us/pdf/2016-bms-global-citizenship-report1.pdf",
+    "title": "2016 Global Citizenship Report ([bms.com](https://www.bms.com/assets/bms/us/en-us/pdf/2016-bms-global-citizenship-report1.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.bms.com/assets/bms/us/en-us/pdf/bmy-2022-esg-report.pdf",
+    "title": "2022 Environmental, Social and Governance Report ([bms.com](https://www.bms.com/assets/bms/us/en-us/pdf/bmy-2022-esg-report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 58952,
+  "output_tokens": 1517,
+  "web_search_calls": 8
+ },
+ "seconds": 39.2,
+ "error": "",
+ "at": "2026-11-19T10:24:15+00:00"
+}

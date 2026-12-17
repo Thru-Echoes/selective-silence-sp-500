@@ -1,0 +1,44 @@
+{
+ "company_id": "PANW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.paloaltonetworks.com/about-us/corporate-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/corporate/panw-fy21-esg-supplement.pdf",
+    "title": "FY21 Environmental, Social and Governance Supplement"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/corporate/panw-fy22-esg-report.pdf",
+    "title": "FY22 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/corporate/panw-fy23-esg-report.pdf",
+    "title": "FY23 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/corporate/panw-fy24-cr-report.pdf",
+    "title": "FY24 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/corporate/panw-fy25-cr-report.pdf",
+    "title": "FY25 Corporate Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46240,
+  "output_tokens": 1282,
+  "web_search_calls": 5
+ },
+ "seconds": 34.8,
+ "error": "",
+ "at": "2026-11-19T16:45:38+00:00"
+}

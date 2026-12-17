@@ -1,0 +1,50 @@
+{
+ "company_id": "PFE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.pfizer.com/about/history",
+   "https://investors.pfizer.com/Investors/Corporate-Governance/ESG-Report/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.pfizer.com/sites/default/files/investors/financial_reports/annual_reports/2015/assets/pdfs/pfi2015ar-entire-site.pdf",
+    "title": "Pfizer 2015 Annual Review — integrated financial and corporate responsibility reporting ([pfizer.com](https://www.pfizer.com/sites/default/files/investors/financial_reports/annual_reports/2015/assets/pdfs/pfi2015ar-entire-site.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://s206.q4cdn.com/795948973/files/doc_financials/2016/AR/review2016.pdf",
+    "title": "Pfizer 2016 Annual Review — Accelerating Patient Impact ([s206.q4cdn.com](https://s206.q4cdn.com/795948973/files/doc_financials/2016/AR/review2016.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://s206.q4cdn.com/795948973/files/doc_financials/2017/AR/review2017.pdf",
+    "title": "Pfizer 2017 Annual Review — The Power of Science ([pfizer.com](https://www.pfizer.com/about/history))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://s206.q4cdn.com/795948973/files/doc_financials/2018/AR/review2018.pdf",
+    "title": "Pfizer 2018 Annual Review — Patients at Our Center ([s206.q4cdn.com](https://s206.q4cdn.com/795948973/files/doc_financials/2018/AR/review2018.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.pfizer.com/sites/default/files/investors/financial_reports/annual_reports/2019/assets/pfizer-2019-annual-review.pdf",
+    "title": "Pfizer 2019 Annual Review — Breakthroughs That Change Patients’ Lives ([pfizer.com](https://www.pfizer.com/sites/default/files/investors/financial_reports/annual_reports/2019/assets/pfizer-2019-annual-review.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s28.q4cdn.com/781576035/files/doc_financials/2020/AR/Pfizer-ESG-Report-2020_2021-03-10.pdf",
+    "title": "Environmental, Social & Governance Report 2020 ([s28.q4cdn.com](https://s28.q4cdn.com/781576035/files/doc_financials/2020/AR/Pfizer-ESG-Report-2020_2021-03-10.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 94665,
+  "output_tokens": 3594,
+  "web_search_calls": 16
+ },
+ "seconds": 82.3,
+ "error": "",
+ "at": "2026-11-19T10:08:54+00:00"
+}

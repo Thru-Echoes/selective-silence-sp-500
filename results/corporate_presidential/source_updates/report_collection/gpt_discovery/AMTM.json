@@ -1,0 +1,34 @@
+{
+ "company_id": "AMTM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.amentum.com/ethics-and-compliance/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.amentum.com/wp-content/uploads/FY25-impact-report-FINAL.pdf",
+    "title": "FY2025 Impact Report ([amentum.com](https://www.amentum.com/wp-content/uploads/FY25-impact-report-FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.amentum.com/wp-content/uploads/FY24-Amentum-Impact-Report-FINAL.pdf",
+    "title": "FY2024 Impact Report ([amentum.com](https://www.amentum.com/wp-content/uploads/FY24-Amentum-Impact-Report-FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.amentum.com/wp-content/uploads/ESG-Corporate-Responsibility-Report-FINAL.pdf",
+    "title": "FY2023 Corporate Responsibility and ESG Report ([amentum.com](https://www.amentum.com/wp-content/uploads/ESG-Corporate-Responsibility-Report-FINAL.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29373,
+  "output_tokens": 811,
+  "web_search_calls": 3
+ },
+ "seconds": 17.3,
+ "error": "",
+ "at": "2026-11-19T06:46:21+00:00"
+}

@@ -1,0 +1,94 @@
+{
+ "schema_version": "1.0",
+ "check_rule": "company name in the first 2,000 characters or the ticker there (for Fool: in the record's title), at least 10 speaker turns, at least 80% of characters inside turns",
+ "version_preference": "turn-level dataset, then the flat S&P 500 transcripts, then Fool",
+ "companies": 330,
+ "companies_by_status": {
+  "in_use_added_readable": 187,
+  "in_use_opened": 143
+ },
+ "companies_without_a_listed_name": [],
+ "companies_with_added_names": [
+  "APD",
+  "AWK",
+  "BDX",
+  "BXP",
+  "CHRW",
+  "CNX",
+  "CPAY",
+  "CPB",
+  "CPRI",
+  "CTRA+XEC",
+  "DISCK+WBD",
+  "EL",
+  "ELV",
+  "FTI",
+  "GL",
+  "GOOG+GOOGL",
+  "GWW",
+  "JBHT",
+  "LDOS",
+  "META",
+  "MPWR",
+  "NOV",
+  "OI",
+  "ON",
+  "PH",
+  "RCL",
+  "RTX",
+  "RVTY",
+  "SBAC",
+  "SCHW",
+  "SJM",
+  "SPGI",
+  "SW+WRK",
+  "UAL",
+  "VAL",
+  "VTRS",
+  "WAB",
+  "WELL",
+  "WMT",
+  "WRB"
+ ],
+ "versions_read_by_dataset": {
+  "sp500_call_turns": 16946,
+  "sp500_transcripts": 11503,
+  "fool_transcripts": 1293
+ },
+ "versions_passed_by_dataset": {
+  "sp500_call_turns": 16409,
+  "sp500_transcripts": 10344,
+  "fool_transcripts": 1275
+ },
+ "versions_failed_name_by_dataset": {
+  "sp500_call_turns": 397,
+  "sp500_transcripts": 179,
+  "fool_transcripts": 3
+ },
+ "call_events": 19031,
+ "call_events_chosen": 18277,
+ "call_events_with_no_passing_version": 754,
+ "chosen_by_dataset": {
+  "sp500_call_turns": 16403,
+  "sp500_transcripts": 1024,
+  "fool_transcripts": 850
+ },
+ "chosen_by_status": {
+  "in_use_added_readable": 10022,
+  "in_use_opened": 8255
+ },
+ "chosen_before_20_january_2013": 3687,
+ "companies_with_no_chosen_call": [],
+ "chosen_calls_per_company": {
+  "min": 6,
+  "median": 57.0,
+  "max": 82
+ },
+ "inputs": {
+  "registry": "6f8c4cac308182b41582815860c52a57b61d9d6cc39e8dd3c5d872e3a94102ae",
+  "company_set": "a64cbaf79d1b54687c631101af102bde2de9d360f9d0601c535cabf2c942e2bd"
+ },
+ "chosen_turns_sha256": "e5cacadcf3cad5e95a3c92b037049b655e99d114fe86482fef78f08f529c69c6",
+ "built_at_utc": "2026-11-22T02:50:18+00:00",
+ "code_commit": "3e5484b609e5988d32da66c26a8323bbfe460083"
+}

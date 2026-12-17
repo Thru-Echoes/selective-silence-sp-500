@@ -1,0 +1,36 @@
+{
+ "company_id": "BAX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.baxter.com/about-baxterquick-links/sustainability-report",
+   "https://www.baxterhealthcare.co.uk/our-story/corporate-responsibility/corporate-responsibility-report",
+   "https://baxter.cl/en/our-story/corporate-responsibility/corporate-responsibility-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://s22.q4cdn.com/911189824/files/doc_financials/2021/ar/Baxter_2021_Corporate_Responsibility_Report.pdf",
+    "title": "Baxter 2021 Corporate Responsibility Report ([s22.q4cdn.com](https://s22.q4cdn.com/911189824/files/doc_financials/2021/ar/Baxter_2021_Corporate_Responsibility_Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://p1.aprimocdn.net/hillrom/6fb27434-6774-4ee1-854a-b3af014c7c54/2024_Baxter_Corporate_Responsibility_Report_Original%20file.pdf",
+    "title": "Baxter 2024 Corporate Responsibility Report ([p1.aprimocdn.net](https://p1.aprimocdn.net/hillrom/6fb27434-6774-4ee1-854a-b3af014c7c54/2024_Baxter_Corporate_Responsibility_Report_Original%20file.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://p1.aprimocdn.net/hillrom/2bbfcb40-afcb-48ba-aba6-b46e00ccca9e/Baxter%20-%202025%20Sustainability%20Report%20-%20June%202026_Original%20file.pdf",
+    "title": "Baxter 2025 Sustainability Report ([p1.aprimocdn.net](https://p1.aprimocdn.net/hillrom/2bbfcb40-afcb-48ba-aba6-b46e00ccca9e/Baxter%20-%202025%20Sustainability%20Report%20-%20June%202026_Original%20file.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51143,
+  "output_tokens": 1471,
+  "web_search_calls": 7
+ },
+ "seconds": 41.3,
+ "error": "",
+ "at": "2026-11-19T16:59:27+00:00"
+}

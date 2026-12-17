@@ -1,0 +1,29 @@
+{
+ "company_id": "SRCL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://prod-gb.stericycle.com/en-gb/about-us/social-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.stericycle.com/content/dam/stericycle/global/documents/corporate-social-responsibility-2019.pdf",
+    "title": "2019 Corporate Social Responsibility Overview ([stericycle.com](https://www.stericycle.com/content/dam/stericycle/global/documents/corporate-social-responsibility-2019.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.stericycle.com/content/dam/stericycle/global/documents/Stericycle-Corporate-Social-Responsibility-Report-2023-US.pdf.coredownload.inline.pdf",
+    "title": "2023 Corporate Social Responsibility Report ([stericycle.com](https://www.stericycle.com/content/dam/stericycle/global/documents/Stericycle-Corporate-Social-Responsibility-Report-2023-US.pdf.coredownload.inline.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 73164,
+  "output_tokens": 1780,
+  "web_search_calls": 9
+ },
+ "seconds": 49.8,
+ "error": "",
+ "at": "2026-11-19T10:06:20+00:00"
+}

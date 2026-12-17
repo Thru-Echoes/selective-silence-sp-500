@@ -1,0 +1,34 @@
+{
+ "company_id": "KHC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.kraftheinzcompany.com/sustainability/verifications.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://www.kraftheinzcompany.com/sustainability/pdf/KHC_CSR_2017_Full.pdf",
+    "title": "Growing a Better World at Kraft Heinz: 2017 Corporate Social Responsibility Report ([kraftheinzcompany.com](https://www.kraftheinzcompany.com/sustainability/pdf/KHC_CSR_2017_Full.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.kraftheinzcompany.com/sustainability/pdf/KraftHeinz-2022-ESG-Report.pdf",
+    "title": "Together at the Table: 2022 ESG Report ([kraftheinzcompany.com](https://www.kraftheinzcompany.com/sustainability/pdf/KraftHeinz-2022-ESG-Report.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.kraftheinzcompany.com/sustainability/pdf/KraftHeinz-2025-ESG-Report.pdf",
+    "title": "Together at the Table: 2025 ESG Report ([kraftheinzcompany.com](https://www.kraftheinzcompany.com/sustainability/pdf/KraftHeinz-2025-ESG-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 34168,
+  "output_tokens": 1247,
+  "web_search_calls": 4
+ },
+ "seconds": 26.5,
+ "error": "",
+ "at": "2026-11-19T10:21:59+00:00"
+}

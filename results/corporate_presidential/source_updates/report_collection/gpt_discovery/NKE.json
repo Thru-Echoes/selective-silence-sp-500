@@ -1,0 +1,75 @@
+{
+ "company_id": "NKE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.nike.com/en/resources/nike-inc-impact-report-archive",
+   "https://about.nike.com/en/resources/sustainability-data"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://nmp.about.nike.com/originals/about/prod/82228197-54ee-47cf-aa99-0b5b7e2072f0/FY14-15_NIKE_Sustainable_Business_Report.pdf?dl=0&s=b962f790ae65b090acdf9a1ff289804ff97d8cc813bdcffee12714ccd3827f8d",
+    "title": "FY14/15 Sustainable Business Report ([nmp.about.nike.com](https://nmp.about.nike.com/originals/about/prod/82228197-54ee-47cf-aa99-0b5b7e2072f0/FY14-15_NIKE_Sustainable_Business_Report.pdf?dl=0&s=b962f790ae65b090acdf9a1ff289804ff97d8cc813bdcffee12714ccd3827f8d))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://nmp.about.nike.com/originals/about/prod/6cbd26ae-7222-45f8-ae29-885429852268/FY16-17-Nike-Sustainable-Business-Report_FINAL.pdf?dl=0&s=5c750ffd4ee32e4d24224f1bcde9934d04ba8b2017804d1c835e625f9a4d751d",
+    "title": "FY16/17 NIKE, Inc. Sustainable Business Report ([nmp.about.nike.com](https://nmp.about.nike.com/originals/about/prod/6cbd26ae-7222-45f8-ae29-885429852268/FY16-17-Nike-Sustainable-Business-Report_FINAL.pdf?dl=0&s=5c750ffd4ee32e4d24224f1bcde9934d04ba8b2017804d1c835e625f9a4d751d))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://nmp.about.nike.com/originals/about/prod/6cbd26ae-7222-45f8-ae29-885429852268/FY16-17-Nike-Sustainable-Business-Report_FINAL.pdf?dl=0&s=5c750ffd4ee32e4d24224f1bcde9934d04ba8b2017804d1c835e625f9a4d751d",
+    "title": "FY16/17 NIKE, Inc. Sustainable Business Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://nmp.about.nike.com/originals/about/prod/d3df5655-4772-41c7-af0d-9f1c99badb4b/FY18_Nike_Impact-Report_Final.pdf?dl=0&s=8aca66ea01964fa982ab8ac993cc56e5bd33cade19ec126a1681d97041e8533c",
+    "title": "FY18 NIKE, Inc. Impact Report ([nmp.about.nike.com](https://nmp.about.nike.com/originals/about/prod/d3df5655-4772-41c7-af0d-9f1c99badb4b/FY18_Nike_Impact-Report_Final.pdf?dl=0&s=8aca66ea01964fa982ab8ac993cc56e5bd33cade19ec126a1681d97041e8533c))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://nmp.about.nike.com/originals/about/prod/7bf37705-b9a3-4635-aa30-e45273c1b562/FY19-Nike-Inc.-Impact-Report.pdf?dl=0&s=f13a175a9eec69f1eede1bc963949f369dcdccdda8e2e2cb741ffa9743a815cb",
+    "title": "FY19 NIKE, Inc. Impact Report ([about.nike.com](https://about.nike.com/en/resources/nike-inc-impact-report-archive))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://nmp.about.nike.com/originals/about/prod/e1963fb1-0138-4a54-ae37-e73c8a4fc4cd/FY20_NIKE_Inc_Impact_Report2-2.pdf?dl=0&s=473cd808a476d0f37304ed6ea9238905c8edf7fbd7b8fa99d8fcc459aeaa2b91",
+    "title": "FY20 NIKE, Inc. Impact Report ([nmp.about.nike.com](https://nmp.about.nike.com/originals/about/prod/e1963fb1-0138-4a54-ae37-e73c8a4fc4cd/FY20_NIKE_Inc_Impact_Report2-2.pdf?dl=0&s=473cd808a476d0f37304ed6ea9238905c8edf7fbd7b8fa99d8fcc459aeaa2b91))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://nmp.about.nike.com/originals/about/prod/a9da025c-fc41-486c-99df-bfb41bef2d41/FY21_NIKE-Impact-Report.pdf?dl=0&s=1b83e0bd219538617f6714dab7d659fe4ee67c0cf9c86bb996b8eee60e5021a3",
+    "title": "FY21 NIKE, Inc. Impact Report ([nmp.about.nike.com](https://nmp.about.nike.com/originals/about/prod/a9da025c-fc41-486c-99df-bfb41bef2d41/FY21_NIKE-Impact-Report.pdf?dl=0&s=1b83e0bd219538617f6714dab7d659fe4ee67c0cf9c86bb996b8eee60e5021a3))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://nmp.about.nike.com/originals/about/prod/598ea21b-1f07-4bc7-b340-bfe66fff5847/FY22-NIKE%2C-Inc.-Impact-Report.pdf?dl=0&s=91ee8e756850a0f44f78cc6f4335fd3b8dfe185d37d2f3f58208c0ecfef9c419",
+    "title": "FY22 NIKE, Inc. Impact Report ([about.nike.com](https://about.nike.com/en/resources/nike-inc-impact-report-archive))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://nmp.about.nike.com/originals/about/prod/be19ec03-e139-46b6-9b6c-d44a5c699110/FY23_Nike_Impact_Report.pdf?dl=0&s=f925bbe4e72d90d9425b5e7afd9b6ace067caf3371a22b15a6a04aeb1a53c026",
+    "title": "FY23 NIKE, Inc. Impact Report ([about.nike.com](https://about.nike.com/en/resources/nike-inc-impact-report-archive))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://nmp.about.nike.com/originals/about/prod/f37dfe60-0341-4db1-8ab9-6156da717313/FY24-NIKE%2C-Inc.-Sustainability-Data.pdf?dl=0&s=3c9dcc586ffb3a8e8eb9ec308a6e9fb972888d2e5dc1f92dc889c5d537af12d9",
+    "title": "FY24 NIKE, Inc. Sustainability Data — stand-alone sustainability report ([nmp.about.nike.com](https://nmp.about.nike.com/originals/about/prod/f37dfe60-0341-4db1-8ab9-6156da717313/FY24-NIKE,-Inc.-Sustainability-Data.pdf?dl=0&s=3c9dcc586ffb3a8e8eb9ec308a6e9fb972888d2e5dc1f92dc889c5d537af12d9))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://nmp.about.nike.com/originals/about/prod/20d90bce-6267-41b9-94e9-c6b2b898fc45/FY25_NIKE%2C-Inc.-Sustainability-Data-1.pdf?dl=0&s=0c1e7dd731fc605d0a7029c07fca209c3997fdfa9f1fc4ca629c778416ceef75",
+    "title": "FY25 NIKE, Inc. Sustainability Data — newest stand-alone sustainability report ([about.nike.com](https://about.nike.com/en/resources/sustainability-data))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38289,
+  "output_tokens": 2752,
+  "web_search_calls": 5
+ },
+ "seconds": 45.3,
+ "error": "",
+ "at": "2026-11-19T06:46:18+00:00"
+}

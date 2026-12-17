@@ -1,0 +1,39 @@
+{
+ "company_id": "LNT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.alliantenergy.com/who-we-are/responsibility-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.alliantenergy.com/-/media/alliant/documents/ourenergy/responsibilityreport/corporateresponsibilityreport.pdf?hash=952F8624F7DE900880B799EB9D4D859E&la=en&sc_lang=en",
+    "title": "Corporate Responsibility Report — published July 20, 2026; newest available ([alliantenergy.com](https://www.alliantenergy.com/-/media/alliant/documents/ourenergy/responsibilityreport/corporateresponsibilityreport.pdf?hash=952F8624F7DE900880B799EB9D4D859E&la=en&sc_lang=en))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.sustainabilityreports.com/alliant-energy/2024/corporate-responsibility-report",
+    "title": "Corporate Responsibility Report — third-party report page ([sustainabilityreports.com](https://www.sustainabilityreports.com/alliant-energy/2024/corporate-responsibility-report))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.sustainabilityreports.com/alliant-energy/2023/corporate-responsibility-report",
+    "title": "Corporate Responsibility Report — third-party report page ([sustainabilityreports.com](https://www.sustainabilityreports.com/alliant-energy/2023/corporate-responsibility-report))"
+   },
+   {
+    "reporting_year": null,
+    "url": "https://www.sustainabilityreports.com/alliant-energy/2017/corporate-sustainability-report",
+    "title": "2017 Corporate Sustainability Report — third-party report page; reporting period not verified ([sustainabilityreports.com](https://www.sustainabilityreports.com/alliant-energy/2017/corporate-sustainability-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54903,
+  "output_tokens": 2194,
+  "web_search_calls": 9
+ },
+ "seconds": 51.0,
+ "error": "",
+ "at": "2026-11-19T06:06:10+00:00"
+}

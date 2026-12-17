@@ -1,0 +1,22 @@
+{
+ "company_id": "NOV",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.nov.com/about/sustainability/report/2025",
+    "title": "2025 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38886,
+  "output_tokens": 846,
+  "web_search_calls": 4
+ },
+ "seconds": 22.2,
+ "error": "",
+ "at": "2026-11-19T10:27:08+00:00"
+}

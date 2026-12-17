@@ -1,0 +1,44 @@
+{
+ "company_id": "AMP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ameriprise.com/about/responsible-business/data-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://afi-www.ameriprise.com/binaries/content/assets/ampcom/ucm/p-067086.pdf",
+    "title": "Responsible Business Report — Spring 2019"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://afi-www.ameriprise.com/binaries/content/assets/ampcom/2022-responsible-business-report.pdf",
+    "title": "Responsible Business Report — Spring 2022"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://afi-www.ameriprise.com/binaries/content/assets/ampcom/pdf/ameriprise_cdp_climate_change_2023_final.pdf",
+    "title": "2024 CDP Corporate Questionnaire — Climate Change"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.ameriprise.com/binaries/content/assets/ampcom/pdf/ameriprise_cdp_climate_change_2025_final.pdf",
+    "title": "2025 CDP Corporate Questionnaire — Climate Change"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.ameriprise.com/binaries/content/assets/ampcom/pdf/ameriprise_cdp_climate_change.pdf",
+    "title": "2026 CDP Corporate Questionnaire — Climate Change"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 87489,
+  "output_tokens": 2701,
+  "web_search_calls": 16
+ },
+ "seconds": 81.4,
+ "error": "",
+ "at": "2026-11-19T16:56:20+00:00"
+}

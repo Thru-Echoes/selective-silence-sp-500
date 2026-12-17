@@ -1,0 +1,24 @@
+{
+ "company_id": "DPZ",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://biz.dominos.com/stewardship/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://biz.dominos.com/content/files/2022-stewardship-report.pdf",
+    "title": "2022 Corporate Stewardship Report (covers 2020 and 2021) ([biz.dominos.com](https://biz.dominos.com/content/files/2022-stewardship-report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29953,
+  "output_tokens": 809,
+  "web_search_calls": 3
+ },
+ "seconds": 18.9,
+ "error": "",
+ "at": "2026-11-19T10:27:42+00:00"
+}

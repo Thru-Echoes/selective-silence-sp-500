@@ -1,0 +1,74 @@
+{
+ "company_id": "BK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.bny.com/corporate/global/en/about-us/sustainability.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.bny.com/content/dam/bnymellon/documents/pdf/2025-bny-sustainability-report.pdf",
+    "title": "2025 Sustainability Report ([bny.com](https://www.bny.com/corporate/global/en/about-us/sustainability.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.bny.com/assets/corporate/documents/pdf/2024-sustainability-report.pdf",
+    "title": "2024 Sustainability Report ([bny.com](https://www.bny.com/assets/corporate/documents/pdf/2024-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.bny.com/content/dam/bnymellon/documents/pdf/2023-sustainability-report.pdf",
+    "title": "2023 Sustainability Report ([bny.com](https://www.bny.com/content/dam/bnymellon/documents/pdf/2023-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.bny.com/content/dam/bnymellon/documents/pdf/csr/2022-esg-report.pdf",
+    "title": "2022 ESG Report ([bny.com](https://www.bny.com/content/dam/bnymellon/documents/pdf/csr/2022-esg-report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.bny.com/content/dam/bnymellon/documents/pdf/csr/2021-enterprise-esg-report.pdf",
+    "title": "2021 Enterprise ESG Report ([bny.com](https://www.bny.com/content/dam/bnymellon/documents/pdf/csr/2021-enterprise-esg-report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.bny.com/content/dam/bnymellon/documents/pdf/2020-enterprise-esg-report.pdf",
+    "title": "2020 Enterprise ESG Report ([bny.com](https://www.bny.com/content/dam/bnymellon/documents/pdf/2020-enterprise-esg-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.bny.com/content/dam/bnymellon/documents/pdf/csr/2019-csr-report.pdf",
+    "title": "2019 Corporate Social Responsibility Report ([bny.com](https://www.bny.com/content/dam/bnymellon/documents/pdf/csr/2019-csr-report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.bny.com/content/dam/bnymellon/documents/pdf/csr/2018-csr-report.pdf",
+    "title": "2018 Corporate Social Responsibility Report ([bny.com](https://www.bny.com/content/dam/bnymellon/documents/pdf/csr/2018-csr-report.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.bny.com/content/dam/bnymellon/documents/pdf/csr/2017-csr-report.pdf",
+    "title": "2017 Corporate Social Responsibility Report ([bny.com](https://www.bny.com/content/dam/bnymellon/documents/pdf/csr/2017-csr-report.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.bny.com/content/dam/bnymellon/documents/pdf/csr/2016-csr-report.pdf",
+    "title": "2016 Corporate Social Responsibility Report ([bny.com](https://www.bny.com/content/dam/bnymellon/documents/pdf/csr/2016-csr-report.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.bny.com/content/dam/bnymellon/documents/pdf/csr/bny-mellon-2015-csr-full-report.pdf",
+    "title": "2015 Corporate Social Responsibility Report ([bny.com](https://www.bny.com/content/dam/bnymellon/documents/pdf/csr/bny-mellon-2015-csr-full-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29829,
+  "output_tokens": 1500,
+  "web_search_calls": 4
+ },
+ "seconds": 29.8,
+ "error": "",
+ "at": "2026-11-19T06:06:12+00:00"
+}

@@ -1,0 +1,40 @@
+{
+ "company_id": "WDAY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.workday.com/latest-global-impact-report/",
+   "https://www.workday.com/en-us/company/corporate-responsibility/overview.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.workday.com/content/dam/web/en-us/documents/other/workday-2017-global-impact-report.pdf?v2=",
+    "title": "2017 Global Impact Report (covers fiscal years 2016 and 2017)"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.workday.com/content/dam/web/en-us/documents/other/workday-2019-global-impact-report.pdf?v2=",
+    "title": "2019 Global Impact Report (covers fiscal years 2018 and 2019)"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.workday.com/content/dam/web/en-us/documents/other/workday-2021-global-impact-report.pdf?v2=",
+    "title": "2021 Global Impact Report (covers fiscal years 2020 and 2021)"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://filecache.investorroom.com/mr5ir_workday/254/workday-global-impact-report.pdf",
+    "title": "2023 Global Impact Report (covers fiscal years 2022 and 2023)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54626,
+  "output_tokens": 1564,
+  "web_search_calls": 6
+ },
+ "seconds": 38.2,
+ "error": "",
+ "at": "2026-11-19T10:24:20+00:00"
+}

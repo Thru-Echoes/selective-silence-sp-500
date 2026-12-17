@@ -1,0 +1,94 @@
+{
+ "schema_id": "source-combinations-record/1.0",
+ "step": "chapter2_cluster_label_review_build",
+ "citability": "exploratory",
+ "script": "scripts/get_chapter2_label_review.py",
+ "code_commit": "54662c3273b81bd524020d80ac71a978b3db9730",
+ "code_dirty": false,
+ "inputs": [
+  {
+   "role": "map",
+   "path": "$REAP_DATA/case3_rebuild/speech_map/env_pres_unit_core_centred/maps_draw1/nc18_nn30_md0.0.npz",
+   "sha256": "1c9d5935bc44a68deea780d72d228aa616b7618254ab9d364f181d8e86adbbd8",
+   "n_rows": null
+  },
+  {
+   "role": "texts",
+   "path": "$REAP_DATA/case3_rebuild/speech_map/env_pres_unit_core_centred/sample.parquet",
+   "sha256": "f8ae006f35ef29f5af890c928378e5498699e8340442a3b604ab483a612ba28e",
+   "n_rows": null
+  },
+  {
+   "role": "clusters",
+   "path": "results/corporate_presidential/case3_rebuild/speech_map/env_pres_unit_core_centred/clusters_by_rule.csv",
+   "sha256": "6491975771139bab22ce86556d56f52a5a04f096bc09f260cc7e4b48d30a2407",
+   "n_rows": null
+  },
+  {
+   "role": "terms",
+   "path": "results/corporate_presidential/case3_rebuild/speech_map/env_pres_unit_core_centred/cluster_words.json",
+   "sha256": "f31df8b9438dbb6e991953b17f4de8674eb1a73615d6fe72438dd9d7af713184",
+   "n_rows": null
+  }
+ ],
+ "outputs": [
+  {
+   "role": "committed",
+   "path": "results/corporate_presidential/case3_rebuild/label_review/chapter_labels.json",
+   "sha256": "32daa84b1f9a8073c21db3b27f4698e6967c2d6e58c4f463155166706ce418e2",
+   "n_rows": null
+  },
+  {
+   "role": "committed",
+   "path": "results/corporate_presidential/case3_rebuild/label_review/cards.csv",
+   "sha256": "1d0b8f37da316677057ace6f7712e424ae7de9d47cab897b5388186663ba0e81",
+   "n_rows": null
+  },
+  {
+   "role": "committed",
+   "path": "results/corporate_presidential/case3_rebuild/label_review/sample.csv",
+   "sha256": "23087d4a6c2dbf4fd110b32eb184baaafbc74a88e050acad266756d5b577d7e9",
+   "n_rows": null
+  },
+  {
+   "role": "workbook",
+   "path": "$REAP_DATA/case3_rebuild/label_review/5_cluster_label_review_12.xlsx",
+   "sha256": "4785e43887bc3717f2e174eb03d6b555909b8dc11744998ca7602a718c57cb37",
+   "n_rows": null
+  }
+ ],
+ "seeds": {
+  "manifest": "seeds/analysis_seed_manifest_v2.json",
+  "positions": {
+   "sample": 70,
+   "card_order": 71
+  },
+  "values": {
+   "sample": 1391965119,
+   "card_order": 1392096502
+  }
+ },
+ "parameters": {
+  "per_cluster": 10,
+  "near_edge": 3,
+  "edge_quantile": 0.2,
+  "max_words_shown": 120,
+  "words_to_read": 12377,
+  "silhouette_map": "consensus of the first ten-seed draw, the chapter's 12 clusters"
+ },
+ "environment": {
+  "python": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "scikit-learn": "1.8.0",
+  "sentence-transformers": "5.4.0",
+  "torch": "2.11.0",
+  "openai": "2.31.0",
+  "pydantic": "2.12.5"
+ },
+ "created_at_utc": "2026-11-25T18:50:14+00:00",
+ "notes": [
+  "The workbook holds passage text and stays in the local data folder."
+ ]
+}

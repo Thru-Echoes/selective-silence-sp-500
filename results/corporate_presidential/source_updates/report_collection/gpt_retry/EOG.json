@@ -1,0 +1,24 @@
+{
+ "company_id": "EOG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.eogresources.com/sustainability/archives/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://eogresources.s3.us-east-2.amazonaws.com/EOG_2025_Sustainability_Management_Report.pdf",
+    "title": "2025 Sustainability Report: Management Report ([eogresources.s3.us-east-2.amazonaws.com](https://eogresources.s3.us-east-2.amazonaws.com/EOG_2025_Sustainability_Management_Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 25534,
+  "output_tokens": 813,
+  "web_search_calls": 3
+ },
+ "seconds": 21.2,
+ "error": "",
+ "at": "2026-11-19T10:14:06+00:00"
+}

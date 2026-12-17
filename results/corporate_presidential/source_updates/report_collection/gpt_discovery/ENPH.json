@@ -1,0 +1,49 @@
+{
+ "company_id": "ENPH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.enphase.com/investor-relations"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://investor.enphase.com/static-files/a40653a8-f8ed-4f78-b406-f48b46334110",
+    "title": "Sustainability Report 2025 ([investor.enphase.com](https://investor.enphase.com/investor-relations))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://investor.enphase.com/static-files/8062f783-2b43-4770-bacf-61ddc77c1a29",
+    "title": "Sustainability Report 2024 ([investor.enphase.com](https://investor.enphase.com/static-files/8062f783-2b43-4770-bacf-61ddc77c1a29))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://investor.enphase.com/static-files/8fa9028e-8702-4854-ba98-1e29c72022e2",
+    "title": "2023 ESG Report ([investor.enphase.com](https://investor.enphase.com/investor-relations))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://investor.enphase.com/static-files/2cc66329-f019-4a4c-9f42-2e70e7641d82",
+    "title": "2022 ESG Report ([investor.enphase.com](https://investor.enphase.com/investor-relations))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://investor.enphase.com/static-files/1e14c1fb-97a7-487a-8f14-8d953f0c1df2",
+    "title": "2021 ESG Report ([investor.enphase.com](https://investor.enphase.com/investor-relations))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://investor.enphase.com/static-files/079d3a1f-492e-43a1-8eb4-dd1be627d094",
+    "title": "2020 ESG Report ([investor.enphase.com](https://investor.enphase.com/static-files/079d3a1f-492e-43a1-8eb4-dd1be627d094))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30064,
+  "output_tokens": 1517,
+  "web_search_calls": 5
+ },
+ "seconds": 29.5,
+ "error": "",
+ "at": "2026-11-19T07:19:17+00:00"
+}

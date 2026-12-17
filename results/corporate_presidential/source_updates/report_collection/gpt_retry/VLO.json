@@ -1,0 +1,41 @@
+{
+ "company_id": "VLO",
+ "model": "gpt-6.2-sol",
+ "answer": {
+  "archive_pages": [
+   "https://www.valero.com/responsibility/guiding-principles",
+   "https://www.valero.com/about/news-room",
+   "https://investorvalero.com/GovernanceEngagement/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.energievalero.ca/en-ca/PublishingImages/Company/ResourceCenter/2015%20Responsibility%20Report.pdf",
+    "title": "2015 Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://paperzz.com/doc/7797293/social-responsibility-report",
+    "title": "2016 Social Responsibility Report (HTML copy; no working direct PDF verified)"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.energievalero.ca/en-ca/PublishingImages/Company/ResourceCenter/2017_Valero_SRR_Booklet_Web.pdf",
+    "title": "2017 Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.energievalero.ca/fr-ca/Documents/2018_Valero_SRR_Booklet_Web.pdf",
+    "title": "Stewardship and Responsibility Report (published August 2019)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 69031,
+  "output_tokens": 2797,
+  "web_search_calls": 10
+ },
+ "seconds": 63.8,
+ "error": "",
+ "at": "2026-11-19T05:33:10+00:00"
+}

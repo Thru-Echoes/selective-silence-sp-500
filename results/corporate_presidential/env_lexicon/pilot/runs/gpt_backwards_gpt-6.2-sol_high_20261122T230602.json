@@ -1,0 +1,20 @@
+{
+ "schema_version": "1.0",
+ "pass": "backwards",
+ "model": "gpt-6.2-sol",
+ "reported_model": "gpt-6.2-sol",
+ "reasoning_effort": "high",
+ "finish_reason": "stop",
+ "seconds": 280.0,
+ "prompt_sha256": "b9222c8b53193c757c4b5cc8377fb30c8c6fe8a2dc5ce01a0b66498e2f49bac9",
+ "tokens": {
+  "prompt": 34086,
+  "completion": 24904,
+  "reasoning": 512
+ },
+ "families": 23,
+ "terms": 286,
+ "passages_answered": 120,
+ "code_commit": "237f2a40955a4d1f26e5734c174050e601b60062",
+ "finished_at_utc": "2026-11-22T23:06:02+00:00"
+}

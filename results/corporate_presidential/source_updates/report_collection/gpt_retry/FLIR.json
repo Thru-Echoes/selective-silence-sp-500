@@ -1,0 +1,44 @@
+{
+ "company_id": "FLIR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.flir.com/corporate/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://flir.netx.net/file/asset/67595/original/",
+    "title": "FLIR Systems AB Sustainability Report for Fiscal Year 2021 ([flir.netx.net](https://flir.netx.net/file/asset/67595/original/))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.flir.com/globalassets/corporate/sustainability/2022-eng-flir-systems-ab-sustainability-report.pdf",
+    "title": "FLIR Systems AB Sustainability Report for Fiscal Year 2022 ([flir.com](https://www.flir.com/en-eu/corporate/sustainability/))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://flir.netx.net/file/asset/66675/original/",
+    "title": "FLIR Systems AB Sustainability Report for Fiscal Year 2023 ([flir.netx.net](https://flir.netx.net/file/asset/66675/original/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://flir.netx.net/file/asset/73923/original/",
+    "title": "FLIR Systems AB Sustainability Report for Fiscal Year 2024 ([flir.netx.net](https://flir.netx.net/file/asset/73923/original/))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://flir.netx.net/file/asset/76617/original/",
+    "title": "FLIR Systems AB Sustainability Report for Fiscal Year 2025 — final draft ([flir.netx.net](https://flir.netx.net/file/asset/76617/original/))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42574,
+  "output_tokens": 1715,
+  "web_search_calls": 6
+ },
+ "seconds": 40.6,
+ "error": "",
+ "at": "2026-11-19T16:51:39+00:00"
+}

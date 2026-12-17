@@ -1,0 +1,75 @@
+{
+ "company_id": "WAT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.waters.com/nextgen/en/about-waters/environmental-social-and-governance.html",
+   "https://ir.waters.com/esg/ESG-Resources--Data/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.waters.com/content/dam/waters/en/library/corporate/esg-reports/2025/2025-sustainability-report.pdf",
+    "title": "2025 Sustainability Report — newest available ([waters.com](https://www.waters.com/content/dam/waters/en/library/corporate/esg-reports/2025/2025-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.waters.com/content/dam/waters/en/library/corporate/esg-reports/2024-waters-sustainability-report.pdf",
+    "title": "2024 Sustainability Report ([waters.com](https://www.waters.com/content/dam/waters/en/library/corporate/esg-reports/2024-waters-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.waters.com/content/dam/waters/en/library/corporate/esg-reports/2024/2024-Environmental-Social-and-Governance-Report.pdf",
+    "title": "2024 Environmental, Social, and Governance Report — 2023 data ([waters.com](https://www.waters.com/nextgen/en/about-waters/environmental-social-and-governance.html))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.waters.com/webassets/other/Waters-2023-Environmental-Social-and-Governance-Report.pdf",
+    "title": "2023 Environmental, Social, and Governance Report — 2022 data ([waters.com](https://www.waters.com/webassets/other/Waters-2023-Environmental-Social-and-Governance-Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.waters.com/webassets/other/Waters-2022-Environmental-Social-and-Governance-Report.pdf",
+    "title": "2022 Environmental, Social, and Governance Report — 2021 data ([waters.com](https://www.waters.com/webassets/other/Waters-2022-Environmental-Social-and-Governance-Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.waters.com/webassets/other/Waters-2021-Sustainability-Report.pdf",
+    "title": "2021 Sustainability Report — 2020 data ([waters.com](https://www.waters.com/webassets/other/Waters-2021-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.waters.com/webassets/cms/category/docs/Waters_Sustainability_Report_2020.pdf",
+    "title": "2020 Sustainability Report — 2019 data ([waters.com](https://www.waters.com/webassets/cms/category/docs/Waters_Sustainability_Report_2020.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.waters.com/webassets/cms/category/docs/Sustainability_Report_2019.pdf",
+    "title": "2019 Sustainability Report — 2018 data ([waters.com](https://www.waters.com/webassets/cms/category/docs/Sustainability_Report_2019.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.waters.com/webassets/other/corp/about/assets/files/Waters_2014-2017_CSR_Report_121918.pdf",
+    "title": "2014–2017 Sustainability Report — combined report ([waters.com](https://www.waters.com/webassets/other/corp/about/assets/files/Waters_2014-2017_CSR_Report_121918.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.waters.com/webassets/other/corp/about/assets/files/Waters_2014-2017_CSR_Report_121918.pdf",
+    "title": "2014–2017 Sustainability Report — same combined report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.waters.com/webassets/other/corp/about/assets/files/Waters_2014-2017_CSR_Report_121918.pdf",
+    "title": "2014–2017 Sustainability Report — same combined report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 62006,
+  "output_tokens": 2343,
+  "web_search_calls": 10
+ },
+ "seconds": 58.2,
+ "error": "",
+ "at": "2026-11-19T07:23:40+00:00"
+}

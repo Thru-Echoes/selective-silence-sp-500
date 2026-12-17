@@ -1,0 +1,9 @@
+# Oversized arrays, recomputable from the dataset snapshot and the seed manifest.
+results/**/consensus_distance_matrix.npy
+.env
+.env.*
+!.env.example
+__pycache__/
+.venv/
+.pytest_cache/
+.DS_Store

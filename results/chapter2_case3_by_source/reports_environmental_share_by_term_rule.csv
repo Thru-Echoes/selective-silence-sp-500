@@ -1,0 +1,17 @@
+rule,term,passages,documents,share,lo95,hi95
+year covered (as the chapter),obama,3063,126,0.43609,0.40046,0.47352
+year covered (as the chapter),trump_1,7166,281,0.43405,0.40481,0.46281
+year covered (as the chapter),biden,11643,355,0.47926,0.45369,0.5013
+year covered (as the chapter),trump_2,8426,275,0.49917,0.47583,0.52468
+"year covered, reports with a usable file date",obama,3049,125,0.43525,0.39689,0.4756
+"year covered, reports with a usable file date",trump_1,7145,280,0.43408,0.40411,0.46394
+"year covered, reports with a usable file date",biden,11578,352,0.47952,0.45561,0.50319
+"year covered, reports with a usable file date",trump_2,8347,271,0.49953,0.47627,0.52246
+file date,obama,1377,61,0.43118,0.3797,0.49275
+file date,trump_1,5700,235,0.42855,0.39207,0.46509
+file date,biden,11960,372,0.46757,0.4455,0.4896
+file date,trump_2,11082,360,0.50186,0.47578,0.53144
+"file date, files made 0 to 2 years after the year covered",obama,1377,61,0.43118,0.37837,0.48848
+"file date, files made 0 to 2 years after the year covered",trump_1,5544,226,0.42765,0.39478,0.46114
+"file date, files made 0 to 2 years after the year covered",biden,11906,368,0.46787,0.44545,0.48985
+"file date, files made 0 to 2 years after the year covered",trump_2,10971,355,0.50177,0.47497,0.53179

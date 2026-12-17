@@ -1,0 +1,75 @@
+{
+ "company_id": "NVDA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.nvidia.com/en-eu/foundation/archives/",
+   "https://www.nvidia.com/en-us/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://images.nvidia.com/aem-dam/Solutions/documents/NVIDIA-Sustainability-Report-Fiscal-Year-2026.pdf",
+    "title": "NVIDIA Sustainability Report Fiscal Year 2026 — newest available ([images.nvidia.com](https://images.nvidia.com/aem-dam/Solutions/documents/NVIDIA-Sustainability-Report-Fiscal-Year-2026.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://images.nvidia.com/aem-dam/Solutions/documents/NVIDIA-Sustainability-Report-Fiscal-Year-2025.pdf",
+    "title": "NVIDIA Sustainability Report Fiscal Year 2025"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://images.nvidia.com/aem-dam/Solutions/documents/FY2024-NVIDIA-Corporate-Sustainability-Report.pdf",
+    "title": "NVIDIA Sustainability Report Fiscal Year 2024"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://images.nvidia.com/aem-dam/Solutions/documents/FY2023-NVIDIA-Corporate-Responsibility-Report-1.pdf",
+    "title": "NVIDIA Corporate Responsibility Report Fiscal Year 2023"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://images.nvidia.com/aem-dam/Solutions/documents/FY2022-NVIDIA-Corporate-Responsibility.pdf",
+    "title": "NVIDIA 2022 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://images.nvidia.com/aem-dam/Solutions/documents/FY2021-NVIDIA-CSR-Social-Responsibility.pdf",
+    "title": "FY21 Corporate Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/documents/FY2020-NVIDIA-CSR-Social-Responsibility.pdf",
+    "title": "FY20 Corporate Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://images.nvidia.com/aem-dam/en-zz/Solutions/documents/FY2019-NVIDIA-CSR-Social-Responsibility.pdf",
+    "title": "2019 NVIDIA Corporate Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://images.nvidia.com/aem-dam/en-zz/Solutions/documents/FY2018-NVIDIA-CSR-Social-Responsibility.pdf",
+    "title": "2018 NVIDIA Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://images.nvidia.com/content/crr/2017/sustainability/pdf/2017-NVIDIA-Sustainability-Report-Final.pdf",
+    "title": "NVIDIA 2017 Sustainability Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://images.nvidia.com/content/crr/2016/sustainability-report/pdf/nvidia-2016-sustainabilityreport-final-v2.pdf",
+    "title": "NVIDIA 2016 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 45998,
+  "output_tokens": 1885,
+  "web_search_calls": 6
+ },
+ "seconds": 36.7,
+ "error": "",
+ "at": "2026-11-19T06:44:47+00:00"
+}

@@ -1,0 +1,69 @@
+{
+ "company_id": "PRU",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.prudential.com/links/about/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://prudential.scene7.com/is/content/prudential/2025-Sustainability-Report",
+    "title": "2025 Sustainability Report — November 2026 corrected edition ([prudential.scene7.com](https://prudential.scene7.com/is/content/prudential/2025-Sustainability-Report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://prudential.scene7.com/is/content/prudential/2024-Sustainability-Report-v2",
+    "title": "2024 Sustainability Report ([prudential.scene7.com](https://prudential.scene7.com/is/content/prudential/2024-Sustainability-Report-v2?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.sustainabilityreports.com/prudential-financial/2023/sustainability-report",
+    "title": "2023 Sustainability Report — third-party report page ([sustainabilityreports.com](https://www.sustainabilityreports.com/prudential-financial/2023/sustainability-report))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://uploads5.craft.co/uploads/operating_source/document/1044474/cf60a444355c982f.pdf",
+    "title": "2022 Sustainability Report — third-party PDF ([uploads5.craft.co](https://uploads5.craft.co/uploads/operating_source/document/1044474/cf60a444355c982f.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://news.prudential.com/files/doc_news/2021/11/PRU_ESG21.pdf",
+    "title": "2021 ESG Report ([news.prudential.com](https://news.prudential.com/files/doc_news/2021/11/PRU_ESG21.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.prudential.com/content/dam/us/sites/links/about/our-approach-to-shareholder-engagement/FINAL-2019_Sustainability-Report_v3.pdf",
+    "title": "2019 Sustainability Report ([prudential.com](https://www.prudential.com/content/dam/us/sites/links/about/our-approach-to-shareholder-engagement/FINAL-2019_Sustainability-Report_v3.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sustainabilityreports.com/prudential-financial/2018/sustainability-report",
+    "title": "2018 Sustainability Report — third-party report page ([sustainabilityreports.com](https://www.sustainabilityreports.com/prudential-financial/2018/sustainability-report))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/3724962/14926356.pdf",
+    "title": "2017 Sustainability Report — third-party PDF ([wikirate-production-storage.fra1.cdn.digitaloceanspaces.com](https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/3724962/14926356.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/3724952/14926330.pdf",
+    "title": "2016 Sustainability Report — third-party PDF ([wikirate-production-storage.fra1.cdn.digitaloceanspaces.com](https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/3724952/14926330.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/3724945/14926314.pdf",
+    "title": "2015 Sustainability Report — third-party PDF ([wikirate-production-storage.fra1.cdn.digitaloceanspaces.com](https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/3724945/14926314.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 97567,
+  "output_tokens": 2759,
+  "web_search_calls": 14
+ },
+ "seconds": 77.7,
+ "error": "",
+ "at": "2026-11-19T06:14:33+00:00"
+}

@@ -1,0 +1,24 @@
+{
+ "company_id": "WYNN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://wynnresorts.com/esg/reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://wynnresortslimited.gcs-web.com/static-files/5f5aa7f1-78fa-4c57-af59-d6800fddca4b",
+    "title": "2017 Global Sustainability Report — linked from Wynn’s newsroom, but the link returned a 403 error when checked. ([newsroom.wynnresorts.com](https://www.newsroom.wynnresorts.com/en/wynnlasvegas/press-releases/wynn-las-vegas-announces--1.5-million-charitable-partnership-with-local-women-s-shelter/s/63461b23-9be3-4b79-9d58-773cdcfdb592))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51754,
+  "output_tokens": 1447,
+  "web_search_calls": 8
+ },
+ "seconds": 35.3,
+ "error": "",
+ "at": "2026-11-19T10:02:01+00:00"
+}

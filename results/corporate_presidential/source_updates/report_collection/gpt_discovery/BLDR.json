@@ -1,0 +1,44 @@
+{
+ "company_id": "BLDR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.bldr.com/CSR/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s202.q4cdn.com/867695273/files/doc_downloads/2026/BLDR-2026-CSR-Report.pdf",
+    "title": "2026 Corporate Social Responsibility Report ([s202.q4cdn.com](https://s202.q4cdn.com/867695273/files/doc_downloads/2026/BLDR-2026-CSR-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s202.q4cdn.com/867695273/files/doc_downloads/2025/BLDR-CSR-Report-2025.pdf",
+    "title": "2025 Corporate Social Responsibility Report ([s202.q4cdn.com](https://s202.q4cdn.com/867695273/files/doc_downloads/2025/BLDR-CSR-Report-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s202.q4cdn.com/867695273/files/doc_downloads/esg/2024-BFS-CSR-Report.pdf",
+    "title": "2024 Corporate Social Responsibility Report ([s202.q4cdn.com](https://s202.q4cdn.com/867695273/files/doc_downloads/esg/2024-BFS-CSR-Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s202.q4cdn.com/867695273/files/doc_downloads/esg/Builders-FirstSource_2023-CSR-Report.pdf",
+    "title": "2023 Corporate Social Responsibility Report ([s202.q4cdn.com](https://s202.q4cdn.com/867695273/files/doc_downloads/esg/Builders-FirstSource_2023-CSR-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s202.q4cdn.com/867695273/files/doc_downloads/esg/Builders-FirstSource_2022-CSR-Report.pdf",
+    "title": "2022 Corporate Social Responsibility Report — inaugural report; no earlier main reports found ([s202.q4cdn.com](https://s202.q4cdn.com/867695273/files/doc_downloads/esg/Builders-FirstSource_2022-CSR-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33676,
+  "output_tokens": 992,
+  "web_search_calls": 4
+ },
+ "seconds": 21.2,
+ "error": "",
+ "at": "2026-11-19T07:28:28+00:00"
+}

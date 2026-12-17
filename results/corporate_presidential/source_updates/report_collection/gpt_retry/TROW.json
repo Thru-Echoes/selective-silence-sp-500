@@ -1,0 +1,39 @@
+{
+ "company_id": "TROW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.troweprice.com/en/us/about-us/esg/corporate-sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://www.troweprice.com/content/dam/trowecorp/Pdfs/CSR_Report_Final.pdf",
+    "title": "2016–2017 Corporate Social Responsibility Report ([troweprice.com](https://www.troweprice.com/content/dam/trowecorp/Pdfs/CSR_Report_Final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.troweprice.com/content/dam/trowecorp/Pdfs/T.%20Rowe%20Price%202018%20Corporate%20Responsibility%20Report.pdf",
+    "title": "2018 Corporate Responsibility Report ([troweprice.com](https://www.troweprice.com/content/dam/trowecorp/Pdfs/T.%20Rowe%20Price%202018%20Corporate%20Responsibility%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.troweprice.com/content/dam/trowecorp/Pdfs/2019_T_Rowe_Price_Sustainability_Report%281%29.pdf",
+    "title": "2019 Sustainability Report ([troweprice.com](https://www.troweprice.com/content/dam/trowecorp/Pdfs/2019_T_Rowe_Price_Sustainability_Report%281%29.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.troweprice.com/content/dam/trowecorp/Pdfs/2021%20T%20Rowe%20Price%20Corporate%20ESG%20Annual%20Report.pdf",
+    "title": "2021 ESG Corporate Annual Report ([troweprice.com](https://www.troweprice.com/content/dam/trowecorp/Pdfs/2021%20T%20Rowe%20Price%20Corporate%20ESG%20Annual%20Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 99839,
+  "output_tokens": 2298,
+  "web_search_calls": 16
+ },
+ "seconds": 78.5,
+ "error": "",
+ "at": "2026-11-19T10:11:10+00:00"
+}

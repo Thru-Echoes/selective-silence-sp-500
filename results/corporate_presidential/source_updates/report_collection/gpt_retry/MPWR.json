@@ -1,0 +1,18 @@
+{
+ "company_id": "MPWR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.monolithicpower.com/en/about-mps/investor-relations/esg-report.html"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 44742,
+  "output_tokens": 1320,
+  "web_search_calls": 5
+ },
+ "seconds": 37.6,
+ "error": "",
+ "at": "2026-11-19T17:04:30+00:00"
+}

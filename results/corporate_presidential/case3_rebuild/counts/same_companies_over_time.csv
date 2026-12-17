@@ -1,0 +1,19 @@
+panel,companies,period_kind,period,calls,with_climate,companies_with_climate,mean_company_share
+calls in all four terms,378,term,biden,5746,1816,274,0.3129
+calls in all four terms,378,term,obama,5010,284,83,0.0539
+calls in all four terms,378,term,trump_1,5654,652,161,0.1176
+calls in all four terms,378,term,trump_2,1500,213,88,0.1272
+calls in every year 2013 to 2024,247,year,2013,900,50,29,0.0526
+calls in every year 2013 to 2024,247,year,2014,958,57,30,0.0587
+calls in every year 2013 to 2024,247,year,2015,966,68,35,0.0696
+calls in every year 2013 to 2024,247,year,2016,962,66,30,0.0678
+calls in every year 2013 to 2024,247,year,2017,971,75,37,0.0755
+calls in every year 2013 to 2024,247,year,2018,964,81,40,0.0843
+calls in every year 2013 to 2024,247,year,2019,972,143,71,0.1461
+calls in every year 2013 to 2024,247,year,2020,967,207,95,0.2142
+calls in every year 2013 to 2024,247,year,2021,966,388,157,0.398
+calls in every year 2013 to 2024,247,year,2022,971,371,145,0.3826
+calls in every year 2013 to 2024,247,year,2023,969,308,122,0.3161
+calls in every year 2013 to 2024,247,year,2024,973,257,103,0.2638
+calls in every year 2013 to 2024,247,year,2025,618,100,54,0.1497
+calls in every year 2013 to 2024,247,year,2026,385,47,38,0.1143

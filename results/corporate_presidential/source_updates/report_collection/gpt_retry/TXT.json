@@ -1,0 +1,25 @@
+{
+ "company_id": "TXT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.textron.com/financial/financial-summary/default.aspx",
+   "https://www.textron.com/CorpResponsibility/corporate-responsibility-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.textron.com/assets/CR/2018/Textron_2018_Corporate_Responsibility_Report.pdf",
+    "title": "Textron 2018 Corporate Responsibility Report ([ti-defence.org](https://ti-defence.org/dci/wp-content/uploads/sites/2/2021/01/04-047_Textron_FINAL_ASSESSMENT_20210104_FINAL.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46845,
+  "output_tokens": 1413,
+  "web_search_calls": 5
+ },
+ "seconds": 38.7,
+ "error": "",
+ "at": "2026-11-19T16:54:41+00:00"
+}

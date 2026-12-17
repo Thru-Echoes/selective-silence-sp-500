@@ -1,0 +1,54 @@
+{
+ "company_id": "DLTR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.dollartree.com/investors/governance/governance-documents"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.dollartree.com/_assets/_fd0d41b4a32aecc0347fa9cf0c5191b6/dollartreeinfo/db/867/11707/file/Dollar_Tree_2026_Sustainability_Report.pdf",
+    "title": "2026 Sustainability and Social Impact Report — newest available; principally covers 2025. ([corporate.dollartree.com](https://corporate.dollartree.com/_assets/_fd0d41b4a32aecc0347fa9cf0c5191b6/dollartreeinfo/db/867/11707/file/Dollar_Tree_2026_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://corporate.dollartree.com/_assets/_fd0d41b4a32aecc0347fa9cf0c5191b6/dollartreeinfo/db/867/11407/file/DollarTree_SustainabilityReport_FullReport-FINAL.pdf",
+    "title": "2025 Sustainability and Social Impact Report — includes 2024 data and later developments. ([corporate.dollartree.com](https://corporate.dollartree.com/_assets/_fd0d41b4a32aecc0347fa9cf0c5191b6/dollartreeinfo/db/867/11407/file/DollarTree_SustainabilityReport_FullReport-FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://corporate.dollartree.com/_assets/_c3783a91fbc9dacf112990b7edd10a75/dollartreeinfo/db/867/10606/file/2024%2BSustainability%2BReport%2B%28FINAL%29.pdf",
+    "title": "2024 Sustainability and Social Impact Report — principally covers 2023. ([corporate.dollartree.com](https://corporate.dollartree.com/_assets/_c3783a91fbc9dacf112990b7edd10a75/dollartreeinfo/db/867/10606/file/2024%2BSustainability%2BReport%2B%28FINAL%29.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://corporate.dollartree.com/_assets/_d330e5c2a92eb06cf38c73d4c3848d22/dollartreeinfo/files/pages/dollartreeinfo/db/1130/content/2303-4212370_DTFD_8.5x11_final_bar_nav_5_%28spreads%29.pdf",
+    "title": "2023 Environmental and Social Sustainability Update — the company’s main report for fiscal 2022. ([dollartree.com](https://www.dollartree.com/file/general/Corporate_Sustainability_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://corporate.dollartree.com/_assets/_2134c3070eca39701fd20cb725ad3597/dollartreeinfo/db/1177/9112/pdf/Corporate_Sustainability_Report.pdf",
+    "title": "2022 Corporate Sustainability Report — covers 2021 progress. ([corporate.dollartree.com](https://corporate.dollartree.com/_assets/_2134c3070eca39701fd20cb725ad3597/dollartreeinfo/db/1177/9112/pdf/Corporate_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://corporate.dollartree.com/_assets/_b441017b29070d4d65e1f314347b6fa9/dollartreeinfo/db/1014/8467/file/Corporate_Sustainability_Report.pdf",
+    "title": "2021 Corporate Sustainability Report — principally covers 2020. ([corporate.dollartree.com](https://corporate.dollartree.com/_assets/_b441017b29070d4d65e1f314347b6fa9/dollartreeinfo/db/1014/8467/file/Corporate_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.scribd.com/document/563382765/2020-Corportate-Sustainability-Report",
+    "title": "2020 Corporate Sustainability Report — principally covers 2019; third-party copy, not a direct PDF. ([scribd.com](https://www.scribd.com/document/563382765/2020-Corportate-Sustainability-Report?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 65737,
+  "output_tokens": 2417,
+  "web_search_calls": 8
+ },
+ "seconds": 56.0,
+ "error": "",
+ "at": "2026-11-19T06:25:45+00:00"
+}

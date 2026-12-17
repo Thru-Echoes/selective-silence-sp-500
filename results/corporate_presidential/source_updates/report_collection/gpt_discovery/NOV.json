@@ -1,0 +1,55 @@
+{
+ "company_id": "NOV",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.nov.com/sustainability",
+   "https://www.nov.com/products-and-services/document-library"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.nov.com/about/sustainability/report/2025",
+    "title": "2025 Sustainability Report — newest available ([nov.com](https://www.nov.com/about/sustainability/report/2025))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://assets.nov.com/NCP4N68N/at/55c75rkj58chv5sqpzj8bpmh/2024_NOV_Sustainability_Report.pdf?v=20250411",
+    "title": "2024 Sustainability Report ([assets.nov.com](https://assets.nov.com/NCP4N68N/at/55c75rkj58chv5sqpzj8bpmh/2024_NOV_Sustainability_Report.pdf?v=20250411&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://assets.nov.com/NCP4N68N/at/8n33rw8hkx5nmkppxg9z5p4s/23-NOV-1470-2023_ESG_Report_Brochure_Design-FINAL-WEB.pdf",
+    "title": "2023 Sustainability Report ([assets.nov.com](https://assets.nov.com/NCP4N68N/at/8n33rw8hkx5nmkppxg9z5p4s/23-NOV-1470-2023_ESG_Report_Brochure_Design-FINAL-WEB.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://assets.nov.com/NCP4N68N/at/39rpsxj6g7wc3pkh8bwg8v/2022_NOV_Sustainability_Report.pdf",
+    "title": "2022 Sustainability Report ([assets.nov.com](https://assets.nov.com/NCP4N68N/at/39rpsxj6g7wc3pkh8bwg8v/2022_NOV_Sustainability_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.nov.com/-/media/nov/files/about/sustainability/2021-nov-sustainability-report.pdf",
+    "title": "2021 Sustainability Report ([nov.com](https://www.nov.com/-/media/nov/files/about/sustainability/2021-nov-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.nov.com/-/media/nov/files/about/sustainability/nov-sustainability-report.pdf",
+    "title": "2020 Sustainability Report ([nov.com](https://www.nov.com/-/media/nov/files/about/sustainability/nov-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.nov.com/-/media/nov/files/about/corporate-responsibility/environmental-social-and-governance-report.pdf",
+    "title": "Environmental, Social, and Governance Report — published in 2019; covers 2018 ([nov.com](https://www.nov.com/-/media/nov/files/about/corporate-responsibility/environmental-social-and-governance-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38146,
+  "output_tokens": 1341,
+  "web_search_calls": 4
+ },
+ "seconds": 25.5,
+ "error": "",
+ "at": "2026-11-19T06:24:27+00:00"
+}

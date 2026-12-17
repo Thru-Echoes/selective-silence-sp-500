@@ -1,0 +1,74 @@
+{
+ "company_id": "GILD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.gilead.com/company/annual-impact-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.gilead.com/-/media/files/pdfs/company/annual-impact-reports/2025-impact-report.pdf",
+    "title": "2025 Responsible Business and Impact Report ([gilead.com](https://www.gilead.com/-/media/files/pdfs/company/annual-impact-reports/2025-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.gilead.com/-/media/gileadcorpredesign/pdf/company/annual-esg-reports/2024-responsible-business-and-impact-report.pdf",
+    "title": "2024 Responsible Business and Impact Report ([gilead.com](https://www.gilead.com/-/media/gileadcorpredesign/pdf/company/annual-esg-reports/2024-responsible-business-and-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.gilead.com/-/media/gileadcorpredesign/pdf/company/annual-esg-reports/2023-environmental-social-governance-impact-report.pdf",
+    "title": "2023 Environmental, Social and Governance Impact Report ([gilead.com](https://www.gilead.com/company/annual-impact-reports))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.gilead.com/-/media/gileadcorpredesign/pdf/company/annual-esg-reports/2022-environmental-social-governance-impact-report.pdf",
+    "title": "2022 Environmental, Social and Governance Impact Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.gilead.com/-/media/gileadcorpredesign/pdf/company/annual-esg-reports/2021-gilead-yir_desktop.pdf",
+    "title": "Year in Review 2021"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.gilead.com/-/media/gileadcorpredesign/pdf/company/annual-esg-reports/2020-gilead-yir_desktop.pdf",
+    "title": "Year in Review 2020"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.gilead.com/-/media/gileadcorpredesign/pdf/company/annual-esg-reports/2019-gilead-yir_desktop.pdf",
+    "title": "Year in Review 2019 ([gilead.com](https://www.gilead.com/-/media/gileadcorpredesign/pdf/company/annual-esg-reports/2019-gilead-yir_desktop.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.gilead.com/-/media/gileadcorpredesign/pdf/company/annual-esg-reports/year-in-review-2018_desktop.pdf",
+    "title": "Year in Review 2018"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.gilead.com/-/media/gileadcorpredesign/pdf/company/annual-esg-reports/final-year-in-review-426.pdf",
+    "title": "Year in Review 2017 ([gilead.com](https://www.gilead.com/company/company-statements/2018/gilead-publishes-2017-year-in-review))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.gilead.com/-/media/gileadcorpredesign/pdf/company/annual-esg-reports/fullreport_gilead_yir2016-%288%29.pdf",
+    "title": "Year in Review 2016 ([gilead.com](https://www.gilead.com/company/company-statements/2017/gilead-publishes-year-in-review-2016))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.gilead.com/~/media/files/pdfs/other/h2_gil_csr_051116_final_web.pdf",
+    "title": "Corporate Social Responsibility Report 2015 ([gilead.com](https://www.gilead.com/~/media/files/pdfs/other/h2_gil_csr_051116_final_web.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 25663,
+  "output_tokens": 1660,
+  "web_search_calls": 4
+ },
+ "seconds": 27.3,
+ "error": "",
+ "at": "2026-11-19T06:16:59+00:00"
+}

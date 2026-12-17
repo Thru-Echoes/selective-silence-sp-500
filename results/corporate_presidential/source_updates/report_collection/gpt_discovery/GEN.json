@@ -1,0 +1,79 @@
+{
+ "company_id": "GEN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.gendigital.com/us/en/social-impact/social-impact-report/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://s25.q4cdn.com/670692841/files/doc_downloads/socialimpact/Gen-Social-Impact-Report-2026.pdf",
+    "title": "Gen FY26 Social Impact Report — newest available ([gendigital.com](https://www.gendigital.com/us/en/social-impact/social-impact-report/))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://s201.q4cdn.com/771113172/files/doc_downloads/2025/06/Gen-Social-Impact-Report-2025.pdf",
+    "title": "Gen 2025 Social Impact Report — linked by Gen; automated download returned 403 ([gendigital.com](https://www.gendigital.com/us/en/social-impact/social-impact-report/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s201.q4cdn.com/771113172/files/doc_downloads/ESG/2024/Gen_Social_Impact_Report_2024.pdf",
+    "title": "Gen 2024 Social Impact Report — linked by Gen; automated download returned 403 ([gendigital.com](https://www.gendigital.com/us/en/social-impact/social-impact-report/))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.gendigital.com/media/yapmccmd/gen-social-impact-report_final_30-jul-2023.pdf",
+    "title": "Gen 2023 Social Impact Report ([gendigital.com](https://www.gendigital.com/us/en/social-impact/social-impact-report/))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.nortonlifelock.com/content/dam/nortonlifelock/pdfs/corporate-responsibility/NortonLifeLock_FY22_ESG_Report.pdf",
+    "title": "NortonLifeLock 2022 ESG Report ([nortonlifelock.com](https://www.nortonlifelock.com/content/dam/nortonlifelock/pdfs/corporate-responsibility/NortonLifeLock_FY22_ESG_Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.nortonlifelock.com/content/dam/nortonlifelock/pdfs/corporate-responsibility/2021_NortonLifeLock_ESG_Report_1.pdf",
+    "title": "NortonLifeLock 2021 ESG Report ([nortonlifelock.com](https://www.nortonlifelock.com/content/dam/nortonlifelock/pdfs/corporate-responsibility/2021_NortonLifeLock_ESG_Report_1.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.nortonlifelock.com/content/dam/nortonlifelock/pdfs/corporate-responsibility/2020-corporate-responsibility-report-en.pdf",
+    "title": "NortonLifeLock 2020 Corporate Responsibility Report ([nortonlifelock.com](https://www.nortonlifelock.com/content/dam/nortonlifelock/pdfs/corporate-responsibility/2020-corporate-responsibility-report-en.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.nortonlifelock.com/content/dam/nortonlifelock/pdfs/corporate-responsibility/2019-corporate-responsibility-report-en.pdf",
+    "title": "Symantec 2019 Corporate Responsibility Report ([nortonlifelock.com](https://www.nortonlifelock.com/content/dam/nortonlifelock/pdfs/corporate-responsibility/2019-corporate-responsibility-report-en.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.nortonlifelock.com/content/dam/nortonlifelock/pdfs/reports/2018-corporate-responsibility-report-en.pdf",
+    "title": "Symantec 2018 Corporate Responsibility Report ([nortonlifelock.com](https://www.nortonlifelock.com/content/dam/nortonlifelock/pdfs/reports/2018-corporate-responsibility-report-en.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.nortonlifelock.com/content/dam/nortonlifelock/pdfs/corporate-responsibility/corporate-responisibility-reports-archive/2017-corporate-responsibility-report-en.pdf",
+    "title": "Symantec 2017 Corporate Responsibility Report ([nortonlifelock.com](https://www.nortonlifelock.com/content/dam/nortonlifelock/pdfs/corporate-responsibility/corporate-responisibility-reports-archive/2017-corporate-responsibility-report-en.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.symantec.com/content/dam/symantec/docs/other-resources/CR_REPORT_2016_Complete_092816.pdf",
+    "title": "Symantec 2016 Corporate Responsibility Report — historical company link; download could not be verified ([3blmedia.com](https://www.3blmedia.com/news/symantec-releases-2016-corporate-responsibility-report))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://d306pr3pise04h.cloudfront.net/attachments/cop_2015/219491/original/2015-corporate-responsibility-report-en-us.pdf?1450126298=",
+    "title": "Symantec 2015 Corporate Responsibility Report — UN Global Compact copy ([unglobalcompact.org](https://unglobalcompact.org/participation/report/cop/advanced/198301))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 72020,
+  "output_tokens": 3179,
+  "web_search_calls": 13
+ },
+ "seconds": 66.9,
+ "error": "",
+ "at": "2026-11-19T07:30:39+00:00"
+}

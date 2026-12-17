@@ -1,0 +1,59 @@
+{
+ "company_id": "COST",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.costco.com/f/-/sustainability-resources"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3A5c1ef75c-bc32-48ab-9696-a0f4993793b0/original/as/costco-sustainability-report-2025.pdf",
+    "title": "2025 Annual Sustainability Report — newest available ([gdx-assets.costco.com](https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3A5c1ef75c-bc32-48ab-9696-a0f4993793b0/original/as/costco-sustainability-report-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://manuals.plus/m/551a0e6f585b793eff57ff1959625eb00a47eb1867309b7fa40b0ebf2111648e.pdf",
+    "title": "Sustainability Commitment 2024 — third-party PDF copy ([manuals.plus](https://manuals.plus/m/551a0e6f585b793eff57ff1959625eb00a47eb1867309b7fa40b0ebf2111648e))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://manuals.plus/m/9954e8862ec49eaa914d1445e7bd83d1760d77695053b49823a08b95b5fc8071.pdf",
+    "title": "Sustainability Commitment 2023 — third-party PDF copy ([manuals.plus](https://manuals.plus/m/9954e8862ec49eaa914d1445e7bd83d1760d77695053b49823a08b95b5fc8071))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://manuals.plus/m/e69c39895007ace41f5fb4b581da5985b87a542e5d26454a427cce619492e2d2.pdf",
+    "title": "Sustainability Commitment 2022 — third-party PDF copy ([manuals.plus](https://manuals.plus/m/e69c39895007ace41f5fb4b581da5985b87a542e5d26454a427cce619492e2d2))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://manuals.plus/m/0d2524d3b044145f80f053b095e3830871b6221bf3817851559bd400f016dceb.pdf",
+    "title": "Sustainability Commitment 2021 — third-party PDF copy ([manuals.plus](https://manuals.plus/m/0d2524d3b044145f80f053b095e3830871b6221bf3817851559bd400f016dceb.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://manuals.plus/m/2b6d1bb42dfd8f11ee1309502598f86b03e2aeb9491baa1c3d8d485188f4b13a.pdf",
+    "title": "Sustainability Commitment: 2019 Update — third-party PDF copy ([manuals.plus](https://manuals.plus/m/2b6d1bb42dfd8f11ee1309502598f86b03e2aeb9491baa1c3d8d485188f4b13a))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3A39cbd727-df03-4f33-b82e-54e985edf455/original/as/costco-sustainability-commitment-2018",
+    "title": "Sustainability Commitment 2018 ([gdx-assets.costco.com](https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3A39cbd727-df03-4f33-b82e-54e985edf455/original/as/costco-sustainability-commitment-2018))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://kosri.com/post_file_download.cm?c=YTo1OntzOjEwOiJib2FyZF9jb2RlIjtzOjIyOiJiMjAyMzA2MjZlZjBhZjBmNWVhZDc0IjtzOjk6InBvc3RfY29kZSI7czoyMjoicDIwMjMwNzE3NzUyZWIwMDAwN2VmYyI7czo5OiJmaWxlX2NvZGUiO3M6MjI6InAyMDIzMDcxNzA2MThkZmFlMTU1ODQiO3M6MTk6InBvc3RfZG93bmxvYWRfdG9rZW4iO3M6MTM6IjZhMGFkZmMwZjEyNTAiO3M6MTE6Im1lbWJlcl9jb2RlIjtOO30%3D",
+    "title": "Sustainability Report 2015 — third-party PDF copy ([kosri.com](https://kosri.com/post_file_download.cm?c=YTo1OntzOjEwOiJib2FyZF9jb2RlIjtzOjIyOiJiMjAyMzA2MjZlZjBhZjBmNWVhZDc0IjtzOjk6InBvc3RfY29kZSI7czoyMjoicDIwMjMwNzE3NzUyZWIwMDAwN2VmYyI7czo5OiJmaWxlX2NvZGUiO3M6MjI6InAyMDIzMDcxNzA2MThkZmFlMTU1ODQiO3M6MTk6InBvc3RfZG93bmxvYWRfdG9rZW4iO3M6MTM6IjZhMGFkZmMwZjEyNTAiO3M6MTE6Im1lbWJlcl9jb2RlIjtOO30%3D))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 116749,
+  "output_tokens": 3390,
+  "web_search_calls": 18
+ },
+ "seconds": 114.3,
+ "error": "",
+ "at": "2026-11-19T06:35:15+00:00"
+}

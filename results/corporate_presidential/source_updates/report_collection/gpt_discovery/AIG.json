@@ -1,0 +1,69 @@
+{
+ "company_id": "AIG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.aig.com/home/about/corporate-responsibility/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-sustainability-report-2025.pdf.coredownload.pdf",
+    "title": "2025 Sustainability Report — newest available ([aig.com](https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-sustainability-report-2025.pdf.coredownload.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-sustainability-report-2024.pdf",
+    "title": "2024 Sustainability Report ([aig.com](https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-sustainability-report-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-sustainability-report-2023.pdf",
+    "title": "2023 Sustainability Report ([aig.com](https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-sustainability-report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-esg-report_2022.pdf",
+    "title": "2022 ESG Report ([aig.com](https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-esg-report_2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-esg-report_2021.pdf",
+    "title": "2021 Environmental, Social and Governance Report ([aig.com](https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-esg-report_2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-environmental-social-and-governance-report_2020.pdf",
+    "title": "2020 Environmental, Social and Governance Report ([aig.com](https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-environmental-social-and-governance-report_2020.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-climate-related-financial-disclosures-report_2019.pdf",
+    "title": "2019 Climate-Related Financial Disclosure Report ([aig.com](https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-climate-related-financial-disclosures-report_2019.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-climate-related-financial-disclosures-report_2018.pdf",
+    "title": "2018 Climate-Related Financial Disclosures Report ([aig.com](https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-climate-related-financial-disclosures-report_2018.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-corporate-citizenship-report_2017.pdf.coredownload.pdf",
+    "title": "2017 Corporate Citizenship Report ([aig.com](https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-corporate-citizenship-report_2017.pdf.coredownload.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-corporate-citizenship-report_2015.pdf",
+    "title": "2015 Corporate Citizenship Report ([aig.com](https://www.aig.com/content/dam/aig/america-canada/us/documents/about-us/report/aig-corporate-citizenship-report_2015.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 68706,
+  "output_tokens": 2031,
+  "web_search_calls": 8
+ },
+ "seconds": 55.8,
+ "error": "",
+ "at": "2026-11-19T06:33:34+00:00"
+}

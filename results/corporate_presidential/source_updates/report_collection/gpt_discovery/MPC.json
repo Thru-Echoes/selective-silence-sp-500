@@ -1,0 +1,74 @@
+{
+ "company_id": "MPC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.marathonpetroleum.com/Sustainability/Reports-and-Policies/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.marathonpetroleum.com/content/documents/Responsibility/Sustainability_Report/2025_SustainabilityReport.pdf",
+    "title": "2025 Sustainability Report — newest available ([marathonpetroleum.com](https://www.marathonpetroleum.com/Newsroom/Company-News/Marathon-and-MPLX-publish-reports-on-sustainability-and-climate-related-scenarios-1/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.marathonpetroleum.com/content/documents/Responsibility/Sustainability_Report/2024_SustainabilityReport.pdf",
+    "title": "2024 Sustainability Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.marathonpetroleum.com/content/documents/Responsibility/Sustainability_Report/2023_SustainabilityReport.pdf",
+    "title": "2023 Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2022.pdf",
+    "title": "2022 Sustainability Report ([responsibilityreports.com](https://www.responsibilityreports.com/Company/marathon-petroleum-corporation))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2021.pdf",
+    "title": "2021 Sustainability Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2020.pdf",
+    "title": "2020 Sustainability Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2019.pdf",
+    "title": "2019 Sustainability Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2018.pdf",
+    "title": "2018 Sustainability Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2017.pdf",
+    "title": "2017 Citizenship Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2016.pdf",
+    "title": "2016 Citizenship Report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2015.pdf",
+    "title": "2015 Citizenship Report — archived link returned 410 when checked ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2015.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57382,
+  "output_tokens": 2669,
+  "web_search_calls": 9
+ },
+ "seconds": 59.7,
+ "error": "",
+ "at": "2026-11-19T04:22:07+00:00"
+}

@@ -1,0 +1,24 @@
+{
+ "company_id": "APO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.apollo.com/impact/transparency-reporting"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://www.apollo.com/~/media/Files/A/Apollo-V2/documents/apollo-2019-esg-report.pdf",
+    "title": "Turning Challenges into Opportunities: 2019 ESG Annual Report (legacy PDF link; current availability unverified) ([apollo.com](https://www.apollo.com/content/dam/apolloaem/documents/governance/memorandum-from-wilmer-hale.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46742,
+  "output_tokens": 1221,
+  "web_search_calls": 5
+ },
+ "seconds": 32.4,
+ "error": "",
+ "at": "2026-11-19T16:55:31+00:00"
+}

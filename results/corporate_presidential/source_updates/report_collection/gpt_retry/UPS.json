@@ -1,0 +1,29 @@
+{
+ "company_id": "UPS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.ups.com/us/en/our-impact/reporting.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://www.ups.com/assets/resources/media/knowledge-center/UPS_2017_SR.pdf",
+    "title": "UPS 2017 Corporate Sustainability Progress Report ([ups.com](https://www.ups.com/assets/resources/media/knowledge-center/UPS_2017_SR.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://about.ups.com/us/en/our-impact/ups-sustainability-and-community-impact-report.html",
+    "title": "2025 Sustainability and Community Impact Report (web report) ([about.ups.com](https://about.ups.com/us/en/our-impact/ups-sustainability-and-community-impact-report.html))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 83188,
+  "output_tokens": 2253,
+  "web_search_calls": 13
+ },
+ "seconds": 57.3,
+ "error": "",
+ "at": "2026-11-19T10:36:14+00:00"
+}

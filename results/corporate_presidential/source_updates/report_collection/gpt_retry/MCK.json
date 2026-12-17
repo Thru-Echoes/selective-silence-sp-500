@@ -1,0 +1,49 @@
+{
+ "company_id": "MCK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.mckesson.com/about-mckesson/impact/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.mckesson.com/siteassets/documents/mck/fy18-mckesson-corporate-responsibility-report/",
+    "title": "Fiscal 2018 Corporate Responsibility Report ([mckesson.com](https://www.mckesson.com/siteassets/documents/mck/fy18-mckesson-corporate-responsibility-report/))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.mckesson.com/siteassets/documents/about-mckesson/corporate-citizenship/fy19-mckesson-corporate-responsibility-report/fy19-mckesson-corporate-responsibility-report/",
+    "title": "FY19 Corporate Responsibility Report ([mckesson.com](https://www.mckesson.com/siteassets/documents/about-mckesson/corporate-citizenship/fy19-mckesson-corporate-responsibility-report/fy19-mckesson-corporate-responsibility-report/))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.mckesson.com/siteassets/pages/about-us/newsroom/press-releases/photos/mck-fy20-cr-report/",
+    "title": "Fiscal 2020 Corporate Responsibility Report ([mckesson.com](https://www.mckesson.com/siteassets/pages/about-us/newsroom/press-releases/photos/mck-fy20-cr-report/))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.mckesson.com/uploadedFiles/McKessoncom/Content/_Documents/About_McKesson/McKesson%20FY22%20FY23%20Impact%20Report.pdf",
+    "title": "FY22–FY23 Impact Report; the original company PDF link was found in the release, but current access could not be verified. ([cts.businesswire.com](https://cts.businesswire.com/ct/CT?anchor=here&esheet=53419989&id=smartlink&index=1&lan=en-US&md5=db8d2fa308b87cf4adbe3e879f63d9fc&newsitemid=20230614032100&url=https://www.mckesson.com/uploadedFiles/McKessoncom/Content/_Documents/About_McKesson/McKesson%2520FY22%2520FY23%2520Impact%2520Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.mckesson.com/uploadedFiles/McKessoncom/Content/_Documents/About_McKesson/McKesson%20FY22%20FY23%20Impact%20Report.pdf",
+    "title": "FY22–FY23 Impact Report; the same report covers both years. Current access to the original PDF link could not be verified. ([cts.businesswire.com](https://cts.businesswire.com/ct/CT?anchor=here&esheet=53419989&id=smartlink&index=1&lan=en-US&md5=db8d2fa308b87cf4adbe3e879f63d9fc&newsitemid=20230614032100&url=https://www.mckesson.com/uploadedFiles/McKessoncom/Content/_Documents/About_McKesson/McKesson%2520FY22%2520FY23%2520Impact%2520Report.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.mckesson.ca/documents/265942/0/FY25%2BMcKesson%2BImpact%2BReport.pdf/4043f5cc-e3c1-cd6b-610e-005fe8c7d55c?t=1753214814191",
+    "title": "FY25 McKesson Impact Report; supplied company PDF link, but current access could not be verified."
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 72485,
+  "output_tokens": 2322,
+  "web_search_calls": 11
+ },
+ "seconds": 54.2,
+ "error": "",
+ "at": "2026-11-19T10:37:51+00:00"
+}

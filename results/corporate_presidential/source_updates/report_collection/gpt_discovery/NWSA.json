@@ -1,0 +1,64 @@
+{
+ "company_id": "NWSA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://newscorp.com/news-corp-sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://newscorp.com/wp-content/uploads/2026/10/News-Corp-2026-Social-Impact-Report-1a.pdf",
+    "title": "2026 Social Impact Report — newest available ([newscorp.com](https://newscorp.com/wp-content/uploads/2026/10/News-Corp-2026-Social-Impact-Report-1a.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://newscorp.com/wp-content/uploads/2026/01/News-Corp_2025-ESG-Report_1.pdf",
+    "title": "2025 Environmental, Social and Governance Report ([newscorp.com](https://newscorp.com/wp-content/uploads/2026/01/News-Corp_2025-ESG-Report_1.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://newscorp.com/wp-content/uploads/2024/10/News-Corp-ESG-2024_FINAL.pdf",
+    "title": "2024 Environmental, Social and Governance Report ([newscorp.com](https://newscorp.com/wp-content/uploads/2024/10/News-Corp-ESG-2024_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://newscorp.com/wp-content/uploads/2023/10/News-Corp-2023-ESG-Report.pdf",
+    "title": "2023 Environmental, Social and Governance Report ([newscorp.com](https://newscorp.com/wp-content/uploads/2023/10/News-Corp-2023-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://newscorp.com/wp-content/uploads/2022/10/News-Corp-2022-ESG-Report.pdf",
+    "title": "2022 Environmental, Social and Governance Report — its GRI index states the reporting period is fiscal 2021 ([newscorp.com](https://newscorp.com/wp-content/uploads/2022/10/News-Corp-2022-ESG-Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://newscorp.com/wp-content/uploads/2021/10/News-Corp-2021-ESG-Report.pdf",
+    "title": "2021 Environmental, Social and Governance Report ([newscorp.com](https://newscorp.com/wp-content/uploads/2021/10/News-Corp-2021-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.news.co.uk/app/uploads/2022/02/NewsCorp_CarbonFootprintFY20-2.pdf",
+    "title": "News Corp’s Carbon Footprint — Fiscal 2020 ([news.co.uk](https://www.news.co.uk/app/uploads/2022/02/NewsCorp_CarbonFootprintFY20-2.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://newscorp.com/wp-content/uploads/2020/06/newscorp_carbonfootprintfy19-2.pdf",
+    "title": "News Corp’s Carbon Footprint — FY2019 ([newscorp.com](https://newscorp.com/wp-content/uploads/2020/06/newscorp_carbonfootprintfy19-2.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://newscorp.com/wp-content/uploads/2018/04/newscorp_carbonfootprintfy17.pdf",
+    "title": "News Corp’s Carbon Footprint — FY2017 ([newscorp.com](https://newscorp.com/wp-content/uploads/2018/04/newscorp_carbonfootprintfy17.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 52222,
+  "output_tokens": 2015,
+  "web_search_calls": 7
+ },
+ "seconds": 38.4,
+ "error": "",
+ "at": "2026-11-19T06:09:42+00:00"
+}

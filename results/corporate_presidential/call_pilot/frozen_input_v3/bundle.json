@@ -1,0 +1,154 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "P3",
+  "run_id": "corporate_presidential/call_pilot/frozen_input_v3",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "3bccc00ed7a49e801ad6f630bea551e5a6f274c5",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "pool_outside_repository",
+      "path": "reap_data:call_pilot/input_pool_v3/pool.jsonl",
+      "sha256": "ad5df04d089ff6237eb77af103838beb7e76944141c5e1f856b75352456ac9b5",
+      "n_rows": 26022
+    },
+    {
+      "role": "relevance_labels",
+      "path": "results/corporate_presidential/call_pilot/relevance/full_v3/labels.csv.gz",
+      "sha256": "b3bde40068bad06e9cede560eddd2c587bd7a707ad1f5f8e7afcf3bdf3a668e1",
+      "n_rows": null
+    }
+  ],
+  "outputs": [
+    {
+      "role": "frozen_input",
+      "path": "results/corporate_presidential/call_pilot/frozen_input_v3/frozen_input.csv.gz",
+      "sha256": "c2559e397065419c260ce9a55f599d773ecec86add124b1e3f9ba6b2c10a6109",
+      "n_rows": 10089
+    },
+    {
+      "role": "summary",
+      "path": "results/corporate_presidential/call_pilot/frozen_input_v3/summary.json",
+      "sha256": "32c669e8fb7a7a4763e81cda8ff243134506734a0ded186197cd071064e415b0",
+      "n_rows": null
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/frozen_input_v3/README.md",
+      "sha256": "e50d055f441da0f8d914f5fc13a96c2eab28f2533c8843b798ffddd50d545ce4",
+      "n_rows": null
+    },
+    {
+      "role": "rows_smoke-1000-v3",
+      "path": "results/corporate_presidential/call_pilot/frozen_input_v3/rows_smoke-1000-v3.csv",
+      "sha256": "3148344ce8d3c955417bd8730a664ac6dd08c07580e8481f39fc26fce8375dec",
+      "n_rows": 1000
+    },
+    {
+      "role": "rows_smoke-2000-v3",
+      "path": "results/corporate_presidential/call_pilot/frozen_input_v3/rows_smoke-2000-v3.csv",
+      "sha256": "97bff7db552aabc030e8cd11eca53411c03bb5691b1e44a7db425538a6ce2373",
+      "n_rows": 2000
+    },
+    {
+      "role": "rows_2026-11-20-v3",
+      "path": "results/corporate_presidential/call_pilot/frozen_input_v3/rows_2026-11-20-v3.csv",
+      "sha256": "e8f7559b3200efd4df3d93510431504c06f4942c6dbf464f2e32f4d00c71cab9",
+      "n_rows": 5000
+    },
+    {
+      "role": "embeddings:e5_large_v2",
+      "path": "reap_cache:call_pilot_frozen_v3/e5_large_v2/embeddings.npy",
+      "sha256": "870ebb064134817862f17f8feac9ada336c3992e0b461c75bd21ffb075cd0edf",
+      "n_rows": 10089
+    },
+    {
+      "role": "embeddings:openai_3_large",
+      "path": "reap_cache:call_pilot_frozen_v3/openai_3_large/embeddings.npy",
+      "sha256": "8fcd321aab3e639b87ba1adae7853f97f204b39e802269079b13a8087058a367",
+      "n_rows": 10089
+    }
+  ],
+  "config": {
+    "build": "v3",
+    "cleaning_rule": "cp-clean-v3",
+    "cap_per_parent": 5,
+    "cap_salt": "frozen-cap-v0",
+    "relevant_values": [
+      "both",
+      "climate",
+      "energy"
+    ],
+    "relevance_model": "gpt-6.1-terra",
+    "encoders": [
+      {
+        "key": "e5_large_v2",
+        "model": "intfloat/e5-large-v2",
+        "provider": "local",
+        "revision": "f169b11e22de13617baa190a028a32f3493550b6",
+        "prefix": "query: ",
+        "max_tokens": 512,
+        "role": "candidate",
+        "note": "The AI-art case study's encoder (1,024 dimensions), with its 'query: ' prefix."
+      },
+      {
+        "key": "openai_3_large",
+        "model": "text-embedding-3-large",
+        "provider": "openai",
+        "revision": "api",
+        "prefix": "",
+        "max_tokens": 8191,
+        "role": "candidate",
+        "note": "OpenAI's largest embedding model (3,072 dimensions); rejects, never cuts, longer inputs."
+      }
+    ],
+    "snapshot_sizes": {
+      "smoke-1000-v3": 1000,
+      "smoke-2000-v3": 2000,
+      "2026-11-20-v3": 5000
+    },
+    "sample_rule": "presidential up to a third; calls spread evenly across companies; salted-hash order",
+    "sample_salts": {
+      "smoke-1000-v3": "reap-sample-smoke-1000",
+      "smoke-2000-v3": "reap-sample-smoke-2000",
+      "2026-11-20-v3": "reap-sample-2026-11-20"
+    }
+  },
+  "seeds": [],
+  "models": [
+    {
+      "provider": "openai",
+      "requested_model": "text-embedding-3-large",
+      "reported_models": [
+        "text-embedding-3-large"
+      ],
+      "settings": {
+        "batch_size": 128,
+        "dimensions": "model default"
+      },
+      "n_calls": 79,
+      "prompt_tokens": 2130083,
+      "completion_tokens": 0,
+      "reasoning_tokens": 0
+    }
+  ],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T17:04:12.945912Z",
+  "finished_at": "2026-11-20T17:22:40.102618Z"
+}

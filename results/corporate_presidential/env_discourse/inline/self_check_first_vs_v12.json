@@ -1,0 +1,76 @@
+{
+ "check": "first pass (v1.1) against the v1.2 re-code, all passages",
+ "passages": 2313,
+ "note": "the two codings use different codebook versions; disagreement mixes drift and the v1.2 definitions",
+ "by_field": {
+  "env_role": {
+   "agreement": 0.66,
+   "kappa": 0.483
+  },
+  "specificity": {
+   "agreement": 0.636,
+   "kappa": 0.546
+  },
+  "time_frame": {
+   "agreement": 0.594,
+   "kappa": 0.465
+  },
+  "framing": {
+   "agreement": 0.526,
+   "kappa": 0.477
+  },
+  "agency": {
+   "agreement": 0.811,
+   "kappa": 0.679
+  },
+  "policy_reference": {
+   "agreement": 0.891,
+   "kappa": 0.738
+  },
+  "claim_cues": {
+   "agreement": 0.899,
+   "kappa": 0.572
+  },
+  "recast_as_efficiency": {
+   "agreement": 0.92,
+   "kappa": 0.254
+  }
+ },
+ "env_role_first_by_v12": {
+  "boilerplate": {
+   "boilerplate": 6,
+   "central": 1,
+   "no_environmental_content": 2,
+   "one_value_among_several": 9,
+   "passing": 71
+  },
+  "central": {
+   "boilerplate": 2,
+   "central": 758,
+   "no_environmental_content": 0,
+   "one_value_among_several": 243,
+   "passing": 134
+  },
+  "no_environmental_content": {
+   "boilerplate": 0,
+   "central": 0,
+   "no_environmental_content": 8,
+   "one_value_among_several": 1,
+   "passing": 20
+  },
+  "one_value_among_several": {
+   "boilerplate": 3,
+   "central": 45,
+   "no_environmental_content": 0,
+   "one_value_among_several": 106,
+   "passing": 127
+  },
+  "passing": {
+   "boilerplate": 1,
+   "central": 11,
+   "no_environmental_content": 28,
+   "one_value_among_several": 88,
+   "passing": 649
+  }
+ }
+}

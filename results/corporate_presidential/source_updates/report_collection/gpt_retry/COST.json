@@ -1,0 +1,45 @@
+{
+ "company_id": "COST",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.costco.com/f/-/sustainability-resources",
+   "https://www.costco.com/sustainability-introduction.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3A39cbd727-df03-4f33-b82e-54e985edf455/original/as/costco-sustainability-commitment-2018",
+    "title": "2018 Sustainability Commitment"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://mobilecontent.costco.com/live/resource/img/static-us-landing-pages/2019_Sustainability_Archive.pdf",
+    "title": "2019 Sustainability Commitment"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://mobilecontent.costco.com/live/resource/img/static-us-landing-pages/Master-Commitment-2022.pdf",
+    "title": "2022 Sustainability Commitment"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://mobilecontent.costco.com/live/resource/img/23w10059/costcos-consolidated-commitment-2023.pdf",
+    "title": "2023 Sustainability Commitment"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://mobilecontent.costco.com/staging/resource/img/25w03130/Costco_Consolidated_2024_v01.pdf",
+    "title": "2024 Sustainability Commitment"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 96519,
+  "output_tokens": 2310,
+  "web_search_calls": 14
+ },
+ "seconds": 63.2,
+ "error": "",
+ "at": "2026-11-19T10:34:33+00:00"
+}

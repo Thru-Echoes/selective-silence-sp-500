@@ -1,0 +1,24 @@
+{
+ "company_id": "LYB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.lyondellbasell.com/en/sustainability/reporting/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://www.lyondellbasell.com/globalassets/sustainability/2019_sustainability_report.pdf",
+    "title": "2019 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 25916,
+  "output_tokens": 751,
+  "web_search_calls": 3
+ },
+ "seconds": 18.1,
+ "error": "",
+ "at": "2026-11-19T10:03:25+00:00"
+}

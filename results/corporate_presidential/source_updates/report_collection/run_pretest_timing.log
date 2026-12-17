@@ -1,0 +1,50 @@
+START preflight --models gpt-6.1-terra gpt-6.2-sol 2026-11-19T05:28:15+00:00
+END preflight --models gpt-6.1-terra gpt-6.2-sol exit 0 10s
+START discover-gpt --sample pretest_canary --model gpt-6.1-terra --workers 4 --max-usd 6.00 2026-11-19T05:28:25+00:00
+END discover-gpt --sample pretest_canary --model gpt-6.1-terra --workers 4 --max-usd 6.00 exit 0 53s
+START harvest --workers 8 2026-11-19T05:29:18+00:00
+END harvest --workers 8 exit 0 3s
+START fetch --workers 8 2026-11-19T05:29:21+00:00
+END fetch --workers 8 exit 0 96s
+START verify --model gpt-6.1-terra --workers 8 --max-usd 5.80 2026-11-19T05:30:57+00:00
+END verify --model gpt-6.1-terra --workers 8 --max-usd 5.80 exit 0 19s
+START probe-missing --sample pretest_canary --workers 8 2026-11-19T05:31:16+00:00
+END probe-missing --sample pretest_canary --workers 8 exit 0 50s
+START fetch --workers 8 2026-11-19T05:32:05+00:00
+END fetch --workers 8 exit 0 0s
+START verify --model gpt-6.1-terra --workers 8 --max-usd 5.69 2026-11-19T05:32:05+00:00
+END verify --model gpt-6.1-terra --workers 8 --max-usd 5.69 exit 0 0s
+START retry-gpt --sample pretest_canary --model gpt-6.2-sol --workers 4 --max-usd 5.69 2026-11-19T05:32:06+00:00
+END retry-gpt --sample pretest_canary --model gpt-6.2-sol --workers 4 --max-usd 5.69 exit 0 102s
+START harvest --workers 8 2026-11-19T05:33:48+00:00
+END harvest --workers 8 exit 0 3s
+START fetch --workers 8 2026-11-19T05:33:51+00:00
+END fetch --workers 8 exit 0 8s
+START verify --model gpt-6.1-terra --workers 8 --max-usd 5.18 2026-11-19T05:33:58+00:00
+END verify --model gpt-6.1-terra --workers 8 --max-usd 5.18 exit 0 1s
+START summary --sample pretest_canary 2026-11-19T05:33:59+00:00
+END summary --sample pretest_canary exit 0 0s
+START discover-gpt --sample pretest --model gpt-6.1-terra --workers 4 --max-usd 5.18 2026-11-19T05:33:59+00:00
+END discover-gpt --sample pretest --model gpt-6.1-terra --workers 4 --max-usd 5.18 exit 0 48s
+START harvest --workers 8 2026-11-19T05:34:47+00:00
+END harvest --workers 8 exit 0 6s
+START fetch --workers 8 2026-11-19T05:34:53+00:00
+END fetch --workers 8 exit 0 80s
+START verify --model gpt-6.1-terra --workers 8 --max-usd 4.97 2026-11-19T05:36:14+00:00
+END verify --model gpt-6.1-terra --workers 8 --max-usd 4.97 exit 0 10s
+START probe-missing --sample pretest --workers 8 2026-11-19T05:36:24+00:00
+END probe-missing --sample pretest --workers 8 exit 0 49s
+START fetch --workers 8 2026-11-19T05:37:12+00:00
+END fetch --workers 8 exit 0 17s
+START verify --model gpt-6.1-terra --workers 8 --max-usd 4.92 2026-11-19T05:37:29+00:00
+END verify --model gpt-6.1-terra --workers 8 --max-usd 4.92 exit 0 1s
+START retry-gpt --sample pretest --model gpt-6.2-sol --workers 4 --max-usd 4.92 2026-11-19T05:37:30+00:00
+END retry-gpt --sample pretest --model gpt-6.2-sol --workers 4 --max-usd 4.92 exit 0 72s
+START harvest --workers 8 2026-11-19T05:38:42+00:00
+END harvest --workers 8 exit 0 3s
+START fetch --workers 8 2026-11-19T05:38:44+00:00
+END fetch --workers 8 exit 0 8s
+START verify --model gpt-6.1-terra --workers 8 --max-usd 4.35 2026-11-19T05:38:52+00:00
+END verify --model gpt-6.1-terra --workers 8 --max-usd 4.35 exit 0 4s
+START summary --sample pretest 2026-11-19T05:38:56+00:00
+END summary --sample pretest exit 0 0s

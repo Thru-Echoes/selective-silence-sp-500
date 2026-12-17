@@ -1,0 +1,25 @@
+{
+ "company_id": "PNW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.pinnaclewest.com/corporate-responsibility/default.aspx",
+   "https://www.pinnaclewest.com/corporate-responsibility/Metrics-and-Reporting/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s22.q4cdn.com/464697698/files/doc_downloads/2025/09/2410017-2025-CRR_WebSecure.pdf",
+    "title": "2025 Corporate Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55190,
+  "output_tokens": 1421,
+  "web_search_calls": 7
+ },
+ "seconds": 36.6,
+ "error": "",
+ "at": "2026-11-19T10:22:09+00:00"
+}

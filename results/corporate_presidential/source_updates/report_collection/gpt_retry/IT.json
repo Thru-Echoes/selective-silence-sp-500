@@ -1,0 +1,27 @@
+{
+ "company_id": "IT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://emtemp.gcom.cloud/ngw/globalassets/en/about/documents/2022-gartner-corporate-responsibility-report.pdf",
+    "title": "2022 Corporate Responsibility Report ([investor.gartner.com](https://investor.gartner.com/system/files-encrypted/nasdaq_kms/assets/2024/04/30/5-54-25/IT%20Intro%20Investor%20Presentation%201q24.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://emt.gartnerweb.com/ngw/globalassets/en/about/documents/2023-gartner-corporate-responsibility-report.pdf",
+    "title": "2023 Corporate Responsibility Report ([investor.gartner.com](https://investor.gartner.com/static-files/8148bbbc-82c8-4b48-9422-b7b36592048f?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 64651,
+  "output_tokens": 1862,
+  "web_search_calls": 10
+ },
+ "seconds": 54.0,
+ "error": "",
+ "at": "2026-11-19T16:54:04+00:00"
+}

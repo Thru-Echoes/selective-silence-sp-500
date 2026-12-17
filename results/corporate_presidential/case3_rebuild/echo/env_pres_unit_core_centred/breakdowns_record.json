@@ -1,0 +1,11 @@
+{
+ "schema_version": "1.0",
+ "map": "env_pres_unit_core_centred",
+ "added_after_first_results": true,
+ "min_passages_per_side": 10,
+ "sectors": "company_set.csv",
+ "weights": "inverse inclusion probability of the environmental-language sample",
+ "intervals": "2.5 and 97.5 percentiles of 1000 bootstrap draws of documents",
+ "built_at_utc": "2026-11-23T23:55:46+00:00",
+ "code_commit": "452aee93e2ad6ec82aaa9019811eeeb72d22bb8d"
+}

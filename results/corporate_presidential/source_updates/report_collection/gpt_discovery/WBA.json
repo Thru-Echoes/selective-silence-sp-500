@@ -1,0 +1,75 @@
+{
+ "company_id": "WBA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://archives.walgreensbootsalliance.com/TreeBrowse.aspx?field=RefNo&key=WBA%2F10%2F1&src=CalmView.Catalog",
+   "https://corporate.walgreens.com/impact/impact-library/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.walgreens.com/wp-content/uploads/2026/03/Walgreens-Impact-Report_FY25.pdf",
+    "title": "2025 Impact Report — Walgreens Co.; narrower scope than the earlier WBA-wide reports ([corporate.walgreens.com](https://corporate.walgreens.com/wp-content/uploads/2026/03/Walgreens-Impact-Report_FY25.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://corporate.walgreens.com/wp-content/uploads/2025/08/Impact-Report-2024.pdf",
+    "title": "Environmental, Social and Governance Impact Report 2024 — newest WBA-wide report found ([corporate.walgreens.com](https://corporate.walgreens.com/wp-content/uploads/2025/08/Impact-Report-2024.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.walgreensbootsalliance.com/sites/www/files/asset/2023-esg-report.pdf",
+    "title": "Environmental, Social and Governance Report 2023 ([walgreensbootsalliance.com](https://www.walgreensbootsalliance.com/sites/www/files/asset/2023-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.walgreensbootsalliance.com/sites/www/files/asset/2022-esg-report_0.pdf",
+    "title": "Environmental, Social and Governance Report 2022 ([walgreensbootsalliance.com](https://www.walgreensbootsalliance.com/sites/www/files/asset/2022-esg-report_0.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.walgreensbootsalliance.com/sites/www/files/asset/Walgreens-Boots-Alliance-2021-ESG-Report_0.pdf",
+    "title": "Environmental, Social and Governance Report 2021 ([walgreensbootsalliance.com](https://www.walgreensbootsalliance.com/sites/www/files/asset/Walgreens-Boots-Alliance-2021-ESG-Report_0.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.walgreensbootsalliance.com/sites/www/files/asset/Walgreens-Boots-Alliance-2020-Corporate-Responsibility-Report.pdf",
+    "title": "Corporate Social Responsibility Report 2020 ([walgreensbootsalliance.com](https://www.walgreensbootsalliance.com/sites/www/files/asset/Walgreens-Boots-Alliance-2020-Corporate-Responsibility-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.walgreensbootsalliance.com/sites/www/files/asset/Walgreens-Boots-Alliance-2019-Corporate-Social-Responsibility-Report_2.pdf",
+    "title": "Corporate Social Responsibility Report 2019 ([walgreensbootsalliance.com](https://www.walgreensbootsalliance.com/sites/www/files/asset/Walgreens-Boots-Alliance-2019-Corporate-Social-Responsibility-Report_2.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/w/NASDAQ_WBA_2018.pdf",
+    "title": "Corporate Social Responsibility Report 2018 — third-party PDF ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/w/NASDAQ_WBA_2018.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/w/NASDAQ_WBA_2017.pdf",
+    "title": "Corporate Social Responsibility Report 2017 — third-party PDF ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/w/NASDAQ_WBA_2017.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/w/NASDAQ_WBA_2016.pdf",
+    "title": "Corporate Social Responsibility Report 2016 — third-party PDF ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/w/NASDAQ_WBA_2016.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sustainabilityreports.com/walgreens-boots-alliance/2015/corporate-social-responsibility-report",
+    "title": "Corporate Social Responsibility Report 2015 — third-party report download page; direct PDF not found ([sustainabilityreports.com](https://www.sustainabilityreports.com/walgreens-boots-alliance/2015/corporate-social-responsibility-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 78703,
+  "output_tokens": 2450,
+  "web_search_calls": 11
+ },
+ "seconds": 65.0,
+ "error": "",
+ "at": "2026-11-19T04:17:01+00:00"
+}

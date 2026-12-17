@@ -1,0 +1,29 @@
+{
+ "company_id": "VTRS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.viatris.com/en/about-us/global-sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.mylan.com/-/media/mylancom/files/gsr-pdfs/social-responsibility-pdf/2018-global-social-responsibility-report.pdf?la=en",
+    "title": "Mylan Global Social Responsibility 2018 Progress Report — predecessor company; original link could not be accessed during verification"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.mylan.com/-/media/mylancom/files/gsr-pdfs/social-responsibility-pdf/2019-global-social-responsibility-report.pdf?la=en",
+    "title": "Mylan A Legacy of Impact: 2019 Global Social Responsibility Report — predecessor company; original link could not be accessed during verification"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54982,
+  "output_tokens": 1839,
+  "web_search_calls": 8
+ },
+ "seconds": 44.2,
+ "error": "",
+ "at": "2026-11-19T10:17:10+00:00"
+}

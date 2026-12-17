@@ -1,0 +1,27 @@
+{
+ "company_id": "ANSS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://investors.ansys.com/static-files/f28337ed-2993-4a38-b816-88a758a90e76",
+    "title": "Ansys Inc. CDP Climate Change Questionnaire 2021 (2020 reporting year)"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://investors.ansys.com/static-files/98b8044e-232a-41ac-852e-907887e0763c",
+    "title": "Ansys Inc. - Climate Change 2022 (2021 reporting year)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 75148,
+  "output_tokens": 1472,
+  "web_search_calls": 10
+ },
+ "seconds": 42.5,
+ "error": "",
+ "at": "2026-11-19T10:22:22+00:00"
+}

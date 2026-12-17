@@ -1,0 +1,49 @@
+{
+ "company_id": "CME",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cmegroup.com/company/corporate-citizenship.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.cmegroup.com/content/dam/cmegroup/education/files/2015-corporate-citizen-report.pdf",
+    "title": "2015 Corporate Citizenship Report ([cmegroup.com](https://www.cmegroup.com/content/dam/cmegroup/education/files/2015-corporate-citizen-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.cmegroup.com/company/files/corporate-citizen-report-2016.pdf",
+    "title": "2016 Corporate Citizenship Report ([cmegroup.com](https://www.cmegroup.com/company/files/corporate-citizen-report-2016.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.cmegroup.com/company/files/corporate-citizen-report-2017.pdf",
+    "title": "2017 Corporate Citizenship Report ([cmegroup.com](https://www.cmegroup.com/company/files/corporate-citizen-report-2017.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.cmegroup.com/company/files/corporate-citizen-report-2018.pdf",
+    "title": "2018 Corporate Citizenship Report ([cmegroup.com](https://www.cmegroup.com/company/files/corporate-citizen-report-2018.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.cmegroup.com/company/corporate-citizenship/files/cme-esg-report.pdf",
+    "title": "2019 Corporate Citizenship & Sustainability Report ([cmegroup.com](https://www.cmegroup.com/company/corporate-citizenship/files/cme-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.cmegroup.com/company/corporate-citizenship/files/2024-cme-group-corporate-citizenship-report.pdf",
+    "title": "2024 Corporate Citizenship Annual Report ([cmegroup.com](https://www.cmegroup.com/company/corporate-citizenship/files/2024-cme-group-corporate-citizenship-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38519,
+  "output_tokens": 1356,
+  "web_search_calls": 4
+ },
+ "seconds": 26.7,
+ "error": "",
+ "at": "2026-11-19T10:07:31+00:00"
+}

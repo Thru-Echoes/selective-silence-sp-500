@@ -1,0 +1,59 @@
+{
+ "company_id": "PSX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.phillips66.com/sustainability/esg-library/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://issuu.com/phillips66co/docs/2025_sustainability_and_people_report?fr=xKAE9_zMzMw",
+    "title": "2025 Sustainability and People Report — newest full report found. The 2026 highlights report covering 2025 is excluded as a summary. ([investor.phillips66.com](https://investor.phillips66.com/financial-information/news-releases/news-release-details/2025/Phillips-66-releases-2025-Sustainability-and-People-Report/default.aspx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://issuu.com/phillips66co/docs/2024_sustainability_and_people_report?fr=sN2U4OTc0Mjg0NjY",
+    "title": "2024 Sustainability and People Report ([investor.phillips66.com](https://investor.phillips66.com/financial-information/news-releases/news-release-details/2024/Phillips-66-releases-2024-Sustainability-and-People-Report/default.aspx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://issuu.com/phillips66co/docs/2023_sustainability_report?fr=sYjdjODYxOTI2NjY",
+    "title": "2023 Sustainability Report ([adityalonakadi.substack.com](https://adityalonakadi.substack.com/p/net-zero-transition-analysis-in-the?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://issuu.com/phillips66co/docs/2022sustainabilityreport?fr=sYTYwYzUxMzk1MDc",
+    "title": "2022 Sustainability Report ([jet1478.webflow.io](https://jet1478.webflow.io/sustainability))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sustainabilityreports.com/phillips-66/2021/sustainability-report",
+    "title": "2021 Sustainability Report — third-party report page. ([sustainabilityreports.com](https://www.sustainabilityreports.com/phillips-66/2021/sustainability-report))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.sustainabilityreports.com/phillips-66/2020/sustainability-report",
+    "title": "2020 Sustainability Report: Greater Good — third-party report page. ([investor.phillips66.com](https://investor.phillips66.com/financial-information/news-releases/news-release-details/2020/Phillips-66-Releases-2020-Sustainability-Report/default.aspx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sustainabilityreports.com/phillips-66/2018/sustainability-report",
+    "title": "2019 Sustainability Report: Purpose and Progress — third-party report page. ([investor.phillips66.com](https://investor.phillips66.com/financial-information/news-releases/news-release-details/2019/Phillips-66-Releases-2019-Sustainability-Report/default.aspx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://s22.q4cdn.com/128149789/files/doc_financials/annual_report/2017/Sustainability-Report-2017.pdf",
+    "title": "2017 Sustainability Report: Working Together — direct PDF; principally covers 2016, with some 2017 updates. ([s22.q4cdn.com](https://s22.q4cdn.com/128149789/files/doc_financials/annual_report/2017/Sustainability-Report-2017.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 80813,
+  "output_tokens": 2499,
+  "web_search_calls": 10
+ },
+ "seconds": 56.3,
+ "error": "",
+ "at": "2026-11-19T06:13:28+00:00"
+}

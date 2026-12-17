@@ -1,0 +1,6 @@
+key,value
+oracle_accept_count,483
+oracle_accept_rate,0.805
+n_oos,600
+n_ref_clusters,11
+ref_oracle_label_counts,"{""0"": 93, ""1"": 14, ""2"": 117, ""3"": 94, ""4"": 87, ""5"": 55, ""6"": 5, ""7"": 37, ""8"": 196, ""9"": 6, ""10"": 96}"

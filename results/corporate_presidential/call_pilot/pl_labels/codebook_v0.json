@@ -1,0 +1,427 @@
+{
+  "codebook_id": "cp-call-labels-v0",
+  "status": "frozen 19 November 2026 as an exploratory version 0, unreviewed: draft 2 with the third-round fixes, frozen before any blind output existed. Oliver's review notes become version 1.",
+  "unit": "one passage (one to three paragraphs of a presidential spoken document or of one speaker turn in an earnings call)",
+  "general_rules": [
+    "Label what the passage itself says, not what the speaker might believe elsewhere.",
+    "Use only the text shown; do not guess the speaker, date or source.",
+    "Code the speaker's own stance. A question is coded by the stance it expresses, which is usually neutral. Someone else's view, quoted or reported, is coded only if the speaker endorses or rejects it. A hypothetical is neutral unless the speaker endorses it. Another actor's plans are neutral unless the speaker takes a side.",
+    "When two values fit, choose the one the passage spends most words on; for topic, a second value may be given when a second subject takes at least a third of the passage.",
+    "A passage that only mentions a word in passing (for example 'energy' in 'we have great energy on the team') is not about it.",
+    "Every set has 'cannot tell': use it when the passage is too short, cut off or unclear to decide, not as a way to avoid a hard choice.",
+    "Policy exposure: an analyst's question counts as describing an effect only when the question itself states the effect (for example 'given the tax credit lifts your demand'); a bare question is 'none'."
+  ],
+  "sets": [
+    {
+      "set_id": "relevance",
+      "name": "Relevance",
+      "kind": "single",
+      "question": "Is the passage about climate change, about energy, about both, or about neither?",
+      "values": [
+        {
+          "value_id": "climate",
+          "name": "About climate",
+          "definition": "The passage is mainly about climate change, greenhouse gas emissions, or efforts to reduce emissions or adapt to climate change; energy appears at most in passing.",
+          "include": "Emissions targets; climate risk; net zero; carbon pricing; extreme weather discussed as climate change.",
+          "exclude": "Weather mentioned only as a reason for sales or demand changes, with no link to climate change (that is energy or neither)."
+        },
+        {
+          "value_id": "energy",
+          "name": "About energy, not climate",
+          "definition": "The passage is mainly about energy supply, use, prices, production, infrastructure or policy; climate change or emissions appear at most in passing.",
+          "include": "Oil and gas production; electricity demand; fuel and power costs; pipelines; grid investment; energy independence.",
+          "exclude": "Passages that also discuss climate or emissions in substance (that is both)."
+        },
+        {
+          "value_id": "both",
+          "name": "About both",
+          "definition": "The passage substantively discusses both climate change (or emissions) and energy, whether or not it links them.",
+          "include": "Renewable power as a way to cut emissions; emissions from oil and gas operations; a passage covering energy prices and, separately, climate targets.",
+          "exclude": "A passing mention of one of the two (then choose the other)."
+        },
+        {
+          "value_id": "neither",
+          "name": "About neither",
+          "definition": "The passage is not about climate or energy, even if it uses one of the words in passing.",
+          "include": "General business results; other policy areas; ceremonial remarks.",
+          "exclude": "Any passage whose main subject is climate or energy."
+        },
+        {
+          "value_id": "cannot_tell",
+          "name": "Cannot tell",
+          "definition": "The passage does not give enough to decide whether it is about climate or energy.",
+          "include": "Fragments; passages cut off before the point; unclear references.",
+          "exclude": "Hard but decidable cases (choose the closest value)."
+        }
+      ]
+    },
+    {
+      "set_id": "topic",
+      "name": "Topic",
+      "kind": "single_with_optional_second",
+      "question": "What is the passage mainly about? Label only passages whose relevance is climate, energy or both. Topics are direction-free: whether a policy is being expanded or rolled back is coded in the direction facets.",
+      "applies_when": "relevance in {climate, energy, both}",
+      "values": [
+        {
+          "value_id": "T01",
+          "family": "F1",
+          "name": "Emissions commitments and delivery",
+          "definition": "Targets, pledges or plans to cut emissions, and progress toward them.",
+          "include": "Net-zero goals; reduction targets with years; reporting progress against a target.",
+          "exclude": "Measuring or disclosing emissions without a target (T02)."
+        },
+        {
+          "value_id": "T02",
+          "family": "F1",
+          "name": "Environmental measurement and reporting",
+          "definition": "Measuring, estimating, disclosing or verifying emissions and other environmental data.",
+          "include": "Scope 1, 2 and 3 accounting; disclosure frameworks; data quality; assurance of figures.",
+          "exclude": "Targets themselves (T01); board oversight, strategy and ESG ratings (T03). Tie-break: third-party assurance of figures is T02."
+        },
+        {
+          "value_id": "T03",
+          "family": "F1",
+          "name": "Sustainability strategy, governance and assurance",
+          "definition": "How an organization organizes, oversees and integrates sustainability or climate work.",
+          "include": "Board committees; sustainability strategy; incentive pay tied to climate goals; ESG ratings.",
+          "exclude": "Specific targets (T01) or measurement and assurance of figures (T02)."
+        },
+        {
+          "value_id": "T04",
+          "family": "F2",
+          "name": "Low-carbon solutions and transition markets",
+          "definition": "Products, services, technologies and markets that serve the move to lower-carbon energy.",
+          "include": "Electric vehicles; batteries; renewables, hydrogen or carbon capture as products or markets; demand for efficient equipment.",
+          "exclude": "An organization cutting its own footprint (T05). Tie-break: a company's own generation or production assets, including its own renewable plants, are T09; products, services or markets sold to others are T04."
+        },
+        {
+          "value_id": "T05",
+          "family": "F2",
+          "name": "Operational footprint and efficiency",
+          "definition": "An organization reducing the energy use, emissions or environmental impact of its own operations.",
+          "include": "Energy efficiency in plants and offices; fleet changes; buying renewable power for own use.",
+          "exclude": "Selling low-carbon products (T04)."
+        },
+        {
+          "value_id": "T06",
+          "family": "F2",
+          "name": "Sustainable and transition finance",
+          "definition": "Financing, investment or capital flows directed to sustainability or the energy transition.",
+          "include": "Green bonds; sustainable lending; transition investment plans; climate funds.",
+          "exclude": "Ordinary capital spending on energy production (T09)."
+        },
+        {
+          "value_id": "T07",
+          "family": "F3",
+          "name": "Energy supply, security and geopolitics",
+          "definition": "Whether a country or region has enough reliable energy, and the strategic and international side of energy.",
+          "include": "Energy independence; supply disruptions; strategic reserves; energy exports as national strategy; foreign producers.",
+          "exclude": "A company's own production results (T09); prices and bills (T08). Tie-break: T13 only when diplomacy, conflict or security is the main subject."
+        },
+        {
+          "value_id": "T08",
+          "family": "F3",
+          "name": "Energy markets, prices and affordability",
+          "definition": "Prices, costs and affordability of fuel and power, for households, companies or markets.",
+          "include": "Gas prices; electricity bills; fuel and energy as a cost of doing business; commodity price swings.",
+          "exclude": "Supply security as a national question (T07)."
+        },
+        {
+          "value_id": "T09",
+          "family": "F3",
+          "name": "Energy production, assets and operations",
+          "definition": "A producer's or utility's own energy business: output, reserves, plants, grids, projects and capital spending. Added for call language; not in the earlier crosswalk.",
+          "include": "Production volumes; drilling programs; power generation fleet; rate cases; pipeline projects; capital plans.",
+          "exclude": "Low-carbon products, services or markets sold to others (T04); national supply policy (T07). Tie-break: a utility's or producer's own renewable build-out is T09."
+        },
+        {
+          "value_id": "T10",
+          "family": "F4",
+          "name": "Public climate, environmental and energy policy and regulation",
+          "definition": "Government laws, regulations, programs, incentives and agreements on climate, environment or energy, including new rules, changes, rollbacks, and opening resources to development. The direction of a change is coded in the direction facets, not here.",
+          "include": "Tax credits; emissions rules; clean energy programs; repealing regulations; opening land or waters for drilling; permitting; climate agreements described as policy.",
+          "exclude": "Foreign relations or security as the main subject (T13); a company's own response to policy with no description of the policy (the topic of that response)."
+        },
+        {
+          "value_id": "T13",
+          "family": "F4",
+          "name": "Diplomacy and national security",
+          "definition": "Foreign relations, alliances, conflict and security where energy or climate is part of the subject.",
+          "include": "Sanctions on energy exporters; climate diplomacy; military energy needs.",
+          "exclude": "Energy supply without diplomacy, conflict or security as the main subject (T07)."
+        },
+        {
+          "value_id": "T14",
+          "family": "F5",
+          "name": "Climate and environmental risk management",
+          "definition": "Physical climate hazards, environmental pressures and transition uncertainty treated as risks to be assessed or managed.",
+          "include": "Climate scenario analysis; risk to assets; resilience planning; insurance and weather exposure framed as climate risk.",
+          "exclude": "A named or specific event and the response to it (T15)."
+        },
+        {
+          "value_id": "T15",
+          "family": "F5",
+          "name": "Disaster impacts, preparedness and response",
+          "definition": "Specific storms, fires, floods, droughts or heat events, their damage and the response, where the passage ties them to climate or to energy systems.",
+          "include": "Hurricane damage to a grid and restoration; wildfire costs for a utility; disasters described as climate-driven.",
+          "exclude": "General risk assessment (T14); a disaster with no climate or energy angle (relevance neither)."
+        },
+        {
+          "value_id": "T16",
+          "family": "F6",
+          "name": "Ecosystem and resource stewardship",
+          "definition": "Land, water, ecosystems and natural resources protected, restored or managed, where the passage ties this to climate or energy.",
+          "include": "Conservation; water management; biodiversity; pollution limits.",
+          "exclude": "Waste and recycling (T17); conservation with no climate or energy angle (relevance neither)."
+        },
+        {
+          "value_id": "T17",
+          "family": "F6",
+          "name": "Circular materials and waste",
+          "definition": "Recycling, reuse, packaging, waste and material sourcing, where the passage ties them to emissions, climate or energy.",
+          "include": "Recycled content; packaging reduction; landfill diversion.",
+          "exclude": "Water and land (T16); recycling with no climate or energy angle (relevance neither)."
+        },
+        {
+          "value_id": "T18",
+          "family": "F7",
+          "name": "Economic performance and public benefits",
+          "definition": "Jobs, growth, investment and economic benefits tied to climate or energy.",
+          "include": "Manufacturing jobs from clean energy; economic gains from energy production; investment in communities.",
+          "exclude": "A company's own financial results with no climate or energy angle (relevance neither)."
+        },
+        {
+          "value_id": "T19",
+          "family": "F7",
+          "name": "Climate equity and transition responsibility",
+          "definition": "Fairness and responsibility in climate change and the energy transition: who bears costs and benefits.",
+          "include": "Environmental justice; workers and communities in fossil regions; just transition.",
+          "exclude": "Workplace diversity programs (T20)."
+        },
+        {
+          "value_id": "T20",
+          "family": "F7",
+          "name": "People, workplace and inclusion",
+          "definition": "Workforce, safety, health, diversity, equity and inclusion, where the passage ties them to climate or energy (for example energy workers, a transition workforce).",
+          "include": "Diversity goals in a sustainability context; worker safety in energy operations.",
+          "exclude": "Community fairness in the transition (T19); workplace topics with no climate or energy angle (relevance neither)."
+        },
+        {
+          "value_id": "T99",
+          "family": "F9",
+          "name": "Other climate or energy content",
+          "definition": "About climate or energy but fits none of the topics above.",
+          "include": "Anything relevant that no topic covers; note what it is.",
+          "exclude": "Passages that fit a topic, even loosely."
+        },
+        {
+          "value_id": "cannot_tell",
+          "name": "Cannot tell",
+          "definition": "The passage does not give enough to decide its main subject.",
+          "include": "Fragments; passages cut off before the point; unclear references.",
+          "exclude": "Hard but decidable cases (choose the closest value).",
+          "family": "F9"
+        }
+      ],
+      "families": [
+        {
+          "family_id": "F1",
+          "name": "Emissions and environmental accounting"
+        },
+        {
+          "family_id": "F2",
+          "name": "Clean technology and transition markets"
+        },
+        {
+          "family_id": "F3",
+          "name": "Energy supply, markets and operations"
+        },
+        {
+          "family_id": "F4",
+          "name": "Policy and politics"
+        },
+        {
+          "family_id": "F5",
+          "name": "Risk and impacts"
+        },
+        {
+          "family_id": "F6",
+          "name": "Nature and resources"
+        },
+        {
+          "family_id": "F7",
+          "name": "Social and economic"
+        },
+        {
+          "family_id": "F9",
+          "name": "Other"
+        }
+      ]
+    },
+    {
+      "set_id": "climate_action",
+      "name": "Direction: climate action",
+      "kind": "single",
+      "question": "What stance does the passage take toward action to reduce emissions or address climate change?",
+      "values": [
+        {
+          "value_id": "supports",
+          "name": "Supports",
+          "definition": "The speaker endorses, commits to, plans or calls for action on climate change or emissions.",
+          "include": "Announcing targets; praising clean energy policy for cutting emissions; committing to net zero.",
+          "exclude": "Describing such action neutrally, without endorsing it (neutral)."
+        },
+        {
+          "value_id": "neutral",
+          "name": "Neutral or no stance",
+          "definition": "Takes no stance, describes without judging, or is not about climate action.",
+          "include": "Factual reporting; energy talk with no climate angle.",
+          "exclude": "Any clear endorsement or opposition."
+        },
+        {
+          "value_id": "opposes",
+          "name": "Opposes",
+          "definition": "Criticizes, rejects, rolls back or warns against action on climate change or emissions.",
+          "include": "Calling climate rules harmful; withdrawing from climate agreements; dismissing targets.",
+          "exclude": "Raising a cost of a policy while still supporting it (supports or neutral)."
+        },
+        {
+          "value_id": "mixed",
+          "name": "Mixed",
+          "definition": "The speaker both supports and opposes climate action in the passage (for example backs one measure and attacks another).",
+          "include": "Welcoming a clean energy credit while calling an emissions rule harmful.",
+          "exclude": "Support with a cost noted (supports)."
+        },
+        {
+          "value_id": "cannot_tell",
+          "name": "Cannot tell",
+          "definition": "The passage does not give enough to decide the speaker's stance on climate action.",
+          "include": "Fragments; passages cut off before the point; unclear references.",
+          "exclude": "Hard but decidable cases (choose the closest value)."
+        }
+      ]
+    },
+    {
+      "set_id": "fossil_supply",
+      "name": "Direction: fossil fuel supply",
+      "kind": "single",
+      "question": "What stance does the passage take toward producing or using more or less oil, gas and coal?",
+      "values": [
+        {
+          "value_id": "expand",
+          "name": "Expand",
+          "definition": "The speaker favors, plans or commits to more fossil fuel production, use or infrastructure.",
+          "include": "Plans to increase drilling; new pipelines the speaker backs; praising energy dominance; guidance for higher oil and gas output.",
+          "exclude": "Reporting past production or growth with no plan or view (neutral)."
+        },
+        {
+          "value_id": "neutral",
+          "name": "Neutral or no stance",
+          "definition": "Takes no stance on fossil supply, or is not about it.",
+          "include": "Reported production figures; prices described without a view on supply; passages about other topics.",
+          "exclude": "Any clear push to grow or shrink fossil supply."
+        },
+        {
+          "value_id": "restrict",
+          "name": "Restrict",
+          "definition": "The speaker favors, plans or commits to less fossil fuel production or use.",
+          "include": "Plans to phase out coal; backing limits on drilling; plans to shift from fossil to clean power.",
+          "exclude": "Reporting past declines with no plan or view, or efficiency gains with no stance on fossil use (neutral)."
+        },
+        {
+          "value_id": "mixed",
+          "name": "Mixed",
+          "definition": "The speaker favors more of one fossil fuel or use and less of another in the passage.",
+          "include": "Growing gas while retiring coal plants, both as plans.",
+          "exclude": "Only one direction (expand or restrict)."
+        },
+        {
+          "value_id": "cannot_tell",
+          "name": "Cannot tell",
+          "definition": "The passage does not give enough to decide the speaker's stance on fossil fuel supply.",
+          "include": "Fragments; passages cut off before the point; unclear references.",
+          "exclude": "Hard but decidable cases (choose the closest value)."
+        }
+      ]
+    },
+    {
+      "set_id": "political_conflict",
+      "name": "Political conflict framing",
+      "kind": "single",
+      "question": "Does the passage frame climate or energy in terms of political conflict: credit, blame, partisan opposition or dispute?",
+      "values": [
+        {
+          "value_id": "yes",
+          "name": "Yes",
+          "definition": "The passage assigns political credit or blame, attacks opponents, or describes a partisan or political dispute over climate or energy.",
+          "include": "Attacking a predecessor's energy policy; claiming credit for gas prices; describing a fight in Congress over climate rules.",
+          "exclude": "Describing a policy without conflict (no)."
+        },
+        {
+          "value_id": "no",
+          "name": "No",
+          "definition": "No political conflict framing.",
+          "include": "Policy described factually; business talk.",
+          "exclude": "Any credit, blame or partisan dispute (yes)."
+        },
+        {
+          "value_id": "cannot_tell",
+          "name": "Cannot tell",
+          "definition": "The passage does not give enough to decide whether the framing is political conflict.",
+          "include": "Fragments; passages cut off before the point; unclear references.",
+          "exclude": "Hard but decidable cases (choose the closest value)."
+        }
+      ]
+    },
+    {
+      "set_id": "policy_exposure",
+      "name": "Policy exposure (trial facet for organizations)",
+      "kind": "single",
+      "question": "Does the passage describe how government climate, environmental or energy policy affects the organization it is about (in a company's call, the reporting company): a help, a threat, both, or not described?",
+      "values": [
+        {
+          "value_id": "tailwind",
+          "name": "Tailwind",
+          "definition": "Policy helps the organization the passage is about: incentives, demand, favorable rules.",
+          "include": "Tax credits raising demand; regulation creating a market for the company's products.",
+          "exclude": "Policy described with no effect on the speaker's organization (none)."
+        },
+        {
+          "value_id": "threat",
+          "name": "Threat",
+          "definition": "Policy hurts or puts at risk the organization the passage is about: costs, limits, uncertainty.",
+          "include": "Compliance costs; rules limiting operations; uncertainty about rollbacks hurting plans.",
+          "exclude": "General policy commentary with no effect on the organization (none)."
+        },
+        {
+          "value_id": "mixed",
+          "name": "Both",
+          "definition": "Policy described as both helping and hurting the organization the passage is about.",
+          "include": "Incentives welcomed while new rules raise costs.",
+          "exclude": "Only one direction described."
+        },
+        {
+          "value_id": "none",
+          "name": "Not described",
+          "definition": "The passage is about an organization but describes no effect of policy on it.",
+          "include": "A company discussing results, products or markets with no policy effect described; an analyst asking about policy without stating an effect.",
+          "exclude": "Government speakers (not applicable)."
+        },
+        {
+          "value_id": "not_applicable",
+          "name": "Not applicable",
+          "definition": "The passage is not about a specific organization's exposure, for example a government official describing policy for the public.",
+          "include": "Presidential remarks about policy.",
+          "exclude": "A company describing policy effects (tailwind, threat, mixed) or not (none)."
+        },
+        {
+          "value_id": "cannot_tell",
+          "name": "Cannot tell",
+          "definition": "The passage does not make clear which organization is meant or whether a policy effect on it is described.",
+          "include": "Fragments; passages cut off before the point; unclear references.",
+          "exclude": "Hard but decidable cases (choose the closest value)."
+        }
+      ]
+    }
+  ]
+}

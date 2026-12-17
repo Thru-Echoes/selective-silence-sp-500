@@ -1,0 +1,54 @@
+{
+ "company_id": "MMC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.marsh.com/en/corp/about/business-responsibility.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.marsh.com/content/dam/mmc-web/files-for-download/pdf-business-responsibility-report-2025.pdf",
+    "title": "From Insight to Impact: 2025 Business Responsibility Report ([marsh.com](https://www.marsh.com/content/dam/mmc-web/files-for-download/pdf-business-responsibility-report-2025.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.marsh.com/content/dam/mmc-web/files-for-download/pdf-2024-marsh-mclennan-business-responsibility-report.pdf",
+    "title": "Perspective to Thrive: 2024 Business Responsibility Report ([marsh.com](https://www.marsh.com/content/dam/mmc-web/files-for-download/pdf-2024-marsh-mclennan-business-responsibility-report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.marsh.com/content/dam/mmc-web/v3/esg-report-2023/2023-Marsh-McLennan-ESG-Report.pdf",
+    "title": "Empowering Sustainable Futures: 2023 ESG Report ([marsh.com](https://www.marsh.com/content/dam/mmc-web/v3/esg-report-2023/2023-Marsh-McLennan-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.corporate.marsh.com/content/dam/mmc-web/v3/esg-report-2022/Marsh-McLennan-2022-ESG-Report.pdf",
+    "title": "Succeeding Together: 2022 ESG Report ([corporate.marsh.com](https://www.corporate.marsh.com/content/dam/mmc-web/v3/esg-report-2022/Marsh-McLennan-2022-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.corporate.marsh.com/assets/v3/esg/Marsh-McLennan-2021-ESG-Report-FINAL.pdf",
+    "title": "Accelerating Impact: 2021 ESG Report ([corporate.marsh.com](https://www.corporate.marsh.com/assets/v3/esg/Marsh-McLennan-2021-ESG-Report-FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.corporate.marsh.com/assets/v2/esg/marsh-mclennan-2020-esg-report-2.pdf",
+    "title": "2020 ESG Report (also covers 2019) ([marshmclennan.com](https://www.marshmclennan.com/content/dam/mmc-web/v2/esg/marsh-mclennan-2020-esg-report-2.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.marsh.com/content/dam/mmc-web/v2/esg/Corporate%20Citizenship%20Report.pdf",
+    "title": "Corporate Citizenship Report (covers 2017–2018) ([marshmclennan.com](https://www.marshmclennan.com/assets/v2/esg/Corporate%20Citizenship%20Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59950,
+  "output_tokens": 2285,
+  "web_search_calls": 8
+ },
+ "seconds": 46.9,
+ "error": "",
+ "at": "2026-11-19T06:15:20+00:00"
+}

@@ -1,0 +1,39 @@
+{
+ "company_id": "EXC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.exeloncorp.com/sustainability/interactive-sustainability-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www-stg.exeloncorp.com/content/dam/exelon/sustainability/interactive-csr/Documents/2021/csr-year-2021-pdf.pdf",
+    "title": "Exelon Sustainability Report 2021 ([www-stg.exeloncorp.com](https://www-stg.exeloncorp.com/content/dam/exelon/sustainability/interactive-csr/Documents/2021/csr-year-2021-pdf.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.exeloncorp.com/sustainability/interactive-sustainability-report?page=1&year=2022",
+    "title": "Exelon Sustainability Report 2022 — interactive report ([exeloncorp.com](https://www.exeloncorp.com/grid/Exelon-Named-to-Prestigious-Sustainability-Index-as-We-Work-to-Lead-the-Energy-Transformation))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.exeloncorp.com/content/dam/exelon/sustainability/interactive-csr/Documents/2023/esr-year-2023.pdf",
+    "title": "Exelon Sustainability Report 2023 ([exeloncorp.com](https://www.exeloncorp.com/content/dam/exelon/sustainability/interactive-csr/Documents/2023/esr-year-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.exeloncorp.com/sustainability/interactive-sustainability-report",
+    "title": "Exelon Sustainability Report 2025 — interactive report ([exeloncorp.com](https://www.exeloncorp.com/sustainability))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 74707,
+  "output_tokens": 2749,
+  "web_search_calls": 14
+ },
+ "seconds": 60.7,
+ "error": "",
+ "at": "2026-11-19T10:13:02+00:00"
+}

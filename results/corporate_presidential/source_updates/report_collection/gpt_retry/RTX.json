@@ -1,0 +1,34 @@
+{
+ "company_id": "RTX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.rtx.com/who-we-are/our-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://investors.rtx.com/static-files/b76c94fd-db6a-487e-bb08-11a29c800385",
+    "title": "United Technologies 2015 Annual Report: Financial and Corporate Responsibility Performance ([investors.rtx.com](https://investors.rtx.com/static-files/b76c94fd-db6a-487e-bb08-11a29c800385))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://investors.rtx.com/static-files/c0d9205a-5333-4c04-a632-223c4e0a0dcb",
+    "title": "Raytheon Technologies Corporation – Climate Change 2021 (CDP response for 2020) ([investors.rtx.com](https://investors.rtx.com/static-files/c0d9205a-5333-4c04-a632-223c4e0a0dcb))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://prd-sc102-cdn.rtx.com/-/media/rtx/our-responsibility/cdp-climate-water-response/2025/2025-cdp-rtx-corporation-questionnaire.pdf?hash=637F9AF21553460B4FD5D88AF244399C&rev=2b5147f53f014fb996750e69439af9a3&rid=bbd2d3bcef004a9a8941bdeaa9c84a15",
+    "title": "RTX 2025 CDP Corporate Questionnaire (reporting year ended November 30, 2024) ([prd-sc102-cdn.rtx.com](https://prd-sc102-cdn.rtx.com/-/media/rtx/our-responsibility/cdp-climate-water-response/2025/2025-cdp-rtx-corporation-questionnaire.pdf?hash=637F9AF21553460B4FD5D88AF244399C&rev=2b5147f53f014fb996750e69439af9a3&rid=bbd2d3bcef004a9a8941bdeaa9c84a15))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 101588,
+  "output_tokens": 2680,
+  "web_search_calls": 17
+ },
+ "seconds": 110.1,
+ "error": "",
+ "at": "2026-11-19T17:04:45+00:00"
+}

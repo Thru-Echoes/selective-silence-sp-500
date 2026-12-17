@@ -1,0 +1,60 @@
+{
+ "company_id": "VFC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.vfc.com/responsibility/governance/reporting-data",
+   "https://www.vfc.com/responsibility/governance/reporting-data/reporting-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_15f08acd8dcaa874841f907699a37bef/vfc/db/639/138584/description/vf-fy26-environmental-social-responsibility-report.pdf",
+    "title": "Environmental & Social Responsibility Report, FY2026 — newest available ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/_15f08acd8dcaa874841f907699a37bef/vfc/db/639/138584/description/vf-fy26-environmental-social-responsibility-report.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://d1io3yog0oux5.cloudfront.net/vfc/files/live-import/pages/responsibility/VF_FY25_Environmental_Social_Responsibility_Report_FINAL.pdf",
+    "title": "Environmental & Social Responsibility Report, FY2025 ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/_215b92498bea89e38f8e579585460605/vfc/files/pages/responsibility/VF_FY25_Environmental_Social_Responsibility_Report_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://d1io3yog0oux5.cloudfront.net/vfc/files/live-import/pages/vfc/db/436/description/20251010/FY2024_Environmental_Social_Responsibility_Report.pdf",
+    "title": "Environmental & Social Responsibility Report, FY2024 ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/_c35dd4accc943fe4c907ecbc2788e4e0/vfc/files/pages/responsibility/FY2024_Environmental_Social_Responsibility_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://d1io3yog0oux5.cloudfront.net/vfc/files/live-import/documents/Sustainability/Resources/VF_FY2023_Environmental_Social_Responsibility_Report_FINAL.pdf",
+    "title": "Environmental & Social Responsibility Report, FY2023 ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/_8976ca631b4350ebfb8ce74b4ebdc137/vfc/files/documents/Sustainability/Resources/VF_FY2023_Environmental_Social_Responsibility_Report_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://d1io3yog0oux5.cloudfront.net/vfc/files/live-import/documents/Sustainability/Resources/VF_FY2022_Made_for_Change_Report_FINAL.pdf",
+    "title": "Made for Change Report, FY2022 ([vfc.com](https://www.vfc.com/responsibility/governance/reporting-data/reporting-archive))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://d1io3yog0oux5.cloudfront.net/vfc/files/live-import/documents/Sustainability/Resources/VF_FY2020_Made_for_Change_Report_FINAL.pdf",
+    "title": "Made for Change Sustainability & Responsibility Report, FY2020 ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/vfc/files/documents/Sustainability/Resources/VF_FY2020_Made_for_Change_Report_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://d1io3yog0oux5.cloudfront.net/vfc/files/live-import/documents/Sustainability/Resources/VF_2018_Made_for_Change_report_low_res.pdf",
+    "title": "Made for Change Sustainability & Responsibility Report, 2018 ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/vfc/files/live-import/documents/Sustainability/Resources/VF_2018_Made_for_Change_report_low_res.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://d1io3yog0oux5.cloudfront.net/vfc/files/live-import/documents/Sustainability/Resources/VF_Corp_Sustainability_PDF_18_digital.pdf",
+    "title": "Sustainability & Responsibility Report, 2016 ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/vfc/files/live-import/documents/Sustainability/Resources/VF_Corp_Sustainability_PDF_18_digital.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33888,
+  "output_tokens": 1771,
+  "web_search_calls": 5
+ },
+ "seconds": 33.0,
+ "error": "",
+ "at": "2026-11-19T07:22:42+00:00"
+}

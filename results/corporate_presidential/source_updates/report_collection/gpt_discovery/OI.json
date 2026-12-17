@@ -1,0 +1,49 @@
+{
+ "company_id": "OI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.o-i.com/sustainability/sustainability-report/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.o-i.com/sustainability/sustainability-report/sustainability-report-2026-english/",
+    "title": "2026 Sustainability Report — newest available; published October 21, 2026. ([o-i.com](https://www.o-i.com/sustainability/sustainability-report/sustainability-report-2026-english/))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.o-i.com/wp-content/uploads/2024/12/2024-Sustainability-Report-English.pdf",
+    "title": "2024 Sustainability Report Update. ([o-i.com](https://www.o-i.com/wp-content/uploads/2024/12/2024-Sustainability-Report-English.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.o-i.com/sustainability/sustainability-report/sustainability-report-update-2023-english/",
+    "title": "2023 Sustainability Report Update. ([o-i.com](https://www.o-i.com/sustainability/sustainability-report/sustainability-report-update-2023-english/))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.o-i.com/wp-content/uploads/2022/09/O-I_Sustainability_Report_2022_EN.pdf",
+    "title": "2022 Sustainability Report. ([o-i.com](https://www.o-i.com/wp-content/uploads/2022/09/O-I_Sustainability_Report_2022_EN.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sustainabilityreports.com/o-i-glass/2021/sustainability-report",
+    "title": "2021 Sustainability Report — third-party download page; the company-hosted PDF could not be verified. ([sustainabilityreports.com](https://www.sustainabilityreports.com/o-i-glass/2021/sustainability-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.o-i.com/wp-content/uploads/2019/04/2018csrreportupdate.pdf",
+    "title": "2018 Corporate Social Responsibility Update — principal performance results through 2017. ([o-i.com](https://www.o-i.com/wp-content/uploads/2019/04/2018csrreportupdate.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 60758,
+  "output_tokens": 2146,
+  "web_search_calls": 7
+ },
+ "seconds": 41.9,
+ "error": "",
+ "at": "2026-11-19T06:41:23+00:00"
+}

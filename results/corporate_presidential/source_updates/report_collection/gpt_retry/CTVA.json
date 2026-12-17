@@ -1,0 +1,19 @@
+{
+ "company_id": "CTVA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.corteva.com/our-company/our-principles/impact.html",
+   "https://www.corteva.com/kh/who-we-are/sustainability/reporting.html"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 13212,
+  "output_tokens": 400,
+  "web_search_calls": 1
+ },
+ "seconds": 9.4,
+ "error": "",
+ "at": "2026-11-19T10:23:17+00:00"
+}

@@ -1,0 +1,49 @@
+{
+ "company_id": "DPZ",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://biz.dominos.com/stewardship/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://biz.dominos.com/content/files/2026-stewardship-report.pdf",
+    "title": "2026 Corporate Stewardship Report — newest available; primarily covers 2025. ([biz.dominos.com](https://biz.dominos.com/stewardship/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://biz.dominos.com/content/files/2025-stewardship-report_r02.pdf",
+    "title": "2025 Corporate Stewardship Report — primarily covers 2024. ([biz.dominos.com](https://biz.dominos.com/content/files/2025-stewardship-report_r02.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://biz.dominos.com/content/files/2024-stewardship-report_u2025-04.pdf",
+    "title": "2024 Corporate Stewardship Report — covers 2023. ([biz.dominos.com](https://biz.dominos.com/stewardship/))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://biz.dominos.com/content/files/2022-stewardship-report.pdf",
+    "title": "2022 Corporate Stewardship Report — covers both 2020 and 2021. ([biz.dominos.com](https://biz.dominos.com/content/files/2022-stewardship-report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://biz.dominos.com/content/files/2022-stewardship-report.pdf",
+    "title": "2022 Corporate Stewardship Report — the same report covers both 2020 and 2021. ([biz.dominos.com](https://biz.dominos.com/content/files/2022-stewardship-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://biz.dominos.com/content/files/2021-stewardship-report.pdf",
+    "title": "2021 Corporate Stewardship Report — inaugural report, including the 2019 environmental baseline. ([biz.dominos.com](https://biz.dominos.com/stewardship/))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 56890,
+  "output_tokens": 1737,
+  "web_search_calls": 7
+ },
+ "seconds": 41.1,
+ "error": "",
+ "at": "2026-11-19T06:25:25+00:00"
+}

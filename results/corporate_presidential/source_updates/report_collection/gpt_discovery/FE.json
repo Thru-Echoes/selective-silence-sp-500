@@ -1,0 +1,54 @@
+{
+ "company_id": "FE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.firstenergycorp.com/about/corporate-responsibility/reports-and-resources.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.firstenergycorp.com/content/dam/corporate/fecorporateresponsibility/files/reports-resources/crreport/2026-corporate-responsibility-report.pdf",
+    "title": "2026 Corporate Responsibility Report — newest available ([firstenergycorp.com](https://www.firstenergycorp.com/about/corporate-responsibility/reports-and-resources.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.firstenergycorp.com/content/dam/corporate/fecorporateresponsibility/files/reports-resources/crreport/2025-corporate-responsibility-report.pdf",
+    "title": "2025 Corporate Responsibility Report ([financialfilings.com](https://financialfilings.com/filings/firstenergy-corp/environmental-social-information/2025/74199512/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.firstenergycorp.com/content/dam/corporate/fecorporateresponsibility/files/reports-resources/crreport/FE-CRR-Report.pdf",
+    "title": "2024 Corporate Responsibility Report ([firstenergycorp.com](https://www.firstenergycorp.com/about/corporate-responsibility/reports-and-resources.html))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.firstenergycorp.com/content/dam/corporate/fecorporateresponsibility/files/reports-resources/crreport/FE-CRR-Report-2023.pdf",
+    "title": "2023 Corporate Responsibility Report ([firstenergycorp.com](https://www.firstenergycorp.com/content/dam/corporate/fecorporateresponsibility/files/reports-resources/crreport/FE-CRR-Report-2023.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.firstenergycorp.com/content/dam/corporate/fecorporateresponsibility/files/reports-resources/crreport/FECorporateResponsibilityReport2022.pdf",
+    "title": "2022 Corporate Responsibility Report ([firstenergycorp.com](https://www.firstenergycorp.com/content/dam/corporate/fecorporateresponsibility/files/reports-resources/crreport/FECorporateResponsibilityReport2022.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.fecorporateresponsibility.com/content/dam/fecorporateresponsibility/files/reports-resources/crreport/FECorporateResponsibilityReport2021.pdf",
+    "title": "2021 Corporate Responsibility Report — includes 2020 performance and 2021 developments ([fecorporateresponsibility.com](https://www.fecorporateresponsibility.com/content/dam/fecorporateresponsibility/files/reports-resources/crreport/FECorporateResponsibilityReport2021.pdf))"
+   },
+   {
+    "reporting_year": null,
+    "url": "https://www.scribd.com/document/392993013/FirstEnergy-Sustainability-Report",
+    "title": "2016 Sustainability Report — third-party copy; includes 2015 and 2016 information, but no single reporting year was established ([scribd.com](https://www.scribd.com/document/392993013/FirstEnergy-Sustainability-Report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 58401,
+  "output_tokens": 1972,
+  "web_search_calls": 8
+ },
+ "seconds": 42.0,
+ "error": "",
+ "at": "2026-11-19T06:33:20+00:00"
+}

@@ -1,0 +1,77 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "PREP",
+  "run_id": "corporate_presidential/call_pilot/prep_runs/analysts",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "5ba8d86e02b827f4eb1aaac0f5d80c1ca456edfa",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "prep_review_record",
+      "path": "results/corporate_presidential/call_pilot/prep_review/bundle.json",
+      "sha256": "80fddd1d9a160c45e789c5b57b39a531c3bfdd40cf581a0c8cfddd38e8125130",
+      "n_rows": null
+    }
+  ],
+  "outputs": [
+    {
+      "role": "manifest",
+      "path": "results/corporate_presidential/call_pilot/prep_runs/analysts/manifest.json",
+      "sha256": "02a37ab85b2cd6ec25fd7f9e77efd5b0d1c3ec4f8c825a3803491254d901eb56",
+      "n_rows": null
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/prep_runs/analysts/README.md",
+      "sha256": "08e7b0cf93f8ed5f02077068d33a28e8900c41d7873e7097ab55839353cd276c",
+      "n_rows": null
+    }
+  ],
+  "config": {
+    "stage": "analysts",
+    "jobs": [
+      "noise",
+      "geometry",
+      "validity"
+    ],
+    "token_cap": 1000000
+  },
+  "seeds": [],
+  "models": [
+    {
+      "provider": "openai",
+      "requested_model": "gpt-6.2-sol",
+      "reported_models": [
+        "gpt-6.2-sol"
+      ],
+      "settings": {
+        "reasoning_effort": "high",
+        "max_completion_tokens": "64000",
+        "response_format": "strict json_schema"
+      },
+      "n_calls": 3,
+      "prompt_tokens": 244941,
+      "completion_tokens": 29548,
+      "reasoning_tokens": 6064
+    }
+  ],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T03:53:17.172888Z",
+  "finished_at": "2026-11-20T03:56:22.146415Z"
+}

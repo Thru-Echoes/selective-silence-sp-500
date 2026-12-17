@@ -1,0 +1,24 @@
+{
+ "company_id": "FDS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.factset.com/our-company/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://assets.factset.com/asset/9693c540-04a7-4fa5-9a28-2e50a38839e3/FactSet-2025-Impact-Report.pdf",
+    "title": "2025 Impact Report ([reports.orgel.us](https://reports.orgel.us/data.json))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 86517,
+  "output_tokens": 2241,
+  "web_search_calls": 16
+ },
+ "seconds": 64.5,
+ "error": "",
+ "at": "2026-11-19T10:20:41+00:00"
+}

@@ -1,0 +1,75 @@
+{
+ "company_id": "ICE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ice.com/about/sustainability-report",
+   "https://www.ice.com/about/corporate-responsibility/environment"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.ice.com/publicdocs/2025_TCFD_Report.pdf",
+    "title": "2025 TCFD Report — newest available climate report ([ice.com](https://www.ice.com/publicdocs/2025_TCFD_Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/249.sar.en.2024.pdf",
+    "title": "2024 Sustainability Report ([companiesmarketcap.com](https://www.companiesmarketcap.com/sustainability-reports/249.sar.en.2024.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.ice.com/publicdocs/2023_Sustainability_Report.pdf",
+    "title": "2023 Sustainability Report ([ice.com](https://www.ice.com/publicdocs/2023_Sustainability_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/249.sar.en.2022.pdf",
+    "title": "2022 Sustainability Report — listed PDF; download timed out during verification ([companiesmarketcap.com](https://www.companiesmarketcap.com/eur/intercontinental-exchange/sustainability-reports/))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/249.sar.en.2021.pdf",
+    "title": "2021 Sustainability Report ([companiesmarketcap.com](https://www.companiesmarketcap.com/sustainability-reports/249.sar.en.2021.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/249.sar.en.2020.pdf",
+    "title": "2020 Sustainability Report, published in 2021 ([companiesmarketcap.com](https://www.companiesmarketcap.com/sustainability-reports/249.sar.en.2020.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.readkong.com/page/corporate-responsibility-report-2020-2020-corporate-8513730",
+    "title": "2020 Corporate Responsibility Report — primarily covers 2019; HTML transcription ([readkong.com](https://www.readkong.com/page/corporate-responsibility-report-2020-2020-corporate-8513730))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sustainabilityreports.com/intercontinental-exchange/2019/corporate-responsibility-report",
+    "title": "2019 Corporate Responsibility Report — covers 2018; report download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/intercontinental-exchange/2019/corporate-responsibility-report))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sustainabilityreports.com/intercontinental-exchange/2018/corporate-responsibility-report",
+    "title": "2018 Corporate Responsibility Report — covers 2017; report download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/intercontinental-exchange/2018/corporate-responsibility-report))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sustainabilityreports.com/intercontinental-exchange/2016/corporate-responsibility-report",
+    "title": "Corporate Responsibility Report — covers 2016; report download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/intercontinental-exchange/2016/corporate-responsibility-report))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sustainabilityreports.com/intercontinental-exchange/2015/corporate-responsibility-report",
+    "title": "Inaugural Corporate Responsibility Report — covers 2015; report download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/intercontinental-exchange/2015/corporate-responsibility-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 81093,
+  "output_tokens": 2542,
+  "web_search_calls": 11
+ },
+ "seconds": 61.1,
+ "error": "",
+ "at": "2026-11-19T06:27:33+00:00"
+}

@@ -1,0 +1,22 @@
+{
+ "company_id": "PCG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.pgecorp.com/assets/pgecorp/docs/sustainability/reports/PGE-CSR-2022.pdf",
+    "title": "PG&E 2022 Corporate Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51150,
+  "output_tokens": 2378,
+  "web_search_calls": 12
+ },
+ "seconds": 57.5,
+ "error": "",
+ "at": "2026-11-19T10:24:05+00:00"
+}

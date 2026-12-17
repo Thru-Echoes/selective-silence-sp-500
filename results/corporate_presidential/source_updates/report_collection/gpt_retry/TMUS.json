@@ -1,0 +1,29 @@
+{
+ "company_id": "TMUS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.t-mobile.com/responsibility/reporting"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://www.t-mobile.com/content/dam/t-mobile/assets/pdf/T-Mobile_CSR20_10921.pdf",
+    "title": "T-Mobile 2020 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.t-mobile.com/content/dam/digx/tmobile/us/en/non-dynamic-media/pdf/T-Mobile_2023_Corporate_Responsibility_Report.pdf?icid=MGPO_TMO_U_TMOCPSOCRS_0AAA00919C04722639817",
+    "title": "T-Mobile 2023 Corporate Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 34090,
+  "output_tokens": 1050,
+  "web_search_calls": 4
+ },
+ "seconds": 25.7,
+ "error": "",
+ "at": "2026-11-19T10:15:09+00:00"
+}

@@ -1,0 +1,50 @@
+{
+ "company_id": "EQIX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.equinix.com/about/sustainability/document-center",
+   "https://investor.equinix.com/about-equinix/annual-reports-proxy"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn%3Aaaid%3Aaem%3A116e6fc1-6217-4132-8fcf-1dc7096396df/Equinix-Inc_2025_Sustainability-Report.pdf",
+    "title": "2025 Sustainability Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://sustainability.equinix.com/wp-content/uploads/2025/04/Equinix-Inc_2024-Sustainability-Report.pdf",
+    "title": "2024 Sustainability Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn%3Aaaid%3Aaem%3A359c73d3-cb3b-4d77-b852-ab2827dc46a9/Equinix-Inc_2023-Sustainability-Report.pdf",
+    "title": "2023 Sustainability Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn%3Aaaid%3Aaem%3A1f07d5d5-84c0-4d40-a825-f7c3c20a2942/Eq_IP_2017_corporate_sustainability_report_en.pdf",
+    "title": "2017 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn%3Aaaid%3Aaem%3Aff411033-d21e-4c82-95ca-183d9855b07a/Eq_IP_2016_corporate_sustainability_report_en.pdf",
+    "title": "2016 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn%3Aaaid%3Aaem%3A0272f051-cba2-4ad8-ae45-4b129aedfe34/Eq_IP_2015_corporate_sustainability_report_en.pdf",
+    "title": "2015 Corporate Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59297,
+  "output_tokens": 2787,
+  "web_search_calls": 9
+ },
+ "seconds": 55.3,
+ "error": "",
+ "at": "2026-11-19T05:50:03+00:00"
+}

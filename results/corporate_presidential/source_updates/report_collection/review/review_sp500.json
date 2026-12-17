@@ -1,0 +1,386 @@
+{
+ "status": "exploratory data review; not a paper result",
+ "sample": "sp500",
+ "companies": 630,
+ "accepted_reports_in_range": 3378,
+ "company_years_covered": 3078,
+ "terms_note": "report placed by calendar year; calls by exact date",
+ "companies_by_term_reporting_year": {
+  "obama": 185,
+  "trump1": 387,
+  "biden": 493,
+  "trump2": 369,
+  "all_four_terms": 121,
+  "trump1_biden_trump2": 270,
+  "biden_trump2": 355,
+  "trump1_biden": 362
+ },
+ "companies_by_term_publication_year": {
+  "obama": 127,
+  "trump1": 334,
+  "biden": 487,
+  "trump2": 444,
+  "all_four_terms": 96,
+  "trump1_biden_trump2": 272,
+  "biden_trump2": 416,
+  "trump1_biden": 309
+ },
+ "publication_year_basis": {
+  "stated": 2240,
+  "assumed": 1138
+ },
+ "publication_minus_reporting_year_when_stated": {
+  "-1": 2,
+  "0": 245,
+  "1": 1982,
+  "2": 10,
+  "3": 1
+ },
+ "reporting_year_minus_link_year": {
+  "-1": 577,
+  "-2": 11,
+  "-3": 2,
+  "-4": 1,
+  "-8": 1,
+  "0": 2460,
+  "1": 20,
+  "4": 1,
+  "no year in link": 305
+ },
+ "reports_with_dated_upload_folder_in_link": 470,
+ "rejected_verdicts_by_first_failed_check": {
+  "not the main report": 2584,
+  "too short or little text": 1192,
+  "another company's document": 258,
+  "type annual_report": 231,
+  "no reporting year": 52,
+  "unreadable PDF": 49,
+  "type sec_filing": 23,
+  "type other": 6,
+  "company unclear": 2
+ },
+ "failed_candidate_links_by_status": {
+  "blocked_by_robots": 1197,
+  "http_error": 701,
+  "not_pdf": 249,
+  "network_error": 10,
+  "too_large": 8
+ },
+ "failed_candidate_link_top_sites": {
+  "blocked_by_robots": {
+   "www.gstatic.com": 98,
+   "www.responsibilityreports.com": 86,
+   "www.slb.com": 82,
+   "www.mondelezinternational.com": 61,
+   "cdn.financialreports.eu": 43,
+   "delivery-p112322-e1154416.adobeaemcloud.com": 39,
+   "www.lambweston.com": 34,
+   "www.westpharma.com": 32,
+   "hubbellcdn.com": 32,
+   "www.salesforce.com": 28
+  },
+  "http_error": {
+   "www.sands.com": 20,
+   "www.nxp.com": 18,
+   "www.intel.com": 17,
+   "manuals.plus": 17,
+   "www.spglobal.com": 16,
+   "www.waters.com": 16,
+   "www.sempra.com": 15,
+   "www.bd.com": 15,
+   "www.cmegroup.com": 12,
+   "www.parker.com": 12
+  },
+  "network_error": {
+   "assets.thehartford.com": 6,
+   "web.archive.org": 4
+  },
+  "not_pdf": {
+   "assets.micron.com": 123,
+   "www.medtronic.com": 17,
+   "www.keysight.com": 6,
+   "www.kla.com": 6,
+   "www.regions.com": 5,
+   "www.unitedhealthgroup.com": 4,
+   "www.americanexpress.com": 4,
+   "sustainability.centerpointenergy.com": 4,
+   "www.nucortubular.com": 4,
+   "www.svb.com": 4
+  },
+  "too_large": {
+   "www.aes.com": 3,
+   "www.chipotle.com": 3,
+   "s21.q4cdn.com": 1,
+   "s1.q4cdn.com": 1
+  }
+ },
+ "missing_company_years_with_unfetched_lead": {
+  "blocked_by_robots": {
+   "company_years": 391,
+   "companies": 123,
+   "links": 419,
+   "top_sites": {
+    "www.responsibilityreports.com": 73,
+    "cdn.financialreports.eu": 21,
+    "www.gstatic.com": 15,
+    "www.internationalpaper.com": 11,
+    "d306pr3pise04h.cloudfront.net": 11,
+    "ww1.microchip.com": 11,
+    "www.mondelezinternational.com": 10,
+    "www.westpharma.com": 10
+   }
+  },
+  "http_error": {
+   "company_years": 348,
+   "companies": 143,
+   "links": 378,
+   "top_sites": {
+    "manuals.plus": 12,
+    "www.sands.com": 11,
+    "www.intel.com": 10,
+    "www.nxp.com": 9,
+    "www.spglobal.com": 9,
+    "www.dovercorporation.com": 7,
+    "www.tjx.com": 7,
+    "www.bd.com": 7
+   }
+  },
+  "not_pdf": {
+   "company_years": 68,
+   "companies": 33,
+   "links": 71,
+   "top_sites": {
+    "www.medtronic.com": 8,
+    "assets.micron.com": 5,
+    "churchdwight.com": 4,
+    "www.keysight.com": 3,
+    "www.kla.com": 3,
+    "www.svb.com": 3,
+    "sustainability.dominionenergy.com": 3,
+    "pardot.americantower.com": 3
+   }
+  },
+  "network_error": {
+   "company_years": 8,
+   "companies": 5,
+   "links": 8,
+   "top_sites": {
+    "assets.thehartford.com": 4,
+    "web.archive.org": 4
+   }
+  },
+  "any_reason": {
+   "company_years": 788,
+   "companies": 254,
+   "links": 876
+  }
+ },
+ "companies_with_no_report": {
+  "companies": 54,
+  "by_frame": {
+   "sp500_calls": 41,
+   "sp500_report_index": 13
+  }
+ },
+ "report_name_families": {
+  "companies_with_3_or_more_years": 451,
+  "distinct_names_per_company": {
+   "1": 31,
+   "2": 71,
+   "3": 100,
+   "4": 85,
+   "5": 53,
+   "6": 111
+  },
+  "distinct_names_note": "6 means 6 or more; names come from link file names"
+ },
+ "impact_reports_flagged_possibly_not_environmental": {
+  "reports": 23,
+  "company_years_resting_only_on_them": 21,
+  "note": "word match on the verdict reason and link; an upper bound"
+ },
+ "min_detectable_d_80_power": {
+  "all_four_terms": {
+   "companies": 96,
+   "alpha_0.05": 0.289,
+   "alpha_0.05/3": 0.335
+  },
+  "trump1_biden_trump2": {
+   "companies": 272,
+   "alpha_0.05": 0.17,
+   "alpha_0.05/3": 0.197
+  },
+  "biden_trump2": {
+   "companies": 416,
+   "alpha_0.05": 0.138,
+   "alpha_0.05/3": 0.159
+  }
+ },
+ "earnings_calls": {
+  "datasets": {
+   "sp500_call_turns": {
+    "calls": 32619,
+    "companies": 630,
+    "first_date": "2005-10-13",
+    "last_date": "2025-05-15",
+    "calls_by_year": {
+     "2005": 24,
+     "2006": 335,
+     "2007": 666,
+     "2008": 1344,
+     "2009": 1372,
+     "2010": 1229,
+     "2011": 1498,
+     "2012": 1631,
+     "2013": 1686,
+     "2014": 1747,
+     "2015": 1797,
+     "2016": 1882,
+     "2017": 1933,
+     "2018": 1962,
+     "2019": 2018,
+     "2020": 2163,
+     "2021": 2162,
+     "2022": 2112,
+     "2023": 2077,
+     "2024": 2040,
+     "2025": 941
+    },
+    "companies_by_term": {
+     "obama": 494,
+     "trump1": 602,
+     "biden": 566,
+     "trump2": 507
+    }
+   },
+   "sp500_transcripts": {
+    "calls": 20516,
+    "companies": 496,
+    "first_date": "2013-05-09",
+    "last_date": "2025-02-03",
+    "calls_by_year": {
+     "2013": 103,
+     "2014": 1454,
+     "2015": 1800,
+     "2016": 1815,
+     "2017": 1846,
+     "2018": 1863,
+     "2019": 1889,
+     "2020": 1917,
+     "2021": 1918,
+     "2022": 1922,
+     "2023": 1934,
+     "2024": 1914,
+     "2025": 141
+    },
+    "companies_by_term": {
+     "obama": 465,
+     "trump1": 483,
+     "biden": 496,
+     "trump2": 120
+    }
+   },
+   "fool_transcripts": {
+    "calls": 2250,
+    "companies": 548,
+    "first_date": "2024-02-16",
+    "last_date": "2026-05-11",
+    "calls_by_year": {
+     "2024": 633,
+     "2025": 638,
+     "2026": 979
+    },
+    "companies_by_term": {
+     "obama": 0,
+     "trump1": 0,
+     "biden": 210,
+     "trump2": 544
+    }
+   }
+  },
+  "any_dataset_distinct_calls": 36123,
+  "any_dataset_companies": 630,
+  "any_dataset_companies_by_term": {
+   "obama": 576,
+   "trump1": 602,
+   "biden": 571,
+   "trump2": 573
+  },
+  "companies_with_reports_and_calls_in_trump1_biden_trump2": 255,
+  "per_company_year": "calls_vs_reports_sp500.csv",
+  "by_year": {
+   "2015": {
+    "companies_with_a_published_report": 6,
+    "reports_published": 6,
+    "companies_with_calls": 561,
+    "calls_any_dataset": 2210
+   },
+   "2016": {
+    "companies_with_a_published_report": 124,
+    "reports_published": 128,
+    "companies_with_calls": 572,
+    "calls_any_dataset": 2234
+   },
+   "2017": {
+    "companies_with_a_published_report": 158,
+    "reports_published": 169,
+    "companies_with_calls": 571,
+    "calls_any_dataset": 2233
+   },
+   "2018": {
+    "companies_with_a_published_report": 170,
+    "reports_published": 183,
+    "companies_with_calls": 575,
+    "calls_any_dataset": 2229
+   },
+   "2019": {
+    "companies_with_a_published_report": 214,
+    "reports_published": 227,
+    "companies_with_calls": 567,
+    "calls_any_dataset": 2232
+   },
+   "2020": {
+    "companies_with_a_published_report": 248,
+    "reports_published": 264,
+    "companies_with_calls": 568,
+    "calls_any_dataset": 2205
+   },
+   "2021": {
+    "companies_with_a_published_report": 309,
+    "reports_published": 336,
+    "companies_with_calls": 552,
+    "calls_any_dataset": 2162
+   },
+   "2022": {
+    "companies_with_a_published_report": 357,
+    "reports_published": 388,
+    "companies_with_calls": 542,
+    "calls_any_dataset": 2112
+   },
+   "2023": {
+    "companies_with_a_published_report": 358,
+    "reports_published": 410,
+    "companies_with_calls": 533,
+    "calls_any_dataset": 2077
+   },
+   "2024": {
+    "companies_with_a_published_report": 388,
+    "reports_published": 426,
+    "companies_with_calls": 534,
+    "calls_any_dataset": 2145
+   },
+   "2025": {
+    "companies_with_a_published_report": 389,
+    "reports_published": 437,
+    "companies_with_calls": 550,
+    "calls_any_dataset": 1403
+   },
+   "2026": {
+    "companies_with_a_published_report": 353,
+    "reports_published": 403,
+    "companies_with_calls": 500,
+    "calls_any_dataset": 979
+   }
+  }
+ }
+}

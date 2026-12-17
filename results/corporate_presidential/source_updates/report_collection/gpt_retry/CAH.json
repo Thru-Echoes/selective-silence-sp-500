@@ -1,0 +1,29 @@
+{
+ "company_id": "CAH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cardinalhealth.ca/en/pdf/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.cardinalhealth.com/content/dam/corp/web/documents/Report/cardinal-health-corporate-citizenship-report-2018.pdf",
+    "title": "2018 Corporate Citizenship Report — historical company URL; current access could not be verified. ([vwir.dissercat.com](https://vwir.dissercat.com/content/vzaimodeistvie-gosudarstva-i-transnatsionalnogo-biznesa-v-realizatsii-tselei-ustoichivogo?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.cardinalhealth.com/content/dam/corp/web/documents/esg/cardinal-health-corporate-citizenship-report-2019.pdf",
+    "title": "2019 Corporate Citizenship Report — company URL found; current access could not be verified. ([thecustomertest.com](https://thecustomertest.com/companies/10225_Cardinal_Health_Inc._v2))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 60344,
+  "output_tokens": 1968,
+  "web_search_calls": 9
+ },
+ "seconds": 55.6,
+ "error": "",
+ "at": "2026-11-19T16:42:57+00:00"
+}

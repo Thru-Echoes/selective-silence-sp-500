@@ -1,0 +1,74 @@
+{
+ "company_id": "EW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.edwards.com/impact-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/b126e32d-e7fd-4ca7-baea-99dc8bf814db/2025%20Corporate%20Impact%20Report.pdf",
+    "title": "2025 Corporate Impact Report ([assets-us-01.kc-usercontent.com](https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/b126e32d-e7fd-4ca7-baea-99dc8bf814db/2025%20Corporate%20Impact%20Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/146b1215-18ff-4744-8bda-850367ee4b24/2024-corporate-impact-report.pdf",
+    "title": "2024 Corporate Impact Report ([assets-us-01.kc-usercontent.com](https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/146b1215-18ff-4744-8bda-850367ee4b24/2024-corporate-impact-report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/ad2130a0-a145-49b2-85f9-24e0ca2534ee/EDW_SusReport_2023_R6_8.19.24.pdf",
+    "title": "2023 Corporate Impact Report ([edwards.com](https://www.edwards.com/impact-report?r=home))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/63c43e58-f72c-400d-99ee-d835c1af542c/EW_2022_Sust_Report_Final.pdf",
+    "title": "2022 Sustainability Report ([assets-us-01.kc-usercontent.com](https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/63c43e58-f72c-400d-99ee-d835c1af542c/EW_2022_Sust_Report_Final.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/4c48dcaa-ed1b-4967-971f-0ff7997b33e9/EDW_2021_SusReport%20pdf_FINAL.pdf",
+    "title": "2021 Sustainability Report ([assets-us-01.kc-usercontent.com](https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/4c48dcaa-ed1b-4967-971f-0ff7997b33e9/EDW_2021_SusReport%20pdf_FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/d0ffba09-78d6-4b9c-8151-e5cfa9d468a4/EDW_2020_SustainRep_FINAL_Web.pdf",
+    "title": "2020 Sustainability Report ([edwards.com](https://www.edwards.com/impact-report?r=home))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/8654a078-0812-4361-9e07-8cb01d17f464/Edwards-2019-Sustainability-Report.pdf",
+    "title": "2019 Sustainability Report ([assets-us-01.kc-usercontent.com](https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/8654a078-0812-4361-9e07-8cb01d17f464/Edwards-2019-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/807800cc-1fe8-4feb-a7fc-a816732949c0/Edwards-2018-Sustainability-Report.pdf",
+    "title": "2018 Sustainability Report ([assets-us-01.kc-usercontent.com](https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/807800cc-1fe8-4feb-a7fc-a816732949c0/Edwards-2018-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/fc181547-125f-4c93-825f-4555f1d296d2/Edwards_2017_Sustainability_Report%20V2.pdf",
+    "title": "2017 Sustainability Report ([assets-us-01.kc-usercontent.com](https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/fc181547-125f-4c93-825f-4555f1d296d2/Edwards_2017_Sustainability_Report%20V2.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/22ece0cb-2cfb-41f8-9d95-693fa6e929ec/Edwards_2016_Sustainability_Report.pdf",
+    "title": "2016 Sustainability Report ([assets-us-01.kc-usercontent.com](https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/22ece0cb-2cfb-41f8-9d95-693fa6e929ec/Edwards_2016_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/ef651e92-fd44-4d2c-b18b-b4c939d3545e/EdwardsLifesciences_2015SustainabilityReport.pdf",
+    "title": "2015 Sustainability Report ([assets-us-01.kc-usercontent.com](https://assets-us-01.kc-usercontent.com/6239a81e-8f0f-0040-a1df-b4932a10f6ae/ef651e92-fd44-4d2c-b18b-b4c939d3545e/EdwardsLifesciences_2015SustainabilityReport.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 31524,
+  "output_tokens": 1977,
+  "web_search_calls": 4
+ },
+ "seconds": 31.4,
+ "error": "",
+ "at": "2026-11-19T06:31:47+00:00"
+}

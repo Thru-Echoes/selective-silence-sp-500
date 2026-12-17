@@ -1,0 +1,19 @@
+{
+ "schema_version": "1.0",
+ "name": "env_pres_unit_core_centred",
+ "source_map": "env_pres_unit_core",
+ "rule": "each source group's average vector over the map sample is removed from every passage of that group, map-forming or placed, and the result is rescaled to unit length",
+ "groups": [
+  "pres_speech",
+  "pres_written"
+ ],
+ "length_of_average": {
+  "pres_speech": 0.8975,
+  "pres_written": 0.8845
+ },
+ "cosine_between_averages": {
+  "pres_speech|pres_written": 0.9588
+ },
+ "built_at_utc": "2026-11-23T22:19:00+00:00",
+ "code_commit": "7a1c729367f46b270d824429a4977750ed4b1bd2"
+}

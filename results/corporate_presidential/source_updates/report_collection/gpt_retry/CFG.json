@@ -1,0 +1,29 @@
+{
+ "company_id": "CFG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.citizensbank.com/about-us/sustainability-impact/esg.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://p1.aprimocdn.net/citizensbank/1796ccf4-cf0c-4e3b-8700-b1ea0133b5fe/2017-corporate-responsibility_Original%20file.pdf",
+    "title": "2017 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.citizensbank.com/pdf/corporate_responsibility.pdf",
+    "title": "Corporate Responsibility Report 2019"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 31892,
+  "output_tokens": 1065,
+  "web_search_calls": 5
+ },
+ "seconds": 21.8,
+ "error": "",
+ "at": "2026-11-19T10:33:52+00:00"
+}

@@ -1,0 +1,54 @@
+{
+ "company_id": "HAS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://csr.hasbro.com/en-us/reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://assets-us-01.kc-usercontent.com/500e0a65-283d-00ef-33b2-7f1f20488fe2/b2bf3b85-c8d6-455b-bace-535bdd9de42d/2025%20Impact%20Report.pdf",
+    "title": "2025 Impact Report ([csr.hasbro.com](https://csr.hasbro.com/en-us/reports))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://assets-us-01.kc-usercontent.com/500e0a65-283d-00ef-33b2-7f1f20488fe2/b07ac4b3-9e9b-4eda-bd5a-dd9eea69f571/2024%20Impact%20Report_25_06_25.pdf",
+    "title": "2024 Impact Report ([assets-us-01.kc-usercontent.com](https://assets-us-01.kc-usercontent.com/500e0a65-283d-00ef-33b2-7f1f20488fe2/b07ac4b3-9e9b-4eda-bd5a-dd9eea69f571/2024%20Impact%20Report_25_06_25.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://assets-us-01.kc-usercontent.com/500e0a65-283d-00ef-33b2-7f1f20488fe2/dfe884c5-fe69-420a-aba4-21d7921e8fd4/Hasbro%202023%20ESG%20Report%20-%20Final%20%281%29.pdf",
+    "title": "2023 ESG Report ([assets-us-01.kc-usercontent.com](https://assets-us-01.kc-usercontent.com/500e0a65-283d-00ef-33b2-7f1f20488fe2/dfe884c5-fe69-420a-aba4-21d7921e8fd4/Hasbro%202023%20ESG%20Report%20-%20Final%20(1).pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://cdn.hasbro.com/a280efafc4e294483ab7f2d291426c0c26a4ae4b/c061f04fc40de050b761515e763a2863.pdf",
+    "title": "2021–2022 ESG Progress Report — reports 2021 performance and includes 2022 highlights ([csr.hasbro.com](https://csr.hasbro.com/en-us/esg-html?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://static-asset-delivery.hasbroapps.com/d0050675881be23c4a8b966b079b45629d56fe52/fe77109c2f1eaa3dbd4123923b94aef2.pdf",
+    "title": "2019–2020 Corporate Social Responsibility Update — reports 2019 progress with 2020 context ([static-asset-delivery.hasbroapps.com](https://static-asset-delivery.hasbroapps.com/d0050675881be23c4a8b966b079b45629d56fe52/fe77109c2f1eaa3dbd4123923b94aef2.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.hasbro.com/common/documents/430e4f3f6bfd10148a8ef35124427085/63D4CE500E664560B135C416194D0452.pdf",
+    "title": "Playing with Purpose: 2016 Corporate Social Responsibility Report ([hasbro.com](https://www.hasbro.com/common/documents/430e4f3f6bfd10148a8ef35124427085/63D4CE500E664560B135C416194D0452.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.hasbro.com/common/documents/430e4f3f6bfd10148a8ef35124427085/B0FA079750569047F581DDAFAEEE859C.pdf",
+    "title": "2015 Corporate Social Responsibility Report Update ([hasbro.com](https://www.hasbro.com/common/documents/430e4f3f6bfd10148a8ef35124427085/B0FA079750569047F581DDAFAEEE859C.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38257,
+  "output_tokens": 1895,
+  "web_search_calls": 5
+ },
+ "seconds": 34.2,
+ "error": "",
+ "at": "2026-11-19T06:43:58+00:00"
+}

@@ -1,0 +1,78 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "EXPLORE",
+  "run_id": "corporate_presidential/call_pilot/embed_eda/pilot",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "c9296613e2cb3905933f2c1381714b2e806c0c2d",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "explore_record",
+      "path": "results/corporate_presidential/call_pilot/embed_explore/pilot/bundle.json",
+      "sha256": "f557d2c2b03470de61a7d6c366b5577d3fada6d616d33dcadcda950e5843c45a",
+      "n_rows": null
+    }
+  ],
+  "outputs": [
+    {
+      "role": "eda",
+      "path": "results/corporate_presidential/call_pilot/embed_eda/pilot/eda.json",
+      "sha256": "5cb15b55984e73df88ab6df5b364f9e159ea2a431b37465ef54ee3262471174a",
+      "n_rows": null
+    },
+    {
+      "role": "figure",
+      "path": "results/corporate_presidential/call_pilot/embed_eda/pilot/umap_raw_and_centered.png",
+      "sha256": "b47ca45f8955d6c8d473c59d16fff83d0078355d09f48fdff7c5a505ddcabab6",
+      "n_rows": null
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/embed_eda/pilot/README.md",
+      "sha256": "21bdb2458041e734cea94b69067ea98041faabaf4bbac23381228a40996949f2",
+      "n_rows": null
+    }
+  ],
+  "config": {
+    "run": "pilot",
+    "k_neighbours": 10,
+    "kmeans_k_range": [
+      4,
+      12
+    ],
+    "kmeans": {
+      "n_init": 10,
+      "random_state": 0
+    },
+    "silhouette_metric": "cosine",
+    "umap": {
+      "n_neighbors": 15,
+      "min_dist": 0.1,
+      "metric": "cosine",
+      "random_state": 0
+    }
+  },
+  "seeds": [
+    0
+  ],
+  "models": [],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T04:45:00.184817Z",
+  "finished_at": "2026-11-20T04:45:16.970602Z"
+}

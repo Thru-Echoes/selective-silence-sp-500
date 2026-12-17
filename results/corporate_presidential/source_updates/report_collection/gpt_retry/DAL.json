@@ -1,0 +1,50 @@
+{
+ "company_id": "DAL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://es.delta.com/content/www/en_US/about-delta/corporate-responsibility/responsibility.html",
+   "https://www.delta.com/global/en/about-delta/diversity"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://content.delta.com/content/dam/delta-www/about-delta/corporate-responsibility/2015DeltaAirLines_CorporateResponsibilityReport.pdf",
+    "title": "2015 Corporate Responsibility Report ([content.delta.com](https://content.delta.com/content/dam/delta-www/about-delta/corporate-responsibility/2015DeltaAirLines_CorporateResponsibilityReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.delta.com/content/dam/delta-www/pdfs/crr-2019.pdf",
+    "title": "2019 Corporate Responsibility Report ([delta.com](https://www.delta.com/content/dam/delta-www/pdfs/crr-2019.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.delta.com/content/dam/delta-www/about-delta/corporate-responsibility/2020-esg-report.pdf",
+    "title": "2020 ESG Report ([pro.delta.com](https://pro.delta.com/content/corporate/us/en/news/news-archive/2021/june-2021/delta-launches-flight-to-net-zero--signs-partnership-with-cwt.html))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.delta.com/content/dam/delta-www/about-delta/corporate-responsibility/2021-esg-report.pdf",
+    "title": "2021 ESG Report ([delta.com](https://www.delta.com/content/dam/delta-www/about-delta/corporate-responsibility/2021-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://esghub.delta.com/content/dam/esg/2023/pdf/Delta-2023-ESG-Report.pdf",
+    "title": "2023 ESG Report ([esghub.delta.com](https://esghub.delta.com/content/dam/esg/2023/pdf/Delta-2023-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://esghub.delta.com/content/dam/esg/2025/pdf/Delta-Difference-2025-Report.pdf",
+    "title": "2025 Delta Difference Report ([esghub.delta.com](https://esghub.delta.com/content/dam/esg/2025/pdf/Delta-Difference-2025-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46590,
+  "output_tokens": 1333,
+  "web_search_calls": 7
+ },
+ "seconds": 38.4,
+ "error": "",
+ "at": "2026-11-19T16:52:18+00:00"
+}

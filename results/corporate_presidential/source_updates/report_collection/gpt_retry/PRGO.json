@@ -1,0 +1,29 @@
+{
+ "company_id": "PRGO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.perrigo.com/responsibility-perrigo"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "http://perrigodocs.com/2018CSRReport.pdf",
+    "title": "2018 Corporate Social Responsibility Report — legacy link; availability unverified ([rspo.org](https://rspo.org/wp-content/uploads/PERRIGO_COMPANY_PUBLIC_LIMITED_COMPANY-ACOP2018.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://s3.eu-west-3.amazonaws.com/perrigo.com/perrigo_com_assets/documents/inline-documents/2019%20CSR%20Report%20-%20Horizontal.pdf",
+    "title": "2019 Corporate Social Responsibility Report ([s3.eu-west-3.amazonaws.com](https://s3.eu-west-3.amazonaws.com/perrigo.com/perrigo_com_assets/documents/inline-documents/2019%20CSR%20Report%20-%20Horizontal.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 52455,
+  "output_tokens": 1964,
+  "web_search_calls": 9
+ },
+ "seconds": 56.4,
+ "error": "",
+ "at": "2026-11-19T16:42:02+00:00"
+}

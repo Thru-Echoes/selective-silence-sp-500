@@ -1,0 +1,64 @@
+{
+ "company_id": "WYND",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.travelandleisureco.com/us/en/who-we-are/our-commitment"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.travelandleisureco.com/content/dam/tnlco/pdf/9.8%2BTNL%2B2025%2BAnnual%2BCorporate%2BResponsibility%2BReport.pdf",
+    "title": "2025 Corporate Responsibility Report — newest available ([investor.travelandleisureco.com](https://investor.travelandleisureco.com/news-events/press-releases/detail/981/travel-leisure-co-releases-2025-corporate-responsibility-report-surpassing-carbon-reduction-goal-and-setting-new-2030-environmental-targets?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.travelandleisureco.com/content/dam/tnlco/pdf/9.29%2BTNL%2B2024%2BAnnual%2BCorporate%2BResponsibility%2BReport.pdf",
+    "title": "2024 Corporate Responsibility Report ([travelandleisureco.com](https://www.travelandleisureco.com/content/dam/tnlco/pdf/9.29%2BTNL%2B2024%2BAnnual%2BCorporate%2BResponsibility%2BReport.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_2fe7de1875922f451ec04c381a201f07/travelandleisureco/db/2067/20049/pdf/FOR%2BRELEASE%2B-%2B2023%2BESG%2BREPORT-2.pdf",
+    "title": "2023 ESG Report — company-linked PDF returned HTTP 403 when checked ([investor.travelandleisureco.com](https://investor.travelandleisureco.com/news-events/press-releases/detail/884/travel-leisure-co-highlights-ongoing-commitment-to-responsible-global-tourism-with-release-of-new-esg-report))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_8acaea3e3c672fa08cd06243fbcfdd40/travelandleisureco/db/2108/20407/pdf/2022%2BESG%2BReport%2B-%2B9.7.23%2BFINAL.pdf",
+    "title": "2022 ESG Report — company-linked PDF returned HTTP 403 when checked ([investor.travelandleisureco.com](https://investor.travelandleisureco.com/news-events/press-releases/detail/840/travel-leisure-co-releases-new-esg-report-as-part-of-ongoing-commitment-to-responsible-global-tourism))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.travelandleisureco.com/content/dam/travel-and-leisure/social-responsibility/overview/2021-2022-esg-report-072922.pdf",
+    "title": "2021–2022 ESG Report — company-linked PDF redirected in a loop when checked ([investor.travelandleisureco.com](https://investor.travelandleisureco.com/news-events/press-releases/detail/790/travel-leisure-co-renews-commitment-to-responsible-tourism-with-release-of-new-esg-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.wyndhamdestinations.com/content/dam/travel-and-leisure/social-responsibility/overview/social-responsibility-report/090921-social-responsibility-report.pdf",
+    "title": "2020–2021 Social Responsibility Report — reporting period: calendar 2020 ([wyndhamdestinations.com](https://www.wyndhamdestinations.com/content/dam/travel-and-leisure/social-responsibility/overview/social-responsibility-report/090921-social-responsibility-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.wyndhamdestinations.com/content/dam/wyndham/wynd-investor-site/corporate-social-responsibility/overview-and-performance/social-responsibility-report-2020.pdf",
+    "title": "2019–2020 Social Responsibility Report ([ojs.srce.hr](https://ojs.srce.hr/index.php/entrenova/article/view/23873?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.wyndhamdestinations.com/content/dam/wyndham/wynd-investor-site/corporate-social-responsibility/overview-and-performance/social-responsibility-report-2019-sr-report.pdf",
+    "title": "2018–2019 Social Responsibility Report — summarizes 2018 performance ([wyndhamdestinations.com](https://www.wyndhamdestinations.com/content/dam/wyndham/wynd-investor-site/corporate-social-responsibility/overview-and-performance/social-responsibility-report-2019-sr-report.pdf))"
+   },
+   {
+    "reporting_year": null,
+    "url": "http://www2.wyndhamdestinations.com/sites/default/files/Wyndham%20Worldwide%20CSR%20Report%202016-2017.pdf",
+    "title": "Wyndham Worldwide 2016–2017 Corporate Social Responsibility Report — historical link was inaccessible; reporting year could not be verified ([conference.ase.ro](https://conference.ase.ro/papers/2019/19075%20-%20Iorgulescu.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 71999,
+  "output_tokens": 2817,
+  "web_search_calls": 11
+ },
+ "seconds": 60.9,
+ "error": "",
+ "at": "2026-11-19T06:36:15+00:00"
+}

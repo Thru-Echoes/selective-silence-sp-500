@@ -1,0 +1,74 @@
+{
+ "company_id": "MMM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.3m.com/3M/en_US/sustainability-us/reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://multimedia.3m.com/mws/media/2793251O/3m-2026-global-impact-report.pdf",
+    "title": "2026 Global Impact Report ([multimedia.3m.com](https://multimedia.3m.com/mws/media/2793251O/3m-2026-global-impact-report.pdf?asset_id=ADVOCACY_205_6a6b0e650a2506fe48005f93&cpost_id=6a73c96acd959b82d8a4e3bb&post_id=100010922936209&sn_type=LINKEDIN&user_id=69e1eaf878d27d40155c53b3&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://multimedia.3m.com/mws/media/2589589O/3m-2025-global-impact-report.pdf",
+    "title": "2025 Global Impact Report ([sustainabilityreports.com](https://www.sustainabilityreports.com/3m-co/2024/global-impact-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://multimedia.3m.com/mws/media/2395043O/3m-2024-global-impact-report.pdf",
+    "title": "2024 Global Impact Report ([multimedia.3m.com](https://multimedia.3m.com/mws/media/2395043O/3m-2024-global-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://multimedia.3m.com/mws/media/2292786O/3m-2023-global-impact-report.pdf",
+    "title": "2023 Global Impact Report ([multimedia.3m.com](https://multimedia.3m.com/mws/media/2292786O/3m-2023-global-impact-report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://multimedia.3m.com/mws/media/2191432O/2022-global-impact-report.pdf",
+    "title": "2022 Global Impact Report ([cop.unglobalcompact.org](https://cop.unglobalcompact.org/view/8736?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/3/NYSE_MMM_2021.pdf",
+    "title": "2021 Sustainability Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/3/NYSE_MMM_2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://multimedia.3m.com/mws/media/1836747O/2020-sustainability-report.pdf",
+    "title": "2020 Sustainability Report ([unglobalcompact.org](https://unglobalcompact.org/participation/report/cop/active/440331?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/3/NYSE_MMM_2019.pdf",
+    "title": "2019 Sustainability Report ([everything.explained.today](https://everything.explained.today/3M/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/3/NYSE_MMM_2018.pdf",
+    "title": "2018 Sustainability Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/3/NYSE_MMM_2018.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://d306pr3pise04h.cloudfront.net/attachments/cop_2017/387721/original/3M_2017-sustainability-report.pdf?1495806489=",
+    "title": "2017 Sustainability Report ([unglobalcompact.org](https://unglobalcompact.org/participation/report/cop/active/341451))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/3/NYSE_MMM_2016.pdf",
+    "title": "2016 Sustainability Report ([sustainabilityreports.com](https://www.sustainabilityreports.com/3m-co/2016/sustainability-report?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 52703,
+  "output_tokens": 2563,
+  "web_search_calls": 8
+ },
+ "seconds": 49.5,
+ "error": "",
+ "at": "2026-11-19T04:22:36+00:00"
+}

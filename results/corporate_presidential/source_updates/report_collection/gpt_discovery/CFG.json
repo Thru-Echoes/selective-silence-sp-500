@@ -1,0 +1,64 @@
+{
+ "company_id": "CFG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.citizensbank.com/about-us/sustainability-impact/esg.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/2025-sustainability-impact-report.pdf",
+    "title": "2025 Sustainability & Impact Report — newest available ([investor.citizensbank.com](https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/2025-sustainability-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/cfg-2024-sustainability-impact-report.pdf",
+    "title": "2024 Sustainability & Impact Report ([investor.citizensbank.com](https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/cfg-2024-sustainability-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/reports-and-presentations/2023-environmental-social-governance-report-citizens-financial-group.pdf",
+    "title": "2023 Environmental Social Governance Report ([investor.citizensbank.com](https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/reports-and-presentations/2023-environmental-social-governance-report-citizens-financial-group.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/reports-and-presentations/2022-esg-report.pdf",
+    "title": "2022 Environmental Social Governance Report ([investor.citizensbank.com](https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/reports-and-presentations/2022-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/reports-and-presentations/2021-citizens-crr-final.pdf",
+    "title": "2021 Corporate Responsibility Report ([investor.citizensbank.com](https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/reports-and-presentations/2021-citizens-crr-final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/reports-and-presentations/2020-cfg-corporate-responsbility-report.pdf",
+    "title": "2020 Corporate Responsibility Report ([investor.citizensbank.com](https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/reports-and-presentations/2020-cfg-corporate-responsbility-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://p1.aprimocdn.net/citizensbank/06ea611f-dd46-4128-a025-b1ea0133b2d3/corporate_responsibility_Original%20file.pdf",
+    "title": "2019 Corporate Responsibility Report ([p1.aprimocdn.net](https://p1.aprimocdn.net/citizensbank/06ea611f-dd46-4128-a025-b1ea0133b2d3/corporate_responsibility_Original%20file.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/reports-and-presentations/cr-report-2018.pdf",
+    "title": "2018 Corporate Responsibility Report ([investor.citizensbank.com](https://investor.citizensbank.com/~/media/Files/C/CitizensBank-IR/reports-and-presentations/cr-report-2018.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://p1.aprimocdn.net/citizensbank/1796ccf4-cf0c-4e3b-8700-b1ea0133b5fe/2017-corporate-responsibility_Original%20file.pdf",
+    "title": "2017 Corporate Responsibility Report ([p1.aprimocdn.net](https://p1.aprimocdn.net/citizensbank/1796ccf4-cf0c-4e3b-8700-b1ea0133b5fe/2017-corporate-responsibility_Original%20file.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46145,
+  "output_tokens": 1682,
+  "web_search_calls": 6
+ },
+ "seconds": 35.8,
+ "error": "",
+ "at": "2026-11-19T06:34:10+00:00"
+}

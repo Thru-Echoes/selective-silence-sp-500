@@ -1,0 +1,34 @@
+{
+ "company_id": "OGN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.organon.com/esg/esg-reporting-center/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.organon.com/esg/",
+    "title": "2025 ESG Report — web-based; newest available ([organon.com](https://www.organon.com/esg/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.organon.com/wp-content/uploads/sites/2/2023/06/Organon_2022_ESG_Report_FINAL.pdf",
+    "title": "2022 ESG Report ([organon.com](https://www.organon.com/wp-content/uploads/sites/2/2023/06/Organon_2022_ESG_Report_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.organon.com/wp-content/uploads/sites/2/2022/06/Organon_ESG_Report_FINAL_Updated.pdf",
+    "title": "FY2021 ESG Report ([organon.com](https://www.organon.com/wp-content/uploads/sites/2/2022/06/Organon_ESG_Report_FINAL_Updated.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 44277,
+  "output_tokens": 1291,
+  "web_search_calls": 5
+ },
+ "seconds": 30.4,
+ "error": "",
+ "at": "2026-11-19T06:30:57+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "record_format": "source-census-record/1.0",
+  "status": "EXPLORATORY",
+  "script": "scripts/survey_external_datasets.py",
+  "code": {
+    "commit": "566f2af4614860e1aad5177f050dc542e7012f01"
+  },
+  "created_at": "2026-11-19T03:52:57+00:00",
+  "inputs": "datasets listed in download_manifest.json, at its revisions",
+  "rules": {
+    "chunking": "cp-chunk-v1",
+    "keywords": "cp-keywords-v1",
+    "climate_core_ids": [
+      "carbon",
+      "climate",
+      "climate_hazards",
+      "climate_treaties",
+      "co2",
+      "decarbonization",
+      "emissions",
+      "global_warming",
+      "greenhouse",
+      "methane",
+      "net_zero"
+    ],
+    "speech": "management turns only"
+  }
+}

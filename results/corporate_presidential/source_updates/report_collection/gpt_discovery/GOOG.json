@@ -1,0 +1,75 @@
+{
+ "company_id": "GOOG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://sustainability.google/stories/",
+   "https://about.google/company-info/reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://sustainability.google/files/1699a2e19277e478b38a659f00cb38398a836e8c/download-1699a2e1.pdf",
+    "title": "Google 2026 Environmental Report ([sustainability.google](https://sustainability.google/files/google-2026-environmental-report.pdf?hl=nl&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.gstatic.com/gumdrop/sustainability/google-2025-environmental-report.pdf",
+    "title": "Google 2025 Environmental Report ([sustainability.google](https://sustainability.google/reports/google-2025-environmental-report/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.gstatic.com/gumdrop/sustainability/google-2024-environmental-report.pdf",
+    "title": "Google 2024 Environmental Report ([sustainability.google](https://sustainability.google/reports/google-2024-environmental-report/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.gstatic.com/gumdrop/sustainability/google-2023-environmental-report.pdf",
+    "title": "Google 2023 Environmental Report ([sustainability.google](https://sustainability.google/progress/projects/index.html))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.gstatic.com/gumdrop/sustainability/google-2022-environmental-report.pdf",
+    "title": "Google 2022 Environmental Report ([kstatic.googleusercontent.com](https://kstatic.googleusercontent.com/files/2a9842aeadbd49aabf60395add74e26a6431ae05a9aa938e3f84a8e97f26e19d4bf5614454da12f2405888122b66948ec8d5c7ac5c4f04bd49b380162a15eb1b))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.gstatic.com/gumdrop/sustainability/google-2021-environmental-report.pdf",
+    "title": "Google 2021 Environmental Report ([gstatic.com](https://www.gstatic.com/gumdrop/sustainability/google-2021-environmental-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.gstatic.com/gumdrop/sustainability/google-2020-environmental-report.pdf",
+    "title": "Google 2020 Environmental Report ([sustainability.google](https://sustainability.google/progress/projects/index.html))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.gstatic.com/gumdrop/sustainability/google-2019-environmental-report.pdf",
+    "title": "Google 2019 Environmental Report ([sustainability.google](https://sustainability.google/progress/projects/index.html))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://storage.googleapis.com/gweb-sustainability.appspot.com/pdf/Google_2018-Environmental-Report.pdf",
+    "title": "Google 2018 Environmental Report ([storage.googleapis.com](https://storage.googleapis.com/gweb-sustainability.appspot.com/pdf/Google_2018-Environmental-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.gstatic.com/gumdrop/sustainability/google-2017-environmental-report.pdf",
+    "title": "Google 2017 Environmental Report: Progress Update ([sustainability.google](https://sustainability.google/progress/projects/index.html))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.gstatic.com/gumdrop/sustainability/environmental-report-2016.pdf",
+    "title": "Google 2016 Environmental Report ([sustainability.google](https://sustainability.google/progress/projects/index.html))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 52426,
+  "output_tokens": 2369,
+  "web_search_calls": 9
+ },
+ "seconds": 52.0,
+ "error": "",
+ "at": "2026-11-19T06:12:28+00:00"
+}

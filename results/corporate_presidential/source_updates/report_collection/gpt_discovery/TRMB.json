@@ -1,0 +1,50 @@
+{
+ "company_id": "TRMB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.trimble.com/resources/Sustainability/default.aspx",
+   "https://www.trimble.com/en/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://assets.ctfassets.net/citn2sn5tdjr/4e38sz3qDhbUy5vdpsHSnl/0a7958d639e96b4f66376e7760054e30/Trimble_2024_Sustainability_Report.pdf",
+    "title": "Trimble Sustainability Report 2024 — newest found ([assets.ctfassets.net](https://assets.ctfassets.net/citn2sn5tdjr/4e38sz3qDhbUy5vdpsHSnl/0a7958d639e96b4f66376e7760054e30/Trimble_2024_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.trimble.com/downloads/1yNFbifjp3LQtncORDFBZU/b9f6d019c70d1c0a3fedb8f1ba30019d/Trimble-sustainability-report-2023.pdf",
+    "title": "Trimble Sustainability Report 2023 ([trimble.com](https://www.trimble.com/downloads/1yNFbifjp3LQtncORDFBZU/b9f6d019c70d1c0a3fedb8f1ba30019d/Trimble-sustainability-report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.trimble.com/downloads/4K6TJvfQn5fT6yn253RiEK/0c3ad99e7eb9457eebd5237b09a745b7/trimble-sustainability-report-2022.pdf",
+    "title": "Trimble Sustainability Report 2022 ([trimble.com](https://www.trimble.com/downloads/4K6TJvfQn5fT6yn253RiEK/0c3ad99e7eb9457eebd5237b09a745b7/trimble-sustainability-report-2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://assets.ctfassets.net/citn2sn5tdjr/3NhCC2iyttASr6LOMyjOUy/3f453b3b877267df7cafa13c3bd6bc56/trimble-sustainability-report-2021.pdf",
+    "title": "Trimble Sustainability Report 2021 ([assets.ctfassets.net](https://assets.ctfassets.net/citn2sn5tdjr/3NhCC2iyttASr6LOMyjOUy/3f453b3b877267df7cafa13c3bd6bc56/trimble-sustainability-report-2021.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sustainabilityreports.com/trimble/2020/sustainability-report",
+    "title": "2020 Sustainability Report — third-party download page; report covers 2018–2020 ([sustainabilityreports.com](https://www.sustainabilityreports.com/trimble/2020/sustainability-report))"
+   },
+   {
+    "reporting_year": null,
+    "url": "https://www.sustainabilityreports.com/trimble/2017/responsible-corporate-citizenship",
+    "title": "Responsible Corporate Citizenship — published in 2017; reporting year unclear; third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/trimble/2017/responsible-corporate-citizenship))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 63373,
+  "output_tokens": 2326,
+  "web_search_calls": 9
+ },
+ "seconds": 51.8,
+ "error": "",
+ "at": "2026-11-19T06:04:02+00:00"
+}

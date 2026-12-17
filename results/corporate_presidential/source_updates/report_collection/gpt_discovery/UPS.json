@@ -1,0 +1,39 @@
+{
+ "company_id": "UPS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.ups.com/us/en/our-impact/reporting.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://about.ups.com/us/en/our-impact/ups-sustainability-and-community-impact-report.html",
+    "title": "2025 Sustainability and Community Impact Report — online report; newest available ([about.ups.com](https://about.ups.com/us/en/our-impact/ups-sustainability-and-community-impact-report.html?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://logcluster.org/sites/default/files/public/2022-04/ups-foundationlogistics-caring2020-social-impact-report.pdf",
+    "title": "The Logistics of Caring: The UPS Foundation 2020 Social Impact Report — PDF hosted by the Logistics Cluster ([logcluster.org](https://logcluster.org/es/documents/logistics-caring-ups-foundation-2020-social-impact-report))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.ups.com/assets/resources/media/knowledge-center/UPS_2017_SR.pdf",
+    "title": "UPS 2017 Corporate Sustainability Progress Report ([ups.com](https://www.ups.com/assets/resources/media/knowledge-center/UPS_2017_SR.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://back.3blmedia.com/sites/default/files/reports/pdf/UPS_2015_SustainabilityReport_Full_7.25.16.pdf",
+    "title": "2015 Corporate Sustainability Report — PDF hosted by 3BL Media ([back.3blmedia.com](https://back.3blmedia.com/sites/default/files/reports/pdf/UPS_2015_SustainabilityReport_Full_7.25.16.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 88662,
+  "output_tokens": 2227,
+  "web_search_calls": 13
+ },
+ "seconds": 69.2,
+ "error": "",
+ "at": "2026-11-19T06:38:45+00:00"
+}

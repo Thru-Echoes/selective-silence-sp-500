@@ -1,0 +1,24 @@
+{
+ "company_id": "SIG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://signetjewelers.com/sustainability/report/previous-csr-reports/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://s26.q4cdn.com/755441662/files/doc_downloads/2022/Signet_FY2022_Sustainability_Report_060622.pdf",
+    "title": "Fiscal 2022 Corporate Citizenship and Sustainability Report (listed as 2021 in Signet's report archive)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 25800,
+  "output_tokens": 482,
+  "web_search_calls": 3
+ },
+ "seconds": 14.0,
+ "error": "",
+ "at": "2026-11-19T10:25:59+00:00"
+}

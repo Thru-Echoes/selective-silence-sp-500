@@ -1,0 +1,25 @@
+{
+ "company_id": "IEX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://idexcorp.com/about-idex/idex-sustainability",
+   "https://idexcorp.com/about-idex/idex-sustainability-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.prod.website-files.com/6a13f2dbffddfbc9cbcbfb77/6a984386981fec81126d30c2_2025_IDEX_Sustainability_Report_Update%20073026.pdf",
+    "title": "2025 Sustainability Interim Update"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 37149,
+  "output_tokens": 1349,
+  "web_search_calls": 5
+ },
+ "seconds": 32.3,
+ "error": "",
+ "at": "2026-11-19T10:13:34+00:00"
+}

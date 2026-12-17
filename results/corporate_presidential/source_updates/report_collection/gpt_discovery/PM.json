@@ -1,0 +1,75 @@
+{
+ "company_id": "PM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.pmi.com/sustainability/resources/report-archives",
+   "https://www.pmi.com/sustainability/resources/library"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.pmi.com/content/dam/pmicom/global/docs/pmi-sustainability/pmi-value-report-2025.pdf",
+    "title": "Value Report 2025 ([pmi.com](https://www.pmi.com/content/dam/pmicom/global/docs/pmi-sustainability/pmi-value-report-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.pmi.com/resources/docs/default-source/pmi-sustainability/pmi-integrated-report-2024.pdf",
+    "title": "Integrated Report 2024 ([pmi.com](https://www.pmi.com/content/dam/pmicom/markets/czech-republic/docs/new-website/cz-obsah/ostatn%C3%AD-publikace/pmcr-klicove-udaje-udrzitelnost-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.pmi.com/resources/docs/default-source/ir2023-documents/pmi-integrated-report-2023.pdf",
+    "title": "Integrated Report 2023 ([regnskaber.cvrapi.dk](https://regnskaber.cvrapi.dk/22979752/amNsb3VkczovLzAzLzBjLzhiL2ExLzQwL2YwNGItNGM2MS1hZGIzLTRkMjBlYzZkOTZkNw.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.pmi.com/resources/docs/default-source/pmi-sustainability/pmi-integrated-report-2022.pdf",
+    "title": "Integrated Report 2022 ([pmi.com](https://www.pmi.com/resources/docs/default-source/pmi-sustainability/pmi-integrated-report-2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.pmi.com/resources/docs/default-source/pmi-sustainability/pmi-integrated-report-2021.pdf",
+    "title": "Integrated Report 2021 ([pmi.com](https://www.pmi.com/resources/docs/default-source/pmi-sustainability/pmi-integrated-report-2021.pdf?source=bau_instagram_global&tags=IGBIO_COM_2020%7CUKMarketPage&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.pmi.com/resources/docs/default-source/pmi-sustainability/pmi-integrated-report-2020.pdf",
+    "title": "Integrated Report 2020 ([pmi.com](https://www.pmi.com/resources/docs/default-source/pmi-sustainability/pmi-integrated-report-2020.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.pmi.com/content/dam/pmicom/global/docs/sustainability-reports-and-policies/pmi-integrated-report-2019.pdf",
+    "title": "Integrated Report 2019 ([pmi.com](https://www.pmi.com/resources/docs/default-source/pmi-sustainability/pmi-letter-to-ohchr_28-09-2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.pmi.com/content/dam/pmicom/global/docs/pmi-sustainability/pmi-sustainability-report-2018-low-res.pdf",
+    "title": "Sustainability Report 2018 ([pmi.com](https://www.pmi.com/content/dam/pmicom/global/docs/pmi-sustainability/pmi-sustainability-report-2018-low-res.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.pmi.com/content/dam/pmicom/global/docs/sustainability-reports-and-publications/pmi-sustainability-report-2017.pdf",
+    "title": "Sustainability Report 2017 ([pmi.com](https://www.pmi.com/content/dam/pmicom/global/docs/sustainability-reports-and-publications/pmi-sustainability-report-2017.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.pmi.com/content/dam/pmicom/global/docs/sustainability-reports-and-publications/pmi-sustainability-report-2016.pdf",
+    "title": "Sustainability Report 2016 ([pmi.com](https://www.pmi.com/content/dam/pmicom/global/docs/sustainability-reports-and-publications/pmi-sustainability-report-2016.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.pmi.com/content/dam/pmicom/global/docs/sustainability-reports-and-policies/pmi-ungc-report-2015.pdf",
+    "title": "United Nations Global Compact Communication on Progress 2015 ([pmi.com](https://www.pmi.com/sustainability/resources/report-archives))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 62541,
+  "output_tokens": 2006,
+  "web_search_calls": 8
+ },
+ "seconds": 42.0,
+ "error": "",
+ "at": "2026-11-19T06:29:16+00:00"
+}

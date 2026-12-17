@@ -1,0 +1,74 @@
+{
+ "company_id": "WELL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://welltower.com/sustainability-overview/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://welltower.com/wp-content/uploads/2026/09/Welltower_Sustainability_2025_HR.pdf",
+    "title": "2025 Annual Sustainability Report (newest available) ([welltower.com](https://welltower.com/wp-content/uploads/2026/09/Welltower_Sustainability_2025_HR.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://welltower.com/wp-content/uploads/2025/06/Welltower-Sustainability-Report-2024.pdf",
+    "title": "2024 Annual Sustainability Report ([welltower.com](https://welltower.com/wp-content/uploads/2025/06/Welltower-Sustainability-Report-2024.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://welltower.com/wp-content/uploads/2025/02/Welltower-ESG_2023.pdf",
+    "title": "2023 Environmental, Social and Governance Report ([welltower.com](https://welltower.com/wp-content/uploads/2025/02/Welltower-ESG_2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://welltower.com/wp-content/uploads/2025/02/Welltower_ESG-Report_2022_vF-1.pdf",
+    "title": "2022 Environmental, Social and Governance Report ([welltower.com](https://welltower.com/investors/press-release-details/?id=81&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://welltower.com/wp-content/uploads/2025/02/Welltower_ESG-Report_2021_063022_v2.pdf",
+    "title": "2021 Environmental, Social and Governance Report ([welltower.com](https://welltower.com/investors/investors-press-releases/?m-page=10&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://welltower.com/wp-content/uploads/2025/02/Welltower-2020-ESG-Report-07072021.pdf",
+    "title": "2020 Environmental, Social and Governance Report ([welltower.com](https://welltower.com/wp-content/uploads/2025/02/Welltower-2020-ESG-Report-07072021.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://welltower.com/wp-content/uploads/2025/02/Welltower_CSRreport_2019_FINAL_071520.pdf",
+    "title": "2019 Corporate Social Responsibility Report ([welltower.com](https://welltower.com/wp-content/uploads/2025/02/Welltower_CSRreport_2019_FINAL_071520.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://welltower.com/wp-content/uploads/2025/02/Welltower_CSRreport_GRI_2018.pdf",
+    "title": "2018 Corporate Social Responsibility Report ([welltower.com](https://welltower.com/wp-content/uploads/2025/02/Welltower_CSRreport_GRI_2018.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://welltower.com/wp-content/uploads/2025/02/Welltower_CSRreport_GRI_2017_final-1.pdf",
+    "title": "WELLSustained 2017 Corporate Social Responsibility Report ([welltower.com](https://welltower.com/wp-content/uploads/2025/02/Welltower_CSRreport_GRI_2017_final-1.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://welltower.com/wp-content/uploads/2025/02/Welltower_CSRreport_Full_2016.2.pdf",
+    "title": "2016 Corporate Social Responsibility Report ([welltower.com](https://welltower.com/wp-content/uploads/2025/02/Welltower_CSRreport_Full_2016.2.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://welltower.com/wp-content/uploads/2018/08/2015-CSR-REPORT.pdf",
+    "title": "2015 Corporate Social Responsibility Report ([welltower.com](https://welltower.com/wp-content/uploads/2018/08/2015-CSR-REPORT.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33152,
+  "output_tokens": 1532,
+  "web_search_calls": 5
+ },
+ "seconds": 33.5,
+ "error": "",
+ "at": "2026-11-19T06:33:12+00:00"
+}

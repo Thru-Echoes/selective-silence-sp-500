@@ -1,0 +1,144 @@
+{
+ "schema_version": "1.0",
+ "salt_position": 34,
+ "hand_order_position": 37,
+ "per_cell": {
+  "pres_speech": 100,
+  "calls_prepared": 100,
+  "calls_answers": 100,
+  "calls_questions": 100,
+  "pres_written": 60,
+  "reports": 100
+ },
+ "hand_per_cell": 10,
+ "inline_per_cell": 2,
+ "passages": 2800,
+ "hand_passages": 300,
+ "inline_passages": 60,
+ "kept_out_by_label_sets": 1765,
+ "cells": {
+  "calls_answers|no_route": {
+   "drawn": 100,
+   "of": 154616
+  },
+  "calls_answers|keyword": {
+   "drawn": 100,
+   "of": 10889
+  },
+  "calls_answers|wider_list": {
+   "drawn": 100,
+   "of": 20593
+  },
+  "calls_answers|next_to_a_match": {
+   "drawn": 100,
+   "of": 4525
+  },
+  "calls_answers|other_environment": {
+   "drawn": 100,
+   "of": 2645
+  },
+  "calls_prepared|no_route": {
+   "drawn": 100,
+   "of": 32737
+  },
+  "calls_prepared|keyword": {
+   "drawn": 100,
+   "of": 13628
+  },
+  "calls_prepared|wider_list": {
+   "drawn": 100,
+   "of": 21130
+  },
+  "calls_prepared|next_to_a_match": {
+   "drawn": 100,
+   "of": 3668
+  },
+  "calls_prepared|other_environment": {
+   "drawn": 100,
+   "of": 1121
+  },
+  "calls_questions|no_route": {
+   "drawn": 100,
+   "of": 117217
+  },
+  "calls_questions|keyword": {
+   "drawn": 100,
+   "of": 5012
+  },
+  "calls_questions|wider_list": {
+   "drawn": 100,
+   "of": 11191
+  },
+  "calls_questions|next_to_a_match": {
+   "drawn": 100,
+   "of": 4671
+  },
+  "calls_questions|other_environment": {
+   "drawn": 100,
+   "of": 1174
+  },
+  "pres_speech|no_route": {
+   "drawn": 100,
+   "of": 62286
+  },
+  "pres_speech|keyword": {
+   "drawn": 100,
+   "of": 3952
+  },
+  "pres_speech|wider_list": {
+   "drawn": 100,
+   "of": 4515
+  },
+  "pres_speech|next_to_a_match": {
+   "drawn": 100,
+   "of": 2796
+  },
+  "pres_speech|other_environment": {
+   "drawn": 100,
+   "of": 922
+  },
+  "pres_written|no_route": {
+   "drawn": 60,
+   "of": 9626
+  },
+  "pres_written|keyword": {
+   "drawn": 60,
+   "of": 964
+  },
+  "pres_written|wider_list": {
+   "drawn": 60,
+   "of": 1170
+  },
+  "pres_written|next_to_a_match": {
+   "drawn": 60,
+   "of": 635
+  },
+  "pres_written|other_environment": {
+   "drawn": 60,
+   "of": 336
+  },
+  "reports|no_route": {
+   "drawn": 100,
+   "of": 28046
+  },
+  "reports|keyword": {
+   "drawn": 100,
+   "of": 48036
+  },
+  "reports|wider_list": {
+   "drawn": 100,
+   "of": 37203
+  },
+  "reports|next_to_a_match": {
+   "drawn": 100,
+   "of": 6230
+  },
+  "reports|other_environment": {
+   "drawn": 100,
+   "of": 2739
+  }
+ },
+ "table_built_at_utc": "2026-11-21T20:20:26+00:00",
+ "built_at_utc": "2026-11-21T20:44:18+00:00",
+ "code_commit": "537e598524fb8e2db719e39d658db30a6eb6702b"
+}

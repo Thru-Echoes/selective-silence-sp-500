@@ -1,0 +1,41 @@
+{
+ "company_id": "PPG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ppg.com/en-US/sustainability",
+   "https://assets-eu-01.kc-usercontent.com/cce44467-0106-013b-6c0b-26132a361492/aaba81cf-799a-46a2-a743-4fc777d95527/PPG-SUSTAINBILITY-REPORT-2025.pdf#page=113",
+   "https://assets-us-01.kc-usercontent.com/2a927e0d-6649-001d-033d-d488bdff5f23/1e4db6a4-5e58-4005-b85f-eb0c2647c0e9/PPG-2022-ESG-REPORT.pdf#page=160"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://assets-eu-01.kc-usercontent.com/cce44467-0106-013b-6c0b-26132a361492/aaba81cf-799a-46a2-a743-4fc777d95527/PPG-SUSTAINBILITY-REPORT-2025.pdf",
+    "title": "2025 Sustainability Report ([assets-eu-01.kc-usercontent.com](https://assets-eu-01.kc-usercontent.com/cce44467-0106-013b-6c0b-26132a361492/aaba81cf-799a-46a2-a743-4fc777d95527/PPG-SUSTAINBILITY-REPORT-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://assets-eu-01.kc-usercontent.com/cce44467-0106-013b-6c0b-26132a361492/2212a011-87d3-40eb-8ca7-dbbbfe7af581/PPG-SUSTAINBILITY-REPORT-2024.pdf",
+    "title": "2024 Sustainability Report ([assets-eu-01.kc-usercontent.com](https://assets-eu-01.kc-usercontent.com/cce44467-0106-013b-6c0b-26132a361492/2212a011-87d3-40eb-8ca7-dbbbfe7af581/PPG-SUSTAINBILITY-REPORT-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://assets-us-01.kc-usercontent.com/2a927e0d-6649-001d-033d-d488bdff5f23/adda9052-ffbd-49e2-8da1-d6339fb2b59b/PPG-2023-ESG-REPORT.pdf",
+    "title": "2023 ESG Report ([assets-us-01.kc-usercontent.com](https://assets-us-01.kc-usercontent.com/2a927e0d-6649-001d-033d-d488bdff5f23/adda9052-ffbd-49e2-8da1-d6339fb2b59b/PPG-2023-ESG-REPORT.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://assets-us-01.kc-usercontent.com/2a927e0d-6649-001d-033d-d488bdff5f23/1e4db6a4-5e58-4005-b85f-eb0c2647c0e9/PPG-2022-ESG-REPORT.pdf",
+    "title": "2022 ESG Report ([assets-us-01.kc-usercontent.com](https://assets-us-01.kc-usercontent.com/2a927e0d-6649-001d-033d-d488bdff5f23/1e4db6a4-5e58-4005-b85f-eb0c2647c0e9/PPG-2022-ESG-REPORT.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 61582,
+  "output_tokens": 1912,
+  "web_search_calls": 9
+ },
+ "seconds": 52.1,
+ "error": "",
+ "at": "2026-11-19T06:04:54+00:00"
+}

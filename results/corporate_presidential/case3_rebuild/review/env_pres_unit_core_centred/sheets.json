@@ -1,0 +1,66 @@
+{
+ "schema_version": "1.0",
+ "map": "env_pres_unit_core_centred",
+ "seed_position": 47,
+ "seed_manifest": "seeds/analysis_seed_manifest_v2.json",
+ "draw": "for each cluster, up to map_passages passages that formed the map and up to placed_passages passages placed by the rule, each drawn at random and spread over the sources in turn. The map draw takes the generator [seed, cut number], so both sheets of a cut show the same map passages; the placed draw takes [seed, cut number, rule number]. Map passages in no island get a block of their own. The sheets hold text and stay in the local data folder.",
+ "sample_size": {
+  "map_passages": 10,
+  "placed_passages": 8
+ },
+ "cut_numbers": {
+  "two_level": 0,
+  "fine": 1,
+  "islands": 2
+ },
+ "rule_numbers": {
+  "neighbour": 1,
+  "reap_1024_256_d0.1": 2
+ },
+ "sheets": {
+  "two_level__neighbour": {
+   "sheet": "$REAP_DATA/case3_rebuild/review/env_pres_unit_core_centred/review__two_level__neighbour.xlsx",
+   "rows": 378,
+   "map_rows": 210,
+   "placed_rows": 168,
+   "drawn_ids_sha256": "9bf0a1ba2c07d045293fec58df3e731a0434e00de2da2fdd648f0fd3d2122e6e"
+  },
+  "two_level__reap_1024_256_d0.1": {
+   "sheet": "$REAP_DATA/case3_rebuild/review/env_pres_unit_core_centred/review__two_level__reap_1024_256_d0.1.xlsx",
+   "rows": 360,
+   "map_rows": 210,
+   "placed_rows": 150,
+   "drawn_ids_sha256": "bd9ce65e16deb7a546df3f31726a65ece213923425b8be3cb92633fe28a47f42"
+  },
+  "fine__neighbour": {
+   "sheet": "$REAP_DATA/case3_rebuild/review/env_pres_unit_core_centred/review__fine__neighbour.xlsx",
+   "rows": 468,
+   "map_rows": 260,
+   "placed_rows": 208,
+   "drawn_ids_sha256": "ec6040cf3f3394b9caef439405fdf3c3fd14caf5c424184b99b9a95cfb280b91"
+  },
+  "fine__reap_1024_256_d0.1": {
+   "sheet": "$REAP_DATA/case3_rebuild/review/env_pres_unit_core_centred/review__fine__reap_1024_256_d0.1.xlsx",
+   "rows": 429,
+   "map_rows": 260,
+   "placed_rows": 169,
+   "drawn_ids_sha256": "b20bb3f10390480fa5338350ed81578f254a40936d199eb7a7c5f9f70b9d4f67"
+  },
+  "islands__neighbour": {
+   "sheet": "$REAP_DATA/case3_rebuild/review/env_pres_unit_core_centred/review__islands__neighbour.xlsx",
+   "rows": 298,
+   "map_rows": 170,
+   "placed_rows": 128,
+   "drawn_ids_sha256": "34c2023dd691b1992efe1194fb7e0bcdadcc30361c784291b6cf63ae7f638145"
+  },
+  "islands__reap_1024_256_d0.1": {
+   "sheet": "$REAP_DATA/case3_rebuild/review/env_pres_unit_core_centred/review__islands__reap_1024_256_d0.1.xlsx",
+   "rows": 288,
+   "map_rows": 170,
+   "placed_rows": 118,
+   "drawn_ids_sha256": "c8fcc615a5cef786b811990a3344bd21bc7e961bfdd1ba2f2fd7c61c68ae6827"
+  }
+ },
+ "built_at_utc": "2026-11-23T23:54:00+00:00",
+ "code_commit": "452aee93e2ad6ec82aaa9019811eeeb72d22bb8d"
+}

@@ -1,0 +1,44 @@
+{
+ "company_id": "EQT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.eqt.com/sustainability/resources"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://esg.eqt.com/content/EQT-2016-CSR-Report.pdf",
+    "title": "2016 Corporate Social Responsibility Report: Sustainable Performance ([esg.eqt.com](https://esg.eqt.com/content/EQT-2016-CSR-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://esg.eqt.com/content/EQT-2017-CSR-Report.pdf",
+    "title": "2017 Corporate Social Responsibility Report: Bridging Growth & Success ([esg.eqt.com](https://esg.eqt.com/content/EQT-2017-CSR-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://esg.eqt.com/content/EQT-2018-CSR-Report.pdf",
+    "title": "2018 Corporate Social Responsibility Report: Journey Beyond the Horizon ([esg.eqt.com](https://esg.eqt.com/content/EQT-2018-CSR-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://esg.eqt.com/content/EQT-2019-CSR-Report.pdf",
+    "title": "2019 Corporate Social Responsibility Report: The Future Is Bright ([esg.eqt.com](https://esg.eqt.com/content/EQT-2019-CSR-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://esg.eqt.com/content/EQT_ESG_Report_Calendar_Year_2019.pdf",
+    "title": "ESG Report Calendar Year 2019: Future Focused ([esg.eqt.com](https://esg.eqt.com/content/EQT_ESG_Report_Calendar_Year_2019.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59902,
+  "output_tokens": 1730,
+  "web_search_calls": 8
+ },
+ "seconds": 41.6,
+ "error": "",
+ "at": "2026-11-19T10:04:11+00:00"
+}

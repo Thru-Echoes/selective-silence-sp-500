@@ -1,0 +1,32 @@
+{
+ "company_id": "SCHW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://content.schwab.com/web/retail/public/about-schwab/schwab-2023-esg-report.pdf",
+    "title": "2023 Environmental, Social, and Governance Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://content.schwab.com/web/retail/public/about-schwab/schwab-2022-esg-report.pdf",
+    "title": "2022 ESG Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://content.schwab.com/web/retail/public/about-schwab/charles-schwab-2021-esg-report.pdf",
+    "title": "Invested: Environmental, Social, and Governance Report, 2020–2021"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50056,
+  "output_tokens": 1186,
+  "web_search_calls": 6
+ },
+ "seconds": 31.0,
+ "error": "",
+ "at": "2026-11-19T06:42:07+00:00"
+}

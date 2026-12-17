@@ -1,0 +1,79 @@
+{
+ "company_id": "AMCR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.amcor.com/sustainability/sustainability-report/reports-data"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://downloads.ctfassets.net/f7tuyt85vtoa/7tEyCGQeWQTsSWWaZbf97O/da7e35dee8b17d33c4693bed3fd7c74b/Amcor_Sustainability_Report_FY26.pdf",
+    "title": "Sustainability Report FY26 — newest available ([downloads.ctfassets.net](https://downloads.ctfassets.net/f7tuyt85vtoa/7tEyCGQeWQTsSWWaZbf97O/da7e35dee8b17d33c4693bed3fd7c74b/Amcor_Sustainability_Report_FY26.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://assets.ctfassets.net/f7tuyt85vtoa/335OFZuc1oX9OJSeLEAQW1/6915952a12c7aecefd715bb0d5841fed/Amcor_FY25_Sustainability_Report_.pdf",
+    "title": "Sustainability Report FY25 ([assets.ctfassets.net](https://assets.ctfassets.net/f7tuyt85vtoa/335OFZuc1oX9OJSeLEAQW1/6915952a12c7aecefd715bb0d5841fed/Amcor_FY25_Sustainability_Report_.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://sustainability.amcor.com/content/dam/amcor-sustainability-report/sustainability-reports/reports/Amcor_Sustainability_Report_2024_AW_12-11-2024.pdf",
+    "title": "Sustainability Report 2024 ([sustainability.amcor.com](https://sustainability.amcor.com/content/dam/amcor-sustainability-report/sustainability-reports/reports/Amcor_Sustainability_Report_2024_AW_12-11-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://sustainability.amcor.com/content/dam/amcor-sustainability-report/sustainability-reports/reports/Amcor_Sustainability_Report_2023_011123_Full.pdf",
+    "title": "Sustainability Report FY23"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://sustainability.amcor.com/content/dam/amcor-sustainability-report/sustainability-reports/reports/1_Amcor_Sustainability_Report_2022_Full_Report_WEB_SP.pdf",
+    "title": "Sustainability Report FY22"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://sustainability.amcor.com/content/dam/amcor-sustainability-report/sustainability-reports/reports/Amcor_Sustainability_Report_2021_Full_Report_Interactive_SP_v2.pdf",
+    "title": "Sustainability Report 2021"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://sustainability.amcor.com/content/dam/amcor-sustainability-report/sustainability-reports/reports/Amcor_Sustainability_Report_2020_Final.pdf",
+    "title": "Sustainability Report 2020"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://sustainability.amcor.com/content/dam/amcor-sustainability-report/sustainability-reports/reports/Amcor-2019-GRI-Sustainability-Report.pdf",
+    "title": "GRI Sustainability Report 2019 ([sustainability.amcor.com](https://sustainability.amcor.com/content/dam/amcor-sustainability-report/sustainability-reports/reports/Amcor-2019-GRI-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://assets.ctfassets.net/f7tuyt85vtoa/lapnuToUbAU8yaiQg24cA/1bb39b21e585ace406e02d7fd70618d6/Amcor_Sustainability_2018_GRI_Report.PDF",
+    "title": "GRI Sustainability Report 2018"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://assets.ctfassets.net/f7tuyt85vtoa/3S0eZNLmGsMSuWIaa0qGkE/bc1e24a43a12d7353735d816e3dfd522/Amcor-2017-GRI-Report.pdf",
+    "title": "2017 GRI Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://assets.ctfassets.net/f7tuyt85vtoa/2GXggo4UoUc2MWmkoewgCq/926d6542da000c22d5bb4e285aa43d28/2016-sustainablity-gri-report.pdf",
+    "title": "Sustainability GRI Report 2016"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://assets.ctfassets.net/f7tuyt85vtoa/1vKvSujHvOieSA6WCWmUCs/8e54d43c893c0132063ab4163a7ad995/AMC018_GRI_FA2.pdf",
+    "title": "GRI Report 2015 ([assets.ctfassets.net](https://assets.ctfassets.net/f7tuyt85vtoa/1vKvSujHvOieSA6WCWmUCs/8e54d43c893c0132063ab4163a7ad995/AMC018_GRI_FA2.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38982,
+  "output_tokens": 2728,
+  "web_search_calls": 9
+ },
+ "seconds": 45.7,
+ "error": "",
+ "at": "2026-11-19T06:02:11+00:00"
+}

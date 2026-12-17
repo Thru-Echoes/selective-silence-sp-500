@@ -1,0 +1,24 @@
+{
+ "company_id": "BLK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.blackrock.com/corporate/corporate-sustainability/blackrock-sustainability/corporate-sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://www.blackrock.com/corporate/literature/continuous-disclosure-and-important-information/blackrock-2022-sasb-disclosure.pdf",
+    "title": "2023 Sustainability Disclosure ([blackrock.com](https://www.blackrock.com/corporate/literature/continuous-disclosure-and-important-information/blackrock-2022-sasb-disclosure.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 74113,
+  "output_tokens": 2246,
+  "web_search_calls": 11
+ },
+ "seconds": 55.2,
+ "error": "",
+ "at": "2026-11-19T10:35:17+00:00"
+}

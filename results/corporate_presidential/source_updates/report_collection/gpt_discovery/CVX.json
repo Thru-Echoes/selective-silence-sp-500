@@ -1,0 +1,50 @@
+{
+ "company_id": "CVX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.chevron.com/newsroom/media/publications",
+   "https://www.chevron.com/investors/esg/reports-and-statements"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.chevron.com/investors/esg",
+    "title": "Corporate Sustainability Reporting webpage"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.chevron.com/-/media/shared-media/documents/chevron-sustainability-report-2023.pdf",
+    "title": "2023 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.chevron.com/-/media/shared-media/documents/chevron-sustainability-report-2022.pdf",
+    "title": "2022 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.chevron.com/-/media/shared-media/documents/chevron-sustainability-report-2021.pdf",
+    "title": "2021 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.chevron.com/-/media/shared-media/documents/chevron-sustainability-report-2020.pdf",
+    "title": "2020 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.chevron.com/-/media/shared-media/documents/2019-corporate-sustainability-report.pdf",
+    "title": "2019 Corporate Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 53460,
+  "output_tokens": 1948,
+  "web_search_calls": 9
+ },
+ "seconds": 48.0,
+ "error": "",
+ "at": "2026-11-19T06:02:20+00:00"
+}

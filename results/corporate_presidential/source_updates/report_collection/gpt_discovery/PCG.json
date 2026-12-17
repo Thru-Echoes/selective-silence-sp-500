@@ -1,0 +1,45 @@
+{
+ "company_id": "PCG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.pge.com/en/about/corporate-responsibility-and-sustainability/report.html",
+   "https://www.pgecorp.com/sustainability/corporate-sustainability/corporate-sustainability-report-2026.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.pgecorp.com/assets/pgecorp/csr/csr-2026/assets/pge-csr-2026.pdf",
+    "title": "Corporate Sustainability Report 2026"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.pgecorp.com/assets/pgecorp/csr/csr_2025/assets/pge-csr-2025.pdf",
+    "title": "Corporate Sustainability Report 2025"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.pgecorp.com/assets/pgecorp/csr/csr_2024/assets/pge-csr-2024.pdf",
+    "title": "Corporate Sustainability Report 2024"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.pgecorp.com/assets/pgecorp/localized/en/sustainability/corporate-responsibility-sustainability/reports/2021/assets/PGE_CRSR_2021.pdf",
+    "title": "Corporate Sustainability Report 2021"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.pgecorp.com/assets/pgecorp/docs/sustainability/reports/PGE-CSR-2020.pdf",
+    "title": "Corporate Sustainability Report 2020"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 90461,
+  "output_tokens": 2880,
+  "web_search_calls": 14
+ },
+ "seconds": 74.0,
+ "error": "",
+ "at": "2026-11-19T06:21:07+00:00"
+}

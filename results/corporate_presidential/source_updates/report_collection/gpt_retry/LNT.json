@@ -1,0 +1,34 @@
+{
+ "company_id": "LNT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.alliantenergy.com/who-we-are/responsibility-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://web.archive.org/web/20220408224712/https://www.alliantenergy.com/CleanEnergy/OurEnergyVision/ResponsibilityReport",
+    "title": "2021 Corporate Responsibility Report — archived report website ([web.archive.org](https://web.archive.org/web/20220408224712/https://www.alliantenergy.com/CleanEnergy/OurEnergyVision/ResponsibilityReport))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.alliantenergy.com/-/media/alliant/documents/ourenergy/responsibilityreport/corporateresponsibilityreport.pdf?hash=55BCA18A0AC14F31F9F2A110E0F6129A&la=en&sc_lang=en",
+    "title": "Corporate Responsibility Report — published in 2025; data current through 2024 ([alliantenergy.com](https://www.alliantenergy.com/-/media/alliant/documents/ourenergy/responsibilityreport/corporateresponsibilityreport.pdf?hash=55BCA18A0AC14F31F9F2A110E0F6129A&la=en&sc_lang=en))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.alliantenergy.com/-/media/alliant/documents/ourenergy/responsibilityreport/corporateresponsibilityreport.pdf?hash=952F8624F7DE900880B799EB9D4D859E&la=en&sc_lang=en",
+    "title": "Corporate Responsibility Report — published in 2026 ([alliantenergy.com](https://www.alliantenergy.com/-/media/alliant/documents/ourenergy/responsibilityreport/corporateresponsibilityreport.pdf?hash=952F8624F7DE900880B799EB9D4D859E&la=en&sc_lang=en))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 66725,
+  "output_tokens": 2717,
+  "web_search_calls": 11
+ },
+ "seconds": 71.2,
+ "error": "",
+ "at": "2026-11-19T10:12:21+00:00"
+}

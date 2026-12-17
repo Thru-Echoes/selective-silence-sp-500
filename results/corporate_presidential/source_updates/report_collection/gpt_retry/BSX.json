@@ -1,0 +1,24 @@
+{
+ "company_id": "BSX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.bostonscientific.com/en-US/corporate-responsibility/resources.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.bostonscientific.com/content/dam/bostonscientific/corporate/citizenship/sustainability/task-force-on-climate-related-financial-disclosures.pdf",
+    "title": "2025 Climate-related Financial Disclosure"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46404,
+  "output_tokens": 1114,
+  "web_search_calls": 6
+ },
+ "seconds": 31.6,
+ "error": "",
+ "at": "2026-11-19T16:48:22+00:00"
+}

@@ -1,0 +1,32 @@
+{
+ "company_id": "TSS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://assets.tsys.com/Assets/TSYS/downloads/br_tsys-global-citizenship-2018.pdf",
+    "title": "TSYS 2018 Global Citizenship Report — newest TSYS-specific report found ([assets.tsys.com](https://assets.tsys.com/Assets/TSYS/downloads/br_tsys-global-citizenship-2018.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.tsysprime.com/Assets/TSYS/downloads/br_tsys-global-citizenship-2017.pdf",
+    "title": "TSYS Global Citizenship 2017 Report ([tsysprime.com](https://www.tsysprime.com/Assets/TSYS/downloads/br_tsys-global-citizenship-2017.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://assets.tsys.com/Assets/TSYS/downloads/br_tsys-global-citizenship-2016.pdf",
+    "title": "TSYS Global Citizenship 2016 Report — primarily reports 2015 data ([assets.tsys.com](https://assets.tsys.com/Assets/TSYS/downloads/br_tsys-global-citizenship-2016.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46121,
+  "output_tokens": 1168,
+  "web_search_calls": 5
+ },
+ "seconds": 25.4,
+ "error": "",
+ "at": "2026-11-19T06:44:23+00:00"
+}

@@ -1,0 +1,49 @@
+{
+ "company_id": "INCY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://incyte.com/responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://incytecorp.gcs-web.com/static-files/59346ff3-1aff-4231-8387-7a4311af2b64",
+    "title": "2025 Global Responsibility Report ([incytecorp.gcs-web.com](https://incytecorp.gcs-web.com/static-files/59346ff3-1aff-4231-8387-7a4311af2b64))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://cdn.incyte.com/Assets/INCY25_Global-Responsibility-Report_FINAL_ADA.pdf",
+    "title": "2024 Global Responsibility Report ([cdn.incyte.com](https://cdn.incyte.com/Assets/INCY25_Global-Responsibility-Report_FINAL_ADA.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://cdn.incyte.com/Assets/INCY24_Global-Responsibility-Report.pdf",
+    "title": "2023 Global Responsibility Report ([cdn.incyte.com](https://cdn.incyte.com/Assets/INCY24_Global-Responsibility-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://cdn.incyte.com/Assets/global-responsibility-report-2022.pdf",
+    "title": "2022 Global Responsibility Report ([cdn.incyte.com](https://cdn.incyte.com/Assets/global-responsibility-report-2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://cdn.incyte.com/Archive/2021%20GR%20Report.pdf",
+    "title": "2021 Global Responsibility Annual Progress Report and SASB Index ([cdn.incyte.com](https://cdn.incyte.com/Archive/2021%20GR%20Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sustainabilityreports.com/incyte/2020/global-responsibility-annual-progress-report-and-sasb-index",
+    "title": "2020 Global Responsibility Annual Progress Report and SASB Index — third-party report page; direct PDF link not found ([sustainabilityreports.com](https://www.sustainabilityreports.com/incyte/2020/global-responsibility-annual-progress-report-and-sasb-index))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59638,
+  "output_tokens": 1635,
+  "web_search_calls": 8
+ },
+ "seconds": 34.9,
+ "error": "",
+ "at": "2026-11-19T06:46:07+00:00"
+}

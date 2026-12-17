@@ -1,0 +1,75 @@
+{
+ "company_id": "WHR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.whirlpoolcorp.com/our-impact/corporate-responsibility-reports.html",
+   "https://investors.whirlpoolcorp.com/financial-information/annual-reports-and-proxy-statements/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cr.whirlpoolcorp.com/Whirlpool_2025_IR.pdf",
+    "title": "2025 Corporate Responsibility Impact Report ([investors.whirlpoolcorp.com](https://investors.whirlpoolcorp.com/news-and-events/news/news-details/2026/Whirlpool-Corporation-Updates-Emissions-Targets-and-Shares-Progress-in-2025-Corporate-Responsibility-Impact-Report/default.aspx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.whirlpoolcorp.com/content/dam/business-unit/whirlpoolcorp/pdf/Whirlpool_2024_SR.pdf",
+    "title": "2024 Sustainability Report ([whirlpoolcorp.com](https://www.whirlpoolcorp.com/content/dam/business-unit/whirlpoolcorp/pdf/Whirlpool_2024_SR.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.whirlpoolcorp.com/content/dam/business-unit/whirlpoolcorp/2023sustainabilityreport/Whirlpool_2023_SR.pdf",
+    "title": "2023 Sustainability Report ([whirlpoolcorp.com](https://www.whirlpoolcorp.com/our-impact/corporate-responsibility-reports.html))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.whirlpoolcorp.com/content/dam/business-unit/whirlpoolcorp/2022SustainabilityReport/whirlpool_2022_sr.pdf",
+    "title": "2022 Sustainability Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.whirlpoolcorp.com/content/dam/business-unit/whirlpoolcorp/2021SustainabilityReport/whirlpool_2021_sr.pdf",
+    "title": "2021 Sustainability Report ([whirlpoolcorp.com](https://www.whirlpoolcorp.com/content/dam/business-unit/whirlpoolcorp/2021SustainabilityReport/whirlpool_2021_sr.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.whirlpoolcorp.com/content/dam/business-unit/whirlpoolcorp/2020SustainabilityReport/whirlpool_2020_sr.pdf",
+    "title": "2020 Sustainability Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.whirlpoolcorp.com/content/dam/business-unit/whirlpoolcorp/2019SustainabilityReport/whirlpool_2019_sr.pdf",
+    "title": "2019 Sustainability Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.whirlpoolcorp.com/content/dam/business-unit/whirlpoolcorp/2018SustainabilityReport/Whirlpool-Corporation-2018-Sustainability-Report.pdf",
+    "title": "2018 Sustainability Report ([whirlpoolcorp.com](https://www.whirlpoolcorp.com/content/dam/business-unit/whirlpoolcorp/2018SustainabilityReport/Whirlpool-Corporation-2018-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.whirlpoolcorp.com/content/dam/business-unit/whirlpoolcorp/2017SustainabilityReport/Whirlpool-Corporation-2017-Sustainability-Report.pdf",
+    "title": "2017 Sustainability Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.whirlpoolcorp.com/content/dam/business-unit/whirlpoolcorp/2016SustainabilityReport/Whirlpool-Corporation-2016-SR.pdf",
+    "title": "2016 Sustainability Report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.whirlpoolcorp.com/content/dam/business-unit/whirlpoolcorp/2015SustainabilityReport/Whirlpool_2015_CSR_102716.pdf",
+    "title": "2015 Sustainability Report ([whirlpoolcorp.com](https://www.whirlpoolcorp.com/content/dam/business-unit/whirlpoolcorp/2015SustainabilityReport/Whirlpool_2015_CSR_102716.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 23624,
+  "output_tokens": 1484,
+  "web_search_calls": 3
+ },
+ "seconds": 23.1,
+ "error": "",
+ "at": "2026-11-19T06:46:44+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "schema_version": "1.0",
+ "map": "env_pres_unit_core_centred",
+ "head": "reap_128_64_d0.3",
+ "settings": {
+  "hidden_layers": [
+   128,
+   64
+  ],
+  "dropout": 0.3,
+  "alpha": 0.7,
+  "n_folds": 2,
+  "batch_size": 64,
+  "max_epochs": 500,
+  "patience": 50,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "device": "cpu"
+ },
+ "input_dimensions": 1024,
+ "output_dimensions": 18,
+ "trained_on_passages": 2174,
+ "seed_position": 46,
+ "threads": 2,
+ "seconds": 71.2,
+ "weights_sha256": "842d66925d1d768910a2e07a381ad6f5787b6b50afafd708e7a3f6dcdcb4a384",
+ "built_at_utc": "2026-11-23T23:52:38+00:00",
+ "code_commit": "452aee93e2ad6ec82aaa9019811eeeb72d22bb8d"
+}

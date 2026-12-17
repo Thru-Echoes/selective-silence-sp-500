@@ -1,0 +1,80 @@
+{
+  "companies": 40,
+  "companies_with_at_least": {
+    "1": 37,
+    "3": 32,
+    "6": 22,
+    "8": 15,
+    "10": 9
+  },
+  "company_years_covered": 239,
+  "by_reporting_year": {
+    "2015": 16,
+    "2016": 15,
+    "2017": 15,
+    "2018": 17,
+    "2019": 23,
+    "2020": 25,
+    "2021": 21,
+    "2022": 21,
+    "2023": 28,
+    "2024": 27,
+    "2025": 31
+  },
+  "by_method": {
+    "gpt_search": {
+      "pdf_links": 364,
+      "fetched": 247,
+      "accepted": 227
+    },
+    "page_harvest": {
+      "pdf_links": 810,
+      "fetched": 721,
+      "accepted": 186
+    },
+    "claude_search": {
+      "pdf_links": 54,
+      "fetched": 46,
+      "accepted": 39
+    }
+  },
+  "company_years_by_method": {
+    "claude_search": 38,
+    "gpt_search": 221,
+    "page_harvest": 127
+  },
+  "company_years_only_this_method": {
+    "claude_search": 5,
+    "gpt_search": 93,
+    "page_harvest": 12
+  },
+  "company_years_any_method": 239,
+  "model_calls": {
+    "discover": {
+      "calls": 40,
+      "input_tokens": 2203732,
+      "output_tokens": 84799,
+      "web_search_calls": 315,
+      "seconds": 1771.7
+    },
+    "verify": {
+      "calls": 965,
+      "input_tokens": 2390712,
+      "output_tokens": 124762,
+      "web_search_calls": 0,
+      "seconds": 2585.2
+    }
+  },
+  "estimated_token_cost_usd": 5.64,
+  "price_note": "listed prices per million tokens (terra 1 in, 5 out); search fees excluded",
+  "fetch_status": {
+    "http_error": 25,
+    "ok": 845,
+    "not_pdf": 55,
+    "blocked_by_robots": 95
+  },
+  "fetch_via": {
+    "wayback": 43,
+    "live": 802
+  }
+}

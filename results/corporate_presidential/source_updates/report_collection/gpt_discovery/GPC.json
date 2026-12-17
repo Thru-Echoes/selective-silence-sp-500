@@ -1,0 +1,59 @@
+{
+ "company_id": "GPC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.genpt.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://www.genpt.com/image/GPC%202025%20Sustainability%20Report-FINAL_ADA.pdf",
+    "title": "2025 Sustainability Report — newest available ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_genuineparts/1063/GPC%202025%20Sustainability%20Report-FINAL_ADA.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.genpt.com/image/GPC_2024_Sustainability_Report.pdf",
+    "title": "2024 Sustainability Report ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_genuineparts/933/GPC_2024_Sustainability_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://filecache.investorroom.com/mr5ir_genuineparts/832/2023%20GPC%20Sustainability%20Report_FINAL.pdf",
+    "title": "2023 Sustainability Report ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_genuineparts/832/2023%20GPC%20Sustainability%20Report_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://filecache.investorroom.com/mr5ir_genuineparts/624/GPC%20Sustainability%202022%20Report_FINAL%20%281%29.pdf",
+    "title": "2022 Sustainability Report ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_genuineparts/624/GPC%20Sustainability%202022%20Report_FINAL%20%281%29.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://filecache.investorroom.com/mr5ir_genuineparts/327/GPC%202021%20Sustainability%20Report%20Update%2011.1.pdf",
+    "title": "2021 Sustainability Report Update ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_genuineparts/327/GPC%202021%20Sustainability%20Report%20Update%2011.1.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://filecache.investorroom.com/mr5ir_genuineparts/296/Final%202020%20Sustainability%20Report.pdf",
+    "title": "2019–2020 Corporate Sustainability Report ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_genuineparts/296/Final%202020%20Sustainability%20Report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://filecache.investorroom.com/mr5ir_genuineparts/260/download/819%20GPC_2018_Sustainability%20Report%20Update.pdf",
+    "title": "2018 Corporate Sustainability Report Update ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_genuineparts/260/download/819%20GPC_2018_Sustainability%20Report%20Update.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://filecache.investorroom.com/mr5ir_genuineparts/243/download/GPC%202017%20CSR.pdf",
+    "title": "2017 Corporate Sustainability Report ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_genuineparts/243/download/GPC%202017%20CSR.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59034,
+  "output_tokens": 2322,
+  "web_search_calls": 8
+ },
+ "seconds": 50.3,
+ "error": "",
+ "at": "2026-11-19T06:09:54+00:00"
+}

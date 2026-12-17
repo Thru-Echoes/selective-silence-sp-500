@@ -1,0 +1,101 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "PREP",
+  "run_id": "corporate_presidential/call_pilot/prep_runs_v2/adversarial",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "4e06b218eb560f8c4d70529cbcb05e218ead982d",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "prep_review_record",
+      "path": "results/corporate_presidential/call_pilot/prep_review_v2/bundle.json",
+      "sha256": "5de4b3679d356a68d7811b562cf44c8c799adf42ccbbb4114ca040b21d704940",
+      "n_rows": null
+    },
+    {
+      "role": "reap_data:runs/noise",
+      "path": "reap_data:runs/noise",
+      "sha256": "22864882c7f7dd2660563394ceee4d03ee52b090046ba2fe444d645b78596248",
+      "n_rows": null
+    },
+    {
+      "role": "reap_data:runs/geometry",
+      "path": "reap_data:runs/geometry",
+      "sha256": "7759bd0996aa6d69881b854beda3a249628586b7143b02341b99c4e353b27f10",
+      "n_rows": null
+    },
+    {
+      "role": "reap_data:runs/validity",
+      "path": "reap_data:runs/validity",
+      "sha256": "97c8a3e0834549698e83352cb872526d43f2c7e8f181d4db9bae1b7b9cb75f08",
+      "n_rows": null
+    },
+    {
+      "role": "reap_data:runs/encoder",
+      "path": "reap_data:runs/encoder",
+      "sha256": "a855c1b09e8211e0adfbc69e0c87b5fa4d32d19fc9c456c98453bd6f5df10cc8",
+      "n_rows": null
+    }
+  ],
+  "outputs": [
+    {
+      "role": "manifest",
+      "path": "results/corporate_presidential/call_pilot/prep_runs_v2/adversarial/manifest.json",
+      "sha256": "7a5dffaf8a975ab643f5274fa0b4ae81362a0d21f5086402147f24889edd3fbf",
+      "n_rows": null
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/prep_runs_v2/adversarial/README.md",
+      "sha256": "4ba96401306cfc1ff86a06e2fe7bb480704bdfb48cfa181d3fa954a78da97aa0",
+      "n_rows": null
+    }
+  ],
+  "config": {
+    "stage": "adversarial",
+    "jobs": [
+      "adversarial_over_cleaning",
+      "adversarial_under_cleaning",
+      "adversarial_encoder_and_tests"
+    ],
+    "token_cap": 1000000
+  },
+  "seeds": [],
+  "models": [
+    {
+      "provider": "openai",
+      "requested_model": "gpt-6.2-sol",
+      "reported_models": [
+        "gpt-6.2-sol"
+      ],
+      "settings": {
+        "reasoning_effort": "high",
+        "max_completion_tokens": "64000",
+        "response_format": "strict json_schema"
+      },
+      "n_calls": 3,
+      "prompt_tokens": 370074,
+      "completion_tokens": 27840,
+      "reasoning_tokens": 3977
+    }
+  ],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T05:04:22.458115Z",
+  "finished_at": "2026-11-20T05:07:40.871748Z"
+}

@@ -1,0 +1,382 @@
+{
+ "schema_version": "1.0",
+ "rule": "every passage where the audit share in scope is at least FULL_SHARE; else a random SAMPLE_RATE share; NO_ROUTE_RATE of passages no route found; presidential written text in full except no-route; reports at REPORT_RATES and REPORT_OTHER_RATE",
+ "full_share": 0.15,
+ "sample_rate": 0.1,
+ "no_route_rate": 0.02,
+ "report_rates": {
+  "keyword": 0.1
+ },
+ "report_other_rate": 0.03,
+ "audit_coder": [
+  "gpt-6.1-terra",
+  "low"
+ ],
+ "audit_rule": "c3-relevance-v2",
+ "sample_salt_position": 38,
+ "strata": {
+  "calls_answers|keyword": {
+   "passages": 11027,
+   "audit_n": 100,
+   "audit_in_scope": 90,
+   "audit_share": 0.9,
+   "audit_share_low": 0.8256,
+   "audit_share_high": 0.9448,
+   "rate": 1.0,
+   "expected_labelled": 11027
+  },
+  "calls_answers|next_to_a_match": {
+   "passages": 4578,
+   "audit_n": 100,
+   "audit_in_scope": 44,
+   "audit_share": 0.44,
+   "audit_share_low": 0.3467,
+   "audit_share_high": 0.5377,
+   "rate": 1.0,
+   "expected_labelled": 4578
+  },
+  "calls_answers|no_route": {
+   "passages": 155247,
+   "audit_n": 100,
+   "audit_in_scope": 2,
+   "audit_share": 0.02,
+   "audit_share_low": 0.0055,
+   "audit_share_high": 0.07,
+   "rate": 0.02,
+   "expected_labelled": 3105
+  },
+  "calls_answers|other_environment": {
+   "passages": 2666,
+   "audit_n": 100,
+   "audit_in_scope": 5,
+   "audit_share": 0.05,
+   "audit_share_low": 0.0215,
+   "audit_share_high": 0.1118,
+   "rate": 0.1,
+   "expected_labelled": 267
+  },
+  "calls_answers|wider_energy": {
+   "passages": 10931,
+   "audit_n": 53,
+   "audit_in_scope": 24,
+   "audit_share": 0.4528,
+   "audit_share_low": 0.3266,
+   "audit_share_high": 0.5855,
+   "rate": 1.0,
+   "expected_labelled": 10931
+  },
+  "calls_answers|wider_other": {
+   "passages": 9724,
+   "audit_n": 47,
+   "audit_in_scope": 5,
+   "audit_share": 0.1064,
+   "audit_share_low": 0.0463,
+   "audit_share_high": 0.2259,
+   "rate": 0.1,
+   "expected_labelled": 972
+  },
+  "calls_prepared|keyword": {
+   "passages": 13742,
+   "audit_n": 100,
+   "audit_in_scope": 95,
+   "audit_share": 0.95,
+   "audit_share_low": 0.8882,
+   "audit_share_high": 0.9785,
+   "rate": 1.0,
+   "expected_labelled": 13742
+  },
+  "calls_prepared|next_to_a_match": {
+   "passages": 3693,
+   "audit_n": 100,
+   "audit_in_scope": 19,
+   "audit_share": 0.19,
+   "audit_share_low": 0.1251,
+   "audit_share_high": 0.2778,
+   "rate": 1.0,
+   "expected_labelled": 3693
+  },
+  "calls_prepared|no_route": {
+   "passages": 32861,
+   "audit_n": 100,
+   "audit_in_scope": 1,
+   "audit_share": 0.01,
+   "audit_share_low": 0.0018,
+   "audit_share_high": 0.0545,
+   "rate": 0.02,
+   "expected_labelled": 657
+  },
+  "calls_prepared|other_environment": {
+   "passages": 1128,
+   "audit_n": 100,
+   "audit_in_scope": 2,
+   "audit_share": 0.02,
+   "audit_share_low": 0.0055,
+   "audit_share_high": 0.07,
+   "rate": 0.1,
+   "expected_labelled": 113
+  },
+  "calls_prepared|wider_energy": {
+   "passages": 8522,
+   "audit_n": 41,
+   "audit_in_scope": 25,
+   "audit_share": 0.6098,
+   "audit_share_low": 0.4573,
+   "audit_share_high": 0.7434,
+   "rate": 1.0,
+   "expected_labelled": 8522
+  },
+  "calls_prepared|wider_other": {
+   "passages": 12676,
+   "audit_n": 59,
+   "audit_in_scope": 1,
+   "audit_share": 0.0169,
+   "audit_share_low": 0.003,
+   "audit_share_high": 0.09,
+   "rate": 0.1,
+   "expected_labelled": 1268
+  },
+  "calls_questions|keyword": {
+   "passages": 5091,
+   "audit_n": 100,
+   "audit_in_scope": 90,
+   "audit_share": 0.9,
+   "audit_share_low": 0.8256,
+   "audit_share_high": 0.9448,
+   "rate": 1.0,
+   "expected_labelled": 5091
+  },
+  "calls_questions|next_to_a_match": {
+   "passages": 4697,
+   "audit_n": 100,
+   "audit_in_scope": 21,
+   "audit_share": 0.21,
+   "audit_share_low": 0.1417,
+   "audit_share_high": 0.2998,
+   "rate": 1.0,
+   "expected_labelled": 4697
+  },
+  "calls_questions|no_route": {
+   "passages": 117575,
+   "audit_n": 100,
+   "audit_in_scope": 1,
+   "audit_share": 0.01,
+   "audit_share_low": 0.0018,
+   "audit_share_high": 0.0545,
+   "rate": 0.02,
+   "expected_labelled": 2352
+  },
+  "calls_questions|other_environment": {
+   "passages": 1185,
+   "audit_n": 100,
+   "audit_in_scope": 6,
+   "audit_share": 0.06,
+   "audit_share_low": 0.0278,
+   "audit_share_high": 0.1248,
+   "rate": 0.1,
+   "expected_labelled": 118
+  },
+  "calls_questions|wider_energy": {
+   "passages": 6318,
+   "audit_n": 57,
+   "audit_in_scope": 20,
+   "audit_share": 0.3509,
+   "audit_share_low": 0.24,
+   "audit_share_high": 0.4806,
+   "rate": 1.0,
+   "expected_labelled": 6318
+  },
+  "calls_questions|wider_other": {
+   "passages": 4912,
+   "audit_n": 43,
+   "audit_in_scope": 4,
+   "audit_share": 0.093,
+   "audit_share_low": 0.0368,
+   "audit_share_high": 0.216,
+   "rate": 0.1,
+   "expected_labelled": 491
+  },
+  "pres_speech|keyword": {
+   "passages": 3961,
+   "audit_n": 100,
+   "audit_in_scope": 91,
+   "audit_share": 0.91,
+   "audit_share_low": 0.8377,
+   "audit_share_high": 0.9519,
+   "rate": 1.0,
+   "expected_labelled": 3961
+  },
+  "pres_speech|next_to_a_match": {
+   "passages": 2796,
+   "audit_n": 100,
+   "audit_in_scope": 2,
+   "audit_share": 0.02,
+   "audit_share_low": 0.0055,
+   "audit_share_high": 0.07,
+   "rate": 0.1,
+   "expected_labelled": 280
+  },
+  "pres_speech|no_route": {
+   "passages": 62286,
+   "audit_n": 100,
+   "audit_in_scope": 2,
+   "audit_share": 0.02,
+   "audit_share_low": 0.0055,
+   "audit_share_high": 0.07,
+   "rate": 0.02,
+   "expected_labelled": 1246
+  },
+  "pres_speech|other_environment": {
+   "passages": 922,
+   "audit_n": 100,
+   "audit_in_scope": 2,
+   "audit_share": 0.02,
+   "audit_share_low": 0.0055,
+   "audit_share_high": 0.07,
+   "rate": 0.1,
+   "expected_labelled": 92
+  },
+  "pres_speech|wider_energy": {
+   "passages": 2320,
+   "audit_n": 49,
+   "audit_in_scope": 7,
+   "audit_share": 0.1429,
+   "audit_share_low": 0.071,
+   "audit_share_high": 0.2667,
+   "rate": 0.1,
+   "expected_labelled": 232
+  },
+  "pres_speech|wider_other": {
+   "passages": 2195,
+   "audit_n": 51,
+   "audit_in_scope": 3,
+   "audit_share": 0.0588,
+   "audit_share_low": 0.0202,
+   "audit_share_high": 0.1592,
+   "rate": 0.1,
+   "expected_labelled": 220
+  },
+  "pres_written|keyword": {
+   "passages": 964,
+   "audit_n": 60,
+   "audit_in_scope": 39,
+   "audit_share": 0.65,
+   "audit_share_low": 0.5236,
+   "audit_share_high": 0.7583,
+   "rate": 1.0,
+   "expected_labelled": 964
+  },
+  "pres_written|next_to_a_match": {
+   "passages": 635,
+   "audit_n": 60,
+   "audit_in_scope": 0,
+   "audit_share": 0.0,
+   "audit_share_low": 0.0,
+   "audit_share_high": 0.0602,
+   "rate": 1.0,
+   "expected_labelled": 635
+  },
+  "pres_written|no_route": {
+   "passages": 9626,
+   "audit_n": 60,
+   "audit_in_scope": 0,
+   "audit_share": 0.0,
+   "audit_share_low": 0.0,
+   "audit_share_high": 0.0602,
+   "rate": 0.1,
+   "expected_labelled": 963
+  },
+  "pres_written|other_environment": {
+   "passages": 336,
+   "audit_n": 60,
+   "audit_in_scope": 1,
+   "audit_share": 0.0167,
+   "audit_share_low": 0.0029,
+   "audit_share_high": 0.0886,
+   "rate": 1.0,
+   "expected_labelled": 336
+  },
+  "pres_written|wider_energy": {
+   "passages": 305,
+   "audit_n": 18,
+   "audit_in_scope": 3,
+   "audit_share": 0.1667,
+   "audit_share_low": 0.0584,
+   "audit_share_high": 0.3922,
+   "rate": 1.0,
+   "expected_labelled": 305
+  },
+  "pres_written|wider_other": {
+   "passages": 865,
+   "audit_n": 42,
+   "audit_in_scope": 0,
+   "audit_share": 0.0,
+   "audit_share_low": 0.0,
+   "audit_share_high": 0.0838,
+   "rate": 1.0,
+   "expected_labelled": 865
+  },
+  "reports|keyword": {
+   "passages": 48097,
+   "audit_n": 100,
+   "audit_in_scope": 86,
+   "audit_share": 0.86,
+   "audit_share_low": 0.7786,
+   "audit_share_high": 0.9147,
+   "rate": 0.1,
+   "expected_labelled": 4810
+  },
+  "reports|next_to_a_match": {
+   "passages": 6285,
+   "audit_n": 100,
+   "audit_in_scope": 7,
+   "audit_share": 0.07,
+   "audit_share_low": 0.0343,
+   "audit_share_high": 0.1375,
+   "rate": 0.03,
+   "expected_labelled": 189
+  },
+  "reports|no_route": {
+   "passages": 28558,
+   "audit_n": 100,
+   "audit_in_scope": 2,
+   "audit_share": 0.02,
+   "audit_share_low": 0.0055,
+   "audit_share_high": 0.07,
+   "rate": 0.03,
+   "expected_labelled": 857
+  },
+  "reports|other_environment": {
+   "passages": 2772,
+   "audit_n": 100,
+   "audit_in_scope": 3,
+   "audit_share": 0.03,
+   "audit_share_low": 0.0103,
+   "audit_share_high": 0.0845,
+   "rate": 0.03,
+   "expected_labelled": 83
+  },
+  "reports|wider_energy": {
+   "passages": 7386,
+   "audit_n": 26,
+   "audit_in_scope": 8,
+   "audit_share": 0.3077,
+   "audit_share_low": 0.165,
+   "audit_share_high": 0.4999,
+   "rate": 0.03,
+   "expected_labelled": 222
+  },
+  "reports|wider_other": {
+   "passages": 29900,
+   "audit_n": 74,
+   "audit_in_scope": 0,
+   "audit_share": 0.0,
+   "audit_share_low": 0.0,
+   "audit_share_high": 0.0494,
+   "rate": 0.03,
+   "expected_labelled": 897
+  }
+ },
+ "expected_labelled": 95099,
+ "built_at_utc": "2026-11-21T20:44:10+00:00",
+ "code_commit": "537e598524fb8e2db719e39d658db30a6eb6702b"
+}

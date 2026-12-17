@@ -1,0 +1,34 @@
+{
+ "company_id": "RHI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.roberthalf.com/us/en/about/corporate-responsibility/resources"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://www.roberthalf.com/content/dam/roberthalf/documents/us/en/non-indexed/esg/Robert%20Half%20ESG%20Report%202023.pdf",
+    "title": "Leading with Integrity: 2023 ESG Report ([roberthalf.com](https://www.roberthalf.com/content/dam/roberthalf/documents/us/en/non-indexed/esg/Robert%20Half%20ESG%20Report%202023.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.protiviti.com/sites/default/files/2025-05/crr24-2024-report-0525-us-en.pdf",
+    "title": "Leading with Integrity: Corporate Responsibility Report 2024 ([protiviti.com](https://www.protiviti.com/sites/default/files/2025-05/crr24-2024-report-0525-us-en.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.roberthalf.com/content/dam/roberthalf/documents/us/en/non-indexed/esg/Robert_Half_Corporate_Responsibility_Report_2025.pdf",
+    "title": "Leading with Integrity: Corporate Responsibility Report 2025 ([roberthalf.com](https://www.roberthalf.com/us/en/about/corporate-responsibility/resources))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 82953,
+  "output_tokens": 2462,
+  "web_search_calls": 15
+ },
+ "seconds": 68.3,
+ "error": "",
+ "at": "2026-11-19T10:36:25+00:00"
+}

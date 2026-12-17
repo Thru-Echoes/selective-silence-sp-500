@@ -1,0 +1,55 @@
+{
+ "company_id": "TFX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.teleflex.com/la/en/about-us/csr/index.html",
+   "https://www.teleflex.com/usa/en/join-impact-report/index.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/30968/2026/RNS/30968_rns_2026-07-07_7ad11f85-fbf9-48bf-b7ce-4345d42503ed.pdf",
+    "title": "2025 Global Impact Report — newest available; third-party PDF copy ([cdn.financialreports.eu](https://cdn.financialreports.eu/financialreports/media/filings/30968/2026/RNS/30968_rns_2026-07-07_7ad11f85-fbf9-48bf-b7ce-4345d42503ed.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.teleflex.com/global/about-us/csr/Teleflex_Global_Impact_Report_2024.pdf",
+    "title": "2024 Global Impact Report ([teleflex.com](https://www.teleflex.com/global/about-us/csr/Teleflex_Global_Impact_Report_2024.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://teleflex.com/global/about-us/csr/Teleflex_Global_Impact_Report_2023.pdf",
+    "title": "2023 Global Impact Report ([teleflex.com](https://teleflex.com/global/about-us/csr/Teleflex_Global_Impact_Report_2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://teleflex.com/global/about-us/csr/MCI-2023-0040_Teleflex_Global_Impact_Report_2022.pdf",
+    "title": "2022 Global Impact Report ([teleflex.com](https://teleflex.com/global/about-us/csr/MCI-2023-0040_Teleflex_Global_Impact_Report_2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.teleflex.com/global/about-us/csr/Teleflex_2021_Global_Impact_Report.pdf",
+    "title": "2021 Global Impact Report ([teleflex.com](https://www.teleflex.com/global/about-us/csr/Teleflex_2021_Global_Impact_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://teleflex.com/global/about-us/csr/MCI-2021-0374_Teleflex_2020_Global_Impact_Report_Interactive_Medium_Res.pdf",
+    "title": "2020 Global Impact Report ([teleflex.com](https://teleflex.com/global/about-us/csr/MCI-2021-0374_Teleflex_2020_Global_Impact_Report_Interactive_Medium_Res.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.teleflex.com/global/join-impact-report/MCI-2019-0377_JOIN_Global_Impact-Report-2019.pdf",
+    "title": "2019 Global JOIN Impact Report ([teleflex.com](https://www.teleflex.com/usa/en/join-impact-report/index.html))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 58227,
+  "output_tokens": 1609,
+  "web_search_calls": 9
+ },
+ "seconds": 46.5,
+ "error": "",
+ "at": "2026-11-19T06:06:44+00:00"
+}

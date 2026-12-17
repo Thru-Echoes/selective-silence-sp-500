@@ -1,0 +1,25 @@
+{
+ "company_id": "SHW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.sherwin-williams.com/content/sherwin/corp/corp-aem-sherwin/us/en/sustainability/reports-and-downloads.html",
+   "https://www.sherwin-williams.com/content/sherwin/corp/corp-aem-sherwin/language-masters/en_us/sustainability/reports-and-downloads.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://www.sherwin-williams.com/content/dam/sherwin/corp/corp-aem-sherwin/sustainability/sustainability-reports/2023/Sherwin-Williams%202023%20Sustainability%20Report.pdf",
+    "title": "2023 Sustainability Report: Building on the Good ([sherwin-williams.com](https://www.sherwin-williams.com/content/dam/sherwin/corp/corp-aem-sherwin/sustainability/sustainability-reports/2023/Sherwin-Williams%202023%20Sustainability%20Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55910,
+  "output_tokens": 1641,
+  "web_search_calls": 8
+ },
+ "seconds": 46.2,
+ "error": "",
+ "at": "2026-11-19T10:09:40+00:00"
+}

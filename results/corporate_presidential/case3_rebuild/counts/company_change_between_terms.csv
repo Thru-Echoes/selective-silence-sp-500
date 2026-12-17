@@ -1,0 +1,4 @@
+from_term,to_term,companies,rose,fell,unchanged,mean_share_from,mean_share_to,median_change
+obama,trump_1,403,141,28,234,0.0512,0.1108,0.0
+trump_1,biden,406,276,29,101,0.1251,0.32,0.125
+biden,trump_2,405,21,269,115,0.3203,0.1337,-0.125

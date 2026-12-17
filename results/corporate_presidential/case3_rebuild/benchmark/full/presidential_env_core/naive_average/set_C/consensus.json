@@ -1,0 +1,39 @@
+{
+  "method": "naive_average",
+  "description": "Average coordinates across seeds without alignment (negative control)",
+  "n_seeds": 30,
+  "runtime_seconds": 185.47190616698936,
+  "peak_memory_mb": 4.754402160644531,
+  "consensus": {
+    "k": 11,
+    "silhouette_cell_D": 0.4784453213214874,
+    "trustworthiness": 0.9523588224299945,
+    "continuity": 0.9273771525506561,
+    "davies_bouldin": 0.731532536872989,
+    "calinski_harabasz": 2415.1275809245913
+  },
+  "headline_summary": {
+    "silhouette": 0.4784453213214874,
+    "silhouette_std": 0.0,
+    "trustworthiness": 0.9523588224299945,
+    "trustworthiness_std": 0.0,
+    "best_k": 11,
+    "best_k_std": 0.0
+  },
+  "s2s_summary": {
+    "ari_mean": 0.8175881192161263,
+    "ari_std": 0.08673903932536599,
+    "ami_mean": 0.8599652905641902,
+    "ami_std": 0.051827530378207684,
+    "nmi_mean": 0.8610133848221412,
+    "nmi_std": 0.05157074317823228
+  },
+  "s2c_summary": {
+    "ari_mean": 0.8366416856140034,
+    "ari_std": 0.09495879789762744,
+    "ami_mean": 0.8705202817952805,
+    "ami_std": 0.05700716916593269,
+    "nmi_mean": 0.8716193095364876,
+    "nmi_std": 0.0566826145317897
+  }
+}

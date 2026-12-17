@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, these results, or the decision log, please cite them as below, together with the chapter."
+type: software
+title: "selective-silence-sp-500: code, results, and decision log for 'Selective silence: the environmental language of S&P 500 companies from Obama to Trump'"
+authors:
+  - family-names: Muellerklein
+    given-names: Oliver
+    affiliation: "University of California, Berkeley"
+date-released: 2026-12-17
+repository-code: "https://github.com/Thru-Echoes/selective-silence-sp-500"
+license: Apache-2.0
+keywords:
+  - corporate disclosure
+  - environmental language
+  - topic maps
+  - embeddings
+  - REAP

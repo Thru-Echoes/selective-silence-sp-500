@@ -1,0 +1,322 @@
+{
+ "terra_vs_sol": {
+  "n": 48,
+  "environmental_agreement": 1.0,
+  "environmental_kappa": 1.0,
+  "energy_agreement": 0.9792,
+  "in_scope_agreement": 0.9792,
+  "stance_agreement_both_in_scope": 1.0,
+  "both_in_scope": 24,
+  "subtopic_agreement_both_environmental": {
+   "climate": 1.0,
+   "air": 1.0,
+   "water": 1.0,
+   "waste_toxics_cleanup": 1.0,
+   "land_nature": 1.0,
+   "regulation_compliance": 0.7273,
+   "efficiency": 1.0,
+   "sustainability_esg": 0.8182
+  },
+  "both_environmental": 11,
+  "environmental_share_a": 0.2292,
+  "environmental_share_b": 0.2292
+ },
+ "claude_vs_sol": {
+  "n": 48,
+  "environmental_agreement": 0.9792,
+  "environmental_kappa": 0.9344,
+  "energy_agreement": 0.9583,
+  "in_scope_agreement": 0.9583,
+  "stance_agreement_both_in_scope": 0.9167,
+  "both_in_scope": 24,
+  "subtopic_agreement_both_environmental": {
+   "climate": 0.8889,
+   "air": 1.0,
+   "water": 0.8889,
+   "waste_toxics_cleanup": 0.8889,
+   "land_nature": 1.0,
+   "regulation_compliance": 0.8889,
+   "efficiency": 1.0,
+   "sustainability_esg": 1.0
+  },
+  "both_environmental": 9,
+  "environmental_share_a": 0.1875,
+  "environmental_share_b": 0.2083
+ },
+ "by_group:pres_speech": {
+  "terra_vs_sol": {
+   "n": 8,
+   "environmental_agreement": 1.0,
+   "environmental_kappa": 1.0,
+   "energy_agreement": 1.0,
+   "in_scope_agreement": 1.0,
+   "stance_agreement_both_in_scope": 1.0,
+   "both_in_scope": 4,
+   "subtopic_agreement_both_environmental": {
+    "climate": 1.0,
+    "air": 1.0,
+    "water": 1.0,
+    "waste_toxics_cleanup": 1.0,
+    "land_nature": 1.0,
+    "regulation_compliance": 0.6667,
+    "efficiency": 1.0,
+    "sustainability_esg": 1.0
+   },
+   "both_environmental": 3,
+   "environmental_share_a": 0.375,
+   "environmental_share_b": 0.375
+  },
+  "claude_vs_sol": {
+   "n": 8,
+   "environmental_agreement": 1.0,
+   "environmental_kappa": 1.0,
+   "energy_agreement": 1.0,
+   "in_scope_agreement": 1.0,
+   "stance_agreement_both_in_scope": 1.0,
+   "both_in_scope": 4,
+   "subtopic_agreement_both_environmental": {
+    "climate": 1.0,
+    "air": 1.0,
+    "water": 1.0,
+    "waste_toxics_cleanup": 1.0,
+    "land_nature": 1.0,
+    "regulation_compliance": 1.0,
+    "efficiency": 1.0,
+    "sustainability_esg": 1.0
+   },
+   "both_environmental": 1,
+   "environmental_share_a": 0.125,
+   "environmental_share_b": 0.125
+  }
+ },
+ "by_group:pres_written": {
+  "terra_vs_sol": {
+   "n": 8,
+   "environmental_agreement": 1.0,
+   "environmental_kappa": 1.0,
+   "energy_agreement": 1.0,
+   "in_scope_agreement": 1.0,
+   "stance_agreement_both_in_scope": 1.0,
+   "both_in_scope": 4,
+   "subtopic_agreement_both_environmental": {
+    "climate": 1.0,
+    "air": 1.0,
+    "water": 1.0,
+    "waste_toxics_cleanup": 1.0,
+    "land_nature": 1.0,
+    "regulation_compliance": 0.5,
+    "efficiency": 1.0,
+    "sustainability_esg": 1.0
+   },
+   "both_environmental": 2,
+   "environmental_share_a": 0.25,
+   "environmental_share_b": 0.25
+  },
+  "claude_vs_sol": {
+   "n": 8,
+   "environmental_agreement": 1.0,
+   "environmental_kappa": 1.0,
+   "energy_agreement": 1.0,
+   "in_scope_agreement": 1.0,
+   "stance_agreement_both_in_scope": 0.5,
+   "both_in_scope": 4,
+   "subtopic_agreement_both_environmental": {
+    "climate": 1.0,
+    "air": 1.0,
+    "water": 0.75,
+    "waste_toxics_cleanup": 0.75,
+    "land_nature": 1.0,
+    "regulation_compliance": 0.75,
+    "efficiency": 1.0,
+    "sustainability_esg": 1.0
+   },
+   "both_environmental": 4,
+   "environmental_share_a": 0.5,
+   "environmental_share_b": 0.5
+  }
+ },
+ "by_group:calls_prepared": {
+  "terra_vs_sol": {
+   "n": 8,
+   "environmental_agreement": 1.0,
+   "environmental_kappa": NaN,
+   "energy_agreement": 1.0,
+   "in_scope_agreement": 1.0,
+   "stance_agreement_both_in_scope": 1.0,
+   "both_in_scope": 4,
+   "subtopic_agreement_both_environmental": {
+    "climate": NaN,
+    "air": NaN,
+    "water": NaN,
+    "waste_toxics_cleanup": NaN,
+    "land_nature": NaN,
+    "regulation_compliance": NaN,
+    "efficiency": NaN,
+    "sustainability_esg": NaN
+   },
+   "both_environmental": 0,
+   "environmental_share_a": 0.0,
+   "environmental_share_b": 0.0
+  },
+  "claude_vs_sol": {
+   "n": 8,
+   "environmental_agreement": 1.0,
+   "environmental_kappa": NaN,
+   "energy_agreement": 1.0,
+   "in_scope_agreement": 1.0,
+   "stance_agreement_both_in_scope": 1.0,
+   "both_in_scope": 4,
+   "subtopic_agreement_both_environmental": {
+    "climate": NaN,
+    "air": NaN,
+    "water": NaN,
+    "waste_toxics_cleanup": NaN,
+    "land_nature": NaN,
+    "regulation_compliance": NaN,
+    "efficiency": NaN,
+    "sustainability_esg": NaN
+   },
+   "both_environmental": 0,
+   "environmental_share_a": 0.0,
+   "environmental_share_b": 0.0
+  }
+ },
+ "by_group:calls_answers": {
+  "terra_vs_sol": {
+   "n": 8,
+   "environmental_agreement": 1.0,
+   "environmental_kappa": 1.0,
+   "energy_agreement": 1.0,
+   "in_scope_agreement": 1.0,
+   "stance_agreement_both_in_scope": 1.0,
+   "both_in_scope": 4,
+   "subtopic_agreement_both_environmental": {
+    "climate": 1.0,
+    "air": 1.0,
+    "water": 1.0,
+    "waste_toxics_cleanup": 1.0,
+    "land_nature": 1.0,
+    "regulation_compliance": 1.0,
+    "efficiency": 1.0,
+    "sustainability_esg": 1.0
+   },
+   "both_environmental": 2,
+   "environmental_share_a": 0.25,
+   "environmental_share_b": 0.25
+  },
+  "claude_vs_sol": {
+   "n": 8,
+   "environmental_agreement": 1.0,
+   "environmental_kappa": 1.0,
+   "energy_agreement": 0.875,
+   "in_scope_agreement": 0.875,
+   "stance_agreement_both_in_scope": 1.0,
+   "both_in_scope": 4,
+   "subtopic_agreement_both_environmental": {
+    "climate": 1.0,
+    "air": 1.0,
+    "water": 1.0,
+    "waste_toxics_cleanup": 1.0,
+    "land_nature": 1.0,
+    "regulation_compliance": 1.0,
+    "efficiency": 1.0,
+    "sustainability_esg": 1.0
+   },
+   "both_environmental": 1,
+   "environmental_share_a": 0.125,
+   "environmental_share_b": 0.125
+  }
+ },
+ "by_group:calls_questions": {
+  "terra_vs_sol": {
+   "n": 8,
+   "environmental_agreement": 1.0,
+   "environmental_kappa": NaN,
+   "energy_agreement": 0.875,
+   "in_scope_agreement": 0.875,
+   "stance_agreement_both_in_scope": 1.0,
+   "both_in_scope": 4,
+   "subtopic_agreement_both_environmental": {
+    "climate": NaN,
+    "air": NaN,
+    "water": NaN,
+    "waste_toxics_cleanup": NaN,
+    "land_nature": NaN,
+    "regulation_compliance": NaN,
+    "efficiency": NaN,
+    "sustainability_esg": NaN
+   },
+   "both_environmental": 0,
+   "environmental_share_a": 0.0,
+   "environmental_share_b": 0.0
+  },
+  "claude_vs_sol": {
+   "n": 8,
+   "environmental_agreement": 1.0,
+   "environmental_kappa": NaN,
+   "energy_agreement": 1.0,
+   "in_scope_agreement": 1.0,
+   "stance_agreement_both_in_scope": 1.0,
+   "both_in_scope": 4,
+   "subtopic_agreement_both_environmental": {
+    "climate": NaN,
+    "air": NaN,
+    "water": NaN,
+    "waste_toxics_cleanup": NaN,
+    "land_nature": NaN,
+    "regulation_compliance": NaN,
+    "efficiency": NaN,
+    "sustainability_esg": NaN
+   },
+   "both_environmental": 0,
+   "environmental_share_a": 0.0,
+   "environmental_share_b": 0.0
+  }
+ },
+ "by_group:reports": {
+  "terra_vs_sol": {
+   "n": 8,
+   "environmental_agreement": 1.0,
+   "environmental_kappa": 1.0,
+   "energy_agreement": 1.0,
+   "in_scope_agreement": 1.0,
+   "stance_agreement_both_in_scope": 1.0,
+   "both_in_scope": 4,
+   "subtopic_agreement_both_environmental": {
+    "climate": 1.0,
+    "air": 1.0,
+    "water": 1.0,
+    "waste_toxics_cleanup": 1.0,
+    "land_nature": 1.0,
+    "regulation_compliance": 0.75,
+    "efficiency": 1.0,
+    "sustainability_esg": 0.5
+   },
+   "both_environmental": 4,
+   "environmental_share_a": 0.5,
+   "environmental_share_b": 0.5
+  },
+  "claude_vs_sol": {
+   "n": 8,
+   "environmental_agreement": 0.875,
+   "environmental_kappa": 0.75,
+   "energy_agreement": 0.875,
+   "in_scope_agreement": 0.875,
+   "stance_agreement_both_in_scope": 1.0,
+   "both_in_scope": 4,
+   "subtopic_agreement_both_environmental": {
+    "climate": 0.6667,
+    "air": 1.0,
+    "water": 1.0,
+    "waste_toxics_cleanup": 1.0,
+    "land_nature": 1.0,
+    "regulation_compliance": 1.0,
+    "efficiency": 1.0,
+    "sustainability_esg": 1.0
+   },
+   "both_environmental": 3,
+   "environmental_share_a": 0.375,
+   "environmental_share_b": 0.5
+  }
+ }
+}

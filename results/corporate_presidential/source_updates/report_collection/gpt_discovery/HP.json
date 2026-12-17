@@ -1,0 +1,45 @@
+{
+ "company_id": "HP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.hpinc.com/sustainability",
+   "https://www.hpinc.com/resources/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.hpinc.com/wp-content/uploads/2026/02/HP-2025-Sustainability-Report.pdf",
+    "title": "2025 Sustainability Report — newest available ([hpinc.com](https://www.hpinc.com/sustainability))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.hpinc.com/wp-content/uploads/2025/08/HP-Sustainability-Report-2024.pdf",
+    "title": "2024 Sustainability Report ([hpinc.com](https://www.hpinc.com/wp-content/uploads/2025/08/HP-Sustainability-Report-2024.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.hpinc.com/wp-content/uploads/2025/08/HP_2023_Sustainability_Report.pdf",
+    "title": "2023 Sustainability Report ([hpinc.com](https://www.hpinc.com/wp-content/uploads/2025/08/HP_2023_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.hpinc.com/wp-content/uploads/2025/08/HP_2022_Sustainability_Report.pdf",
+    "title": "2022 Sustainability Report ([hpinc.com](https://www.hpinc.com/wp-content/uploads/2025/08/HP_2022_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.hpinc.com/wp-content/uploads/2025/08/HP_2021_Sustainability_Report.pdf",
+    "title": "2021 Sustainability Report — inaugural report ([hpinc.com](https://www.hpinc.com/wp-content/uploads/2025/08/HP_2021_Sustainability_Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29537,
+  "output_tokens": 909,
+  "web_search_calls": 3
+ },
+ "seconds": 18.3,
+ "error": "",
+ "at": "2026-11-19T06:07:02+00:00"
+}

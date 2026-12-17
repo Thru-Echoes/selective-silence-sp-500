@@ -1,0 +1,34 @@
+{
+ "company_id": "DRI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.darden.com/governance/impact-report/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://www.darden.com/wp-content/uploads/2026/08/DRI-2026-Impact-Report.pdf",
+    "title": "Impact Report 2026 — newest available; included beyond the requested range. ([investor.darden.com](https://investor.darden.com/governance/impact-report/default.aspx))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.darden.com/wp-content/uploads/2025/08/DRI-2025-Impact-Report.pdf",
+    "title": "Impact Report 2025. ([darden.com](https://www.darden.com/wp-content/uploads/2025/08/DRI-2025-Impact-Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.darden.com/wp-content/uploads/2025/02/DRI-2024-Impact-Report.pdf",
+    "title": "Impact Report 2024. No qualifying main reports for 2015–2023 were located. ([darden.com](https://www.darden.com/wp-content/uploads/2025/02/DRI-2024-Impact-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 31018,
+  "output_tokens": 1185,
+  "web_search_calls": 4
+ },
+ "seconds": 22.6,
+ "error": "",
+ "at": "2026-11-19T06:33:01+00:00"
+}

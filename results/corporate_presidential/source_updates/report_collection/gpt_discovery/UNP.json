@@ -1,0 +1,49 @@
+{
+ "company_id": "UNP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.up.com/investors/sustainability/sustainability-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.up.com/content/dam/upcom/strategy-sustainability/documents/building-america-report.pdf",
+    "title": "2025 Building America Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://v0g.prod-e.web.apps.uprr.com/content/dam/upcom/migration/uprr/corprel/documents/up-pdf-nativedocs/pdf-up-2023-build-america-rpt.pdf",
+    "title": "2023 Building America Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.up.com/content/dam/upcom/migration/uprr/corprel/documents/up-pdf-nativedocs/pdf-up-2022-bar.pdf",
+    "title": "2022 Building America Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.marketscreener.com/quote/stock/UNION-PACIFIC-CORPORATION-14754/news/Union-Pacific-2019-Building-America-Report-30687253/",
+    "title": "2019 Building America Report — reproduced report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.marketscreener.com/quote/stock/UNION-PACIFIC-CORPORATION-14754/news/Union-Pacific-2018-Building-America-Report-28682758/",
+    "title": "2018 Building America Report — reproduced report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.up.com/cs/groups/public/%40uprr/documents/up_pdf_nativedocs/pdf_up-build-amer-rep-2015.pdf",
+    "title": "2015 Building America Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 94387,
+  "output_tokens": 2896,
+  "web_search_calls": 17
+ },
+ "seconds": 65.2,
+ "error": "",
+ "at": "2026-11-19T06:28:05+00:00"
+}

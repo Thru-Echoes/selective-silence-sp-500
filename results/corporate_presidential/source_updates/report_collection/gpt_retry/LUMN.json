@@ -1,0 +1,40 @@
+{
+ "company_id": "LUMN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.lumen.com/en-us/about/corporate-responsibility.html",
+   "https://ir.lumen.com/governance/esg/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://assets.lumen.com/is/content/Lumen/lumen-esg-report",
+    "title": "Lumen ESG Report 2021 ([assets.lumen.com](https://assets.lumen.com/is/content/Lumen/lumen-esg-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://assets.lumen.com/is/content/Lumen/lumen-esg-report-2022",
+    "title": "Lumen ESG Report 2022 ([assets.lumen.com](https://assets.lumen.com/is/content/Lumen/lumen-esg-report-2022?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://assets.lumen.com/is/content/Lumen/lumen-esg-report-2023",
+    "title": "Lumen ESG Report 2023 ([lumen.com](https://www.lumen.com/en-in/about/corporate-responsibility/social-responsibility.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://assets.lumen.com/is/content/Lumen/2024-Impact-Report",
+    "title": "Lumen 2024 Impact Report: Building the Backbone for AI ([lumen.com](https://www.lumen.com/en-us/about/corporate-responsibility.html))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 62449,
+  "output_tokens": 1942,
+  "web_search_calls": 7
+ },
+ "seconds": 49.5,
+ "error": "",
+ "at": "2026-11-19T10:20:26+00:00"
+}

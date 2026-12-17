@@ -1,0 +1,74 @@
+{
+ "company_id": "HSIC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.henryschein.com/corporatecitizenship"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.henryschein.com/us-en/images/corporate/2025CARESReport.pdf",
+    "title": "2025 CARES Report: Sustainability and Corporate Citizenship Report ([investor.henryschein.com](https://investor.henryschein.com/news-releases/news-release-details/2026/Henry-Schein-Cares-Marks-25-Years-of-Helping-Health-Happen/default.aspx))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.henryschein.com/us-en/images/corporate/2024CARESReport.pdf",
+    "title": "2024 CARES Report: Sustainability and Corporate Citizenship Report ([henryschein.com](https://www.henryschein.com/us-en/images/corporate/2024CARESReport.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.henryschein.com/us-en/images/corporate/2023CSRReport.pdf",
+    "title": "2023 CARES Report: Sustainability and Corporate Citizenship Report ([henryschein.com](https://www.henryschein.com/us-en/images/corporate/2023CSRReport.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.henryschein.com/us-en/images/corporate/2022CSRReport.pdf",
+    "title": "Delivering Solutions for a Healthier Tomorrow: 2022 Sustainability and Corporate Social Responsibility Report ([henryschein.com](https://www.henryschein.com/us-en/images/corporate/2022CSRReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.henryschein.com/us-en/images/corporate/2021CSRReport.pdf",
+    "title": "BOLD Leadership for a Healthier World: 2021 Sustainability and Corporate Social Responsibility Report ([henryschein.com](https://www.henryschein.com/us-en/images/corporate/2021CSRReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.henryschein.com/us-en/images/corporate/2020CSRReport.pdf",
+    "title": "Resilience for a Healthier World: 2020 Sustainability and Corporate Social Responsibility Report ([henryschein.com](https://www.henryschein.com/us-en/images/corporate/2020CSRReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.henryschein.com/us-en/images/corporate/2019CSRReport.pdf",
+    "title": "Engaging in a Sustainable Future: 2019 Corporate Social Responsibility Report ([henryschein.com](https://www.henryschein.com/us-en/images/corporate/2019CSRReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.henryschein.com/us-en/images/corporate/2018CSRReport.pdf",
+    "title": "Solutions at Scale: 2018 Responsibility and Sustainability Review ([henryschein.com](https://www.henryschein.com/us-en/images/corporate/2018CSRReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sustainabilityreports.com/henry-schein/2017/responsibility-and-sustainability-report",
+    "title": "2017 Responsibility and Sustainability Report — download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/henry-schein/2017/responsibility-and-sustainability-report))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sustainabilityreports.com/henry-schein/2016/responsibility-and-sustainability-report",
+    "title": "2016 Responsibility and Sustainability Report — download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/henry-schein/2016/responsibility-and-sustainability-report))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.henryschein.com/us-en/images/corporate/2015CSRReport.pdf",
+    "title": "Helping Health Happen: 2015 Responsibility and Sustainability Review ([henryschein.com](https://www.henryschein.com/us-en/images/corporate/2015CSRReport.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 84805,
+  "output_tokens": 2951,
+  "web_search_calls": 13
+ },
+ "seconds": 62.9,
+ "error": "",
+ "at": "2026-11-19T06:36:17+00:00"
+}

@@ -1,0 +1,30 @@
+{
+ "company_id": "CTSH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cognizant.com/us/en/about-cognizant/sustainability-corporate-citizenship",
+   "https://investors.cognizant.com/financials/annual-reports/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.cognizant.com/about-cognizant-resources/cognizant-sustainability-report2015.pdf",
+    "title": "2015 Sustainability Report – Helping People Navigate the Digital Shift"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.cognizant.com/en_us/about/documents/2020-cognizant-esg-report.pdf",
+    "title": "2020 ESG Report: Living Our Purpose"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 67341,
+  "output_tokens": 2063,
+  "web_search_calls": 9
+ },
+ "seconds": 57.8,
+ "error": "",
+ "at": "2026-11-19T10:22:30+00:00"
+}

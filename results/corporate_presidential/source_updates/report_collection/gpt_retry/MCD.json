@@ -1,0 +1,29 @@
+{
+ "company_id": "MCD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.mcdonalds.com/corpmcd/our-purpose-and-impact/impact-strategy-and-reporting/performance-reports.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/ESG_Reporting_Website_Archive_2017.pdf",
+    "title": "ESG Reporting Website Archive 2017"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/McDonalds_Purpose_Impact_Reporting_WebsiteArchive_2021.pdf",
+    "title": "Purpose & Impact Reporting Website Archive 2021"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50861,
+  "output_tokens": 1203,
+  "web_search_calls": 7
+ },
+ "seconds": 41.3,
+ "error": "",
+ "at": "2026-11-19T16:51:39+00:00"
+}

@@ -1,0 +1,156 @@
+{
+  "sp500_earnings_call_turns": {
+    "calls": 33362,
+    "companies": 685,
+    "fiscal_years": [
+      2005,
+      2025
+    ],
+    "company_years": 9043,
+    "companies_with_10_or_more_fiscal_years": 456,
+    "climate_core_passages_per_company_year": {
+      "median": 0,
+      "share_zero": 0.568,
+      "p75": 2,
+      "p90": 6
+    },
+    "climate_core_median_by_sector": {
+      "": 0.0,
+      "Basic Materials": 2.0,
+      "Communication Services": 0.0,
+      "Consumer Cyclical": 0.0,
+      "Consumer Defensive": 0.0,
+      "Energy": 1,
+      "Financial Services": 0.0,
+      "Healthcare": 0,
+      "Industrials": 1.0,
+      "Real Estate": 0.0,
+      "Technology": 0.0,
+      "Utilities": 6
+    },
+    "name_overlap_with_current_corporate_set": 92
+  },
+  "sp500_sustainability_reports": {
+    "reports": 2584,
+    "companies": 436,
+    "years": [
+      2000,
+      2024
+    ],
+    "companies_with_all_2015_2022": 33,
+    "companies_with_6_of_2015_2022": 128,
+    "text_note": "chunks are PDF layout fragments with layout tokens; needs cleaning",
+    "tickers_with_transcripts": 433,
+    "name_overlap_with_current_corporate_set": 74
+  },
+  "Rogersurf__earnings-call-transcripts": {
+    "parquet_rows": 9069,
+    "fields": [
+      "id",
+      "ticker",
+      "company",
+      "quarter",
+      "earnings_year",
+      "call_date",
+      "title",
+      "transcript",
+      "source_url",
+      "scraped_at",
+      "article_intro",
+      "takeaways",
+      "summary",
+      "glossary",
+      "transcript_clean"
+    ]
+  },
+  "airefinery__esg_cid": {
+    "parquet_rows": 13906,
+    "fields": [
+      "query_id",
+      "report_name",
+      "framework",
+      "standard_id",
+      "disclosure_text",
+      "page_location"
+    ]
+  },
+  "climatebert__tcfd_recommendations": {
+    "parquet_rows": 1700,
+    "fields": [
+      "text",
+      "label"
+    ]
+  },
+  "glopardo__sp500-earnings-transcripts": {
+    "parquet_rows": 20681,
+    "fields": [
+      "ticker",
+      "company",
+      "cik",
+      "sector",
+      "industry",
+      "headquarters",
+      "founded",
+      "date_added",
+      "year",
+      "quarter",
+      "datacqtr",
+      "datafqtr",
+      "earnings_date",
+      "eps12mtrailing_qavg",
+      "eps12mtrailing_eoq",
+      "eps12mfwd_qavg",
+      "eps12mfwd_eoq",
+      "eps_lt",
+      "peforw_qavg",
+      "peforw_eoq",
+      "transcript"
+    ]
+  },
+  "nopperl__corporate-emission-reports": {
+    "parquet_rows": 100,
+    "fields": [
+      "id",
+      "emission_year",
+      "scope_1",
+      "scope_2_market",
+      "scope_2_location",
+      "scope_3",
+      "scope_1_page",
+      "scope_2_market_page",
+      "scope_2_location_page",
+      "scope_3_page",
+      "url",
+      "subset",
+      "purchased_goods_and_services",
+      "captial_goods",
+      "fuel_and_energy",
+      "upstream_transportation_and_distribution",
+      "waste",
+      "business_travel",
+      "employee_commuting",
+      "upstream_leased_assets",
+      "downstream_transportation_and_distribution",
+      "processing_of_sold_products",
+      "use_of_sold_products",
+      "end_of_life",
+      "downstream_leased_assets",
+      "franchises",
+      "investment_portfolio",
+      "sha256",
+      "__index_level_0__"
+    ]
+  },
+  "nopperl__sustainability-report-emissions": {
+    "parquet_rows": 3233,
+    "fields": [
+      "id",
+      "url",
+      "sha256",
+      "scope_1",
+      "scope_2",
+      "scope_3",
+      "sources"
+    ]
+  }
+}

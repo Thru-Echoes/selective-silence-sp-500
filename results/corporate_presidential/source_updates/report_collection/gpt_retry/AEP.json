@@ -1,0 +1,40 @@
+{
+ "company_id": "AEP",
+ "model": "gpt-6.2-sol",
+ "answer": {
+  "archive_pages": [
+   "https://www.aep.com/sustainability/reports/",
+   "https://www.aep.com/investors/financial/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://docs.aep.com/docs/sustainability/AEP-2017-Corporate-Accountability-Report.pdf",
+    "title": "2017 Corporate Accountability Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://docs.aep.com/docs/sustainability/2018-AEP-Corporate-Accountability-Report.pdf",
+    "title": "2018 Corporate Accountability Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://docs.aep.com/docs/sustainability/2020-AEP-Corporate-Accountability-Report.pdf",
+    "title": "2020 Corporate Accountability Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://docs.aep.com/docs/sustainability/2022_AEP-Sustainability-Report.pdf",
+    "title": "2022 Corporate Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55844,
+  "output_tokens": 2295,
+  "web_search_calls": 8
+ },
+ "seconds": 43.2,
+ "error": "",
+ "at": "2026-11-19T05:42:45+00:00"
+}

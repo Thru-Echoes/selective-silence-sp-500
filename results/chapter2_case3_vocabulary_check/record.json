@@ -1,0 +1,250 @@
+{
+ "schema_id": "source-combinations-record/1.0",
+ "step": "chapter2_case3_vocabulary_check",
+ "citability": "final for Chapter 2; see results/corporate_presidential/case3_rebuild/benchmark/STATUS.md",
+ "script": "scripts/get_chapter2_case3_vocabulary_check.py",
+ "code_commit": "be792b88d9bfd7b0fbc8ad3ec97c6cc3d53977d0",
+ "code_dirty": false,
+ "inputs": [
+  {
+   "role": "input",
+   "path": "results/chapter2_case3_vocabulary_check/inputs/terms_from_other_studies.csv",
+   "sha256": "1dc657e4df821a18cb54d5eadb10e11337eb8a7109c2a99bfbddd00a5fa600b5",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/env_coding/floor/sample_ids.csv",
+   "sha256": "735a679f118ced0aa04bf35b64dfa70e45f0c951a2ed8879106b00bd866c2d03",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/env_coding/floor/codes.csv",
+   "sha256": "41b30aae814cac5efaee7e7e2208f0a36c2afb920331f65d662d2dd238654bfa",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/env_coding/floor/documents.csv",
+   "sha256": "3f5a232269bfd95aaddfa0ab7093564a8fcc9f66043637dbb6f3ec1132e2b8bb",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/env_coding/floor/frame_selected_documents.csv",
+   "sha256": "f28fd1d8bfe311f8668529efb539ab698ed5bec33b064ab2b4de17873ba7438c",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/chapter2_case3_by_source/eligible_passages_voted.csv.gz",
+   "sha256": "b7f3ec3a76d623c80fdfa4cdabd887362e1503175a765099568bee840493d7f1",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/case3_rebuild/speech_map/env_pres_unit_core_centred/sample.csv",
+   "sha256": "5455540f4ebfb77c4219e3d11f22d38ef744115d3982263f54966e3a8f9c9bb6",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/env_coding/tranche1/checks/check_sample_ids.csv",
+   "sha256": "2f5a1f8c46117d984e76355b8e69e8623a22eef073774e2dc7ea813212911e06",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/env_coding/tranche1/checks/codes_sol.csv",
+   "sha256": "200ded6a96c396d9996c3c55362c1ac6800fbce5428df294dd2692ec93415edd",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "seeds/analysis_seed_manifest_v2.json",
+   "sha256": "a5f454a85d53610cfa15823619b0734b6bd8ce0461b4144ca84ea0d74f31932c",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/env_lexicon/pilot/lists/claude_backwards_inline.json",
+   "sha256": "ef9420a9ad36c625e5a6ae39a41a6da64ed66df7bdc490215c3fad2a3e9c4e40",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/env_lexicon/pilot/lists/claude_knowledge_inline.json",
+   "sha256": "277e053a46e348472b25a8dd9aed32155fc0bb5e2ed6e5cf6da58d46762b121c",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/env_lexicon/pilot/lists/gpt_backwards_gpt-6.2-sol_high_20261122T230602.json",
+   "sha256": "3af6830e0ffc052705c479d209af3c31677090d2ca993ae7010daec00bc111e5",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/env_lexicon/pilot/lists/gpt_knowledge_gpt-6.2-sol_high_20261122T230618.json",
+   "sha256": "4637de0a81fdd1fc51fb0153e80408293872c9b4965312bc19af60501bfe6ca5",
+   "n_rows": null
+  },
+  {
+   "role": "local passage table",
+   "path": "$REAP_DATA/case3_rebuild/table/passages.parquet",
+   "sha256": "c18e5625ccc76226e8bd4f505d42c7918e15085579209c76b890b8aeb307c0d1",
+   "n_rows": null
+  }
+ ],
+ "outputs": [
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_vocabulary_check/documents_and_outside_lists.csv.gz",
+   "sha256": "d785e9bfbb7ac143e399b6c40e3407ff2e782ddd291afcdfcdfee3c562b678ef",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_vocabulary_check/eligible_company_passages_by_how_found.csv",
+   "sha256": "5aea3dd9e686b2194c4232403e493872deee0a8c08cd5a439cf7e509734ec037",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_vocabulary_check/environmental_passages_nothing_found.csv",
+   "sha256": "cec682749ef2b3046c1a00e6e6ffdd86c136e2fa6870f67f5409242a0abcbe19",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_vocabulary_check/how_passages_were_found.csv",
+   "sha256": "dc9fb3c6dbebf0f26a49523b6f6ee91d3526cf9036d27d68214a4e4562a4eee1",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_vocabulary_check/outside_lists_by_source_and_term.csv",
+   "sha256": "2457cf190b129097a786703e3dfa33b5b470e9d61a88f8730f8de64f7ecd8ad2",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+   "sha256": "61f9b6d009f260c191157bc78c29bcc2905cc694668a525561126324e6880f2b",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_vocabulary_check/outside_terms_and_our_lists.csv",
+   "sha256": "82798bd57b5ac002da13945745f35a239b95d568347d29879329020735ab9504",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_vocabulary_check/outside_terms_by_source_and_term.csv",
+   "sha256": "5eee3686a3f37af1c65322b61b7e22b94586a937a8c08e62a9ae04f28987e0e7",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+   "sha256": "3f7583954139440840525cf8c78c0afbc8ce5ff5f3936e5660dedb3ffb99cbd3",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_vocabulary_check/presidential_reference_units_by_how_found.csv",
+   "sha256": "776acdea326eb5d3381da3ed17d8bfc0b772f56b805273ec116f4a9080c0c485",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_vocabulary_check/sampled_passages_matched.csv.gz",
+   "sha256": "f08a7eb295f1564c5bc19a0259d19f39484057881c998f307992718fe8697809",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_vocabulary_check/term_counts_in_sampled_documents.csv",
+   "sha256": "63a9cc87d700f79f644d349087cdc055a7798bfb96f68ffb891552498fa7e1e7",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_vocabulary_check/two_readers_on_passages_nothing_found.csv",
+   "sha256": "307034aa0beed75b0b8eba5a2ead7b4d7a2e87555f150a70ce543490a763f703",
+   "n_rows": null
+  }
+ ],
+ "seeds": {
+  "manifest": "seeds/analysis_seed_manifest_v2.json",
+  "positions": {
+   "resampling of documents": 99
+  },
+  "values": {
+   "resampling of documents": 744498005
+  }
+ },
+ "parameters": {
+  "resamples_of_documents": 2000,
+  "interval_level": 0.95,
+  "small_words_allowed_inside_a_reduced_bigram": [
+   "a",
+   "an",
+   "the",
+   "of",
+   "in",
+   "to",
+   "for",
+   "and",
+   "or",
+   "our",
+   "its",
+   "their",
+   "on",
+   "at",
+   "by",
+   "with",
+   "from",
+   "that",
+   "this",
+   "these",
+   "those",
+   "is",
+   "are",
+   "was",
+   "were",
+   "be",
+   "as",
+   "we",
+   "us",
+   "it"
+  ],
+  "first_keyword_list": "cp-keywords-v1",
+  "wider_and_other_environment_lists": "c3-wide-v1",
+  "four_vocabulary_lists": {
+   "claude_knowledge_inline": "list_from_knowledge_1",
+   "claude_backwards_inline": "list_from_passages_1",
+   "gpt_knowledge_gpt-6.2-sol_high_20261122T230618": "list_from_knowledge_2",
+   "gpt_backwards_gpt-6.2-sol_high_20261122T230602": "list_from_passages_2"
+  }
+ },
+ "environment": {
+  "python": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "scikit-learn": "1.8.0",
+  "sentence-transformers": "5.4.0",
+  "torch": "2.11.0",
+  "openai": "2.31.0",
+  "pydantic": "2.12.5"
+ },
+ "created_at_utc": "2026-12-08T19:48:08+00:00",
+ "notes": [
+  "Text matching and tabulation of saved codes: no model was run, no sample drawn, no map fitted.",
+  "The match step reads the text of the sampled documents from the local passage table, which is not committed, and stops unless it reproduces the saved draw: the number of passages found in every source and term, and whether each sampled passage was found.",
+  "Status of the case's numbers: results/corporate_presidential/case3_rebuild/benchmark/STATUS.md."
+ ]
+}

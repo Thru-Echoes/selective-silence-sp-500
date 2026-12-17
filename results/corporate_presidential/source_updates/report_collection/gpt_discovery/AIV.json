@@ -1,0 +1,39 @@
+{
+ "company_id": "AIV",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.aimco.com/corporate-responsibility/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://www.aimco.com/wp-content/uploads/2024/11/2024-CRR_102224-v4_spreads.pdf",
+    "title": "2024 Corporate Responsibility Report ([aimco.com](https://www.aimco.com/wp-content/uploads/2024/11/2024-CRR_102224-v4_spreads.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.aimco.com/wp-content/uploads/2023/11/Final-2023-CRR-webver.pdf",
+    "title": "2023 Corporate Responsibility Report ([aimco.com](https://www.aimco.com/wp-content/uploads/2023/11/Final-2023-CRR-webver.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.aimco.com/wp-content/uploads/2022/10/Aimco-2022-Corporate-Responsibility-Report-2.pdf",
+    "title": "2022 Corporate Responsibility Report ([aimco.com](https://www.aimco.com/wp-content/uploads/2022/10/Aimco-2022-Corporate-Responsibility-Report-2.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.aimco.com/wp-content/uploads/2021/10/2020-21-Aimco-Corporate-Responsiblity-Report-Final-2.pdf",
+    "title": "2020–21 Corporate Responsibility Report ([aimco.com](https://www.aimco.com/wp-content/uploads/2021/10/2020-21-Aimco-Corporate-Responsiblity-Report-Final-2.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51063,
+  "output_tokens": 1472,
+  "web_search_calls": 7
+ },
+ "seconds": 32.3,
+ "error": "",
+ "at": "2026-11-19T06:15:05+00:00"
+}

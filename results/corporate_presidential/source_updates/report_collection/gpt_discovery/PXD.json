@@ -1,0 +1,54 @@
+{
+ "company_id": "PXD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.pxd.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.pxd.com/sites/default/files/reports/2023_SustainabilityReport.pdf",
+    "title": "2023 Sustainability Report — newest located; historical PDF URL returned an error when checked. Pioneer was acquired by ExxonMobil in May 2024. ([students.tippie.uiowa.edu](https://students.tippie.uiowa.edu/sites/students.tippie.uiowa.edu/files/2023-11/f23_PXD.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.pxd.com/reports/2022-sustainability-report",
+    "title": "2022 Sustainability Report — historical report page; it now redirects to ExxonMobil. No direct PDF link was found. ([pxd.com](https://www.pxd.com/sites/default/files/reports/Sustainabilty%20Content%20Index.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.pxd.com/sites/default/files/reports/0018021_SustainabilityReport_FINAL_3.pdf",
+    "title": "2021 Sustainability Report ([pxd.com](https://www.pxd.com/sites/default/files/reports/0018021_SustainabilityReport_FINAL_3.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.pxd.com/sites/default/files/reports/2020-sustainability-report-final.pdf",
+    "title": "2020 Sustainability Report ([pxd.com](https://www.pxd.com/sites/default/files/reports/2020-sustainability-report-final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.pxd.com/sites/default/files/reports/2019-Sustainability-Report.pdf",
+    "title": "2019 Sustainability Report ([pxd.com](https://www.pxd.com/sites/default/files/reports/2019-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.pxd.com/sites/default/files/reports/2018%20Sustainability%20Report.pdf",
+    "title": "2018 Sustainability Report — historical PDF URL now redirects to ExxonMobil. ([pxd.com](https://www.pxd.com/sites/default/files/reports/2018%20Sustainability%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.pxd.com/sites/default/files/reports/2017%20SustainabilityReport.pdf",
+    "title": "2017 Sustainability Report — inaugural report. ([pxd.com](https://www.pxd.com/sites/default/files/reports/2017%20SustainabilityReport.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 76021,
+  "output_tokens": 2373,
+  "web_search_calls": 10
+ },
+ "seconds": 54.6,
+ "error": "",
+ "at": "2026-11-19T06:16:31+00:00"
+}

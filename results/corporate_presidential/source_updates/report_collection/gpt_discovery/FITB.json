@@ -1,0 +1,74 @@
+{
+ "company_id": "FITB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.53.com/sustainability/overview/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://ir.53.com/2025-Sustainability-Report",
+    "title": "2025 Sustainability Report ([ir.53.com](https://ir.53.com/2025-Sustainability-Report))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://companiesmarketcap.com/sustainability-reports/2233.sar.en.2024.pdf",
+    "title": "2024 Sustainability Report — third-party PDF; download could not be verified ([companiesmarketcap.com](https://companiesmarketcap.com/sgd/fifth-third-bank/sustainability-reports/))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s23.q4cdn.com/252949160/files/doc_downloads/ESG/2024/06/2023-sustainability-report.pdf",
+    "title": "2023 Sustainability Report ([s23.q4cdn.com](https://s23.q4cdn.com/252949160/files/doc_downloads/ESG/2024/06/2023-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s23.q4cdn.com/252949160/files/doc_downloads/ESG/2023/07/2022-sustainability-report.pdf",
+    "title": "2022 Sustainability Report ([s23.q4cdn.com](https://s23.q4cdn.com/252949160/files/doc_downloads/climate-report/2023/cdp_climate_change_questionnaire_2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s23.q4cdn.com/252949160/files/doc_downloads/ESG/2022/09/2021-ESG-Report.pdf",
+    "title": "2021 ESG Report ([s23.q4cdn.com](https://s23.q4cdn.com/252949160/files/doc_downloads/ESG/2022/09/2021-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://ir.53.com/files/doc_downloads/ESG/2021/Final/2020-ESG-Report.pdf",
+    "title": "2020 ESG Report ([ir.53.com](https://ir.53.com/files/doc_downloads/ESG/2021/Final/2020-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://s23.q4cdn.com/252949160/files/doc_downloads/ESG/2019-ESG-Report.pdf",
+    "title": "2019 ESG Report: The Value of Sustainability ([s23.q4cdn.com](https://s23.q4cdn.com/252949160/files/doc_downloads/ESG/2019-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sustainabilityreports.com/fifth-third-bancorp/2018/corporate-social-responsibility-report",
+    "title": "2018 Corporate Social Responsibility Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/fifth-third-bancorp/2018/corporate-social-responsibility-report))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sustainabilityreports.com/fifth-third-bancorp/2017/corporate-social-responsibility-report",
+    "title": "2017 Corporate Social Responsibility Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/fifth-third-bancorp/2017/corporate-social-responsibility-report))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sustainabilityreports.com/fifth-third-bancorp/2016/corporate-social-responsibility-report",
+    "title": "2016 Corporate Social Responsibility Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/fifth-third-bancorp/2016/corporate-social-responsibility-report))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sustainabilityreports.com/fifth-third-bancorp/2015/corporate-social-responsibility-report",
+    "title": "2015 Corporate Social Responsibility Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/fifth-third-bancorp/2015/corporate-social-responsibility-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 75523,
+  "output_tokens": 2373,
+  "web_search_calls": 10
+ },
+ "seconds": 57.8,
+ "error": "",
+ "at": "2026-11-19T06:19:53+00:00"
+}

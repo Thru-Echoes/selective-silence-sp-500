@@ -1,0 +1,9 @@
+{
+ "coded": 48679,
+ "drawn": 48679,
+ "bootstrap_reps": 1000,
+ "interval": "2.5 and 97.5 percentiles of a bootstrap over documents within each cell",
+ "weights": "inverse inclusion probability",
+ "code_commit": "dfca0849817ce413a6f6fa12e90fb2ca2df5ba98",
+ "finished_at_utc": "2026-11-23T02:22:29+00:00"
+}

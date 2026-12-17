@@ -1,0 +1,54 @@
+{
+ "company_id": "KIM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.kimcorealty.com/corporate-responsibility/reporting/1000"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://kimcorealty.widen.net/content/sdz3anuno6/original/2025-Corporate-Responsiblity-Report.docx?download=true&u=sznxvv",
+    "title": "2025 Corporate Responsibility Report ([kimcorealty.com](https://www.kimcorealty.com/corporate-responsibility/reporting/1000))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://kimcorealty.widen.net/content/mj4pkrhmxw/original/2024-Corporate-Responsiblity-Report.docx?download=true&u=sznxvv",
+    "title": "2024 Corporate Responsibility Report ([kimcorealty.com](https://www.kimcorealty.com/corporate-responsibility/reporting/1000))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://p.widencdn.net/dt2xtc/Kimco-2019-CR-Report-FINAL",
+    "title": "2019 Corporate Responsibility Report ([investors.kimcorealty.com](https://investors.kimcorealty.com/news/detail/134/kimco-realty-releases-2019-corporate-responsibility-report))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://p.widencdn.net/abjhsi/Kimco-Realty-2018-CR-Report-6.11b",
+    "title": "2018 Corporate Responsibility Report ([investors.kimcorealty.com](https://investors.kimcorealty.com/news/detail/171/kimco-realty-releases-2018-corporate-responsibility-report))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.kimcorealty.com/asset/file/cr-report-2017/pdf/1023/view",
+    "title": "2017 Corporate Responsibility Report ([kimcorealty.com](https://www.kimcorealty.com/asset/file/cr-report-2017/pdf/1023/view))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.kimcorealty.com/asset/file/cr-report-2016/pdf/1007/view",
+    "title": "2016 Corporate Responsibility Report ([kimcorealty.com](https://www.kimcorealty.com/asset/file/cr-report-2016/pdf/1007/view))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://eu2allwebext.blob.core.windows.net/kimcorealty/www/webfiles/static_reports/kimco_2015_crr/Kimco_2015_Corporate_Responsibility_Report.pdf",
+    "title": "2015 Corporate Responsibility Report ([eu2allwebext.blob.core.windows.net](https://eu2allwebext.blob.core.windows.net/kimcorealty/www/webfiles/static_reports/kimco_2015_crr/Kimco_2015_Corporate_Responsibility_Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 62824,
+  "output_tokens": 2121,
+  "web_search_calls": 9
+ },
+ "seconds": 49.2,
+ "error": "",
+ "at": "2026-11-19T06:16:12+00:00"
+}

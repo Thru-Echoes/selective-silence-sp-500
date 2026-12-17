@@ -1,0 +1,54 @@
+{
+ "company_id": "RTX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.rtx.com/who-we-are/our-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://prd-sc102-cdn.rtx.com/-/media/rtx/airshow/who-we-are/our-responsibility/2025-rtx-sustainability-report-v2.pdf?hash=3F8E34F89DEC0004502915E86FA9C256&rev=17ecb2bdd7064083bdffd2bedd4652bf&rid=bbd2d3bcef004a9a8941bdeaa9c84a15",
+    "title": "RTX Sustainability Report 2025 — newest available ([rtx.com](https://www.rtx.com/who-we-are/our-responsibility))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://prd-sc102-cdn.rtx.com/-/media/rtx/social-impact/our-esg-vision/esg-2024/report/2023-rtx-esgreport.pdf?rev=ceacc53be22448fb8226d22ddb32d243",
+    "title": "RTX Environmental, Social, and Governance Report 2023 ([prd-sc102-cdn.rtx.com](https://prd-sc102-cdn.rtx.com/-/media/rtx/social-impact/our-esg-vision/esg-2024/report/2023-rtx-esgreport.pdf?rev=ceacc53be22448fb8226d22ddb32d243&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://prd-sc102-cdn.rtx.com/-/media/rtx/social-impact/our-esg-vision/esg-2023/report/2022-rtx-esg-report.pdf?rev=cae27cddad6c4202881503cc9aab57bb",
+    "title": "Raytheon Technologies ESG Report 2022 ([prd-sc102-cdn.rtx.com](https://prd-sc102-cdn.rtx.com/-/media/rtx/social-impact/our-esg-vision/esg-2023/report/2022-rtx-esg-report.pdf?rev=cae27cddad6c4202881503cc9aab57bb&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://prd-sc102-cdn.rtx.com/-/media/rtx/social-impact/our-esg-vision/2022-05/2021-rtx-esg-report.pdf",
+    "title": "Raytheon Technologies ESG Report 2021 ([prd-sc102-cdn.rtx.com](https://prd-sc102-cdn.rtx.com/-/media/rtx/social-impact/our-esg-vision/2022-05/2021-rtx-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://prd-sc102-cdn.rtx.com/-/media/rtx/social-impact/our-esg-vision/2020-03/file/2018utccrreport.pdf?hash=1B0EB95DD3619979439141048BEB5FFB&rev=20794fb141394c158c6f43b9f7df1b32",
+    "title": "United Technologies 2018 Corporate Responsibility Report — predecessor company ([prd-sc102-cdn.rtx.com](https://prd-sc102-cdn.rtx.com/-/media/rtx/social-impact/our-esg-vision/2020-03/file/2018utccrreport.pdf?hash=1B0EB95DD3619979439141048BEB5FFB&rev=20794fb141394c158c6f43b9f7df1b32&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sustainabilityreports.com/rtx-corp/2017/corporate-responsibility-custom-report",
+    "title": "Raytheon 2017 Corporate Responsibility Custom Report — predecessor company; third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/rtx-corp/2017/corporate-responsibility-custom-report))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sustainabilityreports.com/rtx-corp/2015/corporate-responsibility-report",
+    "title": "2015 Corporate Responsibility Report — predecessor company; third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/rtx-corp/2015/corporate-responsibility-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 73895,
+  "output_tokens": 2442,
+  "web_search_calls": 10
+ },
+ "seconds": 56.9,
+ "error": "",
+ "at": "2026-11-19T07:33:03+00:00"
+}

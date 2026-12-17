@@ -1,0 +1,16 @@
+{
+ "company_id": "CXO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 42268,
+  "output_tokens": 805,
+  "web_search_calls": 5
+ },
+ "seconds": 22.5,
+ "error": "",
+ "at": "2026-11-19T10:29:03+00:00"
+}

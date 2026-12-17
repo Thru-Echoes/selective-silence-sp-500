@@ -1,0 +1,24 @@
+{
+ "company_id": "MRK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.merck.com/company-overview/sustainability/sustainability-resources/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.merck.com/wp-content/uploads/sites/124/2023/08/Merck-Impact-Report-22-23.pdf",
+    "title": "Merck Impact Report 2022/2023 ([merck.com](https://www.merck.com/wp-content/uploads/sites/124/2023/08/Merck-Impact-Report-22-23.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 67274,
+  "output_tokens": 1447,
+  "web_search_calls": 8
+ },
+ "seconds": 46.2,
+ "error": "",
+ "at": "2026-11-19T16:50:53+00:00"
+}

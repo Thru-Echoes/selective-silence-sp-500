@@ -1,0 +1,64 @@
+{
+ "company_id": "LYB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.lyondellbasell.com/en/sustainability/reporting/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.brandfolder.io/EZH48IU3/as/79f7mrbgb9vtj3pqn7nxxrm/LYB_Sustainability_Report.pdf",
+    "title": "Sustainability Report 2025: Vision to Value—Maintaining Focus (newest available) ([lyondellbasell.com](https://www.lyondellbasell.com/en/who-we-are/updates-events/corporate--financial-news/lyondellbasell-publishes-2025-sustainability-report-vision-to-value-maintaining-our-focus/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.lyondellbasell.com/globalassets/archives/re-design/sustainability/2024-lyb-sustainability-report.pdf",
+    "title": "Sustainability Report 2024: From Vision to Value ([lyondellbasell.com](https://www.lyondellbasell.com/globalassets/archives/re-design/sustainability/2024-lyb-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.lyondellbasell.com/globalassets/lyb/sustainability/reporting/reports/sustainable-report/2023_lyb_sustainability_report.pdf",
+    "title": "2023 Sustainability Report: Everyday Sustainability ([lyondellbasell.com](https://www.lyondellbasell.com/globalassets/lyb/sustainability/reporting/reports/sustainable-report/2023_lyb_sustainability_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.lyondellbasell.com/498cad/globalassets/sustainability/2022-lyb-sustainability-report.pdf",
+    "title": "2022 Sustainability Report: Unlocking Possibilities ([lyondellbasell.com](https://www.lyondellbasell.com/498cad/globalassets/sustainability/2022-lyb-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.lyondellbasell.com/globalassets/sustainability/2021-lyb-sustainability-report.pdf",
+    "title": "2021 Sustainability Report: Future Focused ([lyondellbasell.com](https://www.lyondellbasell.com/globalassets/sustainability/2021-lyb-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.lyondellbasell.com/globalassets/lyb/sustainability/reporting/reports/sustainable-report/2020-lyb-sustainability-report.pdf",
+    "title": "2020 Sustainability Report ([lyondellbasell.com](https://www.lyondellbasell.com/globalassets/lyb/sustainability/reporting/reports/sustainable-report/2020-lyb-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.lyondellbasell.com/globalassets/sustainability/2019_sustainability_report.pdf",
+    "title": "2019 Sustainability Report: We See Possible ([lyondellbasell.com](https://www.lyondellbasell.com/globalassets/sustainability/2019_sustainability_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.lyondellbasell.com/4a760f/globalassets/sustainability/2018_sustainability_report.pdf",
+    "title": "2018 Sustainability Report ([lyondellbasell.com](https://www.lyondellbasell.com/4a760f/globalassets/sustainability/2018_sustainability_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.lyondellbasell.com/492c70/globalassets/sustainability/2017_sustainabilityreport.pdf",
+    "title": "2017 Sustainability Report: Advancing Possible. The company calls this its first sustainability report; no qualifying 2015 or 2016 reports were found. ([lyondellbasell.com](https://www.lyondellbasell.com/492c70/globalassets/sustainability/2017_sustainabilityreport.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51433,
+  "output_tokens": 1842,
+  "web_search_calls": 7
+ },
+ "seconds": 44.5,
+ "error": "",
+ "at": "2026-11-19T05:57:25+00:00"
+}

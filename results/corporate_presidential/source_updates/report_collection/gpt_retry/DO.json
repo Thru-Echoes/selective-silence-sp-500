@@ -1,0 +1,22 @@
+{
+ "company_id": "DO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://investor.diamondoffshore.com/static-files/eb59b9ee-9a3a-4636-a6db-926a524da2e8",
+    "title": "2022 Sustainability Report — original company link; current availability could not be verified ([offshore-energy.biz](https://www.offshore-energy.biz/diamond-offshore-taking-steps-to-unlock-energy-in-more-sustainable-manner/))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 67127,
+  "output_tokens": 1466,
+  "web_search_calls": 10
+ },
+ "seconds": 46.3,
+ "error": "",
+ "at": "2026-11-19T16:50:00+00:00"
+}

@@ -1,0 +1,18 @@
+{
+ "company_id": "UDR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.udr.com/corporate-responsibility/"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 13047,
+  "output_tokens": 232,
+  "web_search_calls": 1
+ },
+ "seconds": 7.4,
+ "error": "",
+ "at": "2026-11-19T10:04:00+00:00"
+}

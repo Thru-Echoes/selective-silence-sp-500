@@ -1,0 +1,2436 @@
+{
+ "schema_version": "1.0",
+ "status": "EXPLORATORY",
+ "map": "env_pres_unit_core_centred",
+ "cut": "islands_smaller",
+ "cut_description": "HDBSCAN with the smallest cluster at 1% of map passages; some passages stay unassigned",
+ "reader": "Claude (AI model), reading inline; not yet checked by a person",
+ "read_on": "2026-11-23",
+ "coverage": "all_clusters",
+ "coverage_note": "The 141 map passages HDBSCAN leaves unassigned (38% of them from the broad two-level climate cluster) were not read as a group; company passages are never placed among them.",
+ "draw": {
+  "presidential_per_cluster": 6,
+  "presidential_rule": "up to 3 spoken and 3 written map passages per cluster, in the order of a salted hash of the id",
+  "company_per_source": {
+   "calls_prepared": 3,
+   "calls_answers": 3,
+   "calls_questions": 3,
+   "reports": 3
+  },
+  "trim_words_presidential": 70,
+  "trim_words_company": 70,
+  "seed": null,
+  "draw_salt": "c3-reading-env_pres_unit_core_centred-islands_smaller",
+  "drawn_ids": "review/env_pres_unit_core_centred/reading_islands_smaller_ids.csv",
+  "passages_read_approx": 504,
+  "text_read": "the environmental-unit text the map was built from, passages shortened further to about 35 words when read",
+  "pack_kept_local": true,
+  "regenerable_from_committed_code": true
+ },
+ "placement_rule": "placed when closer to the map than to the background by more than the source's threshold, in the cluster with the largest share of the vote (no minimum share); closeness is the mean similarity to the 5 nearest passages of other documents",
+ "map_passages": 2033,
+ "setting": {
+  "n_components": 18,
+  "n_neighbors": 30,
+  "min_dist": 0.0,
+  "rule": "best mean score over both seed draws among the settings scored in both"
+ },
+ "cut_metrics": {
+  "clusters": 35,
+  "seed_agreement": 0.6987,
+  "seed_agreement_first_level_fixed": null,
+  "unassigned": 0.0649,
+  "mixed_clusters": 5,
+  "presidential_passages_in_mixed": 0.1966,
+  "call_passages_in_mixed": 0.1807,
+  "passages_in_one_kind_clusters": 0.8087,
+  "k": null,
+  "first_level_clusters": null
+ },
+ "pass_rates": [
+  {
+   "set": "control_near_miss",
+   "source": "calls_answers",
+   "passages": 200,
+   "passed": 27,
+   "placed": 27,
+   "pass_share": 0.135
+  },
+  {
+   "set": "control_near_miss",
+   "source": "calls_prepared",
+   "passages": 200,
+   "passed": 41,
+   "placed": 41,
+   "pass_share": 0.205
+  },
+  {
+   "set": "control_near_miss",
+   "source": "calls_questions",
+   "passages": 200,
+   "passed": 17,
+   "placed": 17,
+   "pass_share": 0.085
+  },
+  {
+   "set": "control_near_miss",
+   "source": "pres_speech",
+   "passages": 200,
+   "passed": 15,
+   "placed": 15,
+   "pass_share": 0.075
+  },
+  {
+   "set": "control_near_miss",
+   "source": "pres_written",
+   "passages": 200,
+   "passed": 20,
+   "placed": 20,
+   "pass_share": 0.1
+  },
+  {
+   "set": "control_near_miss",
+   "source": "reports",
+   "passages": 200,
+   "passed": 25,
+   "placed": 25,
+   "pass_share": 0.125
+  },
+  {
+   "set": "control_unrelated",
+   "source": "calls_answers",
+   "passages": 200,
+   "passed": 11,
+   "placed": 11,
+   "pass_share": 0.055
+  },
+  {
+   "set": "control_unrelated",
+   "source": "calls_prepared",
+   "passages": 200,
+   "passed": 23,
+   "placed": 23,
+   "pass_share": 0.115
+  },
+  {
+   "set": "control_unrelated",
+   "source": "calls_questions",
+   "passages": 200,
+   "passed": 10,
+   "placed": 10,
+   "pass_share": 0.05
+  },
+  {
+   "set": "control_unrelated",
+   "source": "pres_speech",
+   "passages": 200,
+   "passed": 7,
+   "placed": 7,
+   "pass_share": 0.035
+  },
+  {
+   "set": "control_unrelated",
+   "source": "pres_written",
+   "passages": 200,
+   "passed": 9,
+   "placed": 9,
+   "pass_share": 0.045
+  },
+  {
+   "set": "control_unrelated",
+   "source": "reports",
+   "passages": 200,
+   "passed": 13,
+   "placed": 13,
+   "pass_share": 0.065
+  },
+  {
+   "set": "out_of_sample",
+   "source": "calls_answers",
+   "passages": 606,
+   "passed": 471,
+   "placed": 471,
+   "pass_share": 0.7772
+  },
+  {
+   "set": "out_of_sample",
+   "source": "calls_prepared",
+   "passages": 896,
+   "passed": 738,
+   "placed": 738,
+   "pass_share": 0.8237
+  },
+  {
+   "set": "out_of_sample",
+   "source": "calls_questions",
+   "passages": 211,
+   "passed": 156,
+   "placed": 156,
+   "pass_share": 0.7393
+  },
+  {
+   "set": "out_of_sample",
+   "source": "reports",
+   "passages": 13134,
+   "passed": 9853,
+   "placed": 9853,
+   "pass_share": 0.7502
+  },
+  {
+   "set": "validation",
+   "source": "pres_speech",
+   "passages": 948,
+   "passed": 651,
+   "placed": 651,
+   "pass_share": 0.6867
+  },
+  {
+   "set": "validation",
+   "source": "pres_written",
+   "passages": 209,
+   "passed": 165,
+   "placed": 165,
+   "pass_share": 0.7895
+  }
+ ],
+ "heldout": [],
+ "echo": [
+  {
+   "set": "company_environmental",
+   "source": "calls_answers",
+   "measure": "lean",
+   "trump_minus_other": 0.01595,
+   "lo95": 0.00539,
+   "hi95": 0.02698,
+   "passages": 606
+  },
+  {
+   "set": "company_environmental",
+   "source": "calls_answers",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.10066,
+   "lo95": 0.0164,
+   "hi95": 0.19016,
+   "passages": 471
+  },
+  {
+   "set": "company_environmental",
+   "source": "calls_prepared",
+   "measure": "lean",
+   "trump_minus_other": 0.00813,
+   "lo95": 0.00221,
+   "hi95": 0.01391,
+   "passages": 896
+  },
+  {
+   "set": "company_environmental",
+   "source": "calls_prepared",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.06477,
+   "lo95": 0.01865,
+   "hi95": 0.11387,
+   "passages": 738
+  },
+  {
+   "set": "company_environmental",
+   "source": "calls_questions",
+   "measure": "lean",
+   "trump_minus_other": 0.01251,
+   "lo95": 0.00168,
+   "hi95": 0.02377,
+   "passages": 211
+  },
+  {
+   "set": "company_environmental",
+   "source": "calls_questions",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.17855,
+   "lo95": 0.04801,
+   "hi95": 0.30904,
+   "passages": 156
+  },
+  {
+   "set": "company_environmental",
+   "source": "company speech (prepared remarks and answers)",
+   "measure": "lean",
+   "trump_minus_other": 0.0114,
+   "lo95": 0.00458,
+   "hi95": 0.01803,
+   "passages": 1502
+  },
+  {
+   "set": "company_environmental",
+   "source": "company speech (prepared remarks and answers)",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.0777,
+   "lo95": 0.03166,
+   "hi95": 0.12393,
+   "passages": 1209
+  },
+  {
+   "set": "company_environmental",
+   "source": "company speech (prepared remarks and answers) | energy and utilities",
+   "measure": "lean",
+   "trump_minus_other": 0.01238,
+   "lo95": 0.00358,
+   "hi95": 0.02159,
+   "passages": 530
+  },
+  {
+   "set": "company_environmental",
+   "source": "company speech (prepared remarks and answers) | energy and utilities",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.07687,
+   "lo95": 0.00207,
+   "hi95": 0.15072,
+   "passages": 483
+  },
+  {
+   "set": "company_environmental",
+   "source": "company speech (prepared remarks and answers) | other sectors",
+   "measure": "lean",
+   "trump_minus_other": 0.01125,
+   "lo95": 0.00318,
+   "hi95": 0.02004,
+   "passages": 972
+  },
+  {
+   "set": "company_environmental",
+   "source": "company speech (prepared remarks and answers) | other sectors",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.08254,
+   "lo95": 0.0136,
+   "hi95": 0.1437,
+   "passages": 726
+  },
+  {
+   "set": "company_environmental",
+   "source": "reports",
+   "measure": "lean",
+   "trump_minus_other": 0.00242,
+   "lo95": -0.00012,
+   "hi95": 0.00479,
+   "passages": 13134
+  },
+  {
+   "set": "company_environmental",
+   "source": "reports",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.01819,
+   "lo95": 0.0026,
+   "hi95": 0.03577,
+   "passages": 9853
+  },
+  {
+   "set": "company_environmental",
+   "source": "reports | energy and utilities",
+   "measure": "lean",
+   "trump_minus_other": 0.00368,
+   "lo95": -0.00132,
+   "hi95": 0.00838,
+   "passages": 1927
+  },
+  {
+   "set": "company_environmental",
+   "source": "reports | energy and utilities",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.02238,
+   "lo95": -0.01267,
+   "hi95": 0.05602,
+   "passages": 1536
+  },
+  {
+   "set": "company_environmental",
+   "source": "reports | other sectors",
+   "measure": "lean",
+   "trump_minus_other": 0.00219,
+   "lo95": -0.00061,
+   "hi95": 0.0047,
+   "passages": 11207
+  },
+  {
+   "set": "company_environmental",
+   "source": "reports | other sectors",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.01722,
+   "lo95": -0.00098,
+   "hi95": 0.03549,
+   "passages": 8317
+  },
+  {
+   "set": "company_environmental",
+   "source": "reports, dated by publication",
+   "measure": "lean",
+   "trump_minus_other": 0.00355,
+   "lo95": 0.00088,
+   "hi95": 0.00611,
+   "passages": 13134
+  },
+  {
+   "set": "company_environmental",
+   "source": "reports, dated by publication",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.02574,
+   "lo95": 0.01039,
+   "hi95": 0.04245,
+   "passages": 9853
+  },
+  {
+   "set": "company_off_subject",
+   "source": "calls_answers",
+   "measure": "lean",
+   "trump_minus_other": -0.00303,
+   "lo95": -0.01082,
+   "hi95": 0.00509,
+   "passages": 400
+  },
+  {
+   "set": "company_off_subject",
+   "source": "calls_answers",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.21538,
+   "lo95": -0.20538,
+   "hi95": 0.65124,
+   "passages": 38
+  },
+  {
+   "set": "company_off_subject",
+   "source": "calls_prepared",
+   "measure": "lean",
+   "trump_minus_other": 0.0006,
+   "lo95": -0.00615,
+   "hi95": 0.00715,
+   "passages": 400
+  },
+  {
+   "set": "company_off_subject",
+   "source": "calls_prepared",
+   "measure": "cluster_lean",
+   "trump_minus_other": -0.06824,
+   "lo95": -0.36575,
+   "hi95": 0.23859,
+   "passages": 64
+  },
+  {
+   "set": "company_off_subject",
+   "source": "calls_questions",
+   "measure": "lean",
+   "trump_minus_other": 0.00326,
+   "lo95": -0.00301,
+   "hi95": 0.00928,
+   "passages": 400
+  },
+  {
+   "set": "company_off_subject",
+   "source": "calls_questions",
+   "measure": "cluster_lean",
+   "trump_minus_other": -0.0935,
+   "lo95": -0.45747,
+   "hi95": 0.47591,
+   "passages": 27
+  },
+  {
+   "set": "company_off_subject",
+   "source": "company speech (prepared remarks and answers)",
+   "measure": "lean",
+   "trump_minus_other": -0.00105,
+   "lo95": -0.00602,
+   "hi95": 0.0037,
+   "passages": 800
+  },
+  {
+   "set": "company_off_subject",
+   "source": "company speech (prepared remarks and answers)",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.01622,
+   "lo95": -0.23265,
+   "hi95": 0.26417,
+   "passages": 102
+  },
+  {
+   "set": "company_off_subject",
+   "source": "company speech (prepared remarks and answers) | energy and utilities",
+   "measure": "lean",
+   "trump_minus_other": -0.01688,
+   "lo95": -0.0353,
+   "hi95": 0.00574,
+   "passages": 62
+  },
+  {
+   "set": "company_off_subject",
+   "source": "company speech (prepared remarks and answers) | energy and utilities",
+   "measure": "cluster_lean",
+   "trump_minus_other": -0.37008,
+   "lo95": -0.6334,
+   "hi95": 0.26899,
+   "passages": 24
+  },
+  {
+   "set": "company_off_subject",
+   "source": "company speech (prepared remarks and answers) | other sectors",
+   "measure": "lean",
+   "trump_minus_other": -0.0005,
+   "lo95": -0.00545,
+   "hi95": 0.00447,
+   "passages": 738
+  },
+  {
+   "set": "company_off_subject",
+   "source": "company speech (prepared remarks and answers) | other sectors",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.04901,
+   "lo95": -0.19928,
+   "hi95": 0.3122,
+   "passages": 78
+  },
+  {
+   "set": "company_off_subject",
+   "source": "reports",
+   "measure": "lean",
+   "trump_minus_other": -0.00258,
+   "lo95": -0.011,
+   "hi95": 0.00595,
+   "passages": 400
+  },
+  {
+   "set": "company_off_subject",
+   "source": "reports",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.07137,
+   "lo95": -0.02164,
+   "hi95": 0.19002,
+   "passages": 38
+  },
+  {
+   "set": "company_off_subject",
+   "source": "reports | energy and utilities",
+   "measure": "lean",
+   "trump_minus_other": -0.00701,
+   "lo95": -0.035,
+   "hi95": 0.01618,
+   "passages": 33
+  },
+  {
+   "set": "company_off_subject",
+   "source": "reports | energy and utilities",
+   "measure": "cluster_lean",
+   "trump_minus_other": -0.05168,
+   "lo95": -0.08683,
+   "hi95": -0.0003,
+   "passages": 7
+  },
+  {
+   "set": "company_off_subject",
+   "source": "reports | other sectors",
+   "measure": "lean",
+   "trump_minus_other": -0.00238,
+   "lo95": -0.01098,
+   "hi95": 0.00666,
+   "passages": 367
+  },
+  {
+   "set": "company_off_subject",
+   "source": "reports | other sectors",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.07639,
+   "lo95": -0.0238,
+   "hi95": 0.20352,
+   "passages": 31
+  },
+  {
+   "set": "company_off_subject",
+   "source": "reports, dated by publication",
+   "measure": "lean",
+   "trump_minus_other": -0.00468,
+   "lo95": -0.01339,
+   "hi95": 0.00381,
+   "passages": 400
+  },
+  {
+   "set": "company_off_subject",
+   "source": "reports, dated by publication",
+   "measure": "cluster_lean",
+   "trump_minus_other": -0.04279,
+   "lo95": -0.20399,
+   "hi95": 0.0631,
+   "passages": 38
+  },
+  {
+   "set": "presidential_validation",
+   "source": "pres_speech",
+   "measure": "lean",
+   "trump_minus_other": 0.14745,
+   "lo95": 0.13653,
+   "hi95": 0.15897,
+   "passages": 948
+  },
+  {
+   "set": "presidential_validation",
+   "source": "pres_speech",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.59505,
+   "lo95": 0.52999,
+   "hi95": 0.65375,
+   "passages": 651
+  },
+  {
+   "set": "presidential_validation",
+   "source": "pres_written",
+   "measure": "lean",
+   "trump_minus_other": 0.09202,
+   "lo95": 0.07025,
+   "hi95": 0.11253,
+   "passages": 209
+  },
+  {
+   "set": "presidential_validation",
+   "source": "pres_written",
+   "measure": "cluster_lean",
+   "trump_minus_other": 0.27995,
+   "lo95": 0.19656,
+   "hi95": 0.40478,
+   "passages": 165
+  }
+ ],
+ "fit_shares": [
+  {
+   "source": "calls",
+   "placed_in_read_clusters": 1365,
+   "by_grade": {
+    "partial": 0.4689,
+    "poor": 0.0051,
+    "topic": 0.526
+   },
+   "by_grade_counts": {
+    "partial": 640,
+    "poor": 7,
+    "topic": 718
+   }
+  },
+  {
+   "source": "reports",
+   "placed_in_read_clusters": 9853,
+   "by_grade": {
+    "partial": 0.4403,
+    "poor": 0.0224,
+    "topic": 0.5373
+   },
+   "by_grade_counts": {
+    "partial": 4338,
+    "poor": 221,
+    "topic": 5294
+   }
+  }
+ ],
+ "clusters": [
+  {
+   "cluster": 0,
+   "metrics": {
+    "map_passages": 27,
+    "map_by_group": {
+     "pres_speech": 24,
+     "pres_written": 3
+    },
+    "presidential_by_term": {
+     "biden": 23,
+     "obama": 1
+    },
+    "by_subject": {
+     "environmental_other": 27
+    },
+    "words": [
+     "pits",
+     "burn",
+     "burn pits",
+     "veterans",
+     "toxic",
+     "iraq",
+     "cancer",
+     "football",
+     "afghanistan",
+     "jet"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 10,
+     "calls_answers": 6,
+     "calls_questions": 3,
+     "reports": 36
+    },
+    "companies": 41,
+    "share_of_placed_calls": 0.0139,
+    "share_of_placed_reports": 0.0037,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 0,
+    "presidential_content": "Toxic exposure: burn pits, veterans' care, the PACT Act. Same as two-level cluster 19.",
+    "stance_note": null,
+    "company_content": "Hazardous waste, safety audits, a demographic footprint of landfills; coal-ash costs, PFAS lawsuits and settlements, a carbon border tax; a veteran-hiring passage and a safety record.",
+    "fit": "partial",
+    "fit_basis": "mixed",
+    "fit_note": "PFAS, coal-ash and hazardous-waste passages fit exposure and liability; veteran-hiring and safety-record passages do not.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 1,
+   "metrics": {
+    "map_passages": 26,
+    "map_by_group": {
+     "pres_written": 26
+    },
+    "presidential_by_term": {},
+    "by_subject": {
+     "environmental_other": 24,
+     "climate": 2
+    },
+    "words": [
+     "iceland",
+     "trade",
+     "whaling",
+     "cites",
+     "convention",
+     "whale",
+     "totoaba",
+     "fin",
+     "mexico",
+     "vaquita"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 2,
+     "calls_answers": 1,
+     "calls_questions": 0,
+     "reports": 79
+    },
+    "companies": 59,
+    "share_of_placed_calls": 0.0022,
+    "share_of_placed_reports": 0.008,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 1,
+    "presidential_content": "Wildlife trade and fisheries conventions (whaling, totoaba, high-seas fisheries). Same as two-level cluster 20.",
+    "stance_note": null,
+    "company_content": "Restricted-substance revenue, supplier emissions, climate action in food sourcing, LNG demand, ESG priorities, emission standards in China.",
+    "fit": "poor",
+    "fit_basis": "none_visible",
+    "fit_note": null,
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 2,
+   "metrics": {
+    "map_passages": 63,
+    "map_by_group": {
+     "pres_speech": 59,
+     "pres_written": 4
+    },
+    "presidential_by_term": {
+     "biden": 55,
+     "obama": 2,
+     "trump_1": 1,
+     "trump_2": 1
+    },
+    "by_subject": {
+     "environmental_other": 51,
+     "climate": 12
+    },
+    "words": [
+     "lead",
+     "pipes",
+     "lead pipes",
+     "water",
+     "lakes",
+     "drinking",
+     "america",
+     "child",
+     "internet",
+     "pipe"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 33,
+     "calls_answers": 9,
+     "calls_questions": 2,
+     "reports": 231
+    },
+    "companies": 112,
+    "share_of_placed_calls": 0.0322,
+    "share_of_placed_reports": 0.0234,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 2,
+    "presidential_content": "Biden on lead service lines and clean water by state; Trump second-term memoranda on invasive carp. Same as two-level cluster 17.",
+    "stance_note": null,
+    "company_content": "Water-use and freshwater goals, food-waste diversion, circular water management, grid investment, PFAS and coal-ash questions, water-infrastructure orders, recycling.",
+    "fit": "topic",
+    "fit_basis": "subject",
+    "fit_note": "Water passages fit; food-waste and grid passages do not. The same cluster drawn at the 2% cut read closer.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 3,
+   "metrics": {
+    "map_passages": 107,
+    "map_by_group": {
+     "pres_written": 106,
+     "pres_speech": 1
+    },
+    "presidential_by_term": {
+     "trump_1": 1
+    },
+    "by_subject": {
+     "environmental_other": 103,
+     "climate": 4
+    },
+    "words": [
+     "monument",
+     "proclamation",
+     "management",
+     "objects",
+     "shall",
+     "marine",
+     "lands",
+     "act",
+     "secretary",
+     "seamounts"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 11,
+     "calls_answers": 5,
+     "calls_questions": 2,
+     "reports": 215
+    },
+    "companies": 117,
+    "share_of_placed_calls": 0.0132,
+    "share_of_placed_reports": 0.0218,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 3,
+    "presidential_content": "Monument proclamations and management provisions, invasive weeds, Trump reopening marine monuments. Same as two-level clusters 15 and 16 together.",
+    "stance_note": null,
+    "company_content": "Soil carbon credits, waste reduction, environmental management systems, rig recycling, environmental obligations, CO2 reinjection, NOx limits, renewables bidding rules, landfill capital.",
+    "fit": "partial",
+    "fit_basis": "register",
+    "fit_note": "Matches on management and compliance register; permit and limit passages fit loosely.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 4,
+   "metrics": {
+    "map_passages": 173,
+    "map_by_group": {
+     "pres_speech": 129,
+     "pres_written": 44
+    },
+    "presidential_by_term": {
+     "biden": 90,
+     "obama": 23,
+     "trump_1": 15,
+     "trump_2": 1
+    },
+    "by_subject": {
+     "environmental_other": 120,
+     "climate": 53
+    },
+    "words": [
+     "national",
+     "lands",
+     "forests",
+     "protect",
+     "parks",
+     "today",
+     "conservation",
+     "nation",
+     "natural",
+     "america"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 64,
+     "calls_answers": 31,
+     "calls_questions": 5,
+     "reports": 1102
+    },
+    "companies": 285,
+    "share_of_placed_calls": 0.0733,
+    "share_of_placed_reports": 0.1118,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 4,
+    "presidential_content": "National lands, monuments and forests from all four terms; timber and wildfire-risk policy. Same as two-level clusters 10 and 11 together.",
+    "stance_note": null,
+    "company_content": "Conservation education, a recycling centre, remediation of old gas-plant sites, regenerative agriculture, sustainable building, carbon markets, renewables and water in project choice, recycling prices, climate pledges.",
+    "fit": "partial",
+    "fit_basis": "mixed",
+    "fit_note": "Regenerative agriculture and site remediation fit loosely; most others share only sustainability in general.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 5,
+   "metrics": {
+    "map_passages": 48,
+    "map_by_group": {
+     "pres_written": 48
+    },
+    "presidential_by_term": {},
+    "by_subject": {
+     "environmental_other": 47,
+     "climate": 1
+    },
+    "words": [
+     "canyon",
+     "area",
+     "grand",
+     "grand canyon",
+     "landscape",
+     "region",
+     "plateau",
+     "bears ears",
+     "bears",
+     "ears"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 2,
+     "calls_answers": 1,
+     "calls_questions": 0,
+     "reports": 49
+    },
+    "companies": 44,
+    "share_of_placed_calls": 0.0022,
+    "share_of_placed_reports": 0.005,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 5,
+    "presidential_content": "Bears Ears and Grand Canyon landscapes and archaeology. Part of two-level cluster 9.",
+    "stance_note": null,
+    "company_content": "An Energy Star building, supplier audits, golf-course irrigation, blockchain storage demand, a nuclear plant, an offshore carbon-storage project.",
+    "fit": "poor",
+    "fit_basis": "none_visible",
+    "fit_note": "No shared subject; two company passages name sites with landscape words.",
+    "untested_hypotheses": [
+     "Place names containing landscape words (creek, canyon) may weigh on the encoder. Not tested; placement uses no keywords."
+    ]
+   }
+  },
+  {
+   "cluster": 6,
+   "metrics": {
+    "map_passages": 36,
+    "map_by_group": {
+     "pres_speech": 36
+    },
+    "presidential_by_term": {
+     "trump_1": 23,
+     "biden": 7,
+     "trump_2": 5,
+     "obama": 1
+    },
+    "by_subject": {
+     "environmental_other": 30,
+     "climate": 6
+    },
+    "words": [
+     "forest",
+     "trees",
+     "forest management",
+     "forests",
+     "fires",
+     "leaves",
+     "management",
+     "talking",
+     "forest fires",
+     "tree"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 6,
+     "calls_answers": 2,
+     "calls_questions": 5,
+     "reports": 50
+    },
+    "companies": 45,
+    "share_of_placed_calls": 0.0095,
+    "share_of_placed_reports": 0.0051,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 6,
+    "presidential_content": "Trump on forest management: thinning, fallen trees, farm-bill money for forests. Part of two-level cluster 5.",
+    "stance_note": null,
+    "company_content": "Fibre from responsibly managed forests, deforestation risk maps, wood sourcing and nature impact; a forest-service opinion halting a pipeline, vegetation management; also coal-ash, renewables and unrelated passages.",
+    "fit": "topic",
+    "fit_basis": "subject",
+    "fit_note": "Report passages share forests closely; call passages less so. The two-level cut does not isolate this subject.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 7,
+   "metrics": {
+    "map_passages": 46,
+    "map_by_group": {
+     "pres_speech": 43,
+     "pres_written": 3
+    },
+    "presidential_by_term": {
+     "biden": 23,
+     "obama": 11,
+     "trump_2": 9
+    },
+    "by_subject": {
+     "climate": 45,
+     "environmental_other": 1
+    },
+    "words": [
+     "change",
+     "climate",
+     "climate change",
+     "drill",
+     "warming",
+     "global warming",
+     "global",
+     "drill drill",
+     "problem",
+     "remember"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 9,
+     "calls_answers": 8,
+     "calls_questions": 9,
+     "reports": 145
+    },
+    "companies": 83,
+    "share_of_placed_calls": 0.019,
+    "share_of_placed_reports": 0.0147,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 7,
+    "presidential_content": "Climate as a political fight and ESG in investing (Biden on denial, the ESG retirement-plan veto, Trump's order on ESG proxy advisers). Same as two-level cluster 3.",
+    "stance_note": "Denial and rebuttal, and defence of and attacks on ESG, share the cluster.",
+    "company_content": "ESG investing as a trend, ESG portfolios and regulation, sustainability risk in investing, global warming potential, carbon capture, custom indexes, natural gas.",
+    "fit": "partial",
+    "fit_basis": "subject",
+    "fit_note": "Company ESG-investing passages share the subject of the presidential ESG statements; none matches the denial speech.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 8,
+   "metrics": {
+    "map_passages": 33,
+    "map_by_group": {
+     "pres_written": 33
+    },
+    "presidential_by_term": {},
+    "by_subject": {
+     "environmental_other": 29,
+     "climate": 4
+    },
+    "words": [
+     "area",
+     "desert",
+     "species",
+     "mountains",
+     "habitat",
+     "chuckwalla",
+     "mojave",
+     "mountain",
+     "range",
+     "southern"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 1,
+     "calls_answers": 0,
+     "calls_questions": 0,
+     "reports": 90
+    },
+    "companies": 59,
+    "share_of_placed_calls": 0.0007,
+    "share_of_placed_reports": 0.0091,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 8,
+    "presidential_content": "Mojave and Great Basin desert habitats and species. Part of two-level cluster 9.",
+    "stance_note": null,
+    "company_content": "Land restoration for biodiversity, removing invasive water-thirsty plants, a desert plant cooled with recycled wastewater, fuel-tank upgrades.",
+    "fit": "partial",
+    "fit_basis": "subject",
+    "fit_note": "Habitat and restoration passages fit.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 9,
+   "metrics": {
+    "map_passages": 28,
+    "map_by_group": {
+     "pres_written": 28
+    },
+    "presidential_by_term": {},
+    "by_subject": {
+     "environmental_other": 27,
+     "climate": 1
+    },
+    "words": [
+     "san",
+     "california",
+     "area",
+     "expansion area",
+     "molok",
+     "molok luyuk",
+     "luyuk",
+     "expansion",
+     "species",
+     "san gabriel"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 1,
+     "calls_answers": 0,
+     "calls_questions": 0,
+     "reports": 93
+    },
+    "companies": 69,
+    "share_of_placed_calls": 0.0007,
+    "share_of_placed_reports": 0.0094,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 9,
+    "presidential_content": "California coastal and mountain monument expansions. Part of two-level cluster 9.",
+    "stance_note": null,
+    "company_content": "Sustainability awards, circular economy at a California site, green-certified buildings in California, utility wildfire work.",
+    "fit": "poor",
+    "fit_basis": "none_visible",
+    "fit_note": "The only visible overlap is California as a place.",
+    "untested_hypotheses": [
+     "The place name may weigh on the encoder. Not tested; placement uses no keywords."
+    ]
+   }
+  },
+  {
+   "cluster": 10,
+   "metrics": {
+    "map_passages": 97,
+    "map_by_group": {
+     "pres_written": 96,
+     "pres_speech": 1
+    },
+    "presidential_by_term": {
+     "obama": 1
+    },
+    "by_subject": {
+     "environmental_other": 91,
+     "climate": 6
+    },
+    "words": [
+     "shall",
+     "secretary",
+     "administrator",
+     "fishing",
+     "agencies",
+     "iuu",
+     "iuu fishing",
+     "section",
+     "appropriate",
+     "consistent"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 15,
+     "calls_answers": 7,
+     "calls_questions": 4,
+     "reports": 408
+    },
+    "companies": 166,
+    "share_of_placed_calls": 0.019,
+    "share_of_placed_reports": 0.0414,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 10,
+    "presidential_content": "Regulatory orders: fisheries data, Army Corps permits, EPA rules; one Obama speech on the ozone rule. Same as two-level cluster 13.",
+    "stance_note": null,
+    "company_content": "Environmental compliance systems, supplier carbon and forced-labour checks, financed-emissions sources; coming emission rules, pollution pricing, clean-energy targets, the lead and copper rule, tax credits, resource plans, coal ash, biofuel credits, a carbon border tax.",
+    "fit": "topic",
+    "fit_basis": "subject",
+    "fit_note": "Call passages share regulation closely; report passages match partly on compliance register.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 11,
+   "metrics": {
+    "map_passages": 33,
+    "map_by_group": {
+     "pres_speech": 32,
+     "pres_written": 1
+    },
+    "presidential_by_term": {
+     "obama": 31,
+     "biden": 1
+    },
+    "by_subject": {
+     "climate": 33
+    },
+    "words": [
+     "energy",
+     "oil",
+     "power",
+     "solar",
+     "production",
+     "wind",
+     "doubled",
+     "solar power",
+     "foreign oil",
+     "times"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 8,
+     "calls_answers": 13,
+     "calls_questions": 1,
+     "reports": 103
+    },
+    "companies": 93,
+    "share_of_placed_calls": 0.0161,
+    "share_of_placed_reports": 0.0105,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 11,
+    "presidential_content": "Obama's energy record: oil imports halved, wind and solar multiplied. Part of two-level cluster 8.",
+    "stance_note": null,
+    "company_content": "Renewable attributes and electricity, renewable fuels, energy-market pricing, solar with batteries, low-carbon barrels, emissions cuts; recycling earnings doubled; ESG in Europe.",
+    "fit": "topic",
+    "fit_basis": "subject",
+    "fit_note": "Shared subject is the energy mix and renewables.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 12,
+   "metrics": {
+    "map_passages": 90,
+    "map_by_group": {
+     "pres_speech": 89,
+     "pres_written": 1
+    },
+    "presidential_by_term": {
+     "biden": 79,
+     "obama": 10
+    },
+    "by_subject": {
+     "climate": 79,
+     "environmental_other": 11
+    },
+    "words": [
+     "burned",
+     "extreme",
+     "jersey",
+     "state",
+     "weather",
+     "entire state",
+     "burned ground",
+     "ground",
+     "entire",
+     "state jersey"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 22,
+     "calls_answers": 10,
+     "calls_questions": 1,
+     "reports": 231
+    },
+    "companies": 156,
+    "share_of_placed_calls": 0.0242,
+    "share_of_placed_reports": 0.0234,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 12,
+    "presidential_content": "Biden on wildfires, smoke, hurricanes and recovery. Same as two-level cluster 18 apart from cluster 13.",
+    "stance_note": null,
+    "company_content": "Rising-temperature costs, flood exposure of substations, wildfire risk in the cost of capital, drought and storm preparation, heat-wave grid questions, resource plans; methane practices.",
+    "fit": "topic",
+    "fit_basis": "subject",
+    "fit_note": null,
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 13,
+   "metrics": {
+    "map_passages": 30,
+    "map_by_group": {
+     "pres_speech": 30
+    },
+    "presidential_by_term": {
+     "biden": 25,
+     "obama": 5
+    },
+    "by_subject": {
+     "climate": 18,
+     "environmental_other": 12
+    },
+    "words": [
+     "communities",
+     "delaware",
+     "fenceline",
+     "slick",
+     "oil slick",
+     "cancer",
+     "infrastructure",
+     "window",
+     "grew",
+     "pennsylvania"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 3,
+     "calls_answers": 2,
+     "calls_questions": 1,
+     "reports": 32
+    },
+    "companies": 32,
+    "share_of_placed_calls": 0.0044,
+    "share_of_placed_reports": 0.0032,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 13,
+    "presidential_content": "Biden on fenceline refinery communities of his childhood and resilient infrastructure. Part of two-level cluster 18.",
+    "stance_note": null,
+    "company_content": "Resilience hub grants, cleaner air in local communities, a resilience investment charge, supplier diversity, resource plans, ESG in risk work, a PFAS standards question.",
+    "fit": "partial",
+    "fit_basis": "mixed",
+    "fit_note": "Community resilience and local air passages fit; others do not.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 14,
+   "metrics": {
+    "map_passages": 46,
+    "map_by_group": {
+     "pres_speech": 44,
+     "pres_written": 2
+    },
+    "presidential_by_term": {
+     "trump_2": 28,
+     "trump_1": 13,
+     "biden": 3
+    },
+    "by_subject": {
+     "climate": 42,
+     "environmental_other": 4
+    },
+    "words": [
+     "electric",
+     "mandate",
+     "car",
+     "paris",
+     "accord",
+     "scam",
+     "insane",
+     "green scam",
+     "vehicle mandate",
+     "electric car"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 14,
+     "calls_answers": 16,
+     "calls_questions": 6,
+     "reports": 187
+    },
+    "companies": 124,
+    "share_of_placed_calls": 0.0264,
+    "share_of_placed_reports": 0.019,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 14,
+    "presidential_content": "Trump against the EV mandate, California's waiver and the Green New Deal; one Biden line on EVs. Same as two-level cluster 6.",
+    "stance_note": null,
+    "company_content": "Renewable diesel, TCFD scenarios, fleet emissions; ethanol, electric powertrains, coming engine emission rules, emission certification, diesel regulations; ESG divestment, ESG ratings, green hydrogen.",
+    "fit": "partial",
+    "fit_basis": "mixed",
+    "fit_note": "Vehicle emissions and engine-regulation passages fit; ESG and hydrogen passages do not.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 15,
+   "metrics": {
+    "map_passages": 106,
+    "map_by_group": {
+     "pres_written": 105,
+     "pres_speech": 1
+    },
+    "presidential_by_term": {
+     "obama": 1
+    },
+    "by_subject": {
+     "environmental_other": 79,
+     "climate": 27
+    },
+    "words": [
+     "shall",
+     "invasive species",
+     "invasive",
+     "agencies",
+     "federal",
+     "resilience",
+     "council",
+     "bering",
+     "order",
+     "species"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 30,
+     "calls_answers": 25,
+     "calls_questions": 4,
+     "reports": 776
+    },
+    "companies": 277,
+    "share_of_placed_calls": 0.0432,
+    "share_of_placed_reports": 0.0788,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 15,
+    "presidential_content": "Written agency task lists (shall provisions): game species, pollinator data, climate impacts abroad. Same as two-level cluster 12.",
+    "stance_note": null,
+    "company_content": "Regulatory filings and reform, sustainability centres of excellence and networks, facility efficiency, metals recycling, carbon storage, ESG strategy.",
+    "fit": "partial",
+    "fit_basis": "register",
+    "fit_note": "Matches on procedural and planning register. The cluster follows document form.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 16,
+   "metrics": {
+    "map_passages": 43,
+    "map_by_group": {
+     "pres_speech": 43
+    },
+    "presidential_by_term": {
+     "biden": 43
+    },
+    "by_subject": {
+     "climate": 42,
+     "environmental_other": 1
+    },
+    "words": [
+     "climate",
+     "history",
+     "history world",
+     "investment",
+     "significant",
+     "billion",
+     "world",
+     "inflation",
+     "inflation reduction",
+     "reduction act"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 7,
+     "calls_answers": 4,
+     "calls_questions": 1,
+     "reports": 53
+    },
+    "companies": 54,
+    "share_of_placed_calls": 0.0088,
+    "share_of_placed_reports": 0.0054,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 16,
+    "presidential_content": "Biden on the largest climate investment in history and the IRA's clean-energy money. Same as the 2% cluster 11.",
+    "stance_note": null,
+    "company_content": "Sustainable certification, a sustainable-loan award, carbon credits, renewable power contracts, faster decarbonisation, carbon-reduction capital scenarios, clean-energy legislation.",
+    "fit": "partial",
+    "fit_basis": "mixed",
+    "fit_note": "Decarbonisation investment passages fit; award and recognition passages match on the form of an achievement claim.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 17,
+   "metrics": {
+    "map_passages": 22,
+    "map_by_group": {
+     "pres_speech": 22
+    },
+    "presidential_by_term": {
+     "biden": 22
+    },
+    "by_subject": {
+     "climate": 21,
+     "environmental_other": 1
+    },
+    "words": [
+     "rail",
+     "buses",
+     "diesel",
+     "bus",
+     "electric",
+     "school",
+     "point",
+     "road",
+     "million",
+     "electric buses"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 12,
+     "calls_answers": 11,
+     "calls_questions": 2,
+     "reports": 197
+    },
+    "companies": 108,
+    "share_of_placed_calls": 0.0183,
+    "share_of_placed_reports": 0.02,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 17,
+    "presidential_content": "Biden on electric school buses, bus service and rail. Part of two-level cluster 2.",
+    "stance_note": null,
+    "company_content": "Vehicle fuel efficiency, transit bonds, locomotive upgrades, transit decarbonisation, freight standards, vehicle pollution; LED lighting, renewable gas.",
+    "fit": "topic",
+    "fit_basis": "subject",
+    "fit_note": "Shared subject is transport emissions.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 18,
+   "metrics": {
+    "map_passages": 38,
+    "map_by_group": {
+     "pres_speech": 38
+    },
+    "presidential_by_term": {
+     "obama": 28,
+     "biden": 10
+    },
+    "by_subject": {
+     "climate": 36,
+     "environmental_other": 2
+    },
+    "words": [
+     "countries",
+     "change",
+     "climate change",
+     "climate",
+     "carbon",
+     "china",
+     "issue",
+     "development",
+     "india",
+     "doing"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 6,
+     "calls_answers": 15,
+     "calls_questions": 1,
+     "reports": 96
+    },
+    "companies": 75,
+    "share_of_placed_calls": 0.0161,
+    "share_of_placed_reports": 0.0097,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 18,
+    "presidential_content": "Climate and development with China, India and small islands; supply chains (Obama and Biden). Part of two-level cluster 8.",
+    "stance_note": null,
+    "company_content": "Air quality in emerging economies, deforestation risk in beef sourcing, a low-carbon transition, European directives, Chinese supply, green ammonia, ESG slowdown.",
+    "fit": "partial",
+    "fit_basis": "subject_broad",
+    "fit_note": null,
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 19,
+   "metrics": {
+    "map_passages": 71,
+    "map_by_group": {
+     "pres_speech": 70,
+     "pres_written": 1
+    },
+    "presidential_by_term": {
+     "trump_2": 37,
+     "trump_1": 27,
+     "obama": 3,
+     "biden": 3
+    },
+    "by_subject": {
+     "environmental_other": 69,
+     "climate": 2
+    },
+    "words": [
+     "water",
+     "pacific",
+     "dam",
+     "california",
+     "land",
+     "millions",
+     "nile",
+     "water water",
+     "beautiful",
+     "pacific ocean"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 20,
+     "calls_answers": 30,
+     "calls_questions": 7,
+     "reports": 640
+    },
+    "companies": 223,
+    "share_of_placed_calls": 0.0418,
+    "share_of_placed_reports": 0.065,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 19,
+    "presidential_content": "Trump second term on water: California and Los Angeles water, sink regulations, rare earths; blame for the Los Angeles fires. Part of two-level cluster 5.",
+    "stance_note": null,
+    "company_content": "Wastewater treatment capability, hydropower, coal-ash basins, water-treatment and filtration sales, water allocation at a mine, water treating technologies.",
+    "fit": "topic",
+    "fit_basis": "subject",
+    "fit_note": "Shared subject is water.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 20,
+   "metrics": {
+    "map_passages": 84,
+    "map_by_group": {
+     "pres_speech": 83,
+     "pres_written": 1
+    },
+    "presidential_by_term": {
+     "biden": 74,
+     "obama": 5,
+     "trump_1": 3,
+     "trump_2": 1
+    },
+    "by_subject": {
+     "climate": 75,
+     "environmental_other": 9
+    },
+    "words": [
+     "electric",
+     "vehicles",
+     "electric vehicles",
+     "jobs",
+     "workers",
+     "stations",
+     "charging",
+     "wells",
+     "charging stations",
+     "trucks"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 56,
+     "calls_answers": 27,
+     "calls_questions": 8,
+     "reports": 531
+    },
+    "companies": 199,
+    "share_of_placed_calls": 0.0667,
+    "share_of_placed_reports": 0.0539,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 20,
+    "presidential_content": "Electric vehicles, charging and clean-energy jobs (mostly Biden). Mostly two-level cluster 2.",
+    "stance_note": null,
+    "company_content": "Electrified vehicles under EPA rules, an EV refuse truck, engine rules, EV infrastructure, fleet and truck fuel, renewables and electrolysers.",
+    "fit": "topic",
+    "fit_basis": "subject",
+    "fit_note": null,
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 21,
+   "metrics": {
+    "map_passages": 90,
+    "map_by_group": {
+     "pres_speech": 90
+    },
+    "presidential_by_term": {
+     "biden": 85,
+     "obama": 4,
+     "trump_1": 1
+    },
+    "by_subject": {
+     "climate": 88,
+     "environmental_other": 2
+    },
+    "words": [
+     "energy",
+     "wind",
+     "tax",
+     "clean energy",
+     "solar",
+     "clean",
+     "jobs",
+     "credits",
+     "billion",
+     "manufacturing"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 79,
+     "calls_answers": 43,
+     "calls_questions": 16,
+     "reports": 693
+    },
+    "companies": 235,
+    "share_of_placed_calls": 0.1011,
+    "share_of_placed_reports": 0.0703,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 21,
+    "presidential_content": "Clean-energy tax credits, solar and wind manufacturing, offshore wind vessels (Biden). Same as two-level cluster 0.",
+    "stance_note": null,
+    "company_content": "Clean-energy capital plans, domestic solar supply, renewables additions, energy-transition jobs, load management; cover crops, index products, semiconductors.",
+    "fit": "topic",
+    "fit_basis": "subject",
+    "fit_note": null,
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 22,
+   "metrics": {
+    "map_passages": 94,
+    "map_by_group": {
+     "pres_speech": 94
+    },
+    "presidential_by_term": {
+     "obama": 68,
+     "biden": 26
+    },
+    "by_subject": {
+     "climate": 92,
+     "environmental_other": 2
+    },
+    "words": [
+     "energy",
+     "jobs",
+     "carbon",
+     "power",
+     "clean energy",
+     "clean",
+     "economy",
+     "solar",
+     "future",
+     "carbon pollution"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 57,
+     "calls_answers": 51,
+     "calls_questions": 18,
+     "reports": 542
+    },
+    "companies": 241,
+    "share_of_placed_calls": 0.0923,
+    "share_of_placed_reports": 0.055,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 22,
+    "presidential_content": "The clean-energy economy and carbon pollution: corporate solar pledges, energy-waste pledges, emissions targets (Obama, Biden). Part of two-level cluster 8.",
+    "stance_note": null,
+    "company_content": "An EPA emission standard for gas units, renewables construction and sell-downs, carbon-dividend policy groups, low-carbon products, Clean Power Plan questions, green hydrogen.",
+    "fit": "topic",
+    "fit_basis": "subject",
+    "fit_note": null,
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 23,
+   "metrics": {
+    "map_passages": 82,
+    "map_by_group": {
+     "pres_written": 61,
+     "pres_speech": 21
+    },
+    "presidential_by_term": {
+     "biden": 20,
+     "obama": 1
+    },
+    "by_subject": {
+     "climate": 70,
+     "environmental_other": 12
+    },
+    "words": [
+     "energy",
+     "clean",
+     "clean energy",
+     "jobs",
+     "communities",
+     "infrastructure",
+     "america",
+     "water",
+     "climate",
+     "crisis"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 39,
+     "calls_answers": 15,
+     "calls_questions": 2,
+     "reports": 718
+    },
+    "companies": 236,
+    "share_of_placed_calls": 0.041,
+    "share_of_placed_reports": 0.0729,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 23,
+    "presidential_content": "Biden on infrastructure, clean energy and communities; Obama's climate-preparedness order. Part of two-level cluster 1.",
+    "stance_note": null,
+    "company_content": "Utility networks and efficiency, hydrogen and renewables, chillers and efficiency, direct air capture, data-centre energy infrastructure, watershed funding, retrofits.",
+    "fit": "topic",
+    "fit_basis": "subject_broad",
+    "fit_note": null,
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 24,
+   "metrics": {
+    "map_passages": 31,
+    "map_by_group": {
+     "pres_written": 30,
+     "pres_speech": 1
+    },
+    "presidential_by_term": {
+     "biden": 1
+    },
+    "by_subject": {
+     "climate": 21,
+     "environmental_other": 10
+    },
+    "words": [
+     "federal",
+     "environmental",
+     "review",
+     "infrastructure",
+     "permitting",
+     "emissions",
+     "communities",
+     "greenhouse gas",
+     "pollution-free",
+     "carbon pollution-free"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 17,
+     "calls_answers": 2,
+     "calls_questions": 0,
+     "reports": 538
+    },
+    "companies": 235,
+    "share_of_placed_calls": 0.0139,
+    "share_of_placed_reports": 0.0546,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 24,
+    "presidential_content": "Federal emissions targets, carbon-free electricity goals, fossil-fuel subsidies, permitting (written, mostly Biden). Part of two-level cluster 14.",
+    "stance_note": null,
+    "company_content": "Scope 1 to 3 emissions inventories and targets, efficient boilers, grid and EV rate settlements, generation mix emissions.",
+    "fit": "topic",
+    "fit_basis": "subject",
+    "fit_note": "Shared subject is emissions targets and accounting.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 25,
+   "metrics": {
+    "map_passages": 66,
+    "map_by_group": {
+     "pres_speech": 66
+    },
+    "presidential_by_term": {
+     "obama": 36,
+     "biden": 30
+    },
+    "by_subject": {
+     "climate": 63,
+     "environmental_other": 3
+    },
+    "words": [
+     "climate",
+     "climate change",
+     "change",
+     "planet",
+     "energy",
+     "environment",
+     "science",
+     "clean energy",
+     "future",
+     "world"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 18,
+     "calls_answers": 6,
+     "calls_questions": 4,
+     "reports": 116
+    },
+    "companies": 104,
+    "share_of_placed_calls": 0.0205,
+    "share_of_placed_reports": 0.0118,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 25,
+    "presidential_content": "Climate science and belief, the planet, a moment of crisis (Obama, Biden). Part of two-level cluster 8.",
+    "stance_note": null,
+    "company_content": "Sustainability strategy and goals, a triple bottom line, purpose statements, sustainable buildings, air quality, a better company environmentally.",
+    "fit": "partial",
+    "fit_basis": "register",
+    "fit_note": "Company passages share value and purpose language more than any subject.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 26,
+   "metrics": {
+    "map_passages": 64,
+    "map_by_group": {
+     "pres_speech": 57,
+     "pres_written": 7
+    },
+    "presidential_by_term": {
+     "obama": 43,
+     "biden": 14
+    },
+    "by_subject": {
+     "climate": 62,
+     "environmental_other": 2
+    },
+    "words": [
+     "change",
+     "climate change",
+     "climate",
+     "antarctic",
+     "arctic",
+     "threat",
+     "changing",
+     "sea",
+     "feet",
+     "rising"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 21,
+     "calls_answers": 8,
+     "calls_questions": 10,
+     "reports": 225
+    },
+    "companies": 155,
+    "share_of_placed_calls": 0.0286,
+    "share_of_placed_reports": 0.0228,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 26,
+    "presidential_content": "The Arctic, sea-level rise and climate as a threat (Obama, Biden). Part of two-level cluster 8.",
+    "stance_note": null,
+    "company_content": "Physical climate parameters, sustainable sourcing, green labs, carbon estimates, decarbonisation after COP26, weather risk, renewables.",
+    "fit": "partial",
+    "fit_basis": "subject_broad",
+    "fit_note": null,
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 27,
+   "metrics": {
+    "map_passages": 34,
+    "map_by_group": {
+     "pres_speech": 34
+    },
+    "presidential_by_term": {
+     "trump_1": 18,
+     "obama": 13,
+     "trump_2": 2,
+     "biden": 1
+    },
+    "by_subject": {
+     "environmental_other": 22,
+     "climate": 12
+    },
+    "words": [
+     "cleanest",
+     "air",
+     "clean air",
+     "clean",
+     "water",
+     "cleanest air",
+     "clean water",
+     "air clean",
+     "cleanest water",
+     "earth"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 6,
+     "calls_answers": 12,
+     "calls_questions": 1,
+     "reports": 48
+    },
+    "companies": 51,
+    "share_of_placed_calls": 0.0139,
+    "share_of_placed_reports": 0.0049,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 27,
+    "presidential_content": "Clean air and water: Trump on the cleanest air and water, Obama on the history of clean-air progress. Part of two-level cluster 4.",
+    "stance_note": "Trump's claims and Obama's account of regulation share the cluster.",
+    "company_content": "Green product certification and eco-labels, water management, RO membranes, cleaner energy, legal compliance, pollution regulation in China.",
+    "fit": "partial",
+    "fit_basis": "mixed",
+    "fit_note": "Pollution and certification passages fit loosely; several share no visible subject.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 28,
+   "metrics": {
+    "map_passages": 28,
+    "map_by_group": {
+     "pres_written": 28
+    },
+    "presidential_by_term": {},
+    "by_subject": {
+     "climate": 26,
+     "environmental_other": 2
+    },
+    "words": [
+     "shall",
+     "sustainability",
+     "order",
+     "climate",
+     "federal",
+     "secretary",
+     "national climate",
+     "office",
+     "agencies",
+     "advisor"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 8,
+     "calls_answers": 1,
+     "calls_questions": 0,
+     "reports": 151
+    },
+    "companies": 113,
+    "share_of_placed_calls": 0.0066,
+    "share_of_placed_reports": 0.0153,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 28,
+    "presidential_content": "Biden's climate orders: the national climate adviser, the Paris contribution, agency action plans. Part of two-level cluster 14.",
+    "stance_note": null,
+    "company_content": "Supplier risk engagement, sustainable solutions, sustainability in decision making, cleantech pilots, customer sustainability work.",
+    "fit": "partial",
+    "fit_basis": "register",
+    "fit_note": null,
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 29,
+   "metrics": {
+    "map_passages": 34,
+    "map_by_group": {
+     "pres_written": 34
+    },
+    "presidential_by_term": {},
+    "by_subject": {
+     "environmental_other": 28,
+     "climate": 6
+    },
+    "words": [
+     "justice",
+     "environmental justice",
+     "environmental",
+     "council",
+     "interagency council",
+     "order",
+     "agency",
+     "interagency",
+     "chair",
+     "shall"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 6,
+     "calls_answers": 3,
+     "calls_questions": 3,
+     "reports": 119
+    },
+    "companies": 95,
+    "share_of_placed_calls": 0.0088,
+    "share_of_placed_reports": 0.0121,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 29,
+    "presidential_content": "Environmental justice councils, officers and strategic plans (Biden). Part of two-level cluster 14.",
+    "stance_note": null,
+    "company_content": "Sustainability governance and ratings, ESG in supplier engagement, stakeholder groups, best-citizen rankings, regulatory pathways, coal-ash orders, environmental retrofit settlements.",
+    "fit": "partial",
+    "fit_basis": "register",
+    "fit_note": "Governance and regulatory passages fit the governance form; nothing read matches environmental justice.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 30,
+   "metrics": {
+    "map_passages": 50,
+    "map_by_group": {
+     "pres_speech": 50
+    },
+    "presidential_by_term": {
+     "biden": 39,
+     "obama": 11
+    },
+    "by_subject": {
+     "climate": 50
+    },
+    "words": [
+     "emissions",
+     "united",
+     "climate",
+     "united states",
+     "nations",
+     "states",
+     "world",
+     "countries",
+     "global",
+     "developing"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 49,
+     "calls_answers": 17,
+     "calls_questions": 2,
+     "reports": 412
+    },
+    "companies": 195,
+    "share_of_placed_calls": 0.0498,
+    "share_of_placed_reports": 0.0418,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 30,
+    "presidential_content": "Global emissions targets: 1.5 degrees, US-China announcements, summits (Biden, Obama). Part of two-level cluster 8.",
+    "stance_note": null,
+    "company_content": "Race to Zero and 1.5-degree ambitions, net-zero claims, climate and energy strategy, Glasgow, a zero-carbon power sector, carbon credits, landfill gas.",
+    "fit": "topic",
+    "fit_basis": "subject",
+    "fit_note": null,
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 31,
+   "metrics": {
+    "map_passages": 55,
+    "map_by_group": {
+     "pres_speech": 54,
+     "pres_written": 1
+    },
+    "presidential_by_term": {
+     "obama": 40,
+     "biden": 14
+    },
+    "by_subject": {
+     "climate": 53,
+     "environmental_other": 2
+    },
+    "words": [
+     "agreement",
+     "paris",
+     "world",
+     "climate",
+     "countries",
+     "global",
+     "work",
+     "paris agreement",
+     "vietnam",
+     "climate change"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 37,
+     "calls_answers": 16,
+     "calls_questions": 8,
+     "reports": 244
+    },
+    "companies": 155,
+    "share_of_placed_calls": 0.0447,
+    "share_of_placed_reports": 0.0248,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 31,
+    "presidential_content": "The Paris agreement, the Mekong initiative, European climate leadership. Part of two-level cluster 8.",
+    "stance_note": null,
+    "company_content": "International aviation offsets, climate technology, an offshore wind project, European regulation of circularity and vehicles, blue hydrogen, COP26.",
+    "fit": "partial",
+    "fit_basis": "subject_broad",
+    "fit_note": null,
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 32,
+   "metrics": {
+    "map_passages": 43,
+    "map_by_group": {
+     "pres_speech": 36,
+     "pres_written": 7
+    },
+    "presidential_by_term": {
+     "biden": 28,
+     "obama": 6,
+     "trump_1": 2
+    },
+    "by_subject": {
+     "climate": 41,
+     "environmental_other": 2
+    },
+    "words": [
+     "africa",
+     "energy",
+     "countries",
+     "partnership",
+     "climate",
+     "infrastructure",
+     "global",
+     "power",
+     "transition",
+     "development"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 28,
+     "calls_answers": 18,
+     "calls_questions": 6,
+     "reports": 265
+    },
+    "companies": 173,
+    "share_of_placed_calls": 0.0381,
+    "share_of_placed_reports": 0.0269,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 32,
+    "presidential_content": "Development partnerships with energy: the Lobito corridor, Power Africa, workers' rights (Biden, Obama). Part of two-level cluster 8.",
+    "stance_note": null,
+    "company_content": "Community resilience and farm productivity, UN development goals, megatrends, green finance in China, a carbon-credit exchange in Brazil, clean-energy contributions.",
+    "fit": "partial",
+    "fit_basis": "mixed",
+    "fit_note": "International green-finance passages fit loosely; others share development and investment language.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 33,
+   "metrics": {
+    "map_passages": 37,
+    "map_by_group": {
+     "pres_speech": 37
+    },
+    "presidential_by_term": {
+     "trump_2": 22,
+     "biden": 9,
+     "trump_1": 6
+    },
+    "by_subject": {
+     "climate": 25,
+     "environmental_other": 12
+    },
+    "words": [
+     "windmills",
+     "wind",
+     "kill",
+     "kill birds",
+     "birds",
+     "doesn",
+     "windmill",
+     "bury",
+     "bad",
+     "watch"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 11,
+     "calls_answers": 17,
+     "calls_questions": 9,
+     "reports": 127
+    },
+    "companies": 90,
+    "share_of_placed_calls": 0.0271,
+    "share_of_placed_reports": 0.0129,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 33,
+    "presidential_content": "Trump against windmills: birds, cost, ugliness; Biden for wind. Same as two-level cluster 7.",
+    "stance_note": "For and against wind power share the cluster.",
+    "company_content": "Owned renewable megawatts, contracted wind, renewable portfolio targets, carbon-free nuclear, coal compliance and wind development, landfill gas, recycled plastics, hydrogen.",
+    "fit": "partial",
+    "fit_basis": "subject_broad",
+    "fit_note": "Generation-mix and wind passages fit the subject of energy sources; none is about wind's harms. The same cluster drawn at the two-level cut read as poor.",
+    "untested_hypotheses": []
+   }
+  },
+  {
+   "cluster": 34,
+   "metrics": {
+    "map_passages": 78,
+    "map_by_group": {
+     "pres_speech": 73,
+     "pres_written": 5
+    },
+    "presidential_by_term": {
+     "trump_1": 45,
+     "trump_2": 15,
+     "obama": 8,
+     "biden": 5
+    },
+    "by_subject": {
+     "environmental_other": 69,
+     "climate": 9
+    },
+    "words": [
+     "coal",
+     "environmental",
+     "beautiful",
+     "clean beautiful",
+     "environmentally",
+     "water",
+     "quickly",
+     "clean",
+     "environment",
+     "approved"
+    ],
+    "placed_by_source": {
+     "calls_prepared": 30,
+     "calls_answers": 39,
+     "calls_questions": 15,
+     "reports": 311
+    },
+    "companies": 174,
+    "share_of_placed_calls": 0.0615,
+    "share_of_placed_reports": 0.0316,
+    "heldout_in_own_cluster": null
+   },
+   "interpretation": {
+    "cluster": 34,
+    "presidential_content": "Trump on clean coal, the EPA's core mission and approvals; California water statements. Part of two-level cluster 4.",
+    "stance_note": null,
+    "company_content": "Environmental impact statements and permitting, environmental capital for regulation, an environmental rider, mine water footprint, emissions tracking; recycling and landfill questions.",
+    "fit": "partial",
+    "fit_basis": "mixed",
+    "fit_note": "Permitting and compliance passages fit; recycling passages do not.",
+    "untested_hypotheses": []
+   }
+  }
+ ],
+ "findings": [
+  {
+   "kind": "observation",
+   "statement": "The 1% cut splits the broad two-level climate cluster into eight clusters: Obama's energy record, development with China and India, the clean-energy economy, climate science and belief, the Arctic and sea-level rise, global emissions targets, the Paris agreement, and Africa partnerships.",
+   "clusters": [
+    11,
+    18,
+    22,
+    25,
+    26,
+    30,
+    31,
+    32
+   ]
+  },
+  {
+   "kind": "observation",
+   "statement": "Company passages fit the more concrete of these closely (energy mix, clean-energy economy, emissions targets) and the more abstract only broadly or by register (climate belief, development partnerships).",
+   "clusters": [
+    11,
+    22,
+    30,
+    25,
+    32
+   ]
+  },
+  {
+   "kind": "observation",
+   "statement": "Every 1% cluster lies almost wholly inside one two-level cluster; the cut refines the two-level cut rather than redrawing it. New subjects it isolates include forest management, desert habitats and fenceline communities.",
+   "clusters": [
+    6,
+    8,
+    13
+   ]
+  },
+  {
+   "kind": "observation",
+   "statement": "Clusters still follow subject more than stance: denial and rebuttal, ESG for and against, wind for and against, and clean air under Trump and Obama each share a cluster.",
+   "clusters": [
+    7,
+    27,
+    33
+   ]
+  },
+  {
+   "kind": "observation",
+   "statement": "Monument landscape clusters split by region; company passages in two of them share at most a place name.",
+   "clusters": [
+    5,
+    9
+   ]
+  },
+  {
+   "kind": "limitation",
+   "statement": "Grades depend on the draw: the same cluster read with different draws at two cuts was graded differently twice (wind, poor then partial; lead pipes, read closer at 2%). With at most 3 passages per source, grades are rough.",
+   "clusters": [
+    2,
+    33
+   ]
+  },
+  {
+   "kind": "limitation",
+   "statement": "HDBSCAN leaves 6.5% of map passages unassigned, most from the broad climate cluster, so part of that cluster's content belongs to no 1% cluster.",
+   "clusters": []
+  },
+  {
+   "kind": "open_decision",
+   "statement": "Whether this cut, or the two-level cut with cluster 8 read through it, serves the chapter better. Its seed agreement is lower than the two-level cut's.",
+   "clusters": []
+  }
+ ],
+ "sources": {
+  "interpretation": "reading/interpretations/env_pres_unit_core_centred__islands_smaller.yaml",
+  "cut_metrics": "speech_map/env_pres_unit_core_centred/cluster_rules.json",
+  "cluster_make_up": "speech_map/env_pres_unit_core_centred/cluster_profile.json",
+  "placed_counts": "placement/env_pres_unit_core_centred/clusters_islands_smaller.csv",
+  "pass_rates": "placement/env_pres_unit_core_centred/placement_summary.json",
+  "heldout": "head/env_pres_unit_core_centred/heldout.json",
+  "echo": "echo/env_pres_unit_core_centred/contrasts.csv"
+ }
+}

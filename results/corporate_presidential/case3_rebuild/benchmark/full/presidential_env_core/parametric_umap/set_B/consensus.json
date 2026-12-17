@@ -1,0 +1,39 @@
+{
+  "method": "parametric_umap",
+  "description": "Sainburg 2021 parametric UMAP (Keras encoder MLP, single-seed, projectable)",
+  "n_seeds": 30,
+  "runtime_seconds": 111.00522120809183,
+  "peak_memory_mb": 81.70802593231201,
+  "consensus": {
+    "k": 11,
+    "silhouette_cell_D": 0.5215868236214832,
+    "trustworthiness": 0.9301232134815026,
+    "continuity": 0.914932301514696,
+    "davies_bouldin": 0.7228525584761095,
+    "calinski_harabasz": 2757.085557708979
+  },
+  "headline_summary": {
+    "silhouette": 0.5215868236214832,
+    "silhouette_std": 0.0,
+    "trustworthiness": 0.9301232134815026,
+    "trustworthiness_std": 0.0,
+    "best_k": 11,
+    "best_k_std": 0.0
+  },
+  "s2s_summary": {
+    "ari_mean": 0.8360724863122777,
+    "ari_std": 0.08615615384292633,
+    "ami_mean": 0.8766257650895785,
+    "ami_std": 0.04756968044181519,
+    "nmi_mean": 0.8777071692659392,
+    "nmi_std": 0.047257840539448245
+  },
+  "s2c_summary": {
+    "ari_mean": 0.808390096517525,
+    "ari_std": 0.05633459163303841,
+    "ami_mean": 0.8419799247959839,
+    "ami_std": 0.02577093814480707,
+    "nmi_mean": 0.8434983255824811,
+    "nmi_std": 0.02568761859413253
+  }
+}

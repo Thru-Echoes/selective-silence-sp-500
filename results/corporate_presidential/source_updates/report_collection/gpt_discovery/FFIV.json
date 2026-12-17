@@ -1,0 +1,44 @@
+{
+ "company_id": "FFIV",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.f5.com/ESG/environmental-and-social/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s21.q4cdn.com/785172654/files/doc_financials/2025/ar/FY25_ESG_Report_F5_FINAL.pdf",
+    "title": "Fiscal Year 2025 Environmental, Social and Governance Report (newest available) ([s21.q4cdn.com](https://s21.q4cdn.com/785172654/files/doc_financials/2025/ar/FY25_ESG_Report_F5_FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s21.q4cdn.com/785172654/files/doc_financials/2024/ar/FY24_F5_ESG_Report_FINAL.pdf",
+    "title": "Fiscal Year 2024 Environmental, Social & Governance Report ([s21.q4cdn.com](https://s21.q4cdn.com/785172654/files/doc_financials/2024/ar/FY24_F5_ESG_Report_FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s21.q4cdn.com/785172654/files/doc_financials/2023/ar/FY23-F5-ESG-Report_Final_04012024.pdf",
+    "title": "Fiscal Year 2023 Environmental, Social & Governance Report ([s21.q4cdn.com](https://s21.q4cdn.com/785172654/files/doc_financials/2023/ar/FY23-F5-ESG-Report_Final_04012024.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s21.q4cdn.com/785172654/files/doc_financials/2022/ar/F5-FY22-ESG-Report_March-2023.pdf",
+    "title": "Fiscal Year 2022 Environmental, Social & Governance Report ([s21.q4cdn.com](https://s21.q4cdn.com/785172654/files/doc_financials/2022/ar/F5-FY22-ESG-Report_March-2023.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.sustainabilityreports.com/f5-inc/2021/esg-report",
+    "title": "Fiscal Year 2021 Environmental, Social & Governance Report — third-party PDF download page; no direct company-hosted PDF found ([sustainabilityreports.com](https://www.sustainabilityreports.com/f5-inc/2021/esg-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 66626,
+  "output_tokens": 1797,
+  "web_search_calls": 11
+ },
+ "seconds": 44.9,
+ "error": "",
+ "at": "2026-11-19T07:20:48+00:00"
+}

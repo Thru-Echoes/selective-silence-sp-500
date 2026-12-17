@@ -1,0 +1,24 @@
+{
+ "company_id": "TSCO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.tractorsupply.com/stewardship/overview/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://s23.q4cdn.com/539497486/files/doc_downloads/esg/2021/Tractor-Supply-TCFD-Report-2022-Final.pdf",
+    "title": "2021 Task Force on Climate-Related Financial Disclosures Report ([s23.q4cdn.com](https://s23.q4cdn.com/539497486/files/doc_downloads/esg/2021/Tractor-Supply-TCFD-Report-2022-Final.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 78333,
+  "output_tokens": 2172,
+  "web_search_calls": 12
+ },
+ "seconds": 61.1,
+ "error": "",
+ "at": "2026-11-19T16:56:32+00:00"
+}

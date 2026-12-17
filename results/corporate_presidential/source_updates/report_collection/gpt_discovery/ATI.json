@@ -1,0 +1,64 @@
+{
+ "company_id": "ATI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.atimaterials.com/aboutati/Pages/safety-sustainability.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.atimaterials.com/aboutati/Documents/ATI_2025_Corporate_Responsibility_Report-093026.pdf",
+    "title": "2025 Corporate Responsibility Report ([atimaterials.com](https://www.atimaterials.com/aboutati/Documents/ATI_2025_Corporate_Responsibility_Report-093026.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.atimaterials.com/aboutati/Documents/2024-ATI%20CSR%20Report.pdf",
+    "title": "2024 Corporate Responsibility Report ([atimaterials.com](https://www.atimaterials.com/aboutati/Documents/2024-ATI%20CSR%20Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.atimaterials.com/aboutati/Documents/2023_ATI-Corporate-Responsibility-Report-2023-042624.pdf",
+    "title": "2023 Corporate Responsibility Report ([atimaterials.com](https://www.atimaterials.com/aboutati/Documents/2023_ATI-Corporate-Responsibility-Report-2023-042624.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.atimaterials.com/Documents/ATI_2022%20ESG%20Report.pdf",
+    "title": "2022 ESG Report ([atimaterials.com](https://www.atimaterials.com/Documents/ATI_2022%20ESG%20Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.atimaterials.com/aboutati/Documents/ATI%202021-ESG-Report-FINAL.pdf",
+    "title": "2021 ESG Report ([atimaterials.com](https://www.atimaterials.com/aboutati/Documents/ATI%202021-ESG-Report-FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.atimaterials.com/aboutati/Documents/ATI%202021%20ESG%20Report%20-%2020210722.pdf",
+    "title": "2020 ESG Report ([atimaterials.com](https://www.atimaterials.com/aboutati/Documents/ATI%202021%20ESG%20Report%20-%2020210722.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.atimaterials.com/aboutati/Documents/ATI%202019%20Sustainability%20Report.pdf",
+    "title": "2019 Sustainability Report ([atimaterials.com](https://www.atimaterials.com/aboutati/Documents/ATI%202019%20Sustainability%20Report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.atimaterials.com/aboutati/Documents/ATI_SR18_FINAL.pdf",
+    "title": "ATI Sustainability Report 2018 ([atimaterials.com](https://www.atimaterials.com/aboutati/Documents/ATI_SR18_FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.atimaterials.com/Documents/ATI_SR17_v5.pdf",
+    "title": "ATI Sustainability Report 2017 ([atimaterials.com](https://www.atimaterials.com/Documents/ATI_SR17_v5.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33299,
+  "output_tokens": 1491,
+  "web_search_calls": 5
+ },
+ "seconds": 29.7,
+ "error": "",
+ "at": "2026-11-19T07:33:12+00:00"
+}

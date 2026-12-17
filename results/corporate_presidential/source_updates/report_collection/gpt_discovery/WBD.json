@@ -1,0 +1,35 @@
+{
+ "company_id": "WBD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.wbd.com/impact/resources",
+   "https://cms-corp.paramount.com/about/sustainability/reporting-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://static-wbd-cdn.wbd.com/s3_assets/docs/2026-04/wbd_2025_impact_disclosures_designed_tcfd_report.pdf",
+    "title": "2025 Task Force on Climate-related Financial Disclosures (TCFD) Report — climate-specific report ([static-wbd-cdn.wbd.com](https://static-wbd-cdn.wbd.com/s3_assets/docs/2026-04/wbd_2025_impact_disclosures_designed_tcfd_report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://static-wbd-cdn.wbd.com/s3_assets/docs/2025-06/wbd_2024_impact_report.pdf",
+    "title": "2024 Impact Report ([static-wbd-cdn.wbd.com](https://static-wbd-cdn.wbd.com/s3_assets/docs/2025-06/wbd_2024_impact_report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://static-wbd-cdn.wbd.com/s3_assets/wp-content/uploads/2024/04/FINAL-WBD-2023-Sustainability-Report.pdf",
+    "title": "2023 Sustainability Report — WBD's inaugural sustainability report ([static-wbd-cdn.wbd.com](https://static-wbd-cdn.wbd.com/s3_assets/wp-content/uploads/2024/04/FINAL-WBD-2023-Sustainability-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33557,
+  "output_tokens": 1236,
+  "web_search_calls": 4
+ },
+ "seconds": 22.4,
+ "error": "",
+ "at": "2026-11-19T05:55:49+00:00"
+}

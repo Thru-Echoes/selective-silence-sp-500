@@ -1,0 +1,562 @@
+{
+  "by_dataset": {
+    "fool_transcripts": 160,
+    "sp500_call_turns": 4049,
+    "sp500_transcripts": 138,
+    "white_house": 653
+  },
+  "by_source": {
+    "call": 4347,
+    "presidential": 653
+  },
+  "by_term": {
+    "call|before_window": 1055,
+    "call|biden": 1116,
+    "call|obama": 983,
+    "call|trump_1": 935,
+    "call|trump_2": 258,
+    "presidential|biden": 367,
+    "presidential|obama": 172,
+    "presidential|trump_1": 43,
+    "presidential|trump_2": 71
+  },
+  "encoders": {
+    "e5_large_v2": {
+      "by_dataset": {
+        "fool_transcripts": {
+          "expected": {
+            "fool_transcripts": 0.0316,
+            "sp500_call_turns": 0.8102,
+            "sp500_transcripts": 0.0276,
+            "white_house": 0.1307
+          },
+          "n": {
+            "passages": 160
+          },
+          "observed": {
+            "fool_transcripts": 0.095,
+            "sp500_call_turns": 0.8675,
+            "sp500_transcripts": 0.0294,
+            "white_house": 0.0081
+          }
+        },
+        "sp500_call_turns": {
+          "expected": {
+            "fool_transcripts": 0.032,
+            "sp500_call_turns": 0.8097,
+            "sp500_transcripts": 0.0276,
+            "white_house": 0.1307
+          },
+          "n": {
+            "passages": 4049
+          },
+          "observed": {
+            "fool_transcripts": 0.0332,
+            "sp500_call_turns": 0.936,
+            "sp500_transcripts": 0.0249,
+            "white_house": 0.0059
+          }
+        },
+        "sp500_transcripts": {
+          "expected": {
+            "fool_transcripts": 0.032,
+            "sp500_call_turns": 0.8102,
+            "sp500_transcripts": 0.0271,
+            "white_house": 0.1307
+          },
+          "n": {
+            "passages": 138
+          },
+          "observed": {
+            "fool_transcripts": 0.0283,
+            "sp500_call_turns": 0.7913,
+            "sp500_transcripts": 0.1783,
+            "white_house": 0.0022
+          }
+        },
+        "white_house": {
+          "expected": {
+            "fool_transcripts": 0.032,
+            "sp500_call_turns": 0.8103,
+            "sp500_transcripts": 0.0276,
+            "white_house": 0.1301
+          },
+          "n": {
+            "passages": 653
+          },
+          "observed": {
+            "fool_transcripts": 0.0025,
+            "sp500_call_turns": 0.0695,
+            "sp500_transcripts": 0.0017,
+            "white_house": 0.9263
+          }
+        }
+      },
+      "by_source": {
+        "call": {
+          "expected": {
+            "call": 0.8693,
+            "presidential": 0.1307
+          },
+          "n": {
+            "passages": 4347
+          },
+          "observed": {
+            "call": 0.9942,
+            "presidential": 0.0058
+          }
+        },
+        "presidential": {
+          "expected": {
+            "call": 0.8699,
+            "presidential": 0.1301
+          },
+          "n": {
+            "passages": 653
+          },
+          "observed": {
+            "call": 0.0737,
+            "presidential": 0.9263
+          }
+        }
+      },
+      "calls_same_company": {
+        "baseline": 0.0192,
+        "excess": 0.3857,
+        "n": 4347,
+        "observed": 0.4049
+      },
+      "calls_same_section": {
+        "baseline": 0.322,
+        "excess": 0.5339,
+        "n": 4347,
+        "observed": 0.8559
+      },
+      "calls_same_term": {
+        "baseline": 0.1959,
+        "excess": 0.1883,
+        "n": 4347,
+        "observed": 0.3842
+      },
+      "keyword_family": {
+        "baseline": 0.2956,
+        "excess": 0.3565,
+        "n": 5000,
+        "observed": 0.6521
+      },
+      "presidential_same_term": {
+        "baseline": 0.0518,
+        "excess": 0.5878,
+        "n": 653,
+        "observed": 0.6397
+      }
+    },
+    "openai_3_large": {
+      "by_dataset": {
+        "fool_transcripts": {
+          "expected": {
+            "fool_transcripts": 0.0316,
+            "sp500_call_turns": 0.8102,
+            "sp500_transcripts": 0.0276,
+            "white_house": 0.1307
+          },
+          "n": {
+            "passages": 160
+          },
+          "observed": {
+            "fool_transcripts": 0.0963,
+            "sp500_call_turns": 0.8675,
+            "sp500_transcripts": 0.0356,
+            "white_house": 0.0006
+          }
+        },
+        "sp500_call_turns": {
+          "expected": {
+            "fool_transcripts": 0.032,
+            "sp500_call_turns": 0.8097,
+            "sp500_transcripts": 0.0276,
+            "white_house": 0.1307
+          },
+          "n": {
+            "passages": 4049
+          },
+          "observed": {
+            "fool_transcripts": 0.0341,
+            "sp500_call_turns": 0.9453,
+            "sp500_transcripts": 0.0186,
+            "white_house": 0.0019
+          }
+        },
+        "sp500_transcripts": {
+          "expected": {
+            "fool_transcripts": 0.032,
+            "sp500_call_turns": 0.8102,
+            "sp500_transcripts": 0.0271,
+            "white_house": 0.1307
+          },
+          "n": {
+            "passages": 138
+          },
+          "observed": {
+            "fool_transcripts": 0.0551,
+            "sp500_call_turns": 0.7087,
+            "sp500_transcripts": 0.2333,
+            "white_house": 0.0029
+          }
+        },
+        "white_house": {
+          "expected": {
+            "fool_transcripts": 0.032,
+            "sp500_call_turns": 0.8103,
+            "sp500_transcripts": 0.0276,
+            "white_house": 0.1301
+          },
+          "n": {
+            "passages": 653
+          },
+          "observed": {
+            "fool_transcripts": 0.0017,
+            "sp500_call_turns": 0.0277,
+            "sp500_transcripts": 0.0006,
+            "white_house": 0.97
+          }
+        }
+      },
+      "by_source": {
+        "call": {
+          "expected": {
+            "call": 0.8693,
+            "presidential": 0.1307
+          },
+          "n": {
+            "passages": 4347
+          },
+          "observed": {
+            "call": 0.9981,
+            "presidential": 0.0019
+          }
+        },
+        "presidential": {
+          "expected": {
+            "call": 0.8699,
+            "presidential": 0.1301
+          },
+          "n": {
+            "passages": 653
+          },
+          "observed": {
+            "call": 0.03,
+            "presidential": 0.97
+          }
+        }
+      },
+      "calls_same_company": {
+        "baseline": 0.0192,
+        "excess": 0.5322,
+        "n": 4347,
+        "observed": 0.5515
+      },
+      "calls_same_section": {
+        "baseline": 0.322,
+        "excess": 0.4161,
+        "n": 4347,
+        "observed": 0.738
+      },
+      "calls_same_term": {
+        "baseline": 0.1959,
+        "excess": 0.1937,
+        "n": 4347,
+        "observed": 0.3896
+      },
+      "keyword_family": {
+        "baseline": 0.2956,
+        "excess": 0.4151,
+        "n": 5000,
+        "observed": 0.7107
+      },
+      "presidential_same_term": {
+        "baseline": 0.0518,
+        "excess": 0.707,
+        "n": 653,
+        "observed": 0.7588
+      }
+    }
+  },
+  "keyword_families_by_source_and_term": {
+    "call|before_window": {
+      "batteries": 0.0038,
+      "biofuels": 0.0066,
+      "carbon": 0.0246,
+      "climate": 0.0076,
+      "climate_hazards": 0.0085,
+      "climate_treaties": 0.0,
+      "co2": 0.0104,
+      "coal": 0.1204,
+      "decarbonization": 0.0,
+      "drilling": 0.1033,
+      "electric_vehicles": 0.0028,
+      "electricity_grid": 0.055,
+      "emissions": 0.0408,
+      "energy": 0.3384,
+      "fossil_fuels": 0.0028,
+      "gas": 0.2616,
+      "global_warming": 0.0057,
+      "greenhouse": 0.0038,
+      "hydro_geothermal": 0.0038,
+      "hydrogen": 0.0,
+      "methane": 0.0047,
+      "net_zero": 0.0009,
+      "nuclear_power": 0.0171,
+      "oil": 0.2815,
+      "pipelines": 0.0161,
+      "renewables": 0.0645,
+      "solar": 0.0758,
+      "wind_power": 0.0256
+    },
+    "call|biden": {
+      "batteries": 0.0654,
+      "biofuels": 0.0072,
+      "carbon": 0.1559,
+      "climate": 0.0789,
+      "climate_hazards": 0.0108,
+      "climate_treaties": 0.0063,
+      "co2": 0.0179,
+      "coal": 0.0493,
+      "decarbonization": 0.0502,
+      "drilling": 0.0341,
+      "electric_vehicles": 0.0744,
+      "electricity_grid": 0.1084,
+      "emissions": 0.1514,
+      "energy": 0.4597,
+      "fossil_fuels": 0.0179,
+      "gas": 0.1729,
+      "global_warming": 0.0027,
+      "greenhouse": 0.0609,
+      "hydro_geothermal": 0.0045,
+      "hydrogen": 0.0439,
+      "methane": 0.0054,
+      "net_zero": 0.06,
+      "nuclear_power": 0.0099,
+      "oil": 0.1084,
+      "pipelines": 0.0018,
+      "renewables": 0.1998,
+      "solar": 0.1022,
+      "wind_power": 0.0582
+    },
+    "call|obama": {
+      "batteries": 0.0061,
+      "biofuels": 0.0102,
+      "carbon": 0.0234,
+      "climate": 0.0031,
+      "climate_hazards": 0.0163,
+      "climate_treaties": 0.0,
+      "co2": 0.0041,
+      "coal": 0.0753,
+      "decarbonization": 0.0,
+      "drilling": 0.1027,
+      "electric_vehicles": 0.0031,
+      "electricity_grid": 0.06,
+      "emissions": 0.0244,
+      "energy": 0.3306,
+      "fossil_fuels": 0.001,
+      "gas": 0.2757,
+      "global_warming": 0.0,
+      "greenhouse": 0.0031,
+      "hydro_geothermal": 0.0031,
+      "hydrogen": 0.001,
+      "methane": 0.0031,
+      "net_zero": 0.0,
+      "nuclear_power": 0.0173,
+      "oil": 0.3906,
+      "pipelines": 0.0132,
+      "renewables": 0.061,
+      "solar": 0.0549,
+      "wind_power": 0.0112
+    },
+    "call|trump_1": {
+      "batteries": 0.0417,
+      "biofuels": 0.0032,
+      "carbon": 0.0674,
+      "climate": 0.0257,
+      "climate_hazards": 0.0118,
+      "climate_treaties": 0.0,
+      "co2": 0.0128,
+      "coal": 0.0481,
+      "decarbonization": 0.0086,
+      "drilling": 0.0674,
+      "electric_vehicles": 0.0385,
+      "electricity_grid": 0.0652,
+      "emissions": 0.0695,
+      "energy": 0.3401,
+      "fossil_fuels": 0.0021,
+      "gas": 0.1979,
+      "global_warming": 0.0,
+      "greenhouse": 0.0139,
+      "hydro_geothermal": 0.0032,
+      "hydrogen": 0.0086,
+      "methane": 0.0032,
+      "net_zero": 0.0021,
+      "nuclear_power": 0.0193,
+      "oil": 0.2824,
+      "pipelines": 0.0096,
+      "renewables": 0.1508,
+      "solar": 0.092,
+      "wind_power": 0.0417
+    },
+    "call|trump_2": {
+      "batteries": 0.0814,
+      "biofuels": 0.0116,
+      "carbon": 0.0349,
+      "climate": 0.0116,
+      "climate_hazards": 0.0155,
+      "climate_treaties": 0.0,
+      "co2": 0.0233,
+      "coal": 0.0233,
+      "decarbonization": 0.0155,
+      "drilling": 0.0426,
+      "electric_vehicles": 0.0388,
+      "electricity_grid": 0.1473,
+      "emissions": 0.0426,
+      "energy": 0.469,
+      "fossil_fuels": 0.0,
+      "gas": 0.2636,
+      "global_warming": 0.0,
+      "greenhouse": 0.0078,
+      "hydro_geothermal": 0.0,
+      "hydrogen": 0.0116,
+      "methane": 0.0039,
+      "net_zero": 0.0078,
+      "nuclear_power": 0.0155,
+      "oil": 0.1783,
+      "pipelines": 0.0116,
+      "renewables": 0.0891,
+      "solar": 0.0853,
+      "wind_power": 0.0155
+    },
+    "presidential|biden": {
+      "batteries": 0.0736,
+      "biofuels": 0.0163,
+      "carbon": 0.0627,
+      "climate": 0.4251,
+      "climate_hazards": 0.1008,
+      "climate_treaties": 0.0381,
+      "co2": 0.0163,
+      "coal": 0.0191,
+      "decarbonization": 0.0163,
+      "drilling": 0.0082,
+      "electric_vehicles": 0.1117,
+      "electricity_grid": 0.0599,
+      "emissions": 0.0981,
+      "energy": 0.3597,
+      "fossil_fuels": 0.0245,
+      "gas": 0.1689,
+      "global_warming": 0.049,
+      "greenhouse": 0.0191,
+      "hydro_geothermal": 0.0,
+      "hydrogen": 0.0327,
+      "methane": 0.0327,
+      "net_zero": 0.03,
+      "nuclear_power": 0.0082,
+      "oil": 0.2044,
+      "pipelines": 0.0136,
+      "renewables": 0.0436,
+      "solar": 0.1035,
+      "wind_power": 0.0436
+    },
+    "presidential|obama": {
+      "batteries": 0.1221,
+      "biofuels": 0.0174,
+      "carbon": 0.1802,
+      "climate": 0.4535,
+      "climate_hazards": 0.0233,
+      "climate_treaties": 0.0523,
+      "co2": 0.0,
+      "coal": 0.0698,
+      "decarbonization": 0.0,
+      "drilling": 0.0291,
+      "electric_vehicles": 0.0,
+      "electricity_grid": 0.0872,
+      "emissions": 0.1686,
+      "energy": 0.7267,
+      "fossil_fuels": 0.0756,
+      "gas": 0.0756,
+      "global_warming": 0.0058,
+      "greenhouse": 0.1047,
+      "hydro_geothermal": 0.0116,
+      "hydrogen": 0.0058,
+      "methane": 0.0174,
+      "net_zero": 0.0,
+      "nuclear_power": 0.064,
+      "oil": 0.1744,
+      "pipelines": 0.0,
+      "renewables": 0.0988,
+      "solar": 0.2093,
+      "wind_power": 0.1221
+    },
+    "presidential|trump_1": {
+      "batteries": 0.0,
+      "biofuels": 0.0,
+      "carbon": 0.0465,
+      "climate": 0.093,
+      "climate_hazards": 0.0,
+      "climate_treaties": 0.0698,
+      "co2": 0.0,
+      "coal": 0.0698,
+      "decarbonization": 0.0,
+      "drilling": 0.0,
+      "electric_vehicles": 0.0,
+      "electricity_grid": 0.0698,
+      "emissions": 0.0,
+      "energy": 0.4651,
+      "fossil_fuels": 0.0465,
+      "gas": 0.3721,
+      "global_warming": 0.0233,
+      "greenhouse": 0.0,
+      "hydro_geothermal": 0.0,
+      "hydrogen": 0.0,
+      "methane": 0.0,
+      "net_zero": 0.0,
+      "nuclear_power": 0.0465,
+      "oil": 0.3256,
+      "pipelines": 0.0465,
+      "renewables": 0.0,
+      "solar": 0.0,
+      "wind_power": 0.0
+    },
+    "presidential|trump_2": {
+      "batteries": 0.0141,
+      "biofuels": 0.0141,
+      "carbon": 0.0,
+      "climate": 0.0282,
+      "climate_hazards": 0.0,
+      "climate_treaties": 0.0282,
+      "co2": 0.0,
+      "coal": 0.0986,
+      "decarbonization": 0.0141,
+      "drilling": 0.0563,
+      "electric_vehicles": 0.0704,
+      "electricity_grid": 0.1127,
+      "emissions": 0.0,
+      "energy": 0.5634,
+      "fossil_fuels": 0.0,
+      "gas": 0.1972,
+      "global_warming": 0.0,
+      "greenhouse": 0.0,
+      "hydro_geothermal": 0.0,
+      "hydrogen": 0.0282,
+      "methane": 0.0,
+      "net_zero": 0.0,
+      "nuclear_power": 0.0986,
+      "oil": 0.3803,
+      "pipelines": 0.0141,
+      "renewables": 0.0,
+      "solar": 0.0423,
+      "wind_power": 0.0141
+    }
+  },
+  "n": 5000,
+  "neighbor_overlap": {
+    "e5_large_v2|openai_3_large": 0.2651
+  },
+  "version": "2026-11-20"
+}

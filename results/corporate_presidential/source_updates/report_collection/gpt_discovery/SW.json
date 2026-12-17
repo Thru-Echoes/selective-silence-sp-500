@@ -1,0 +1,75 @@
+{
+ "company_id": "SW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.smurfitwestrock.com/sustainability/reporting",
+   "https://www.smurfitwestrock.com/about/company-archive/smurfit-kappa/publications"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.smurfitwestrock.com/-/m/files/publications---global/sr-2025-downloads/smurfit_westrock_sustainability_report_2025.pdf?rev=6007465af80e4591b94f6df090645845",
+    "title": "Smurfit Westrock Sustainability Report 2025 ([smurfitwestrock.com](https://www.smurfitwestrock.com/sustainability/reporting))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.smurfitwestrock.com/-/m/files/publications---global/sr-2024-downloads/smurfit_westrock_sustainability_report_2024.pdf?hash=78440F8167ED611854DFD89AD0F0FD6D&rev=8fa6453fc2294a2a894c5bedcc52de80",
+    "title": "Smurfit Westrock Sustainability Report 2024 ([smurfitkappa.com](https://www.smurfitkappa.com/us/newsroom/2025/smurfit-westrock-publishes-its-first-sustainability-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2023.pdf?rev=47e5b4aa056a4f758c72ec1d61eef35a",
+    "title": "Smurfit Kappa Sustainable Development Report 2023 ([smurfitwestrock.com](https://www.smurfitwestrock.com/about/company-archive/smurfit-kappa/publications))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2022.pdf?rev=e2161db1df74451ca8dfc031214638d4",
+    "title": "Smurfit Kappa Sustainable Development Report 2022 ([smurfitwestrock.com](https://www.smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2022.pdf?rev=e2161db1df74451ca8dfc031214638d4))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2021.pdf?rev=1cd32d4fdadd42b2ac053fad974b5fc9",
+    "title": "Smurfit Kappa Sustainable Development Report 2021"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2020.pdf?rev=bb4686e0b49f4e13b0ece77b46f714c7",
+    "title": "Smurfit Kappa Sustainable Development Report 2020"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2019.pdf?rev=9f2e44ab465e44b9b1cc82938e945077",
+    "title": "Smurfit Kappa Sustainable Development Report 2019"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainability_report_2018.pdf?rev=e08ea3c0726c47ef8286b6004b876aa6",
+    "title": "Smurfit Kappa Sustainable Development Report 2018"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2017.pdf?rev=e44798c21aa640aa940a3507e3cb2797",
+    "title": "Smurfit Kappa Sustainable Development Report 2017"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2016.pdf?rev=2dd49eb8dfdd4452ba31bb0b20477c11",
+    "title": "Smurfit Kappa Sustainable Development Report 2016"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sdr_2015-sustainability_in_every_fibre.pdf?rev=8533499dfb6347dba9e09df5705db16c",
+    "title": "Smurfit Kappa Sustainable Development Report 2015 ([smurfitwestrock.com](https://www.smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sdr_2015-sustainability_in_every_fibre.pdf?rev=8533499dfb6347dba9e09df5705db16c))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 25530,
+  "output_tokens": 1838,
+  "web_search_calls": 3
+ },
+ "seconds": 28.6,
+ "error": "",
+ "at": "2026-11-19T06:38:34+00:00"
+}

@@ -1,0 +1,34 @@
+{
+ "company_id": "HLT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://travelwithpurpose.hilton.com/our-reporting/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://esg.hilton.com/wp-content/uploads/sites/3/2018/03/Hilton_CRReport_2014_15-2-1.pdf",
+    "title": "Travel with Purpose: 2014–2015 Corporate Responsibility Report ([esg.hilton.com](https://esg.hilton.com/wp-content/uploads/sites/3/2018/03/Hilton_CRReport_2014_15-2-1.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://esg.hilton.com/wp-content/uploads/sites/3/2020/05/Hilton-CR-Report-2018-1-1.pdf",
+    "title": "2018 Corporate Responsibility Report ([esg.hilton.com](https://esg.hilton.com/wp-content/uploads/sites/3/2020/05/Hilton-CR-Report-2018-1-1.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://esg.hilton.com/wp-content/uploads/sites/4/2024/07/2023-Travel-with-Purpose-Report-final.pdf",
+    "title": "2023 Travel with Purpose Report ([esg.hilton.com](https://esg.hilton.com/wp-content/uploads/sites/4/2024/07/2023-Travel-with-Purpose-Report-final.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26133,
+  "output_tokens": 800,
+  "web_search_calls": 3
+ },
+ "seconds": 18.2,
+ "error": "",
+ "at": "2026-11-19T10:37:15+00:00"
+}

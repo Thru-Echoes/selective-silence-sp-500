@@ -1,0 +1,65 @@
+{
+ "company_id": "FSLR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.firstsolar.com/resources/sustainability-documents",
+   "https://www.firstsolar.com/en-EMEA/Responsible-Solar/Governance"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/2026_Corporate-Responsibility_Report.pdf",
+    "title": "Corporate Responsibility Report 2026 ([firstsolar.com](https://www.firstsolar.com/Responsible-Solar/CRR))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_Corporate-Responsibility-Report_2025.pdf",
+    "title": "Corporate Responsibility Report 2025 ([firstsolar.com](https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_Corporate-Responsibility-Report_2025.pdf?dl=1&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_Sustainability-Report_2024.pdf",
+    "title": "Sustainability Report 2024 ([firstsolar.com](https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_Sustainability-Report_2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_Sustainability-Report_2023.pdf",
+    "title": "Sustainability Report 2023 ([firstsolar.com](https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_Sustainability-Report_2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_Sustainability-Report_2022.pdf",
+    "title": "Sustainability Report 2022 ([firstsolar.com](https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_Sustainability-Report_2022.pdf?dl=1&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_Sustainability-Report_2021.pdf",
+    "title": "Sustainability Report 2021 ([firstsolar.com](https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_Sustainability-Report_2021.pdf?dl=1&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_Sustainability-Report_2020.pdf",
+    "title": "Sustainability Report 2020 ([firstsolar.com](https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_Sustainability-Report_2020.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_SustainabilityReport_Web_2018.pdf",
+    "title": "Sustainability Report 2018 ([firstsolar.com](https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_SustainabilityReport_Web_2018.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_SustainabilityReport_2017_Web_test.pdf",
+    "title": "Sustainability Report 2017 ([firstsolar.com](https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_SustainabilityReport_2017_Web_test.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 62649,
+  "output_tokens": 2138,
+  "web_search_calls": 9
+ },
+ "seconds": 49.7,
+ "error": "",
+ "at": "2026-11-19T06:15:22+00:00"
+}

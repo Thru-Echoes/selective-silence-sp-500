@@ -1,0 +1,13 @@
+source,found_by,eligible,projected
+calls,four lists and an earlier list,1624,1304
+calls,four lists only,30,20
+calls,four lists and next to a keyword match,10,7
+calls,an earlier list only,45,30
+calls,next to a keyword match only,4,4
+calls,nothing,0,0
+reports,four lists and an earlier list,12870,9738
+reports,four lists only,137,42
+reports,four lists and next to a keyword match,49,20
+reports,an earlier list only,55,40
+reports,next to a keyword match only,18,10
+reports,nothing,5,3

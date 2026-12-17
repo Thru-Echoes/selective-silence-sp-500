@@ -1,0 +1,34 @@
+{
+ "company_id": "KSU",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cpkcr.com/en/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.cpkcr.com/content/dam/cpkc/documents/english/pdfs/2022%20Sustainability%20Data%20Report.pdf",
+    "title": "CPKC 2022 Sustainability Data Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.cpkcr.com/content/dam/cpkc/sustainability/sustainability-pdfs-dec-2024/CPKC%202023%20Sustainability%20Data%20Report.pdf",
+    "title": "CPKC 2023 Sustainability Data Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.cpkcr.com/content/dam/cpkc/sustainability/2025/CPKC%202024%20Sustainability%20Data%20Report.pdf",
+    "title": "CPKC 2024 Sustainability Data Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 90273,
+  "output_tokens": 2795,
+  "web_search_calls": 12
+ },
+ "seconds": 63.9,
+ "error": "",
+ "at": "2026-11-19T05:54:23+00:00"
+}

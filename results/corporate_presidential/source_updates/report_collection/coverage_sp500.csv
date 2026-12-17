@@ -1,0 +1,631 @@
+company_id,name,sector,years_covered,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
+KSU,KANSAS CITY SOUTHERN,,0,0,0,0,0,0,0,0,0,0,0,0
+LIN,Linde plc,Basic Materials,9,0,0,1,1,1,1,1,1,1,1,1
+T,AT&T Inc.,Communication Services,0,0,0,0,0,0,0,0,0,0,0,0
+HRB,H&R BLOCK INC,Consumer Cyclical,3,0,0,0,0,0,1,0,1,1,0,0
+TSN,"Tyson Foods, Inc.",Consumer Defensive,0,0,0,0,0,0,0,0,0,0,0,0
+NE,Noble Corp,Energy,3,0,0,0,0,0,0,0,0,1,1,1
+C,Citigroup Inc.,Financial Services,9,0,1,1,0,1,2,2,2,2,2,1
+AMGN,Amgen Inc.,Healthcare,4,0,0,0,0,0,1,1,1,1,0,0
+LUV,Southwest Airlines Co.,Industrials,11,1,1,1,1,1,1,1,1,1,1,1
+EQIX,"Equinix, Inc.",Real Estate,4,1,1,1,0,0,0,0,0,0,0,1
+STX,Seagate Technology Holdings plc,Technology,10,1,0,1,1,1,1,1,1,1,2,1
+CMS,CMS Energy Corporation,Utilities,7,0,0,1,1,0,0,1,1,1,1,1
+NBL,NOBLE ENERGY INC,,0,0,0,0,0,0,0,0,0,0,0,0
+AA,Alcoa Corp,Basic Materials,4,0,0,0,0,0,0,1,0,1,1,1
+EA,Electronic Arts Inc.,Communication Services,6,0,0,0,0,0,1,1,1,1,1,1
+WYNN,"Wynn Resorts, Limited",Consumer Cyclical,8,0,0,0,1,1,1,1,1,2,2,1
+CPB,The Campbell's Company,Consumer Defensive,9,1,1,1,1,1,1,1,0,1,0,1
+SLB,Schlumberger Limited,Energy,0,0,0,0,0,0,0,0,0,0,0,0
+MET,"MetLife, Inc.",Financial Services,9,1,1,1,1,1,1,1,0,0,1,3
+UNH,UnitedHealth Group Incorporated,Healthcare,4,0,0,0,0,2,1,1,1,0,0,0
+ITW,Illinois Tool Works Inc.,Industrials,11,1,1,1,1,1,1,1,1,1,1,1
+BXP,"BXP, Inc.",Real Estate,11,1,1,1,1,1,1,1,1,1,1,1
+TEL,TE Connectivity plc,Technology,9,0,1,1,1,1,1,1,1,1,1,0
+PPL,PPL Corporation,Utilities,6,0,0,0,0,1,0,1,1,1,1,3
+PARA,Paramount Global,,4,0,0,0,0,1,0,1,1,1,0,0
+EMN,Eastman Chemical Company,Basic Materials,6,1,1,1,0,2,0,0,0,1,0,1
+WBD,"Warner Bros. Discovery, Inc.",Communication Services,3,0,0,0,0,0,0,0,0,1,1,1
+IP,International Paper Company,Consumer Cyclical,0,0,0,0,0,0,0,0,0,0,0,0
+MDLZ,"Mondelez International, Inc.",Consumer Defensive,3,0,0,1,0,0,1,1,0,0,0,0
+MPC,Marathon Petroleum Corporation,Energy,3,0,0,0,0,0,0,0,0,1,1,1
+TFC,Truist Financial Corporation,Financial Services,9,0,1,0,1,1,1,1,1,1,1,2
+THC,TENET HEALTHCARE CORP,Healthcare,4,0,0,0,0,0,1,1,1,1,0,0
+PCAR,PACCAR Inc,Industrials,2,0,0,0,0,0,0,0,0,1,1,0
+PSA,Public Storage,Real Estate,6,0,0,0,0,1,0,2,1,1,1,1
+CRM,"Salesforce, Inc.",Technology,3,0,0,1,0,0,1,0,0,0,1,0
+CEG,Constellation Energy Corporation,Utilities,5,0,0,0,0,0,0,1,1,1,1,1
+DFS,Discover Financial Services,,6,1,0,1,0,0,1,1,1,1,0,0
+LYB,LyondellBasell Industries N.V.,Basic Materials,8,0,0,1,1,0,1,1,1,1,1,1
+META,"Meta Platforms, Inc.",Communication Services,7,0,0,0,0,1,1,1,1,1,2,1
+MAR,"Marriott International, Inc.",Consumer Cyclical,10,0,1,1,1,1,1,1,1,1,1,1
+MKC,"McCormick & Company, Incorporated",Consumer Defensive,3,0,0,1,0,0,0,1,0,0,0,1
+EQT,EQT Corporation,Energy,6,0,0,0,0,0,1,1,1,1,1,1
+LNC,LINCOLN NATIONAL CORP,Financial Services,7,0,1,1,1,1,1,1,1,0,0,0
+LH,Labcorp Holdings Inc.,Healthcare,3,0,0,0,0,0,0,0,0,1,1,1
+LMT,Lockheed Martin Corporation,Industrials,7,0,1,0,1,0,1,1,1,0,1,2
+UDR,"UDR, Inc.",Real Estate,8,0,0,0,1,1,1,1,1,1,2,1
+SNPS,"Synopsys, Inc.",Technology,5,0,0,0,0,0,0,1,1,1,1,1
+AES,The AES Corporation,Utilities,9,1,1,1,1,1,0,2,1,1,1,0
+K,Kellanova,,5,1,1,1,1,0,0,0,0,0,1,0
+STLD,"Steel Dynamics, Inc.",Basic Materials,1,0,0,0,0,0,0,1,0,0,0,0
+LYV,"Live Nation Entertainment, Inc.",Communication Services,0,0,0,0,0,0,0,0,0,0,0,0
+GME,GameStop Corp.,Consumer Cyclical,0,0,0,0,0,0,0,0,0,0,0,0
+CHD,"Church & Dwight Co., Inc.",Consumer Defensive,6,1,1,0,0,0,0,0,1,1,1,1
+WMB,"The Williams Companies, Inc.",Energy,6,0,0,0,0,1,1,1,1,1,1,0
+AXP,American Express Company,Financial Services,3,0,0,0,0,0,0,1,0,0,1,1
+IQV,IQVIA Holdings Inc.,Healthcare,9,1,0,0,1,1,1,1,1,1,1,1
+EMR,Emerson Electric Co.,Industrials,7,0,0,0,1,1,1,1,1,1,0,1
+EQR,Equity Residential,Real Estate,9,1,1,1,1,2,0,1,1,1,1,0
+INTC,Intel Corporation,Technology,1,1,0,0,0,0,0,0,0,0,0,0
+EIX,Edison International,Utilities,0,0,0,0,0,0,0,0,0,0,0,0
+SRCL,STERICYCLE INC,,3,0,0,0,0,0,1,2,0,2,0,0
+APD,"Air Products and Chemicals, Inc.",Basic Materials,3,0,0,0,0,0,1,0,1,0,0,1
+GOOGL,Alphabet Inc.,Communication Services,4,0,2,1,0,0,0,1,0,0,0,1
+CZR,"Caesars Entertainment, Inc.",Consumer Cyclical,4,0,0,0,0,0,0,1,0,1,1,1
+SYY,Sysco Corporation,Consumer Defensive,8,0,0,0,1,1,2,4,1,1,1,1
+MUR,MURPHY OIL CORP,Energy,8,0,0,0,1,1,1,1,1,1,1,1
+CME,CME Group Inc.,Financial Services,4,0,0,0,0,0,1,1,1,1,0,0
+HCA,"HCA Healthcare, Inc.",Healthcare,8,0,0,0,1,1,1,1,1,1,1,1
+ROK,"Rockwell Automation, Inc.",Industrials,10,1,1,0,1,1,1,1,1,1,1,1
+ARE,"Alexandria Real Estate Equities, Inc.",Real Estate,9,0,0,1,1,1,1,1,1,1,1,1
+FICO,Fair Isaac Corporation,Technology,0,0,0,0,0,0,0,0,0,0,0,0
+NRG,"NRG Energy, Inc.",Utilities,9,1,2,1,0,1,1,1,1,2,0,1
+XLNX,XILINX INC,,5,1,1,1,0,1,1,0,0,0,0,0
+CE,Celanese Corp,Basic Materials,1,0,0,0,0,0,1,0,0,0,0,0
+MTCH,"Match Group, Inc.",Communication Services,2,0,0,0,0,0,0,0,1,0,0,1
+AMCR,Amcor plc,Consumer Cyclical,10,1,2,2,2,2,1,0,2,3,2,3
+LW,"Lamb Weston Holdings, Inc.",Consumer Defensive,3,0,0,0,0,1,1,1,0,0,0,0
+CVX,Chevron Corporation,Energy,1,0,0,0,0,0,0,1,0,0,0,0
+STT,State Street Corporation,Financial Services,7,0,1,0,1,1,0,1,1,0,1,2
+PFE,Pfizer Inc.,Healthcare,8,0,1,1,1,0,0,1,1,1,1,1
+FLS,FLOWSERVE CORP,Industrials,6,0,0,0,1,1,1,1,0,0,1,1
+CSGP,"CoStar Group, Inc.",Real Estate,3,0,0,0,0,0,0,0,1,1,0,1
+TRMB,Trimble Inc.,Technology,4,0,0,0,0,0,0,1,1,1,1,0
+ATO,Atmos Energy Corporation,Utilities,1,0,0,0,0,0,0,0,0,0,0,1
+PLL,PALL CORP,,0,0,0,0,0,0,0,0,0,0,0,0
+SHW,The Sherwin-Williams Company,Basic Materials,5,0,0,0,0,0,1,1,1,0,1,1
+TKO,"TKO Group Holdings, Inc.",Communication Services,0,0,0,0,0,0,0,0,0,0,0,0
+HD,"The Home Depot, Inc.",Consumer Cyclical,10,1,1,1,1,1,1,1,1,1,1,0
+KO,The Coca-Cola Company,Consumer Defensive,5,0,1,1,0,1,1,0,1,0,0,0
+RRC,RANGE RESOURCES CORP,Energy,2,0,0,0,0,0,0,0,0,1,0,3
+NDAQ,"Nasdaq, Inc.",Financial Services,6,0,0,1,1,0,1,0,1,1,0,1
+XRAY,DENTSPLY SIRONA Inc.,Healthcare,10,0,1,1,1,1,1,1,1,1,1,1
+PNR,Pentair plc,Industrials,10,0,1,1,1,1,1,1,1,1,1,1
+MAC,MACERICH CO,Real Estate,9,1,0,1,1,1,1,0,1,1,1,1
+AAPL,Apple Inc.,Technology,11,1,1,1,1,1,1,1,1,1,1,1
+AEE,Ameren Corporation,Utilities,5,0,0,0,0,0,2,0,1,2,1,2
+FL,"FOOT LOCKER, INC.",,1,0,0,0,0,0,0,0,0,1,0,0
+PPG,"PPG Industries, Inc.",Basic Materials,4,0,0,0,0,0,0,0,1,1,1,1
+FOXA,Fox Corporation,Communication Services,6,0,0,0,0,0,1,1,1,1,1,1
+PENN,"PENN Entertainment, Inc.",Consumer Cyclical,6,0,0,0,0,0,1,1,1,1,1,1
+WMT,Walmart Inc.,Consumer Defensive,6,1,1,1,1,1,0,0,0,0,0,1
+FTI,TechnipFMC plc,Energy,0,0,0,0,0,0,0,0,0,0,0,0
+TROW,"T. Rowe Price Group, Inc.",Financial Services,9,0,2,0,1,1,1,1,1,1,1,1
+ZBH,"Zimmer Biomet Holdings, Inc.",Healthcare,11,1,1,1,1,1,1,1,1,1,1,1
+J,Jacobs Solutions Inc.,Industrials,6,0,1,0,0,0,0,1,1,1,1,1
+EXR,Extra Space Storage Inc.,Real Estate,3,0,0,0,0,0,0,0,0,1,1,1
+ADI,"Analog Devices, Inc.",Technology,3,0,0,0,0,1,1,0,0,0,1,0
+LNT,Alliant Energy Corporation,Utilities,0,0,0,0,0,0,0,0,0,0,0,0
+BF.B,Brown-Forman Corporation,,9,0,1,0,1,1,1,1,1,1,1,1
+ECL,Ecolab Inc.,Basic Materials,6,0,0,0,0,1,1,1,0,1,1,1
+OMC,Omnicom Group Inc.,Communication Services,4,0,0,0,0,1,1,0,0,1,1,0
+MAT,MATTEL INC /DE/,Consumer Cyclical,4,0,0,0,0,0,1,1,1,1,0,0
+EL,The Estée Lauder Companies Inc.,Consumer Defensive,8,0,2,0,0,1,1,1,1,2,1,1
+NBR,NABORS INDUSTRIES LTD,Energy,6,0,0,0,0,0,1,1,1,1,1,1
+BK,The Bank of New York Mellon Corporation,Financial Services,11,1,1,1,1,1,1,1,1,1,1,2
+TFX,TELEFLEX INC,Healthcare,7,0,0,0,0,1,1,1,1,1,1,1
+XYL,Xylem Inc.,Industrials,11,1,1,1,1,1,1,1,1,1,1,2
+HST,"Host Hotels & Resorts, Inc.",Real Estate,7,0,0,0,1,0,2,1,1,1,1,1
+BR,"Broadridge Financial Solutions, Inc.",Technology,5,0,0,0,0,0,1,1,1,1,1,0
+EXC,Exelon Corporation,Utilities,2,0,0,0,0,0,0,0,0,1,1,0
+HES,Hess Corporation,,2,0,1,0,0,1,0,0,0,0,0,0
+CF,"CF Industries Holdings, Inc.",Basic Materials,3,0,1,0,0,0,1,0,0,0,1,0
+CMCSA,Comcast Corporation,Communication Services,2,0,0,0,0,0,0,1,0,0,0,1
+HOG,"HARLEY-DAVIDSON, INC.",Consumer Cyclical,6,0,0,1,1,1,1,1,1,0,0,0
+KVUE,Kenvue Inc.,Consumer Defensive,0,0,0,0,0,0,0,0,0,0,0,0
+HP,"Helmerich & Payne, Inc.",Energy,5,0,0,0,0,0,0,1,1,1,1,1
+CBOE,"Cboe Global Markets, Inc.",Financial Services,7,0,0,0,0,1,1,1,1,1,1,1
+RVTY,"Revvity, Inc.",Healthcare,5,0,0,0,0,0,1,1,2,1,0,1
+IEX,IDEX Corporation,Industrials,4,0,0,0,2,0,2,0,2,0,2,0
+SPG,"Simon Property Group, Inc.",Real Estate,1,0,0,0,0,0,1,0,0,0,0,0
+VNT,Vontier Corp,Technology,5,0,0,0,0,0,0,1,1,1,1,2
+XEL,Xcel Energy Inc.,Utilities,10,1,1,1,1,1,1,1,1,1,0,1
+POM,Exelon Corp,,4,0,0,1,0,0,0,0,0,1,1,1
+VMC,Vulcan Materials Company,Basic Materials,7,0,0,0,0,1,1,1,1,1,1,1
+NWSA,News Corporation,Communication Services,4,0,0,0,0,0,0,2,0,1,1,1
+GPC,Genuine Parts Company,Consumer Cyclical,6,0,0,1,0,1,0,1,1,1,1,0
+STZ,"Constellation Brands, Inc.",Consumer Defensive,5,0,0,0,0,1,1,0,2,2,0,3
+EOG,"EOG Resources, Inc.",Energy,8,0,0,1,1,1,1,1,1,1,1,0
+JPM,JPMorgan Chase & Co.,Financial Services,11,1,1,1,1,1,1,1,2,2,1,1
+VRTX,Vertex Pharmaceuticals Incorporated,Healthcare,0,0,0,0,0,0,0,0,0,0,0,0
+GE,General Electric Company,Industrials,6,0,0,0,0,0,1,1,1,1,1,1
+SLG,SL GREEN REALTY CORP,Real Estate,10,0,1,1,1,1,1,1,1,1,1,1
+ADSK,"Autodesk, Inc.",Technology,10,1,0,1,1,1,1,1,1,1,1,1
+SRE,Sempra,Utilities,5,1,1,0,0,0,0,0,0,1,1,1
+CMA,COMERICA INC,,7,0,0,1,1,1,1,1,1,1,0,0
+FCX,Freeport-McMoRan Inc.,Basic Materials,11,1,1,2,2,3,3,3,3,2,2,2
+TMUS,"T-Mobile US, Inc.",Communication Services,4,0,0,0,0,0,0,1,1,0,1,1
+ETSY,ETSY INC,Consumer Cyclical,9,0,1,1,1,1,1,1,1,1,1,0
+KR,The Kroger Co.,Consumer Defensive,10,1,1,1,1,1,1,1,1,1,1,0
+VLO,Valero Energy Corporation,Energy,7,0,0,0,0,2,1,2,2,1,1,1
+MTB,M&T Bank Corporation,Financial Services,0,0,0,0,0,0,0,0,0,0,0,0
+DXCM,"DexCom, Inc.",Healthcare,6,0,0,0,0,0,1,1,1,1,1,1
+GD,General Dynamics Corporation,Industrials,5,0,0,1,0,0,2,0,2,0,2,1
+VNO,VORNADO REALTY TRUST,Real Estate,5,1,0,0,0,0,0,0,1,1,1,1
+FIS,"Fidelity National Information Services, Inc.",Technology,0,0,0,0,0,0,0,0,0,0,0,0
+AEP,"American Electric Power Company, Inc.",Utilities,6,1,0,0,0,0,1,0,2,1,1,1
+WCG,"WELLCARE HEALTH PLANS, INC.",,0,0,0,0,0,0,0,0,0,0,0,0
+DOW,Dow Inc.,Basic Materials,7,1,0,0,1,0,1,0,1,1,1,1
+DIS,The Walt Disney Company,Communication Services,7,0,0,1,0,0,1,1,1,1,1,1
+ABNB,"Airbnb, Inc.",Consumer Cyclical,3,0,0,0,0,0,0,0,1,0,1,1
+CL,Colgate-Palmolive Company,Consumer Defensive,4,0,0,1,0,0,0,0,0,1,1,1
+OXY,Occidental Petroleum Corporation,Energy,8,0,0,0,1,1,1,1,3,2,2,1
+EG,"Everest Group, Ltd.",Financial Services,0,0,0,0,0,0,0,0,0,0,0,0
+ALGN,"Align Technology, Inc.",Healthcare,0,0,0,0,0,0,0,0,0,0,0,0
+AAL,American Airlines Group Inc.,Industrials,10,1,1,1,1,1,0,1,1,1,1,1
+CPT,Camden Property Trust,Real Estate,5,0,0,0,0,0,0,1,1,1,1,1
+TXN,Texas Instruments Incorporated,Technology,1,0,0,0,0,0,0,0,0,0,0,1
+VST,Vistra Corp.,Utilities,9,0,0,1,1,1,2,1,2,1,1,1
+IPG,"The Interpublic Group of Companies, Inc.",,3,0,0,0,0,0,0,1,2,1,0,0
+NEM,Newmont Corporation,Basic Materials,11,1,1,1,1,1,1,1,1,1,1,1
+GOOG,Alphabet Inc.,Communication Services,3,0,2,1,0,0,0,0,0,0,0,1
+ULTA,"Ulta Beauty, Inc.",Consumer Cyclical,6,0,0,0,0,0,1,1,1,1,1,1
+MO,"Altria Group, Inc.",Consumer Defensive,7,1,1,1,1,1,0,0,0,0,1,1
+PSX,Phillips 66,Energy,1,0,0,1,0,0,0,0,0,0,0,0
+AON,Aon plc,Financial Services,0,0,0,0,0,0,0,0,0,0,0,0
+VTRS,Viatris Inc.,Healthcare,6,0,0,0,0,0,1,1,1,1,1,1
+EFX,Equifax Inc.,Industrials,6,0,1,0,1,0,0,1,1,1,1,0
+CBRE,"CBRE Group, Inc.",Real Estate,11,1,1,1,1,1,1,1,1,1,1,2
+UBER,"Uber Technologies, Inc.",Technology,5,0,0,0,0,1,1,0,1,0,1,1
+SO,The Southern Company,Utilities,1,0,0,1,0,0,0,0,0,0,0,0
+NLSN,Nielsen Holdings plc,,1,1,0,0,0,0,0,0,0,0,0,0
+ALB,Albemarle Corporation,Basic Materials,10,0,1,1,1,1,1,1,1,1,1,2
+NFLX,"Netflix, Inc.",Communication Services,7,0,0,0,0,1,1,1,1,1,1,1
+WSM,"Williams-Sonoma, Inc.",Consumer Cyclical,3,0,0,0,1,0,0,0,0,0,1,1
+TGT,Target Corporation,Consumer Defensive,9,1,1,1,0,2,1,1,1,0,2,1
+HAL,Halliburton Company,Energy,9,1,1,1,1,1,1,1,1,1,0,0
+PRU,"Prudential Financial, Inc.",Financial Services,5,1,1,1,0,1,0,0,1,0,0,0
+HOLX,"Hologic, Inc.",Healthcare,7,0,0,0,0,1,1,1,1,1,1,1
+DOV,Dover Corporation,Industrials,0,0,0,0,0,0,0,0,0,0,0,0
+AIV,APARTMENT INVESTMENT & MANAGEMENT CO,Real Estate,4,0,0,0,0,0,0,1,1,1,1,0
+FSLR,"First Solar, Inc.",Technology,9,0,1,0,1,1,1,1,1,1,1,1
+DUK,Duke Energy Corporation,Utilities,4,0,0,0,1,0,0,0,1,0,1,1
+MMC,"Marsh & McLennan Companies, Inc.",,5,0,0,0,1,0,1,0,0,1,1,1
+MOS,The Mosaic Company,Basic Materials,6,1,0,1,0,1,0,1,0,0,1,1
+TGNA,TEGNA INC,Communication Services,1,0,0,0,0,0,0,1,0,0,0,0
+PKG,Packaging Corporation of America,Consumer Cyclical,9,0,0,1,1,1,1,1,1,1,1,1
+GIS,"General Mills, Inc.",Consumer Defensive,5,0,1,0,0,0,0,1,1,1,0,1
+APA,APA Corporation,Energy,10,1,1,1,0,1,1,1,1,1,1,1
+ACGL,Arch Capital Group Ltd.,Financial Services,7,0,0,0,0,1,1,1,1,1,1,1
+ABT,Abbott Laboratories,Healthcare,11,1,1,2,1,1,1,1,1,1,1,1
+CHRW,"C.H. Robinson Worldwide, Inc.",Industrials,0,0,0,0,0,0,0,0,0,0,0,0
+KIM,Kimco Realty Corporation,Real Estate,1,1,0,0,0,0,0,0,0,0,0,0
+ZBRA,Zebra Technologies Corporation,Technology,2,0,0,0,0,0,0,0,1,0,0,1
+NEE,"NextEra Energy, Inc.",Utilities,3,0,0,0,0,0,4,0,1,2,0,0
+PXD,PIONEER NATURAL RESOURCES CO,,0,0,0,0,0,0,0,0,0,0,0,0
+IFF,International Flavors & Fragrances Inc.,Basic Materials,10,1,0,1,1,1,1,1,1,1,1,1
+LUMN,"Lumen Technologies, Inc.",Communication Services,0,0,0,0,0,0,0,0,0,0,0,0
+BKNG,Booking Holdings Inc.,Consumer Cyclical,8,0,0,0,1,1,1,1,2,1,1,1
+ADM,Archer-Daniels-Midland Company,Consumer Defensive,10,0,1,1,1,1,1,1,1,1,1,1
+FANG,"Diamondback Energy, Inc.",Energy,2,0,0,1,1,0,0,0,0,0,0,0
+FDS,FactSet Research Systems Inc.,Financial Services,2,0,0,0,0,0,0,0,0,1,0,1
+GILD,"Gilead Sciences, Inc.",Healthcare,11,1,1,1,1,1,1,1,1,1,1,1
+AOS,A. O. Smith Corporation,Industrials,5,0,0,0,1,0,1,0,1,0,1,1
+WY,Weyerhaeuser Company,Real Estate,0,0,0,0,0,0,0,0,0,0,0,0
+PAYC,"Paycom Software, Inc.",Technology,5,0,0,0,0,0,0,1,1,1,1,1
+EVRG,"Evergy, Inc.",Utilities,6,0,0,0,1,0,0,1,2,2,1,1
+WBA,"Walgreens Boots Alliance, Inc.",,6,0,0,0,0,1,1,1,1,0,1,1
+DD,"DuPont de Nemours, Inc.",Basic Materials,7,0,0,1,0,1,0,1,1,1,1,1
+NWS,NEWS CORP,Communication Services,5,0,0,0,0,0,0,1,1,1,1,1
+TJX,"The TJX Companies, Inc.",Consumer Cyclical,5,0,1,1,1,1,1,0,0,0,0,0
+KHC,The Kraft Heinz Company,Consumer Defensive,6,0,1,0,0,1,1,1,0,2,2,0
+TRGP,Targa Resources Corp.,Energy,0,0,0,0,0,0,0,0,0,0,0,0
+AJG,Arthur J. Gallagher & Co.,Financial Services,6,0,0,0,0,1,0,1,1,1,1,1
+REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,5,1,1,0,0,0,0,0,0,1,1,1
+ETN,Eaton Corporation plc,Industrials,0,0,0,0,0,0,0,0,0,0,0,0
+O,Realty Income Corporation,Real Estate,6,0,0,0,0,0,1,1,1,1,1,1
+CTSH,Cognizant Technology Solutions Corporation,Technology,5,0,0,0,0,0,0,1,1,1,1,1
+PNW,Pinnacle West Capital Corporation,Utilities,4,1,1,0,0,0,0,0,0,1,1,0
+ANSS,"ANSYS, Inc.",,2,0,0,0,0,0,0,0,1,1,0,0
+MLM,"Martin Marietta Materials, Inc.",Basic Materials,10,0,1,1,1,1,1,1,1,1,1,1
+VZ,Verizon Communications Inc.,Communication Services,9,0,0,1,1,1,1,1,1,1,1,1
+DECK,Deckers Outdoor Corporation,Consumer Cyclical,4,0,0,0,0,1,0,1,1,0,0,1
+COTY,COTY INC.,Consumer Defensive,7,0,0,0,1,1,0,1,1,1,1,1
+VAL,Valaris Ltd,Energy,6,0,0,0,0,0,1,1,1,1,1,1
+FITB,Fifth Third Bancorp,Financial Services,6,0,0,0,0,1,1,1,1,1,0,1
+ABBV,AbbVie Inc.,Healthcare,5,0,0,0,0,0,1,1,1,1,0,1
+TT,Trane Technologies plc,Industrials,8,0,0,0,1,1,1,1,1,1,1,1
+ESS,"Essex Property Trust, Inc.",Real Estate,8,0,0,0,1,1,1,1,1,1,1,1
+MCHP,Microchip Technology Incorporated,Technology,0,0,0,0,0,0,0,0,0,0,0,0
+PCG,PG&E Corporation,Utilities,6,0,0,0,0,0,1,1,1,1,1,1
+MNK,Keenova Therapeutics plc,,3,0,0,0,0,0,1,0,1,0,1,0
+CTVA,"Corteva, Inc.",Basic Materials,6,0,0,0,0,0,1,1,1,1,1,1
+TTWO,"Take-Two Interactive Software, Inc.",Communication Services,1,0,0,0,0,0,0,0,0,1,0,0
+BBWI,"Bath & Body Works, Inc.",Consumer Cyclical,4,0,0,0,0,0,0,0,1,1,1,1
+PEP,"PepsiCo, Inc.",Consumer Defensive,7,1,1,1,1,1,0,0,0,0,1,1
+CNX,CNX Resources Corp,Energy,9,1,1,1,1,1,1,1,1,1,0,0
+PGR,The Progressive Corporation,Financial Services,5,0,0,0,0,0,0,1,1,1,1,1
+BMY,Bristol-Myers Squibb Company,Healthcare,6,0,0,0,1,0,1,1,0,1,1,2
+CTAS,Cintas Corporation,Industrials,6,0,0,0,0,0,1,1,1,1,1,1
+DOC,"Healthpeak Properties, Inc.",Real Estate,11,1,1,1,1,1,1,1,1,1,1,1
+WDAY,"Workday, Inc.",Technology,7,1,0,1,0,1,0,1,0,1,1,1
+CNP,"CenterPoint Energy, Inc.",Utilities,4,0,1,1,0,0,0,0,1,1,0,0
+ETFC,E TRADE FINANCIAL CORP,,0,0,0,0,0,0,0,0,0,0,0,0
+NUE,Nucor Corporation,Basic Materials,3,0,0,1,0,0,0,0,0,1,1,0
+CHTR,"Charter Communications, Inc.",Communication Services,1,0,0,0,0,1,0,0,0,0,0,0
+KSS,KOHLS Corp,Consumer Cyclical,5,0,0,0,0,0,0,1,1,1,1,1
+NWL,NEWELL BRANDS INC.,Consumer Defensive,1,0,0,0,0,1,0,0,0,0,0,0
+KMI,"Kinder Morgan, Inc.",Energy,9,0,0,1,1,1,1,1,1,1,1,1
+KKR,KKR & Co. Inc.,Financial Services,8,1,0,1,1,0,0,1,1,1,2,1
+TECH,Bio-Techne Corporation,Healthcare,0,0,0,0,0,0,0,0,0,0,0,0
+HWM,Howmet Aerospace Inc.,Industrials,9,0,0,1,1,1,1,1,1,1,1,1
+IRM,Iron Mountain Incorporated,Real Estate,11,1,1,1,1,1,1,1,1,1,1,1
+TDY,Teledyne Technologies Incorporated,Technology,2,0,0,0,0,0,0,1,1,0,0,0
+DTE,DTE Energy Company,Utilities,8,0,1,0,1,1,0,2,2,1,1,1
+ALTR,ALTERA CORP,,0,0,0,0,0,0,0,0,0,0,0,0
+FMC,FMC CORP,Basic Materials,11,1,1,1,1,1,1,1,1,1,1,1
+SIG,SIGNET JEWELERS LTD,Consumer Cyclical,9,0,1,1,1,1,1,0,1,1,1,1
+CAG,"Conagra Brands, Inc.",Consumer Defensive,5,1,1,1,1,0,1,0,0,0,0,0
+DVN,Devon Energy Corporation,Energy,6,0,0,1,0,0,2,1,1,1,1,0
+BHF,"Brighthouse Financial, Inc.",Financial Services,5,0,0,0,0,0,0,1,1,1,1,1
+A,"Agilent Technologies, Inc.",Healthcare,6,1,1,1,0,0,0,0,0,1,1,1
+SNA,Snap-on Incorporated,Industrials,0,0,0,0,0,0,0,0,0,0,0,0
+FRT,Federal Realty Investment Trust,Real Estate,0,0,0,0,0,0,0,0,0,0,0,0
+FTNT,"Fortinet, Inc.",Technology,0,0,0,0,0,0,0,0,0,0,0,0
+PEG,Public Service Enterprise Group Incorporated,Utilities,2,0,0,0,1,0,0,0,0,1,0,0
+PDCO,"PATTERSON COMPANIES, INC.",,1,0,0,0,0,0,0,0,0,0,1,0
+EXPE,"Expedia Group, Inc.",Consumer Cyclical,5,0,0,0,0,0,1,1,0,1,1,1
+HSY,The Hershey Company,Consumer Defensive,11,1,1,1,1,1,2,1,2,1,1,1
+NOV,NOV Inc.,Energy,6,0,0,0,1,0,1,1,1,1,1,0
+PYPL,"PayPal Holdings, Inc.",Financial Services,9,0,0,1,1,1,1,1,1,1,1,1
+RMD,ResMed Inc.,Healthcare,3,0,0,0,0,0,0,0,0,1,1,1
+NDSN,Nordson Corporation,Industrials,0,0,0,0,0,0,0,0,0,0,0,0
+MAA,"Mid-America Apartment Communities, Inc.",Real Estate,7,0,0,0,0,1,1,1,1,1,1,2
+NTAP,"NetApp, Inc.",Technology,6,0,0,0,0,0,1,1,1,1,1,1
+ES,Eversource Energy,Utilities,11,1,1,1,1,1,1,1,1,1,1,1
+JNPR,"Juniper Networks, Inc.",,5,0,1,0,1,0,1,1,1,0,0,0
+DPZ,"Domino's Pizza, Inc.",Consumer Cyclical,5,0,0,0,0,1,0,1,0,1,2,1
+DLTR,"Dollar Tree, Inc.",Consumer Defensive,3,0,0,0,0,0,0,1,2,0,0,2
+RIG,Transocean Ltd.,Energy,7,0,1,0,1,1,1,1,1,0,1,0
+ICE,"Intercontinental Exchange, Inc.",Financial Services,2,0,0,0,0,0,0,0,0,1,0,1
+MTD,Mettler-Toledo International Inc.,Healthcare,10,1,0,1,1,1,1,1,1,1,2,1
+FLR,FLUOR CORP,Industrials,10,1,1,1,1,1,1,1,0,1,1,1
+VTR,"Ventas, Inc.",Real Estate,6,0,0,0,0,1,0,1,2,1,1,1
+PLTR,Palantir Technologies Inc.,Technology,5,0,0,0,0,0,0,1,1,1,1,1
+WEC,"WEC Energy Group, Inc.",Utilities,11,1,1,1,1,1,1,2,2,1,1,1
+SE,Sea Ltd,,4,0,0,0,0,0,0,1,1,1,1,0
+CPRI,Capri Holdings Ltd,Consumer Cyclical,5,0,0,0,0,0,0,1,1,1,1,1
+HRL,Hormel Foods Corporation,Consumer Defensive,6,0,0,0,0,0,1,1,1,1,1,1
+EXE,Expand Energy Corporation,Energy,0,0,0,0,0,0,0,0,0,0,0,0
+WRB,W. R. Berkley Corporation,Financial Services,6,0,0,0,0,0,1,1,1,1,1,1
+ILMN,"ILLUMINA, INC.",Healthcare,6,0,0,0,0,0,3,2,4,4,4,4
+UNP,Union Pacific Corporation,Industrials,2,1,0,0,0,0,0,0,0,0,0,1
+INVH,Invitation Homes Inc.,Real Estate,3,0,0,0,0,0,0,0,0,1,1,1
+AVGO,Broadcom Inc.,Technology,4,1,0,0,0,0,1,0,1,1,0,0
+ETR,Entergy Corporation,Utilities,4,0,0,0,0,0,0,0,1,1,1,1
+CXO,CONCHO RESOURCES INC,,0,0,0,0,0,0,0,0,0,0,0,0
+LKQ,LKQ Corporation,Consumer Cyclical,6,0,0,0,0,0,1,1,1,1,1,1
+KMB,Kimberly-Clark Corporation,Consumer Defensive,10,0,1,1,1,1,1,1,1,1,1,1
+OKE,"ONEOK, Inc.",Energy,11,1,1,2,1,1,1,1,1,1,1,1
+MSCI,MSCI Inc.,Financial Services,2,0,0,0,0,0,0,0,1,1,0,0
+ZTS,Zoetis Inc.,Healthcare,3,0,0,0,0,1,0,0,0,0,1,1
+MAS,Masco Corporation,Industrials,8,1,1,1,1,0,0,0,1,1,1,2
+REG,Regency Centers Corporation,Real Estate,4,0,0,0,1,0,0,0,0,1,1,1
+DELL,Dell Technologies Inc.,Technology,7,0,1,1,0,1,0,1,1,1,1,0
+D,"Dominion Energy, Inc.",Utilities,4,0,0,0,0,1,0,0,2,1,1,0
+VAR,VARIAN MEDICAL SYSTEMS INC,,0,0,0,0,0,0,0,0,0,0,0,0
+CMG,"Chipotle Mexican Grill, Inc.",Consumer Cyclical,4,0,1,0,1,1,1,0,0,0,0,0
+PM,Philip Morris International Inc.,Consumer Defensive,11,1,1,1,2,1,2,2,2,1,1,2
+CTRA,Coterra Energy Inc.,Energy,4,0,0,0,0,0,0,1,1,1,1,0
+BAC,Bank of America Corporation,Financial Services,2,0,0,0,0,0,0,0,0,1,0,3
+PODD,Insulet Corporation,Healthcare,5,0,0,0,0,0,0,1,1,1,1,2
+ADT,Adt Corp,Industrials,4,0,0,0,0,0,0,1,0,1,1,2
+PLD,"Prologis, Inc.",Real Estate,10,1,1,1,1,0,1,1,1,1,1,1
+MSFT,Microsoft Corporation,Technology,11,1,1,1,1,1,1,1,1,1,1,1
+NI,NiSource Inc.,Utilities,11,1,1,1,2,1,1,3,1,2,1,1
+ALXN,"ALEXION PHARMACEUTICALS, INC.",,0,0,0,0,0,0,0,0,0,0,0,0
+PVH,PVH CORP. /DE/,Consumer Cyclical,11,1,1,1,1,1,1,1,1,1,1,1
+DG,Dollar General Corporation,Consumer Defensive,4,0,0,0,0,0,0,0,1,1,1,3
+XOM,Exxon Mobil Corporation,Energy,4,1,0,0,0,0,0,1,1,0,1,0
+PFG,"Principal Financial Group, Inc.",Financial Services,1,0,0,0,0,0,0,0,0,1,0,0
+OGN,Organon & Co.,Healthcare,2,0,0,0,0,0,0,1,1,0,0,0
+URI,"United Rentals, Inc.",Industrials,11,1,1,1,1,1,1,1,1,1,1,1
+AVB,"AvalonBay Communities, Inc.",Real Estate,11,1,1,1,1,1,1,1,1,1,1,1
+CPAY,"Corpay, Inc.",Technology,0,0,0,0,0,0,0,0,0,0,0,0
+AWK,"American Water Works Company, Inc.",Utilities,7,0,1,0,1,0,1,0,1,1,1,1
+TWTR,"TWITTER, INC.",,1,0,0,0,0,0,1,0,0,0,0,0
+LULU,lululemon athletica inc.,Consumer Cyclical,6,0,0,0,0,0,1,1,1,1,1,1
+KDP,Keurig Dr Pepper Inc.,Consumer Defensive,11,1,1,2,1,1,1,1,1,1,1,2
+COP,ConocoPhillips,Energy,10,1,1,2,2,0,2,2,2,2,1,1
+MA,Mastercard Incorporated,Financial Services,5,0,0,1,0,0,0,1,1,0,1,1
+EW,Edwards Lifesciences Corporation,Healthcare,11,1,1,1,1,1,1,1,1,1,1,1
+DE,Deere & Company,Industrials,6,0,0,0,1,1,0,1,0,1,1,1
+WELL,Welltower Inc.,Real Estate,11,1,1,1,1,1,1,1,1,1,1,1
+NOW,"ServiceNow, Inc.",Technology,0,0,0,0,0,0,0,0,0,0,0,0
+FE,FirstEnergy Corp.,Utilities,4,0,0,0,0,0,0,0,1,1,1,1
+INFO,IHS Markit Ltd.,,2,1,1,0,0,0,0,0,0,0,0,0
+DRI,"Darden Restaurants, Inc.",Consumer Cyclical,2,0,0,0,0,0,0,0,0,0,2,2
+BG,Bunge Global SA,Consumer Defensive,0,0,0,0,0,0,0,0,0,0,0,0
+BKR,Baker Hughes Company,Energy,8,0,0,0,1,1,1,1,1,1,1,1
+AIG,"American International Group, Inc.",Financial Services,10,1,0,1,1,1,1,1,1,1,1,1
+MOH,"Molina Healthcare, Inc.",Healthcare,0,0,0,0,0,0,0,0,0,0,0,0
+AYI,ACUITY INC. (DE),Industrials,5,0,0,0,0,1,1,1,0,1,0,1
+CCI,Crown Castle Inc.,Real Estate,7,0,0,0,1,1,1,0,1,1,1,1
+ROP,"Roper Technologies, Inc.",Technology,0,0,0,0,0,0,0,0,0,0,0,0
+ABMD,ABIOMED INC,,0,0,0,0,0,0,0,0,0,0,0,0
+DHI,"D.R. Horton, Inc.",Consumer Cyclical,4,0,0,0,0,0,0,0,1,1,1,1
+COST,Costco Wholesale Corporation,Consumer Defensive,4,0,0,0,0,1,1,0,1,0,0,3
+TPL,Texas Pacific Land Corporation,Energy,0,0,0,0,0,0,0,0,0,0,0,0
+CFG,"Citizens Financial Group, Inc.",Financial Services,7,0,0,0,1,0,1,1,1,1,1,1
+HSIC,"Henry Schein, Inc.",Healthcare,11,1,1,1,1,1,1,1,1,1,1,1
+GPN,Global Payments Inc.,Industrials,6,0,0,0,0,1,1,2,0,2,2,1
+DLR,"Digital Realty Trust, Inc.",Real Estate,0,0,0,0,0,0,0,0,0,0,0,0
+DXC,DXC Technology Co,Technology,3,0,0,0,0,0,0,1,0,0,1,1
+WYND,Travel & Leisure Co.,,5,0,1,0,0,0,0,0,1,1,1,1
+TPR,"Tapestry, Inc.",Consumer Cyclical,7,0,0,0,0,1,1,1,1,1,1,1
+TAP,Molson Coors Beverage Company,Consumer Defensive,10,1,1,0,2,2,1,1,1,1,1,1
+AIZ,"Assurant, Inc.",Financial Services,3,0,0,0,0,0,1,0,0,0,1,1
+CNC,Centene Corporation,Healthcare,6,0,0,0,0,0,1,1,1,1,1,1
+XRX,Xerox Holdings Corp,Industrials,10,1,1,1,0,1,1,1,1,2,1,1
+VICI,VICI Properties Inc.,Real Estate,5,0,0,0,0,0,0,1,2,1,1,1
+KEYS,"Keysight Technologies, Inc.",Technology,7,0,0,0,0,1,1,1,1,1,1,1
+DISH,DISH Network CORP,,1,0,1,0,0,0,0,0,0,0,0,0
+FOSL,"Fossil Group, Inc.",Consumer Cyclical,0,0,0,0,0,0,0,0,0,0,0,0
+CLX,The Clorox Company,Consumer Defensive,7,0,0,1,0,1,0,1,1,1,1,1
+BLK,"BlackRock, Inc.",Financial Services,2,0,0,0,0,0,0,1,0,0,0,2
+LLY,Eli Lilly and Company,Healthcare,8,0,1,1,1,1,0,1,1,1,1,0
+UPS,"United Parcel Service, Inc.",Industrials,1,0,0,0,0,0,1,0,0,0,0,0
+AMT,American Tower Corporation,Real Estate,1,0,0,0,0,0,0,0,0,0,0,1
+NXPI,NXP Semiconductors N.V.,Technology,0,0,0,0,0,0,0,0,0,0,0,0
+HFC,HollyFrontier Corp,,10,0,1,1,1,1,1,1,1,1,1,1
+MBC,"MasterBrand, Inc.",Consumer Cyclical,3,0,0,0,0,0,0,0,1,1,1,0
+SJM,The J. M. Smucker Company,Consumer Defensive,11,1,1,1,1,1,1,1,1,1,1,1
+SYF,Synchrony Financial,Financial Services,9,0,0,1,1,1,1,1,1,1,1,1
+CI,The Cigna Group,Healthcare,10,0,1,1,1,1,1,1,1,1,1,1
+RHI,ROBERT HALF INC.,Industrials,1,0,0,0,0,0,0,0,0,0,1,0
+SBAC,SBA Communications Corporation,Real Estate,7,0,0,0,0,1,1,1,1,1,1,1
+KLAC,KLA Corporation,Technology,5,0,0,1,1,0,1,0,0,0,1,1
+FI,"Fiserv, Inc.",,5,0,0,0,0,0,1,1,1,1,0,2
+SW,Smurfit Westrock Plc,Consumer Cyclical,11,1,1,1,1,1,1,1,1,1,1,1
+MNST,Monster Beverage Corporation,Consumer Defensive,2,0,0,0,0,0,0,0,0,1,1,0
+NAVI,NAVIENT CORP,Financial Services,0,0,0,0,0,0,0,0,0,0,0,0
+HUM,Humana Inc.,Healthcare,2,0,0,0,1,1,0,0,0,0,0,0
+ALK,"ALASKA AIR GROUP, INC.",Industrials,7,0,0,1,1,1,0,1,1,1,1,0
+EPAM,"EPAM Systems, Inc.",Technology,0,0,0,0,0,0,0,0,0,0,0,0
+HBI,Hanesbrands Inc.,,0,0,0,0,0,0,0,0,0,0,0,0
+ROL,"Rollins, Inc.",Consumer Cyclical,6,0,0,0,0,0,1,1,1,1,1,1
+PG,The Procter & Gamble Company,Consumer Defensive,8,1,1,1,1,1,1,0,1,1,0,0
+V,Visa Inc.,Financial Services,11,1,1,1,1,1,1,1,1,1,1,1
+MCK,McKesson Corporation,Healthcare,1,0,0,0,0,0,0,0,0,0,1,0
+CAT,Caterpillar Inc.,Industrials,0,0,0,0,0,0,0,0,0,0,0,0
+CSCO,"Cisco Systems, Inc.",Technology,7,1,1,1,1,1,0,1,0,0,1,0
+DRE,DUKE REALTY CORP,,0,0,0,0,0,0,0,0,0,0,0,0
+HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,9,1,1,1,0,1,1,1,1,0,1,1
+AMG,"AFFILIATED MANAGERS GROUP, INC.",Financial Services,0,0,0,0,0,0,0,0,0,0,0,0
+GEHC,GE HealthCare Technologies Inc.,Healthcare,4,0,0,0,0,0,0,0,1,1,1,1
+SWK,"Stanley Black & Decker, Inc.",Industrials,0,0,0,0,0,0,0,0,0,0,0,0
+JBL,Jabil Inc.,Technology,8,1,1,0,0,1,0,1,1,1,1,1
+CTLT,"Catalent, Inc.",,2,0,0,0,0,1,0,0,0,1,0,0
+GT,GOODYEAR TIRE & RUBBER CO /OH/,Consumer Cyclical,6,0,0,0,0,0,1,1,1,1,1,1
+GL,Globe Life Inc.,Financial Services,7,0,0,0,1,1,0,2,2,2,2,2
+UHS,"Universal Health Services, Inc.",Healthcare,1,0,0,0,0,0,0,0,0,0,0,1
+GEV,GE Vernova Inc.,Industrials,3,0,0,0,0,0,0,0,0,2,1,1
+GRMN,Garmin Ltd.,Technology,8,0,1,0,0,1,1,1,1,1,1,1
+MRO,MARATHON OIL CORP,,0,0,0,0,0,0,0,0,0,0,0,0
+OI,"O-I Glass, Inc. /DE/",Consumer Cyclical,3,0,0,1,0,0,0,1,0,1,0,0
+MKTX,MarketAxess Holdings Inc.,Financial Services,6,0,0,0,0,1,1,1,1,0,1,1
+BDX,"Becton, Dickinson and Company",Healthcare,3,0,1,0,0,0,0,0,0,1,1,0
+FDX,FedEx Corporation,Industrials,11,1,1,1,1,1,1,1,1,1,1,1
+AKAM,"Akamai Technologies, Inc.",Technology,6,0,0,0,0,1,1,1,0,2,2,1
+MXIM,MAXIM INTEGRATED PRODUCTS INC,,0,0,0,0,0,0,0,0,0,0,0,0
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,7,0,0,0,0,1,1,1,1,1,1,1
+CB,Chubb Limited,Financial Services,8,0,0,1,1,1,0,1,1,1,1,2
+PRGO,PERRIGO Co plc,Healthcare,5,0,0,0,0,2,1,1,1,2,0,0
+GWW,"W.W. Grainger, Inc.",Industrials,6,0,0,0,0,1,1,1,1,1,1,0
+ORCL,Oracle Corporation,Technology,5,0,0,1,1,0,1,0,1,0,1,0
+ATVI,"Activision Blizzard, Inc.",,3,0,0,0,0,0,1,1,1,0,0,0
+URBN,URBAN OUTFITTERS INC,Consumer Cyclical,2,0,0,0,0,0,0,0,1,0,1,0
+SCHW,The Charles Schwab Corporation,Financial Services,3,0,0,0,0,0,0,1,1,1,0,0
+CVS,CVS Health Corporation,Healthcare,7,1,1,0,1,1,0,1,1,1,0,0
+CMI,Cummins Inc.,Industrials,11,1,1,1,1,1,1,1,1,2,1,1
+INTU,Intuit Inc.,Technology,8,0,0,0,1,1,1,1,1,1,1,1
+VIAB,Viacom Inc.,,3,0,0,0,0,0,0,1,1,1,0,0
+AZO,"AutoZone, Inc.",Consumer Cyclical,0,0,0,0,0,0,0,0,0,0,0,0
+MS,Morgan Stanley,Financial Services,11,1,1,1,1,1,2,2,1,1,1,1
+CAH,"Cardinal Health, Inc.",Healthcare,6,0,0,0,0,0,1,1,1,1,1,1
+PH,Parker-Hannifin Corporation,Industrials,1,0,0,0,0,0,0,0,0,0,0,1
+MSI,"Motorola Solutions, Inc.",Technology,8,0,0,0,1,1,1,1,1,1,1,1
+CERN,CERNER Corp,,0,0,0,0,0,0,0,0,0,0,0,0
+ORLY,"O'Reilly Automotive, Inc.",Consumer Cyclical,2,0,0,0,0,0,0,0,0,0,1,1
+BX,Blackstone Inc.,Financial Services,2,0,0,0,0,0,0,1,0,0,1,0
+TMO,Thermo Fisher Scientific Inc.,Healthcare,9,1,1,1,1,1,1,1,1,1,0,0
+TDG,TransDigm Group Incorporated,Industrials,2,0,0,0,0,0,0,0,0,1,0,1
+SMCI,"Super Micro Computer, Inc.",Technology,0,0,0,0,0,0,0,0,0,0,0,0
+DAY,Dayforce Inc.,,0,0,0,0,0,0,0,0,0,0,0,0
+HAS,"Hasbro, Inc.",Consumer Cyclical,5,0,1,0,0,0,0,0,2,1,1,1
+MCO,Moody's Corporation,Financial Services,4,0,0,0,1,0,1,0,0,1,1,0
+ELV,"Elevance Health, Inc.",Healthcare,5,0,0,0,0,0,0,1,1,1,1,1
+ODFL,"Old Dominion Freight Line, Inc.",Industrials,3,0,0,0,0,0,1,0,1,0,1,0
+TYL,"Tyler Technologies, Inc.",Technology,4,0,0,0,0,1,1,1,1,0,0,0
+TSS,TOTAL SYSTEM SERVICES INC,,0,0,0,0,0,0,0,0,0,0,0,0
+YUM,"Yum! Brands, Inc.",Consumer Cyclical,8,0,0,1,0,1,1,1,1,1,1,1
+BRO,"Brown & Brown, Inc.",Financial Services,0,0,0,0,0,0,0,0,0,0,0,0
+SOLV,Solventum Corporation,Healthcare,2,0,0,0,0,0,0,0,0,0,1,1
+MMM,3M Company,Industrials,5,0,1,0,0,0,1,0,1,0,1,1
+NVDA,NVIDIA Corporation,Technology,10,1,1,0,1,1,1,1,1,1,1,1
+DISCK,"Warner Bros. Discovery, Inc.",,2,0,0,0,0,0,0,0,0,1,1,0
+KMX,"CarMax, Inc.",Consumer Cyclical,5,0,0,0,0,0,0,1,1,1,1,1
+ERIE,Erie Indemnity Company,Financial Services,0,0,0,0,0,0,0,0,0,0,0,0
+WST,"West Pharmaceutical Services, Inc.",Healthcare,0,0,0,0,0,0,0,0,0,0,0,0
+GNRC,Generac Holdings Inc.,Industrials,3,0,0,0,0,0,0,0,0,1,1,1
+PANW,"Palo Alto Networks, Inc.",Technology,0,0,0,0,0,0,0,0,0,0,0,0
+DNB,DUN & BRADSTREET CORP/NW,,5,0,0,0,0,0,1,2,1,1,1,0
+MHK,"Mohawk Industries, Inc.",Consumer Cyclical,8,0,0,1,0,1,1,1,18,3,9,1
+SPGI,S&P Global Inc.,Financial Services,3,0,0,0,0,0,0,1,0,1,0,1
+DGX,Quest Diagnostics Incorporated,Healthcare,11,1,1,1,1,1,1,1,1,1,1,1
+BA,The Boeing Company,Industrials,9,1,1,1,0,2,0,2,1,1,1,1
+CDW,CDW Corporation,Technology,7,0,0,0,0,1,1,1,1,1,1,1
+SIVB,SVB FINANCIAL GROUP,,0,0,0,0,0,0,0,0,0,0,0,0
+NKE,"NIKE, Inc.",Consumer Cyclical,8,1,0,1,1,1,1,1,1,1,0,0
+ALL,The Allstate Corporation,Financial Services,0,0,0,0,0,0,0,0,0,0,0,0
+INCY,Incyte Corporation,Healthcare,6,0,0,0,0,0,1,1,1,1,1,1
+AMTM,"Amentum Holdings, Inc.",Industrials,3,0,0,0,0,0,0,0,0,1,1,1
+WDC,Western Digital Corporation,Technology,7,0,0,0,1,1,0,2,2,1,1,2
+PBCT,"People's United Financial, Inc.",,0,0,0,0,0,0,0,0,0,0,0,0
+SBUX,Starbucks Corporation,Consumer Cyclical,3,0,1,1,0,0,0,0,0,0,0,1
+RF,Regions Financial Corporation,Financial Services,5,1,1,0,1,0,0,0,0,0,1,1
+CRL,"Charles River Laboratories International, Inc.",Healthcare,1,0,0,0,0,0,0,0,0,1,0,0
+FBIN,"Fortune Brands Innovations, Inc.",Industrials,2,0,0,0,0,0,0,0,1,0,1,0
+FTV,Fortive Corporation,Technology,8,0,0,1,0,2,1,1,1,1,1,1
+ENDP,Endo International plc,,6,0,0,0,0,1,1,1,1,1,1,0
+WHR,WHIRLPOOL CORP /DE/,Consumer Cyclical,11,2,2,2,2,2,2,2,2,2,1,2
+GNW,GENWORTH FINANCIAL INC,Financial Services,2,0,0,0,0,0,0,0,0,1,0,3
+BSX,Boston Scientific Corporation,Healthcare,9,1,0,1,1,1,1,1,1,1,2,0
+LHX,"L3Harris Technologies, Inc.",Industrials,4,0,0,0,0,0,1,1,0,1,0,1
+TER,"Teradyne, Inc.",Technology,0,0,0,0,0,0,0,0,0,0,0,0
+QEP,"QEP RESOURCES, INC.",,0,0,0,0,0,0,0,0,0,0,0,0
+AN,"AUTONATION, INC.",Consumer Cyclical,3,0,0,0,0,0,0,1,0,1,1,0
+GS,"The Goldman Sachs Group, Inc.",Financial Services,8,0,0,1,1,1,1,2,1,2,1,0
+ISRG,"Intuitive Surgical, Inc.",Healthcare,7,0,0,0,0,1,1,1,1,1,1,1
+CARR,Carrier Global Corporation,Industrials,3,0,0,0,0,1,1,0,0,0,1,0
+GLW,Corning Incorporated,Technology,2,0,0,0,0,0,0,0,0,1,1,0
+DO,"DIAMOND OFFSHORE DRILLING, INC.",,0,0,0,0,0,0,0,0,0,0,0,0
+AAP,ADVANCE AUTO PARTS INC,Consumer Cyclical,2,0,0,0,1,1,0,0,0,0,0,0
+PNC,"The PNC Financial Services Group, Inc.",Financial Services,2,0,0,0,0,0,0,0,0,1,1,0
+BIIB,Biogen Inc.,Healthcare,11,1,1,1,1,1,1,1,1,1,1,1
+JBHT,"J.B. Hunt Transport Services, Inc.",Industrials,3,0,0,0,0,0,1,0,1,0,2,0
+PTC,PTC Inc.,Technology,0,0,0,0,0,0,0,0,0,0,0,0
+STI,SUNTRUST BANKS INC,,8,0,0,0,1,1,1,1,1,1,1,1
+RCL,Royal Caribbean Cruises Ltd.,Consumer Cyclical,6,0,0,0,1,1,1,1,2,2,0,0
+NTRS,Northern Trust Corporation,Financial Services,7,1,1,1,0,2,0,0,0,1,1,1
+COO,"The Cooper Companies, Inc.",Healthcare,5,0,0,0,0,0,1,0,1,1,1,1
+RSG,"Republic Services, Inc.",Industrials,6,0,0,1,1,1,0,0,0,1,1,1
+HPQ,HP Inc.,Technology,0,0,0,0,0,0,0,0,0,0,0,0
+ADS,"BREAD FINANCIAL HOLDINGS, INC.",,0,0,0,0,0,0,0,0,0,0,0,0
+BALL,Ball Corporation,Consumer Cyclical,3,0,0,1,0,0,0,0,1,0,1,0
+UNM,Unum Group,Financial Services,5,0,0,0,0,1,1,1,1,1,0,0
+MRK,"Merck & Co., Inc.",Healthcare,5,0,0,0,0,0,1,1,0,1,1,2
+AME,"AMETEK, Inc.",Industrials,1,0,0,0,0,0,0,1,0,0,0,0
+ENPH,"Enphase Energy, Inc.",Technology,0,0,0,0,0,0,0,0,0,0,0,0
+FLIR,"Teledyne FLIR, LLC",,0,0,0,0,0,0,0,0,0,0,0,0
+MCD,McDonald's Corporation,Consumer Cyclical,8,0,2,0,1,1,1,0,1,1,1,1
+KEY,KeyCorp,Financial Services,1,0,0,0,0,0,0,0,0,1,0,0
+DVA,DaVita Inc.,Healthcare,5,0,0,0,0,0,0,1,1,1,1,1
+HII,"Huntington Ingalls Industries, Inc.",Industrials,1,0,0,0,0,0,1,0,0,0,0,0
+LDOS,"Leidos Holdings, Inc.",Technology,0,0,0,0,0,0,0,0,0,0,0,0
+TIF,TIFFANY & CO,,2,0,0,0,0,0,0,0,0,0,1,1
+LOW,"Lowe's Companies, Inc.",Consumer Cyclical,11,1,1,1,1,2,3,1,2,2,4,4
+IVZ,Invesco Ltd.,Financial Services,5,0,0,0,0,0,2,1,1,0,1,1
+MDT,Medtronic plc,Healthcare,2,0,0,1,0,1,0,0,0,0,0,0
+DAL,"Delta Air Lines, Inc.",Industrials,5,0,1,1,1,0,0,0,1,0,1,0
+FFIV,"F5, Inc.",Technology,3,0,0,0,0,0,0,0,1,0,1,1
+WRK,WestRock Co,,9,0,1,0,1,1,1,1,1,1,1,1
+NCLH,Norwegian Cruise Line Holdings Ltd.,Consumer Cyclical,7,0,0,0,0,1,2,2,1,2,1,2
+AFL,Aflac Incorporated,Financial Services,5,0,0,0,0,0,0,1,1,1,1,1
+MRNA,"Moderna, Inc.",Healthcare,0,0,0,0,0,0,0,0,0,0,0,0
+HUBB,Hubbell Incorporated,Industrials,0,0,0,0,0,0,0,0,0,0,0,0
+IT,"Gartner, Inc.",Technology,3,0,0,0,0,0,0,0,1,1,0,1
+BBBY,"20230930-DK-Butterfly-1, Inc.",,3,1,1,0,0,0,0,1,0,0,0,0
+SEE,SEALED AIR CORP/DE,Consumer Cyclical,7,0,0,0,1,1,1,1,0,1,1,1
+HBAN,Huntington Bancshares Incorporated,Financial Services,10,0,2,2,1,2,1,1,2,2,2,1
+SYK,Stryker Corporation,Healthcare,7,0,0,0,0,1,1,1,1,1,1,1
+PWR,"Quanta Services, Inc.",Industrials,6,0,0,0,0,0,1,2,1,1,2,2
+CDNS,"Cadence Design Systems, Inc.",Technology,4,0,0,0,0,0,0,0,1,1,1,1
+LM,"LEGG MASON, INC.",,1,1,0,0,0,0,0,0,0,0,0,0
+LEG,LEGGETT & PLATT INC,Consumer Cyclical,3,0,0,0,0,0,1,1,0,0,1,0
+WTW,Willis Towers Watson Public Limited Company,Financial Services,1,0,0,0,0,0,0,0,2,0,0,0
+IDXX,"IDEXX Laboratories, Inc.",Healthcare,5,0,0,1,0,0,1,0,0,1,1,1
+TXT,Textron Inc.,Industrials,8,0,0,0,1,1,1,1,1,1,1,1
+CRWD,"CrowdStrike Holdings, Inc.",Technology,0,0,0,0,0,0,0,0,0,0,0,0
+XEC,CIMAREX ENERGY CO,,4,0,0,0,0,0,0,1,1,1,1,0
+VFC,V F CORP,Consumer Cyclical,7,0,1,0,1,0,1,0,1,1,1,1
+L,Loews Corporation,Financial Services,0,0,0,0,0,0,0,0,0,0,0,0
+COR,"Cencora, Inc.",Healthcare,3,0,0,0,1,1,0,0,0,0,0,1
+IR,Ingersoll Rand Inc.,Industrials,6,0,0,0,0,0,1,1,1,1,1,1
+HPE,Hewlett Packard Enterprise Company,Technology,1,0,0,0,0,0,0,1,0,0,0,0
+JWN,NORDSTROM INC,,11,1,1,1,1,1,1,1,1,1,1,1
+APTV,Aptiv PLC,Consumer Cyclical,6,0,1,0,1,1,1,2,0,0,1,0
+APO,"Apollo Global Management, Inc.",Financial Services,7,0,0,0,0,1,1,1,1,1,1,1
+WAT,Waters Corporation,Healthcare,5,0,0,0,1,0,1,2,1,1,0,0
+CSX,CSX Corporation,Industrials,9,1,1,0,0,1,1,1,1,1,1,2
+MU,"Micron Technology, Inc.",Technology,5,0,1,0,2,0,1,0,0,2,0,2
+F,Ford Motor Company,Consumer Cyclical,8,1,0,0,1,0,1,1,1,1,1,1
+AMP,"Ameriprise Financial, Inc.",Financial Services,2,0,0,0,0,1,1,0,0,0,0,0
+STE,STERIS plc,Healthcare,0,0,0,0,0,0,0,0,0,0,0,0
+FAST,Fastenal Company,Industrials,5,0,0,0,0,0,1,1,1,1,1,0
+ACN,Accenture plc,Technology,10,0,1,1,1,1,1,1,1,1,1,1
+TSCO,Tractor Supply Company,Consumer Cyclical,7,0,0,0,0,1,1,1,1,1,1,1
+COF,Capital One Financial Corporation,Financial Services,8,0,1,1,1,1,0,1,1,1,1,0
+BIO,"BIO-RAD LABORATORIES, INC.",Healthcare,1,0,0,0,0,0,0,0,0,0,0,1
+LII,Lennox International Inc.,Industrials,4,0,0,0,0,0,0,0,1,1,1,1
+VRSN,"VeriSign, Inc.",Technology,0,0,0,0,0,0,0,0,0,0,0,0
+LEN,Lennar Corporation,Consumer Cyclical,2,0,0,0,0,0,0,1,1,0,0,0
+WU,Western Union CO,Financial Services,4,0,0,0,0,0,1,1,1,1,0,0
+JNJ,Johnson & Johnson,Healthcare,6,1,1,0,0,0,0,1,1,1,0,1
+POOL,Pool Corporation,Industrials,2,0,0,0,0,0,0,0,0,1,0,1
+PAYX,"Paychex, Inc.",Technology,4,0,0,0,0,0,1,0,0,1,1,1
+UA,"Under Armour, Inc.",Consumer Cyclical,0,0,0,0,0,0,0,0,0,0,0,0
+CINF,Cincinnati Financial Corporation,Financial Services,4,0,0,0,0,0,0,0,1,1,1,2
+DHR,Danaher Corporation,Healthcare,5,1,0,0,0,0,2,0,1,0,1,1
+PBI,PITNEY BOWES INC /DE/,Industrials,7,1,1,0,1,1,1,0,1,0,1,0
+JKHY,"Jack Henry & Associates, Inc.",Technology,5,0,0,0,0,0,1,1,0,2,1,1
+RL,Ralph Lauren Corporation,Consumer Cyclical,8,0,0,1,0,1,1,1,1,1,1,1
+USB,U.S. Bancorp,Financial Services,7,0,0,0,1,0,1,1,1,1,1,1
+NKTR,NEKTAR THERAPEUTICS,Healthcare,0,0,0,0,0,0,0,0,0,0,0,0
+OTIS,Otis Worldwide Corporation,Industrials,0,0,0,0,0,0,0,0,0,0,0,0
+SEDG,"SOLAREDGE TECHNOLOGIES, INC.",Technology,3,0,0,0,0,0,1,0,0,1,1,0
+TSLA,"Tesla, Inc.",Consumer Cyclical,4,0,0,0,1,1,1,1,0,0,0,0
+WFC,Wells Fargo & Company,Financial Services,2,0,0,0,0,0,1,0,0,1,0,0
+BAX,Baxter International Inc.,Healthcare,9,0,1,1,1,1,1,1,1,1,1,0
+JCI,Johnson Controls International plc,Industrials,7,0,0,0,1,1,2,1,2,2,1,0
+SWKS,"Skyworks Solutions, Inc.",Technology,8,0,0,0,1,1,1,1,1,1,1,1
+EBAY,eBay Inc.,Consumer Cyclical,8,0,0,0,1,1,2,2,1,1,1,1
+BEN,"Franklin Resources, Inc.",Financial Services,2,0,0,0,0,0,1,1,0,0,0,0
+BLDR,"Builders FirstSource, Inc.",Industrials,5,0,0,0,0,0,0,1,1,1,1,1
+APH,Amphenol Corporation,Technology,0,0,0,0,0,0,0,0,0,0,0,0
+DASH,"DoorDash, Inc.",Consumer Cyclical,4,0,0,0,0,0,0,1,1,0,1,1
+TRV,"The Travelers Companies, Inc.",Financial Services,0,0,0,0,0,0,0,0,0,0,0,0
+WM,"Waste Management, Inc.",Industrials,7,0,0,1,0,0,1,1,1,1,1,1
+AMD,"Advanced Micro Devices, Inc.",Technology,6,0,0,0,0,0,2,1,2,1,1,1
+CCL,Carnival Corporation & plc,Consumer Cyclical,11,1,1,1,1,1,1,1,1,1,1,1
+ZION,"ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/",Financial Services,3,0,0,0,0,0,0,0,0,1,2,1
+UAL,"United Airlines Holdings, Inc.",Industrials,2,0,0,0,0,0,0,0,0,1,1,0
+ADBE,Adobe Inc.,Technology,7,1,1,0,1,0,1,1,1,1,0,0
+BBY,"Best Buy Co., Inc.",Consumer Cyclical,10,1,0,1,1,1,1,1,1,1,2,1
+HIG,"The Hartford Insurance Group, Inc.",Financial Services,1,0,0,0,0,0,0,0,0,0,0,1
+WAB,Westinghouse Air Brake Technologies Corporation,Industrials,1,0,0,0,0,0,1,0,0,0,0,0
+TDC,TERADATA CORP /DE/,Technology,8,0,0,1,1,1,0,1,1,1,1,1
+ROST,"Ross Stores, Inc.",Consumer Cyclical,6,0,0,0,0,1,1,1,1,1,1,0
+RJF,"Raymond James Financial, Inc.",Financial Services,0,0,0,0,0,0,0,0,0,0,0,0
+AXON,"Axon Enterprise, Inc.",Industrials,4,0,0,0,0,0,0,1,0,1,1,1
+QCOM,QUALCOMM Incorporated,Technology,6,1,0,1,0,1,0,1,0,0,1,1
+GM,General Motors Company,Consumer Cyclical,3,0,0,0,0,0,0,1,0,1,1,0
+HON,Honeywell International Inc.,Industrials,3,0,0,0,1,0,0,0,1,0,0,2
+IPGP,IPG PHOTONICS CORP,Technology,0,0,0,0,0,0,0,0,0,0,0,0
+LVS,Las Vegas Sands Corp.,Consumer Cyclical,0,0,0,0,0,0,0,0,0,0,0,0
+CPRT,"Copart, Inc.",Industrials,3,0,0,0,0,0,0,0,1,0,1,1
+GEN,Gen Digital Inc.,Technology,7,0,0,1,1,1,1,1,1,1,0,0
+MGM,MGM Resorts International,Consumer Cyclical,10,1,1,2,1,1,1,0,1,1,1,1
+VLTO,Veralto Corporation,Industrials,3,0,0,0,0,0,0,0,0,2,1,1
+ADP,"Automatic Data Processing, Inc.",Technology,1,0,0,0,0,0,0,0,0,0,0,1
+M,"Macy's, Inc.",Consumer Cyclical,6,0,0,0,1,0,1,0,1,1,1,1
+NSC,Norfolk Southern Corporation,Industrials,5,0,0,0,0,0,1,0,1,1,1,1
+GDDY,GoDaddy Inc.,Technology,6,0,0,0,0,0,1,1,1,1,1,1
+PHM,"PulteGroup, Inc.",Consumer Cyclical,7,1,0,0,2,0,0,1,1,1,1,1
+NOC,Northrop Grumman Corporation,Industrials,10,1,1,1,1,1,1,1,1,0,1,1
+IBM,International Business Machines Corporation,Technology,4,0,0,1,1,0,1,0,0,1,0,0
+BWA,BORGWARNER INC,Consumer Cyclical,1,0,0,0,0,0,0,1,0,0,0,0
+RTX,RTX Corporation,Industrials,5,0,0,0,1,0,0,1,1,1,0,1
+LRCX,Lam Research Corporation,Technology,5,0,0,0,0,0,0,1,1,1,1,1
+AVY,Avery Dennison Corporation,Consumer Cyclical,8,0,1,0,0,1,2,1,1,1,2,2
+VRSK,"Verisk Analytics, Inc.",Industrials,11,1,1,1,1,1,1,1,1,1,1,1
+QRVO,"Qorvo, Inc.",Technology,1,0,0,0,0,0,0,0,0,0,1,0
+TRIP,"TripAdvisor, Inc.",Consumer Cyclical,0,0,0,0,0,0,0,0,0,0,0,0
+R,RYDER SYSTEM INC,Industrials,6,0,0,0,0,0,1,1,1,1,1,1
+ANET,Arista Networks Inc,Technology,2,0,0,0,0,0,0,1,0,0,0,1
+ATI,ATI INC,Industrials,9,0,0,1,1,1,1,1,1,1,2,2
+ON,ON Semiconductor Corporation,Technology,11,1,1,1,1,1,1,1,1,1,1,1
+ALLE,Allegion plc,Industrials,0,0,0,0,0,0,0,0,0,0,0,0
+AMAT,"Applied Materials, Inc.",Technology,4,0,1,0,0,1,1,0,0,0,1,0
+MPWR,"Monolithic Power Systems, Inc.",Technology,4,0,0,0,0,0,0,0,1,1,1,2

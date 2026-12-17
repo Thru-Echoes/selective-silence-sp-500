@@ -1,0 +1,74 @@
+{
+ "company_id": "LVS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.sands.com/resources/reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.sands.com/content/uploads/2026/04/Sands-2025-ESG-Report.pdf",
+    "title": "2025 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.sands.com/content/uploads/2025/04/2024-SANDS-ESG-Report.pdf",
+    "title": "2024 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.sands.com/content/uploads/2024/06/LVS-ESG-Report-2023.pdf",
+    "title": "2023 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.sands.com/content/uploads/2023/03/LVS_ESG-Report-2022.pdf",
+    "title": "2022 ESG Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.sands.com/content/uploads/2022/04/LVSC_ESG-Report-2021_spreads.pdf",
+    "title": "2021 ESG Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sands.com/content/uploads/2021/08/2020-sands-esg-report_compressed.pdf",
+    "title": "2020 ESG Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.sands.com/content/uploads/2021/08/2019-sands-esg-report_compressed.pdf",
+    "title": "2019 ESG Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sands.com/content/uploads/2021/08/2018-sands-eco360-annual-report_compressed.pdf",
+    "title": "2018 Sands ECO360 Environmental Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sands.com/content/uploads/2021/08/2017-sands-eco360-annual-report_compressed.pdf",
+    "title": "2017 Sands ECO360 Environmental Progress Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sands.com/content/uploads/2021/08/2016-sands-eco360-annual-report_compressed.pdf",
+    "title": "2016 Sands ECO360 Environmental Report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sands.com/content/uploads/2021/08/2015-sands-eco360-annual-report_compressed.pdf",
+    "title": "2015 Sands ECO360 Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 28493,
+  "output_tokens": 1135,
+  "web_search_calls": 4
+ },
+ "seconds": 24.3,
+ "error": "",
+ "at": "2026-11-19T07:29:57+00:00"
+}

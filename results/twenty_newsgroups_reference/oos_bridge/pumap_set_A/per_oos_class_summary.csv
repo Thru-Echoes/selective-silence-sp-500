@@ -1,0 +1,13 @@
+oos_class_id,oos_class_name,n_docs,n_accepted,accept_rate,dominant_ref_cluster,dominant_ref_cluster_share,dominant_ref_cluster_name
+100,alt.atheism,50,32,0.6400,5,0.5000,soc.religion.christian
+101,comp.os.ms-windows.misc,50,33,0.6600,2,0.6000,comp.graphics
+102,comp.windows.x,50,37,0.7400,2,0.6800,comp.graphics
+103,misc.forsale,50,32,0.6400,2,0.4600,comp.graphics
+104,rec.autos,50,26,0.5200,7,0.3800,sci.space
+105,rec.motorcycles,50,28,0.5600,7,0.3800,sci.space
+106,rec.sport.baseball,50,10,0.2000,0,0.7800,rec.sport.hockey
+107,sci.crypt,50,32,0.6400,1,0.3200,talk.politics.guns
+108,sci.electronics,50,27,0.5400,4,0.3400,comp.sys.ibm.pc.hardware
+109,sci.med,50,26,0.5200,7,0.5000,sci.space
+110,talk.politics.misc,50,36,0.7200,1,0.4200,talk.politics.guns
+111,talk.religion.misc,50,35,0.7000,5,0.6400,soc.religion.christian

@@ -1,0 +1,42 @@
+reader,batch,kind,note,id
+terra,0.0,unclear,p017: Whether tariffs on unspecified environmental goods count without a stated environmental role.,
+terra,0.0,unclear,p028: Whether mandatory public involvement in monument planning always constitutes environmental justice.,
+terra,0.0,unclear,p032: Whether an unexplained reference to gas affecting transaction growth establishes an energy statement.,
+terra,0.0,unclear,p039: Whether semiconductor investment responding to renewable-energy demand counts as a clean-energy statement.,
+terra,1.0,unclear,p001: Whether continued adoption of low-power products implicitly states energy efficiency.,
+terra,1.0,unclear,p021: Whether drilling and well completions alone establish an oil and gas business.,
+terra,1.0,unclear,p026: Whether unspecified utilities imply energy rather than water services.,
+terra,1.0,unclear,p038: Whether supplier environmental risk assessments belong under sustainability_esg.,
+terra,2.0,unclear,p001: Whether dangerous-goods disposal under EHS regulations establishes an environmental pathway.,
+claude,0.0,unclear,"renewable fuels (biofuels) discussed as a commodity-market driver (c070): the clean-energy rule makes them climate and energy, though nothing clean is said",
+claude,0.0,unclear,a coal exit or coal retirement with no emissions language (c055): climate under the transition rule?,
+claude,0.0,unclear,"stance for business services in the clean-energy transition (c038, c047): pro_environmental or neutral?",
+claude,0.0,unclear,wildfires attributed to forest management rather than climate (c006): non_environmental_framing or neutral?,
+claude,0.0,unclear,corporate taglines such as 'operating sustainably' (c075): statement or boilerplate?,
+claude,0.0,unclear,a water-treatment company naming 'clean water' as a capability (c036): ordinary water business or environmental?,
+claude,0.0,unclear,"reference_only for energy items (c023, pipeline-sanctions act named by acronym): the rule is written for environmental items",
+claude,,outside_codebook_passage,PEESA (pipeline sanctions) named only by acronym,dcpd-DCPD-202100672|s1
+claude,,outside_codebook_passage,water-treatment company naming 'clean water' capability: ordinary water business or environmental?,sp500_call_turns|ECL|2020|1.0|t1|s1
+claude,,outside_codebook_passage,award for disaster safety and building-code resilience to natural hazards,rep-2eeb42336d|pg25|s55
+sol,0.0,missing,Conservation finance through sovereign debt relief (p007).,
+sol,0.0,missing,Environmental antimicrobial resistance and agricultural pharmaceutical residues (p012).,
+sol,0.0,missing,"Energy policy instruments such as pipeline sanctions and nuclear safety oversight (p016, p020).",
+sol,0.0,unclear,"Specify when an unnamed wildfire is sufficiently clear from the passage or context (p003, p008).",
+sol,0.0,unclear,Clarify whether a broad quotation inherits the specific subjects of the report it summarizes (p006).,
+sol,0.0,unclear,Distinguish substantive statutory authority from a legal citation incidental to conservation (p011).,
+sol,0.0,unclear,"Clarify when implementing sanctions by statutory cross-reference counts as acting on an energy item (p016, p018).",
+sol,0.0,unclear,"Clarify the environmental framing threshold for bioenergy research, renewable-sector demand, low-power electronics, and heat pumps (p017, p027, p029, p040).",
+sol,0.0,unclear,Distinguish a procedural speaker handoff from a substantive follow-up that inherits its subject (p033).,
+sol,1.0,missing,Distinguish disaster preparedness and loss mitigation from statements about disaster events (p015).,
+sol,1.0,missing,Critical-material sourcing and supply risk without a stated environmental impact (p020).,
+sol,1.0,unclear,"Clarify when basin names and industry shorthand establish an energy statement without an explicit fuel reference (p004, p006).",
+sol,1.0,unclear,Clarify whether biofuel policy is climate-related when discussed only as a source of feedstock demand (p009).,
+sol,1.0,unclear,Distinguish neutral reporting of environmental mandates as one operational challenge from opposition to those mandates (p011).,
+sol,1.0,unclear,Clarify whether a cover-page claim of conformity to a named ESG framework overrides the header exclusion (p016).,
+sol,1.0,unclear,Clarify whether unqualified corporate emissions reductions default to climate when no pollutant is specified (p019).,
+sol,,outside_codebook_passage,Sovereign debt relief as a conservation finance tool,dcpd-DCPD-202401010|u0|s0
+sol,,outside_codebook_passage,Antimicrobial resistance at the intersection of agriculture and the environment,dcpd-DCPD-201400677|s11
+sol,,outside_codebook_passage,Extraterritorial sanctions as an energy security policy tool,dcpd-DCPD-202100672|s1
+sol,,outside_codebook_passage,Nuclear safety and security regulation distinct from environmental permitting,dcpd-DCPD-202500633|s9
+sol,,outside_codebook_passage,Building-code assessments for natural-hazard loss mitigation,rep-2eeb42336d|pg25|s55
+sol,,outside_codebook_passage,Critical-material supply risk and conflict-minerals due diligence,rep-529a948266|pg54|s154

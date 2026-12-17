@@ -1,0 +1,59 @@
+{
+ "company_id": "COF",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.capitalone.com/about/environment/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://ecm.capitalone.com/WCM/stories/pdfs/2024-capital-one-climate-report.pdf",
+    "title": "2024 Climate Report — latest report listed on Capital One’s environment page; no 2025 report found. ([ecm.capitalone.com](https://ecm.capitalone.com/WCM/stories/pdfs/2024-capital-one-climate-report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://ecm.capitalone.com/WCM/stories/pdfs/2023-capital-one-environmental-social-and-governance-report.pdf",
+    "title": "2023 Environmental, Social and Governance Report ([ecm.capitalone.com](https://ecm.capitalone.com/WCM/stories/pdfs/2023-capital-one-environmental-social-and-governance-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://ecm.capitalone.com/WCM/stories/pdfs/2022-capital-one-environmental-social-and-governance-report.pdf?external_id=Our-Commitments",
+    "title": "2022 Environmental, Social and Governance Report ([capitalone.com](https://www.capitalone.com/commercial/insights/supporting-diverse-real-estate-developers/))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://ecm.capitalone.com/WCM/stories/pdfs/cof_environmental-social-governance-report-2021.pdf",
+    "title": "2021 Environmental, Social and Governance Report ([ecm.capitalone.com](https://ecm.capitalone.com/WCM/stories/pdfs/cof_environmental-social-governance-report-2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://ecm.capitalone.com/Release/wcm/COF_corporate-social-responsibility-2019-2020.pdf",
+    "title": "2019–2020 Corporate Social Responsibility Report — principally covers 2019, with a 2020 mid-year update. ([capitalone.com](https://www.capitalone.com/about/newsroom/impact-initiative-announcement/))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://ecm.capitalone.com/WCM/stories/pdfs/cof-2018-csr-report---final-7-2-19.pdf",
+    "title": "2018 Corporate Social Responsibility Report ([ecm.capitalone.com](https://ecm.capitalone.com/WCM/stories/pdfs/cof-2018-csr-report---final-7-2-19.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://media.corporate-ir.net/media_files/IROL/25/251626/COF_corporate-social-responsibility-2017.pdf",
+    "title": "2017 Corporate Social Responsibility Report ([media.corporate-ir.net](https://media.corporate-ir.net/media_files/IROL/25/251626/COF_corporate-social-responsibility-2017.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://media.corporate-ir.net/media_files/IROL/25/251626/COF%20Corporate%20Social%20Responsibility%20Report%20-2016.pdf",
+    "title": "2016 Corporate Social Responsibility Report — confirms a 2015 report was published, but a usable link to it was not found. ([media.corporate-ir.net](https://media.corporate-ir.net/media_files/irol/25/251626/cof%20corporate%20social%20responsibility%20report%20-2016.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59414,
+  "output_tokens": 2034,
+  "web_search_calls": 7
+ },
+ "seconds": 50.4,
+ "error": "",
+ "at": "2026-11-19T07:24:54+00:00"
+}

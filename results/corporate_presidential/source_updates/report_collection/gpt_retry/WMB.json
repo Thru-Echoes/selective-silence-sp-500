@@ -1,0 +1,29 @@
+{
+ "company_id": "WMB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.williams.com/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.williams.com/wp-content/uploads/sites/14/2019/11/Williams_SustainabilityReport_2018-1.pdf-Updated.pdf",
+    "title": "2018 Sustainability Report ([williams.com](https://www.williams.com/wp-content/uploads/sites/14/2019/11/Williams_SustainabilityReport_2018-1.pdf-Updated.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.williams.com/file-manager/2025-sustainability-report/",
+    "title": "2025 Sustainability Report ([williams.com](https://www.williams.com/sustainability/))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 37957,
+  "output_tokens": 777,
+  "web_search_calls": 4
+ },
+ "seconds": 24.1,
+ "error": "",
+ "at": "2026-11-19T10:05:20+00:00"
+}

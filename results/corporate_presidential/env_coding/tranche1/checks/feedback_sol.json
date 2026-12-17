@@ -1,0 +1,762 @@
+[
+ {
+  "tag": "sol_b000",
+  "missing": [
+   "Distinguish disaster relief and recovery support from statements about the hazard itself (p008).",
+   "Add an optional nonenvironmental social and governance tag for sustainability reports, including responsible sourcing, workforce inclusion, and corporate ethics (p009–p012, p022, p026)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Specify when drinking-water products, water infrastructure investment, or utility services warrant water coding without a stated water outcome (p016, p017, p032).",
+   "Clarify when site reuse adds land_nature and when regulator coordination or possible monitoring obligations add regulation_compliance to cleanup (p024).",
+   "Clarify when sustainability language in a resource-efficiency program adds sustainability_esg rather than restating the resource subtopic (p028).",
+   "Clarify whether uses_context should be true for out-of-scope replies or fragments whose subject is identifiable only from context (p003, p021, p030, p033)."
+  ]
+ },
+ {
+  "tag": "sol_b001",
+  "missing": [
+   "An energy subtopic for critical mineral sourcing and battery supply chains, distinct from environmental impacts of mining."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p011, p023, p030: Clarify when fuel savings, fossil fuel displacement, or a clean-energy program named in context supplies climate framing.",
+   "p021: Clarify when criticism of unspecified regulatory burdens counts as opposition to environmental protection rather than non-environmental framing.",
+   "p022, p028: Clarify when a research list or supplier table conveys a substantive statement rather than merely naming items.",
+   "p025: Clarify whether packaging-focused sustainable sourcing counts as waste without a stated change in materials use or disposal.",
+   "p040: Clarify whether redevelopment counts as land use when discussed only in terms of preserving buildings."
+  ]
+ },
+ {
+  "tag": "sol_b002",
+  "missing": [
+   "Add cross-cutting tags for private supplier environmental standards and board-level climate oversight (p009, p015).",
+   "Add a tag for product life-cycle assessment as a method spanning multiple impact categories (p013)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify when work prompted by a sustainability disclosure mandate also counts as regulation_compliance (p007).",
+   "Clarify whether private supplier codes count as regulation_compliance and whether requiring them is protective or neutral (p009).",
+   "Distinguish emissions equivalencies from actual recycling or conservation outcomes in flattened graphics (p023).",
+   "Clarify whether unspecified resource savings qualify as waste_toxics_cleanup when the only quantified resource is energy (p034)."
+  ]
+ },
+ {
+  "tag": "sol_b003",
+  "missing": [
+   "Distinguish disaster relief and recovery assistance from descriptions of disaster events or damage (p031)."
+  ],
+  "remove_or_merge": [
+   "Air, environmental justice, regulation_compliance, and reference_only had no qualifying examples in this batch; that alone does not warrant dropping them."
+  ],
+  "unclear": [
+   "Clarify when donating unsellable products implies waste diversion versus philanthropy alone (p013).",
+   "Clarify when marine conservation takes water, land_nature, or both (p015).",
+   "Clarify how to choose a main stance when an environmental data table includes clean-energy investment but makes no overall improvement claim (p027).",
+   "Clarify whether favorable umbrella sustainability commitments without a stated environmental outcome warrant pro_environmental rather than neutral (p032).",
+   "Clarify whether promoting organic farming counts as land_nature when the stated goal is supply growth and no ecological benefit is named (p040)."
+  ]
+ },
+ {
+  "tag": "sol_b004",
+  "missing": [
+   "Ecological interventions whose primary goal is public health, such as vector control (p011).",
+   "Conservation-linked livelihoods and local benefit-sharing without an explicit equity claim (p021).",
+   "Separate social and governance disclosures from environmental ESG in corporate reports (p003, p013, p019, p036, p040).",
+   "Historic or cultural heritage protection without a natural-resource focus (p034)."
+  ],
+  "remove_or_merge": [
+   "Air was unused because no conventional air pollutant was discussed; this batch does not support dropping it.",
+   "Reference-only coding was unused: the named environmental programs had substantive descriptions, not just references."
+  ],
+  "unclear": [
+   "p002, p004: Clarify when assessment methods, target validation, or verification merit sustainability_esg alongside the underlying topic.",
+   "p006, p011: Clarify when aquatic habitat protection or references to waterways also merit water.",
+   "p014: Clarify whether claims of energy leadership count as non_environmental_framing without a policy argument or environmental contrast.",
+   "p021: Clarify whether directing conservation benefits to local families is environmental justice without an explicit equity claim.",
+   "p030: Clarify whether green building certification or green financing implies energy efficiency when no measures are named."
+  ]
+ },
+ {
+  "tag": "sol_b005",
+  "missing": [
+   "Explicit placement for sustainable agriculture when no specific resource impact is named (p001).",
+   "An energy subtopic for facility safety and oversight without a stated environmental impact (p018)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p005: Distinguish an explicit claim of reporting under a standard from the surrounding index entries.",
+   "p010: Specify whether hazardous chemical discharge gets a water code when no receiving medium is named.",
+   "p013, p019: Clarify whether equipment sustainability or general corporate social responsibility needs an explicit environmental link.",
+   "p017: Clarify whether utility support for a broad bill counts when no energy provision is discussed.",
+   "p038: Specify whether clearing a former landfill site counts as waste or cleanup without stated remediation."
+  ]
+ },
+ {
+  "tag": "sol_b006",
+  "missing": [
+   "Environmental noise and its mitigation, such as aircraft noise near airports (p009)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p009, p031: Clarify when efficiency discussed alongside environmental measures also earns climate.",
+   "p022: Clarify whether reporting on a named sustainability platform counts when no environmental goals are specified.",
+   "p031: Clarify whether facility air-quality monitoring counts when the passage does not distinguish indoor from outdoor air.",
+   "p038: Clarify whether a personnel statement counts when neither the environmental agency nor its work is named."
+  ]
+ },
+ {
+  "tag": "sol_b007",
+  "missing": [
+   "An optional tag for social and governance content in sustainability reports would distinguish it from unrelated negatives without expanding the environmental definition."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p003, p020, p027: Clarify when consumer lead exposure, potential industrial releases, or hazardous substances avoided in products establish an environmental pathway.",
+   "p033: Clarify when EPA verification and measurement under mandatory specifications also count as regulation_compliance, beyond sustainability_esg.",
+   "p037: Clarify whether a cross-reference table mapping disclosure standards to report pages counts as a reporting statement or an excluded index.",
+   "p038: Clarify that animal welfare without a wildlife or conservation link is outside land_nature."
+  ]
+ },
+ {
+  "tag": "sol_b008",
+  "missing": [
+   "A reporting-boundary tag would distinguish which sites or incidents count from the environmental results themselves (p008, p039)."
+  ],
+  "remove_or_merge": [
+   "Air, land_nature, environmental_justice, and regulation_compliance were unused because no passage made a qualifying claim; this batch provides no reason to merge them.",
+   "Disaster_weather and reference_only were unused because no passage discussed a qualifying weather event or acted on a named environmental or energy item."
+  ],
+  "unclear": [
+   "Clarify when a metric-scope note or an incident-exclusion definition warrants sustainability_esg alongside the resource or pollutant subtopic (p008, p039).",
+   "Clarify whether generic resource-use efficiency warrants waste_toxics_cleanup without naming a material or waste stream (p022).",
+   "Clarify that product leak protection alone does not establish an environmental pathway (p020).",
+   "Clarify whether uses_context should be true when context resolves a short answer but confirms that it is off-topic (p011, p031)."
+  ]
+ },
+ {
+  "tag": "sol_b009",
+  "missing": [
+   "Farm animal welfare in supply chains, distinct from wildlife conservation (p008).",
+   "Disaster relief and recovery actions, distinct from statements about the hazard or its impacts (p026)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify when umbrella sustainability reporting counts if the examples are only social or governance-related (p004, p007, p009).",
+   "Clarify whether environmental stewardship credentials establish a pesticide-related subtopic without a stated pathway in the passage itself (p018).",
+   "Clarify whether metric descriptions paired only with page references count as water or biodiversity statements in a disclosure table (p036)."
+  ]
+ },
+ {
+  "tag": "sol_b010",
+  "missing": [
+   "Add a sustainable sourcing and certification tag for procurement claims that name no specific environmental outcome (p020).",
+   "Add an energy workforce tag for local hiring and skills development outside a clean-energy transition (p025)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify whether a report-wide GRI methods footnote counts when the surrounding disclosures are entirely social or governance-related (p002).",
+   "Distinguish a quantified table row from a mere list entry, especially when the environmental claim rests on the row label (p005).",
+   "Clarify when changes to environmental data collection or reporting frequency warrant sustainability_esg in addition to the resource subtopic (p006, p015).",
+   "Clarify whether certified sourcing reported as progress, without a prior-year comparison, is pro_environmental or neutral (p020)."
+  ]
+ },
+ {
+  "tag": "sol_b011",
+  "missing": [
+   "An optional energy-sector workforce tag could capture safety and pay equity without implying a transition claim (p031, p035)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p007: Clarify whether landscape descriptions in historic monument proclamations count when neither the passage nor the supplied context states the designation.",
+   "p017: Clarify when changes to emissions data processes in anticipation of regulation warrant regulation_compliance.",
+   "p029: Distinguish neutral climate-risk oversight from pro-environmental action when no reduction in harm is claimed.",
+   "p038: Clarify whether a substantive explanation of a workforce-only disclosure omission under GRI counts as sustainability_esg."
+  ]
+ },
+ {
+  "tag": "sol_b012",
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "p003: Clarify whether ENERGY STAR efficiency training counts as climate without explicit clean-energy or emissions framing.",
+   "p010, p034: Clarify when broad ESG standards or sustainability reporting count if the stated content is mostly social.",
+   "p011: Clarify whether listing flood and drought as risk indicators counts as a disaster_weather statement.",
+   "p012: Clarify whether a hypothetical reference to infrastructure carries forward the energy topic when the passage pivots to governance.",
+   "p024: Clarify whether opening a food reclamation center counts as waste reduction when only hunger relief is stated as a goal.",
+   "p039: Clarify when disclosure requirements under a voluntary industry standard warrant both regulation_compliance and sustainability_esg."
+  ]
+ },
+ {
+  "tag": "sol_b013",
+  "missing": [
+   "Infrastructure equity: add a separate tag for repairing highway-driven neighborhood division without a stated environmental harm or benefit (p010)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p001: Clarify whether conventional vehicle engine sales count as energy without any statement about fuel or efficiency.",
+   "p016: Clarify when a claim about a group of laws also counts as a claim about environmental laws included in that group.",
+   "p017, p032: Clarify when identifying energy inputs in an emissions inventory or not tracking an efficiency metric counts as an energy statement.",
+   "p022: Clarify whether avoiding truck deliveries and reusable cylinders counts as resource efficiency when no reduction in waste, fuel use, or emissions is stated.",
+   "p024: Clarify whether an identifiable spill response counts when the passage describes the remedy but does not explicitly name the release."
+  ]
+ },
+ {
+  "tag": "sol_b014",
+  "missing": [
+   "Business dependence on ecosystems and financial risk from ecosystem loss (p019).",
+   "Conflict minerals due diligence without a stated environmental pathway (p016)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p007: Clarify whether promoting faster power approvals for investment counts as non_environmental_framing without a stated contrast to environmental goals.",
+   "p008, p035: Clarify when avoided process energy or modeled energy impacts within a waste discussion warrant a separate energy code.",
+   "p036: Clarify whether regulation_compliance covers mandatory private supplier standards and corrective actions, not just government requirements.",
+   "p040: Clarify when a substantive energy-data boundary note warrants sustainability_esg without naming a disclosure framework."
+  ]
+ },
+ {
+  "tag": "sol_b015",
+  "missing": [
+   "Distinguish disaster preparedness and protective infrastructure from reports of actual events (p027)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p010: Clarify whether describing a fuel as more sustainable is enough for climate coding without an emissions or renewable claim.",
+   "p018: Clarify whether loss of primary containment is enough for waste_toxics_cleanup when no material or affected medium is named.",
+   "p023: Clarify whether economic relief after water contamination takes both water and environmental_justice when it does not address water quality directly.",
+   "p032, p040: Clarify the line between procedural report text and a substantive statement about a reporting framework.",
+   "p036: Clarify how to code supplier sustainability awards when no environmental criteria or outcomes are stated."
+  ]
+ },
+ {
+  "tag": "sol_b016",
+  "missing": [
+   "Equitable access to ordinary utility services, distinct from access to clean energy.",
+   "Energy-sector investment and divestment that do not describe operating activity."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p015, p024, p036, p037, p039: Distinguish index pointers and disclosure prompts from tables that report metrics or present mitigation options.",
+   "p018, p023: Clarify when emissions data about an energy sector also constitute an energy statement.",
+   "p019, p025: Clarify how explicit an environmental pathway must be for chemicals or fertilizers.",
+   "p023, p033: Clarify when emissions accounting methods qualify as a reporting framework.",
+   "p030: Clarify whether regulation_compliance includes compliance with internal environmental policies.",
+   "p039: A decline in suppliers flagged for potential impacts does not necessarily establish harm reduction."
+  ]
+ },
+ {
+  "tag": "sol_b017",
+  "missing": [
+   "Explicitly place stratospheric ozone depletion and ozone-depleting refrigerants in the subtopics (p013)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify whether climate adaptation that protects only business operations is pro_environmental or neutral (p001).",
+   "Clarify whether endorsing named voluntary standards qualifies as reference_only (p004).",
+   "Clarify when community or stakeholder engagement counts as participation in environmental decisions (p005, p033).",
+   "Clarify whether assurance of energy consumption data counts as energy without a consumption figure or operating claim (p036)."
+  ]
+ },
+ {
+  "tag": "sol_b018",
+  "missing": [
+   "Corporate staffing and training for environmental functions, distinct from energy-transition jobs (p012).",
+   "An optional flag for explicitly social or animal-welfare uses of sustainability language without an environmental claim (p007, p017)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Specify whether compliance with voluntary environmental product certification takes regulation_compliance as well as sustainability_esg (p001).",
+   "Clarify when unqualified sustainability commitments count as environmental and when social-only examples limit their scope (p017, p030).",
+   "Distinguish a ranked materiality matrix that makes priority claims from a list that merely names topics (p019).",
+   "Distinguish carbon-credit verification, emissions-data assurance, and audits of reduction projects for sustainability_esg coding (p020, p023, p024).",
+   "Clarify whether a reported emissions decrease incidental to a business change is pro_environmental without evidence of deliberate mitigation (p023).",
+   "Clarify whether using a named climate disclosure framework can be reference_only when the passage also describes broader reporting practices (p031)."
+  ]
+ },
+ {
+  "tag": "sol_b019",
+  "missing": [
+   "Distinguish disaster recovery funding and employee relief from descriptions of the hazard itself (p002, p030).",
+   "Track financial risk-management products separately from direct decarbonization activity (p003).",
+   "Track operational safety in energy production separately from environmental releases and cleanup (p022)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify when funded but unspecified disaster recovery counts, and distinguish it from a standing relief priority or general adverse weather (p002, p023, p025).",
+   "Clarify whether a chart caption and data provenance count when extracted text omits the plotted values (p006).",
+   "Clarify when local benefits from clean-energy projects warrant environmental_justice without an explicit equity claim (p008).",
+   "Clarify when voluntary environmental management standards warrant regulation_compliance, especially in combined safety programs (p012, p014).",
+   "Clarify whether environmental practices at generating facilities count as energy statements when generation itself is not discussed (p020).",
+   "Clarify whether identifying energy and emissions as sustainability priorities is substantive without an accompanying action or metric (p029).",
+   "Clarify whether EPA requirements for chemical safety documentation count without an explicit environmental exposure pathway (p033)."
+  ]
+ },
+ {
+  "tag": "sol_b020",
+  "missing": [
+   "Critical mineral supply security when no energy end use is stated (p001).",
+   "Household energy affordability assistance outside explicit clean-energy or environmental justice framing (p019).",
+   "Distinguish disaster preparedness, service restoration, and recovery assistance from hazard descriptions (p008, p031)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify whether hypothetical disaster-related supply disruptions count without a specific event (p001).",
+   "Clarify stance for recycling promoted for supply security rather than environmental benefit (p001).",
+   "Distinguish substantive data tables from index entries that only point to reports or metrics (p002, p012, p018).",
+   "Clarify whether sustainability-branded audits qualify when the stated findings concern only labor or human rights (p013, p032).",
+   "Clarify whether community energy efficiency framed entirely as savings qualifies as climate or environmental justice (p019).",
+   "Specify when an environmental claim about reducing unspecified waste warrants the waste subtopic (p027).",
+   "Clarify when megawatt capacity and interconnection terminology suffice to identify an energy business (p040)."
+  ]
+ },
+ {
+  "tag": "sol_b021",
+  "missing": [
+   "Add an energy access and security descriptor for humanitarian fuel supply (p030).",
+   "Add an energy finance descriptor for fuel-price exposure and hedging (p033)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p009, p012, p020, p027, p034, p036: Clarify when supplier disclosures, voluntary certifications, accounting methods, assessments, or verification warrant sustainability_esg.",
+   "p012, p036: Clarify whether converting by-products or waste to fuel counts as climate without explicit clean-energy or emissions framing.",
+   "p014, p017: Clarify whether universal water access or extending service to communities warrants environmental_justice without a stated disparity.",
+   "p019: Clarify uses_context when context identifies split-off production figures but the passage independently states energy reserves.",
+   "p020: Clarify whether treating compliance as a minimum makes a management-system description pro_environmental without a specific improvement claim.",
+   "p026: Clarify whether awarding a named climate honor warrants a climate code when the recipient’s climate actions are not stated.",
+   "p029: Clarify whether economic advocacy for drilling is non_environmental_framing without an explicit contrast with environmental goals."
+  ]
+ },
+ {
+  "tag": "sol_b022",
+  "missing": [
+   "Energy-only subtopics for civil nuclear safeguards, energy workforce development, and grid security and resilience (p010, p020, p027).",
+   "Large electricity loads and allocation of power infrastructure costs between customers (p032, p033).",
+   "Post-disaster property access and recovery permitting, distinct from environmental permitting (p031)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify whether voluntary environmental management standards gap assessments count as regulation_compliance (p007).",
+   "Distinguish emissions accounting methods and reporting services from routine emissions disclosure for sustainability_esg (p002, p009, p011).",
+   "Clarify whether managing impacts 'beyond' energy and emissions makes a statement about either (p015).",
+   "Specify when adaptation assistance for economically vulnerable producers qualifies as environmental_justice without explicit fairness language (p019).",
+   "Set a minimum specificity threshold for broad environmental commitments, monitoring claims, and sustainability strategies (p016, p023, p025).",
+   "Specify how strongly a disaster must be implied when a passage describes widespread fire aftermath without naming a wildfire (p031).",
+   "Clarify whether an affordability argument is non_environmental_framing when no environmental concern is raised or set aside (p033)."
+  ]
+ },
+ {
+  "tag": "sol_b023",
+  "missing": [
+   "Orbital debris and space sustainability (p031): specify whether the environmental scope extends beyond Earth."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p004: Clarify when managing reservoirs for power supply also counts as a water impact.",
+   "p015: Clarify whether unspecified insurance catastrophes count without identifying a natural hazard.",
+   "p016: Clarify whether general tax and financing matters count when tied to an electric utility's capital budget and rates.",
+   "p029: Clarify whether a fiscal case for changing energy policy counts as non_environmental_framing without an explicit environmental contrast.",
+   "p039: Clarify how to distinguish recyclable-material import controls from ordinary trade permitting and recycling sales."
+  ]
+ },
+ {
+  "tag": "sol_b024",
+  "missing": [
+   "Energy geopolitics: infrastructure ownership in negotiations and oil supply determinations for sanctions (p005, p009).",
+   "Disaster response: distinguish rescue operations from descriptions of the hazard itself (p016)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p010: Clarify whether ocean science and coordination count as water without an explicit protection goal.",
+   "p016: Specify when rescue details suffice to infer extreme weather without a named hazard.",
+   "p030: Clarify whether an accounting gain from an EV maker's funding round counts as energy business.",
+   "p036: Distinguish environmental sustainability from general supply-chain resilience, and equitable clean-energy finance from broad development lending."
+  ]
+ },
+ {
+  "tag": "sol_b025",
+  "missing": [
+   "Critical-mineral and material supply chains with indirect but explicit links to the energy sector (p019).",
+   "Energy-sector sanctions as a distinct form of geopolitical policy (p037)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p004: Clarify whether rules for recovery after an unspecified statutory disaster declaration count as disaster_weather.",
+   "p011: Give a stance example for downplaying climate's role in an extreme event without explicitly disputing climate science.",
+   "p012, p021: Clarify whether appliance efficiency or a renewable-energy label suffices for climate without clean-transition framing.",
+   "p017: Clarify whether withdrawal from a broad international environmental commission belongs under regulation_compliance.",
+   "p021: Clarify whether marine protected areas always take water as well as land_nature.",
+   "p026: Clarify whether general investment by an energy company counts when no energy activity is identified.",
+   "p030: Clarify when a broad review of barriers to energy production counts as environmental regulation or non_environmental_framing without explicit environmental targets."
+  ]
+ },
+ {
+  "tag": "sol_b026",
+  "missing": [
+   "Distinguish historic and archaeological site protection from ecological conservation, including cultural resource reviews in infrastructure siting (p032, p034)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify when financial questions about energy segments identified only by acronyms count as energy (p007).",
+   "Clarify when promoting drilling on cost grounds alone is non_environmental_framing rather than neutral (p009).",
+   "Clarify how to apply reference_only and stance to operative membership lists when the council and amendment appear only in context (p020).",
+   "Clarify whether universal clean drinking water access counts as environmental_justice without a stated disparity in the passage (p028)."
+  ]
+ },
+ {
+  "tag": "sol_b027",
+  "missing": [
+   "Distinguish disaster preparedness, emergency response, and long-term recovery funding within disaster_weather (p016, p035, p039)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify whether changes to recycling procurement or accounting count without a stated change in waste outcomes (p014).",
+   "Clarify when an unspecified fire at the center of a utility investigation can be coded as a wildfire (p020).",
+   "Clarify that reference_only can apply to approval of a named international agreement (p022).",
+   "Clarify whether exceptions written into a protective proclamation are neutral or anti_environmental absent a rollback (p027).",
+   "Clarify how much industry knowledge coders may use to resolve product shorthand such as 'the H' (p030).",
+   "Clarify whether a generic statement about hurricane and tornado response counts when used as a comparison (p039)."
+  ]
+ },
+ {
+  "tag": "sol_b028",
+  "missing": [
+   "Mining and mineral supply policy when no fuel resource or environmental impact is specified (p005).",
+   "Civilian nuclear energy policy shaped by weapons-stockpile requirements (p032)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p003: Clarify whether an elliptical sector identification counts when the supplied context does not recover the underlying claim.",
+   "p024: Clarify when funding an energy agency's unspecified national security programs counts as energy.",
+   "p027: Clarify how to assign one stance to a passage recounting both monument expansion and rollback.",
+   "p029: Clarify whether clean-energy assistance targeted at developing countries is environmental justice without explicit equity framing.",
+   "p032: Clarify whether replacing hazardous-material disposal with fuel reuse is a rollback when no change in environmental protection is stated.",
+   "p036: Clarify whether a generic legal category of major disasters counts when no natural hazard is specified.",
+   "p038: Clarify whether forecasting decarbonization opportunities is neutral absent a commitment or report of action."
+  ]
+ },
+ {
+  "tag": "sol_b029",
+  "missing": [
+   "An energy trade subtopic could distinguish tariffs and sanctions from domestic energy policy (p007, p032, p040)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Specify whether an unqualified reference to a utility is enough to infer an energy business (p001).",
+   "Clarify reference_only for signing an unnamed bill identified in context and recounting earlier orders by number (p007, p040).",
+   "Clarify when a broad commitment to a sustainable future is environmental without a specific goal (p011).",
+   "Clarify when EV manufacturing investment or renewable product growth counts as climate rather than ordinary energy business (p014, p034).",
+   "Specify whether monument status may be inferred when the excerpt contains ecological descriptions but no designation (p015).",
+   "Clarify whether criticism of reduced leasing counts as non_environmental_framing when the price rationale is in context and no environmental goal is explicit (p023)."
+  ]
+ },
+ {
+  "tag": "sol_b030",
+  "missing": [
+   "Energy geopolitics: import dependence, sectoral sanctions, energy independence, and shipping security.",
+   "Disaster aid conditioned on environmental or water-management decisions."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p016: Clarify when harbor drainage permitting warrants both water and regulation_compliance without a stated water-quality impact.",
+   "p014, p023, p029: Clarify when a trade, security, or disaster-prevention rationale is non_environmental_framing without an explicit contrast with environmental goals.",
+   "p022: Clarify whether 'upstream projects' establishes an energy topic when the answer discusses recovery without naming a sector.",
+   "p032: Clarify whether 'tanker' implies energy transport when neither its cargo nor a release is stated.",
+   "p028, p033, p035: Clarify when restrictions on a civilian nuclear program count as energy in an arms-control discussion."
+  ]
+ },
+ {
+  "tag": "sol_b031",
+  "missing": [
+   "A category for mineral extraction and strategic supply chains without an explicit energy or environmental link (p016, p035).",
+   "An energy subtopic for household affordability and payment assistance outside the clean-energy transition (p031).",
+   "Distinguish disaster relief and recovery commitments from descriptions of the hazard itself (p015, p031)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify when criticism of restrictions or economic arguments for extraction count as non_environmental_framing without an explicit environmental contrast (p007, p028).",
+   "Clarify whether unnamed international tribunals and claims of unequal pollution enforcement warrant regulation_compliance (p008).",
+   "Clarify whether expanding clean-energy access in a region qualifies as environmental_justice without an explicit equity claim (p023).",
+   "Clarify whether indoor filtration counts as air when no pollutant or outdoor environmental pathway is specified (p037).",
+   "Clarify when offshore stewardship and unspecified impacts warrant water alongside climate and leasing review (p040)."
+  ]
+ },
+ {
+  "tag": "sol_b032",
+  "missing": [
+   "Energy geopolitics: distinguish sanctions, import bans, and nonproliferation limits from ordinary energy business.",
+   "Energy industrial policy: distinguish domestic sourcing, technology finance, and workforce development outside an explicit transition."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p003: Clarify when a topic listed as part of a claimed record counts as an accomplishment rather than a bare mention.",
+   "p006, p022, p035: Clarify when jobs, affordability, or security alone warrant non_environmental_framing without an explicit environmental contrast.",
+   "p015, p018: Clarify when implementing sanctions through a statutory cross-reference qualifies as reference_only, and how much of the target must be identifiable.",
+   "p023: Clarify whether ecosystem names used as funding shorthand qualify as named projects and whether military refueling counts as energy.",
+   "p029: Clarify how much evidence of a protective designation is needed to code a habitat inventory as pro_environmental.",
+   "p039: Clarify when broad price language carries forward an oil-price subject rather than shifting to general affordability."
+  ]
+ },
+ {
+  "tag": "sol_b033",
+  "missing": [
+   "Add a mining and mineral supply-chain tag for extraction policy without an explicit energy or environmental link (p016)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify whether a substantive section heading can establish the energy purpose of an otherwise reference-only revocation (p002).",
+   "Distinguish oil sanctions carried forward through a contextual reference from a citation that only identifies the legal basis for separate sanctions (p004, p018).",
+   "Clarify when hardware wattage used to compare computing capacity counts as an energy statement (p020).",
+   "Clarify when directions for agencies to implement a climate order also count as regulation_compliance (p031).",
+   "Specify how to handle fires when neither the passage nor the context identifies them as wildfires (p033).",
+   "Clarify whether the label 'clean coal' alone warrants climate, air, or neither when no pollutant or technology is named (p035)."
+  ]
+ },
+ {
+  "tag": "sol_b034",
+  "missing": [
+   "Geopolitical control of energy assets and revenues (p006).",
+   "Energy-sector labor conditions and organizing outside the clean-energy transition (p015)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify whether revenue or price arguments alone qualify as non_environmental_framing without an environmental contrast (p006, p023).",
+   "Clarify stance when faster permitting is the main goal but the speaker also claims environmental benefits (p008).",
+   "Specify when disaster preparedness or insurance losses count without an identified natural hazard (p012, p039).",
+   "Distinguish historical citations to orders with energy-sector provisions from actions on those orders (p030).",
+   "Clarify when nearby clean-energy framing is sufficient to link worsening extreme weather to climate change (p035)."
+  ]
+ },
+ {
+  "tag": "sol_b035",
+  "missing": [
+   "Distinguish financial exposure to extreme weather from event mentions and from climate-attributed risk (p021).",
+   "Consider a separate flag for natural or organic marketing without explicit environmental claims (p027)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify when an incidental flood reference in a sales question qualifies as disaster discussion (p001 versus p021).",
+   "Clarify when a security or reliability rationale is non_environmental_framing without an explicit contrast with environmental goals (p002, p029).",
+   "Clarify whether low-carbon fuel credit prices count as climate when discussed solely as margin drivers (p016).",
+   "Clarify whether an energy connection may be inferred from a company name or shipping chokepoint when the activity described is generic (p020, p038).",
+   "Clarify whether protection of marine habitats should receive both water and land_nature (p033).",
+   "Clarify whether broad planetary-protection rhetoric takes climate or can be environmental with no subtopic (p040)."
+  ]
+ },
+ {
+  "tag": "sol_b036",
+  "missing": [
+   "Consider an adjacent-topic flag for transport investments and shifts to rail without energy or emissions framing (p036, p039).",
+   "Consider distinguishing preventive industrial safety from incidents with an actual environmental release (p023, p034).",
+   "Consider tracking historical commemoration in protected areas separately from natural-resource stewardship (p001)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify whether extreme weather counts when mentioned only to explain throughput or service revenue, not just quarterly sales (p005).",
+   "Clarify when megawatt-denominated data center leasing is an energy statement rather than a capacity label (p006).",
+   "Specify how to establish protective-document context when the designation is outside the excerpt, and when ocean habitat descriptions warrant both water and land_nature (p013).",
+   "Clarify whether a generic environmental assurance warrants sustainability_esg and when it makes a case for drilling non_environmental_framing rather than neutral (p016).",
+   "Clarify reference_only when a named grid proceeding and a context-dependent utility rate case appear together (p017).",
+   "Distinguish a passing remark about unavailable drinking water from an assertion about water access or scarcity (p027)."
+  ]
+ },
+ {
+  "tag": "sol_b037",
+  "missing": [
+   "Critical-mineral extraction and supply security, distinguishing energy inputs from general industrial uses (p014).",
+   "Distinguish financial and operational disaster effects from disaster response, even without climate attribution (p035, p038, p040)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify when sales of energy-using equipment or production of potential fuel feedstocks count as energy without an explicit end-use link (p005, p040).",
+   "Clarify when assigning agencies authority to manage a protected area warrants regulation_compliance as well as land_nature (p011).",
+   "Clarify whether to follow linked orders named only in context and whether an energy provision within broader sanctions is sufficient for reference_only coding (p013, p016).",
+   "Clarify whether an energy priority stated in a list counts without a more specific claim about the energy system (p019).",
+   "Clarify whether land_nature covers historic-building preservation without a stated monument designation or natural-resource purpose (p032).",
+   "Clarify when aggregate insurance losses inherit a disaster code from context without explicitly attributing the losses to an event (p037)."
+  ]
+ },
+ {
+  "tag": "sol_b038",
+  "missing": [
+   "Energy supply-chain manufacturing technology and safety could be tracked separately from end-use energy operations (p001)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p002: Clarify whether implied wildfire prevention qualifies for disaster_weather without an explicit wildfire mention.",
+   "p004: Clarify whether inability to afford remediation qualifies as environmental justice without a named community.",
+   "p006: Clarify reference_only when a named site supplies the environmental content but energy is also discussed directly.",
+   "p025: Clarify whether ordinary pesticide application to crops is an environmental pathway without a stated off-target effect.",
+   "p027: Clarify whether seeking passage of a named multipurpose law counts as acting on its environmental provisions.",
+   "p035: Clarify when a general jobs claim inherits the preceding clean-energy subject in a passage that then changes topics.",
+   "p039: Clarify the stance for green financing when no use of proceeds or environmental outcome is specified."
+  ]
+ },
+ {
+  "tag": "sol_b039",
+  "missing": [
+   "Consider an energy subtopic for system reliability and weather hardening, distinct from climate adaptation (p008, p032, p033).",
+   "Consider tracking strategic materials and industrial scrap supply separately from recycling and waste management (p014)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify how much indirect evidence establishes extreme weather, and whether disrupted service volumes fall under the quarterly sales exception (p008, p011).",
+   "Clarify when generic plant operations inherit an upstream energy topic from the preceding question (p016).",
+   "Clarify when marine conservation warrants both water and land_nature (p024).",
+   "Clarify whether reference_only applies when the funded body is identified only as 'the Committee' and its remit comes from context (p026).",
+   "Clarify whether wildfire costs in an otherwise unidentified utility rate case establish an energy statement (p027)."
+  ]
+ },
+ {
+  "tag": "sol_b040",
+  "missing": [
+   "An energy geopolitics subtopic could distinguish wartime control of oil and sanctions-related supply substitution (p004, p040).",
+   "An energy supply-chain subtopic could capture upstream battery materials and technology trade (p007, p025)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify when a general infrastructure commitment inherits specific water and electricity subjects from context (p001).",
+   "Distinguish materials efficiency from packaging changes aimed only at shipping capacity (p019).",
+   "Clarify how to weigh broad deregulation that includes EPA against an explicit environmental safeguard (p022).",
+   "Clarify whether opposition to an efficiency mandate takes climate when the passage does not mention emissions or clean energy (p027).",
+   "Monument descriptions may require document-level identification when neither the passage nor its immediate context states the protective purpose (p031).",
+   "Clarify when nonfuel refinery products such as asphalt count as energy without an explicit refinery mention (p037)."
+  ]
+ },
+ {
+  "tag": "sol_b041",
+  "missing": [
+   "Add an energy policy tag for trade and foreign-policy instruments, including equipment tariffs and petroleum sanctions (p004, p016, p038).",
+   "Add a tag for critical mineral supply security in battery supply chains (p005)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify how specific a general environmental standards commitment must be to qualify as regulation_compliance (p005, p033).",
+   "Clarify whether revocations recited in a historical list count the same way as operative revocations (p038).",
+   "Clarify when historical use of springs warrants water in addition to land_nature (p020).",
+   "Clarify whether exclusions from disaster preparedness grants qualify as environmental justice without an explicit link to environmental exposure (p030).",
+   "Specify whether the natural environment includes Earth's orbital environment for debris mitigation (p034)."
+  ]
+ },
+ {
+  "tag": "sol_b042",
+  "missing": [
+   "General environmental advocacy without a specific environmental issue (p030)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify whether land_nature covers descriptions of protected urban historic landscapes without natural features (p002).",
+   "Clarify how much policy substance to infer from statutory section numbers alone in delegations (p007).",
+   "Clarify whether national-security arguments for energy policy count as non_environmental_framing without an environmental contrast (p012, p036).",
+   "Clarify whether supplying water as part of humanitarian aid counts as water without an explicit drinking-water or scarcity claim (p016).",
+   "Clarify when rates, bills, and storm impacts suffice to identify an unnamed electric utility (p018).",
+   "Clarify whether broad equity-oriented outreach that includes environmental issues qualifies as environmental_justice (p028)."
+  ]
+ },
+ {
+  "tag": "sol_b043",
+  "missing": [
+   "Consider a separate tag for strategic minerals and energy-intensive manufacturing when no energy use or environmental impact is stated (p011, p029).",
+   "Consider a tag for civil nuclear nonproliferation, distinct from environmental protection and commercial energy operations (p010, p022)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify whether jobs, household savings, or national security justify non_environmental_framing without an explicit contrast with environmental goals (p008, p010).",
+   "Clarify whether the weather exception covers hurricane-driven industry supply constraints as well as quarterly sales effects (p028).",
+   "Clarify whether acting on broad mining disclosure rules counts when their environmental provisions are not singled out (p029).",
+   "Clarify how much specificity a colloquial reference to officials pursuing energy needs to count as an energy statement (p033).",
+   "Clarify when agency review and reporting duties warrant regulation_compliance in addition to the resource subtopic (p031, p032)."
+  ]
+ },
+ {
+  "tag": "sol_b044",
+  "missing": [
+   "Add an energy geopolitics subtopic for sanctions, import dependence, and trade with strategic rivals (p015, p030, p034).",
+   "Distinguish disaster recovery and impacts on insurance markets from descriptions of disasters themselves (p025, p031)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify when citing climate change as a problem a technology can help solve is a substantive pro-environmental claim (p001).",
+   "Clarify whether energy availability, import independence, or production leadership warrants non-environmental framing without an explicit contrast with environmental goals (p004, p030, p032).",
+   "Clarify whether broad interagency coordination that includes regulatory activities warrants regulation_compliance (p017).",
+   "Clarify when wage parity for well cleanup workers counts as a just-transition claim (p021).",
+   "Clarify whether generic disaster recovery references qualify when neither the passage nor its context names the natural hazard (p025)."
+  ]
+ },
+ {
+  "tag": "sol_b045",
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "p023, p035: Clarify when sector shorthand such as gigawatt-scale hyperscaler deals or offshore awards is sufficient to infer energy activity.",
+   "p024, p039: Explicitly distinguish weapons nonproliferation from nuclear fuel production for reactors, including defense reactors.",
+   "p031: Clarify whether orbital debris and congestion fall within the scope of the natural environment."
+  ]
+ },
+ {
+  "tag": "sol_b046",
+  "missing": [
+   "An energy geopolitics tag for sanctions, trade restrictions, and conditional relief targeting fuels or pipelines (p018, p025, p036).",
+   "A natural-resource commerce tag for timber availability and supply chains without stated ecological effects (p015).",
+   "Separate disaster occurrence and impacts from relief, recovery, and emergency response (p011, p017, p032, p033)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify when integrating general labor rights into climate policy also qualifies as environmental justice or a pro-environmental stance (p010).",
+   "Clarify whether energy security or geopolitical arguments require an explicit environmental contrast to qualify as non_environmental_framing (p018, p021, p036).",
+   "Clarify whether mandatory mitigation planning and outcome evaluation count as regulation_compliance without an explicit permit or review (p027).",
+   "Clarify when a climate summit context is enough to code a deforestation statement as climate as well as land_nature (p029).",
+   "Clarify whether support for electrical trades qualifies as energy when no specific grid or electricity policy is discussed (p031).",
+   "Clarify whether a passing but explicit claim of no water access counts when water supply or environmental causes are not discussed (p035)."
+  ]
+ },
+ {
+  "tag": "sol_b047",
+  "missing": [
+   "Critical-mineral extraction and supply chains, including seabed mining and international benefit sharing.",
+   "Workforce inclusion in environmental agencies, distinct from public participation in environmental decisions.",
+   "Fire preparedness and insurance availability when no specific disaster is identified."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p002, p039: Clarify when adjacent EPA or coal remarks make a government-wide deregulation claim environmental.",
+   "p013, p033: Clarify whether hydrant supply failures and industrial water sourcing costs count without a claim about resource scarcity or use.",
+   "p019, p027, p034: Clarify when jobs or security rationales count as non-environmental framing without an explicit environmental contrast.",
+   "p022: Clarify whether shortening review deadlines counts as rolling back protection or as emphasizing approval speed.",
+   "p022: Clarify reference_only when a named policy identifies the reviews as environmental but the passage sets substantive deadlines.",
+   "p030: Clarify whether a brief reaction inherits the preceding energy subject when the rest of the passage changes topics."
+  ]
+ },
+ {
+  "tag": "sol_b048",
+  "missing": [
+   "Energy finance and bank credit exposure (p001).",
+   "Energy geopolitics, including resource control, supply diversification, and transit chokepoints (p017, p027, p037)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p006: Clarify whether generic statutory disaster declarations count without a stated natural hazard.",
+   "p009: Distinguish acting on a named regulation from issuing substantive reporting instructions under it.",
+   "p020: Clarify when growth in electric powertrain adoption becomes transition framing rather than market commentary.",
+   "p021: Clarify whether gigawatts used as a chip sales metric imply electricity use without an explicit consumption claim.",
+   "p034: Clarify which protections to code when the passage states the action but its rationale is in context.",
+   "p035: The list is identifiable as a revocation list, but neither the passage nor the supplied context includes the operative clause.",
+   "p038: Clarify whether opening a protected area to drilling is anti_environmental when the removed protection is implicit."
+  ]
+ },
+ {
+  "tag": "sol_b049",
+  "missing": [
+   "Distinguish disaster response and recovery from descriptions of the hazard itself (p001, p037).",
+   "Add an energy subtopic for sanctions and other uses of energy trade as diplomatic leverage (p004, p040).",
+   "Track energy-sector labor conditions outside the clean-energy transition (p025)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify whether to rely on recognition of a monument proclamation when the excerpt does not state the designation (p003).",
+   "Clarify whether broad environmental safeguards in trade policy warrant an empty subtopic list when no enforcement mechanism is specified (p010, p015).",
+   "Clarify when megawatts marketed as data center capacity count as an energy statement rather than a leasing metric (p023).",
+   "Clarify whether a reporting requirement directed partly to CEQ is environmental when the underlying actions are not identified in the excerpt (p038)."
+  ]
+ }
+]

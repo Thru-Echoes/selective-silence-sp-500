@@ -1,0 +1,75 @@
+{
+ "company_id": "ABT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.es.abbott/about-us/responsibility/sustainability/reporting/past-reports.html",
+   "https://www.aus.abbott/responsibility/sustainability/reporting/current-reports.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.abbott.com/content/dam/corp/abbott/en-us/documents/pdfs/abbott-citizenship/Abbott-2025-Global-Sustainability-Report-June-2026.pdf",
+    "title": "Global Sustainability Report 2025 — newest available ([abbott.com](https://www.abbott.com/content/dam/corp/abbott/en-us/documents/pdfs/abbott-citizenship/Abbott-2025-Global-Sustainability-Report-June-2026.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.abbott.com/content/dam/corp/abbott/en-us/documents/pdfs/abbott-citizenship/Abbott-2024-Global-Sustainability-Report-June-2025.pdf",
+    "title": "Global Sustainability Report 2024 ([abbott.com](https://www.abbott.com/content/dam/corp/abbott/en-us/documents/pdfs/abbott-citizenship/Abbott-2024-Global-Sustainability-Report-June-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.aus.abbott/content/dam/corp/abbott/en-us/hub-new/Abbott-2023-Global-Sustainability-Report-June-2024.pdf",
+    "title": "Global Sustainability Report 2023 ([aus.abbott](https://www.aus.abbott/content/dam/corp/abbott/en-us/hub-new/Abbott-2023-Global-Sustainability-Report-June-2024.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.es.abbott/content/dam/corp/abbott/en-us/documents/pdfs/abbott-citizenship/Abbott-2022-Global-Sustainability-Report-June-2023.pdf",
+    "title": "Global Sustainability Report 2022 ([es.abbott](https://www.es.abbott/about-us/responsibility/sustainability/reporting/past-reports.html))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.es.abbott/content/dam/corp/abbott/en-us/documents/pdfs/abbott-citizenship/Abbott-2021-Global-Sustainability-Report.pdf",
+    "title": "Global Sustainability Report 2021"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.es.abbott/content/dam/corp/abbott/en-us/documents/pdfs/abbott-citizenship/Abbott-2020-Global-Sustainability-Report.pdf",
+    "title": "Global Sustainability Report 2020"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.es.abbott/content/dam/corp/abbott/en-us/documents/pdfs/abbott-citizenship/Global-Sustainability-Report-2019.pdf",
+    "title": "Global Sustainability Report 2019"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.es.abbott/content/dam/corp/abbott/en-us/documents/pdfs/abbott-citizenship/Abbott2018GlobalSustainabilityReport.pdf",
+    "title": "Global Sustainability Report 2018"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.abbott.in/content/dam/corp/abbott/en-us/documents/pdfs/abbott-citizenship/2017-Global-Sustainability-Report.pdf",
+    "title": "Global Sustainability Report 2017 ([abbott.in](https://www.abbott.in/content/dam/corp/abbott/en-us/documents/pdfs/abbott-citizenship/2017-Global-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.es.abbott/content/dam/corp/abbott/en-us/documents/pdfs/abbott-citizenship/2016_Sustainability_Report_LONG_FORM.pdf",
+    "title": "Global Sustainability Report 2016 ([es.abbott](https://www.es.abbott/content/dam/corp/abbott/en-us/documents/pdfs/abbott-citizenship/2016_Sustainability_Report_LONG_FORM.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.abbott.com.cn/content/dam/corp/abbott/global/documents/pdfs/abbott-citizenship/global-reports/2015_Global_Citizenship_Report_060116.pdf",
+    "title": "Global Citizenship Report 2015 ([abbott.com.cn](https://www.abbott.com.cn/content/dam/corp/abbott/global/documents/pdfs/abbott-citizenship/global-reports/2015_Global_Citizenship_Report_060116.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42722,
+  "output_tokens": 2261,
+  "web_search_calls": 6
+ },
+ "seconds": 45.3,
+ "error": "",
+ "at": "2026-11-19T06:16:05+00:00"
+}

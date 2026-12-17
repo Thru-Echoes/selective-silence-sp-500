@@ -1,0 +1,65 @@
+{
+ "company_id": "JCI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.johnsoncontrols.com/corporate-sustainability/reports-and-policies",
+   "https://www.johnsoncontrols.ca/corporate-sustainability/reporting-and-policies"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.johnsoncontrols.com/2026Sustainability",
+    "title": "2026 Sustainability Report — newest available; company link redirects to the report PDF. ([johnsoncontrols.com](https://www.johnsoncontrols.com/media-center/news/press-releases/2026/04/22/johnson-controls-2026-sustainability-report-highlights-energy-efficiency-returns-in-missioncritical?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.johnsoncontrols.com/-/media/project/jci-global/johnson-controls/us-region/united-states-johnson-controls/corporate-sustainability/reporting-and-policies/2025/hq2411001_2025-sustainability-report_final.pdf",
+    "title": "2025 Sustainability Report ([johnsoncontrols.com](https://www.johnsoncontrols.com/-/media/project/jci-global/johnson-controls/us-region/united-states-johnson-controls/corporate-sustainability/reporting-and-policies/2025/hq2411001_2025-sustainability-report_final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.johnsoncontrols.com/-/media/project/jci-global/johnson-controls/us-region/united-states-johnson-controls/corporate-sustainability/reporting-and-policies/documents/2024-sustainability-report.pdf",
+    "title": "2024 Sustainability Report ([johnsoncontrols.com](https://www.johnsoncontrols.com/-/media/project/jci-global/johnson-controls/us-region/united-states-johnson-controls/corporate-sustainability/reporting-and-policies/documents/2024-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.johnsoncontrols.com/-/media/project/jci-global/johnson-controls/us-region/united-states-johnson-controls/corporate-sustainability/documents/hq2302005_2023-sustainability-report-final.pdf",
+    "title": "2023 Sustainability Report ([johnsoncontrols.ca](https://www.johnsoncontrols.ca/corporate-sustainability/reporting-and-policies))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.johnsoncontrols.com/-/media/project/jci-global/johnson-controls/us-region/united-states-johnson-controls/insights/files/2022/johnson-controls-2022-sustainability-report.pdf",
+    "title": "2022 Sustainability Report ([johnsoncontrols.com](https://www.johnsoncontrols.com/-/media/project/jci-global/johnson-controls/us-region/united-states-johnson-controls/insights/files/2022/johnson-controls-2022-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.johnsoncontrols.com/-/media/project/jci-global/johnson-controls/us-region/united-states-johnson-controls/insights/files/2021/hq2102003_2021-sustainability-report_final.pdf",
+    "title": "2021 Sustainability Report ([johnsoncontrols.com](https://www.johnsoncontrols.com/-/media/project/jci-global/johnson-controls/us-region/united-states-johnson-controls/insights/files/2021/hq2102003_2021-sustainability-report_final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.johnsoncontrols.com/-/media/project/jci-global/johnson-controls/us-region/united-states-johnson-controls/insights/files/2020/johnson_controls_2020-sustainability-report.pdf",
+    "title": "2020 Sustainability Report ([johnsoncontrols.com](https://www.johnsoncontrols.com/-/media/project/jci-global/johnson-controls/us-region/united-states-johnson-controls/insights/files/2020/johnson_controls_2020-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://globalgbc.org/wp-content/uploads/2022/08/0794_Johnson-Controls-2019-Sustainability-Report-48-FINAL.pdf",
+    "title": "2019 Sustainability Report — third-party-hosted copy. ([globalgbc.org](https://globalgbc.org/wp-content/uploads/2022/08/0794_Johnson-Controls-2019-Sustainability-Report-48-FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.latam.johnsoncontrols.com/es/-/media/jci/corporate-sustainability/bsr/2017/businesssustainabilityreport2017.pdf?hash=3BFA0677FE78EC9B6EE23E756B691BD94D0C3802&la=es",
+    "title": "2017 Business and Sustainability Report. No qualifying main-report links were found for reporting years 2015 or 2016. ([latam.johnsoncontrols.com](https://www.latam.johnsoncontrols.com/es/-/media/jci/corporate-sustainability/bsr/2017/businesssustainabilityreport2017.pdf?hash=3BFA0677FE78EC9B6EE23E756B691BD94D0C3802&la=es&utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 83135,
+  "output_tokens": 3054,
+  "web_search_calls": 12
+ },
+ "seconds": 75.8,
+ "error": "",
+ "at": "2026-11-19T07:28:07+00:00"
+}

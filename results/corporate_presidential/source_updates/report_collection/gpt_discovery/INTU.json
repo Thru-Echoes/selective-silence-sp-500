@@ -1,0 +1,60 @@
+{
+ "company_id": "INTU",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.intuit.com/stakeholder-impact/stakeholder-impact-reports",
+   "https://www.intuit.com/company/corporate-responsibility/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.intuit.com/oidam/intuit/ic/en_us/content/intuit-stakeholder-impact-report-2025.pdf",
+    "title": "FY25 Stakeholder Impact Report — newest available ([investors.intuit.com](https://investors.intuit.com/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.intuit.com/oidam/intuit/ic/en_us/content/intuit-stakeholder-impact-report-2024.pdf",
+    "title": "FY24 Stakeholder Impact Report ([intuit.com](https://www.intuit.com/oidam/intuit/ic/en_us/content/intuit-stakeholder-impact-report-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.intuit.com/oidam/intuit/ic/en_us/content/intuit-cr-report-2023-icom.pdf",
+    "title": "2023 Corporate Responsibility Report ([intuit.com](https://www.intuit.com/company/corporate-responsibility/))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.intuit.com/oidam/intuit/ic/en_us/content/intuit-cr-report-2022-icom.pdf",
+    "title": "2022 Corporate Responsibility Report ([intuit.com](https://www.intuit.com/company/corporate-responsibility/))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.intuit.com/oidam/intuit/ic/en_us/content/intuit-cr-report-2021-icom.pdf",
+    "title": "2021 Corporate Responsibility Report ([intuit.com](https://www.intuit.com/oidam/intuit/ic/en_us/content/intuit-cr-report-2021-icom.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.intuit.com/oidam/intuit/ic/en_us/content/intuit-cr-report-2020-icom.pdf",
+    "title": "2020 Corporate Responsibility Report ([intuit.com](https://www.intuit.com/oidam/intuit/ic/en_us/content/intuit-cr-report-2020-icom.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.intuit.com/content/dam/intuit/intuitcom/documents/company/intuit-cr-report-2019.pdf",
+    "title": "2019 Corporate Responsibility Report ([intuit.com](https://www.intuit.com/content/dam/intuit/intuitcom/documents/company/intuit-cr-report-2019.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.intuit.com/content/dam/intuit/intuitcom/documents/company/intuit-csr-report-2018.pdf",
+    "title": "2018 Corporate Social Responsibility Report — Intuit’s first CSR report; no qualifying standalone reports for 2015–2017 were found ([intuit.com](https://www.intuit.com/content/dam/intuit/intuitcom/documents/company/intuit-csr-report-2018.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33650,
+  "output_tokens": 1404,
+  "web_search_calls": 4
+ },
+ "seconds": 25.2,
+ "error": "",
+ "at": "2026-11-19T06:42:45+00:00"
+}

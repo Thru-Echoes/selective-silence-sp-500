@@ -1,0 +1,40 @@
+{
+ "company_id": "GEHC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.gehealthcare.com/en/about/sustainability/reports",
+   "https://www.gehealthcare.com/en-gb/about/sustainability/reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.gehealthcare.com/content/dam/gehc/global/about/sustainability/reports/documents/GEHC-2025-Sustainability-Report.pdf?es_id=c7682cc1cc",
+    "title": "2025 Sustainability Report — newest available ([gehealthcare.com](https://www.gehealthcare.com/content/dam/gehc/global/about/sustainability/reports/documents/GEHC-2025-Sustainability-Report.pdf?es_id=c7682cc1cc&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.gehealthcare.com/content/dam/gehc/global/about-ge-healthcare-systems/sustainability/documents/sustainability-report-2024-br-en.pdf",
+    "title": "2024 Sustainability Report ([gehealthcare.com](https://www.gehealthcare.com/content/dam/gehc/global/about-ge-healthcare-systems/sustainability/documents/sustainability-report-2024-br-en.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.gehealthcare.com/-/media/gehc/us/files/about-us/sustainability/reports/ge-healthcare-sustainability-report-2023.pdf?rev=-1",
+    "title": "2023 Sustainability Report ([gehealthcare.com](https://www.gehealthcare.com/-/media/gehc/us/files/about-us/sustainability/reports/ge-healthcare-sustainability-report-2023.pdf?rev=-1))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.gehealthcare.com/content/dam/gehc/sitecore-migrated-assets/gehc/us/files/about-us/sustainability/reports/ge-healthcare-sustainability-report-2022.pdf",
+    "title": "2022 Sustainability Report — GE HealthCare's inaugural report; no earlier GE HealthCare report found ([gehealthcare.com](https://www.gehealthcare.com/content/dam/gehc/sitecore-migrated-assets/gehc/us/files/about-us/sustainability/reports/ge-healthcare-sustainability-report-2022.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33930,
+  "output_tokens": 1113,
+  "web_search_calls": 4
+ },
+ "seconds": 20.3,
+ "error": "",
+ "at": "2026-11-19T06:40:05+00:00"
+}

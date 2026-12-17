@@ -1,0 +1,74 @@
+{
+ "company_id": "CMI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cummins.com/en-na/company/esg/sustainability-progress-reports/library"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.cummins.com/sites/default/files/2026-06/2025-26-cummins-sustainability-progress-report.pdf",
+    "title": "2025–26 Cummins Sustainability Progress Report (newest available) ([cummins.com](https://www.cummins.com/en-na/company/esg/sustainability-progress-reports?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.cummins.com/sites/default/files/2025-06/2024-25-cummins-sustainability-progress-report.pdf",
+    "title": "2024–25 Cummins Sustainability Progress Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.cummins.com/sites/default/files/2024-07/2023-2024-Cummins-Sustainability-Progress-Report.pdf",
+    "title": "2023–2024 Cummins Sustainability Progress Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.cummins.com/sites/default/files/2024-03/2022-23-cummins-sustainability-report-full-report-3-24.pdf",
+    "title": "2022–2023 Cummins Sustainability Progress Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.cummins.com/sites/default/files/2022-08/2020-21-cummins-sr-progress-report-08032022.pdf",
+    "title": "2021 Sustainability Progress Report ([selfscreening.cummins.com](https://selfscreening.cummins.com/sites/default/files/2022-08/2020-21-cummins-sr-progress-report-08032022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.cummins.com/sites/default/files/2021-09/2020_21_SR_Progress%20Report_Final_090121.pdf",
+    "title": "2020–2021 Cummins Sustainability Progress Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.cummins.com/sites/default/files/2020-08/SPR2020%202019%20Sustainability%20Progress%20Report%208132020.pdf",
+    "title": "2019 Sustainability Progress Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.cummins.com/sites/default/files/2019-06/2018_Sustainability_Progress%20Report.pdf",
+    "title": "2018 Sustainability Progress Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.cummins.com/sites/default/files/files/reports/2018-sr-progress-report-0905.pdf",
+    "title": "2017 Sustainability Progress Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.cummins.com/sites/default/files/files/reports/2017_cummins_sustainability_progress_report_1017.pdf",
+    "title": "2016–2017 Cummins Sustainability Progress Report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.cummins.com/sites/default/files/files/reports/2015_2016_cummins_sustainability_report_full.pdf",
+    "title": "2015–2016 Cummins Sustainability Progress Report ([investor.cummins.com](https://investor.cummins.com/news/detail/324/cummins-releases-new-sustainability-progress-report?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 35072,
+  "output_tokens": 1667,
+  "web_search_calls": 5
+ },
+ "seconds": 32.4,
+ "error": "",
+ "at": "2026-11-19T06:42:52+00:00"
+}

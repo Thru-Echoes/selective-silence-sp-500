@@ -1,0 +1,39 @@
+{
+ "company_id": "MPWR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.monolithicpower.com/en/about-mps/investor-relations/esg-report.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.monolithicpower.com/media/mps_cms_document/2/0/2026_corporate-responsibility-report.pdf",
+    "title": "2026 Corporate Responsibility Report — newest available ([monolithicpower.com](https://www.monolithicpower.com/media/mps_cms_document/2/0/2026_corporate-responsibility-report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.monolithicpower.com/media/mps_cms_document/m/p/mps-esg-2025-v5.pdf",
+    "title": "2025 Corporate Responsibility Report ([monolithicpower.com](https://www.monolithicpower.com/media/mps_cms_document/m/p/mps-esg-2025-v5.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://media.monolithicpower.com/mps_cms_document/m/p/mps-2024-esg-report.pdf",
+    "title": "Corporate Responsibility at MPS: 2024 ESG Report ([media.monolithicpower.com](https://media.monolithicpower.com/mps_cms_document/m/p/mps-2024-esg-report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://media.monolithicpower.com/mps_cms_document/m/p/mps-esg-2023_report-4.pdf",
+    "title": "Corporate Responsibility at MPS: May 2023 ESG Report ([media.monolithicpower.com](https://media.monolithicpower.com/mps_cms_document/m/p/mps-esg-2023_report-4.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38064,
+  "output_tokens": 1037,
+  "web_search_calls": 4
+ },
+ "seconds": 24.3,
+ "error": "",
+ "at": "2026-11-19T07:33:21+00:00"
+}

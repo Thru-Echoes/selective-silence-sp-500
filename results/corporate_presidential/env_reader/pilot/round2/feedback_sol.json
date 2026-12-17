@@ -1,0 +1,32 @@
+[
+ {
+  "missing": [
+   "Labor outcomes of the energy transition: job retention, wages, and worker access to new jobs (p017).",
+   "Industrial accidents and infrastructure disruptions distinct from natural disasters or documented pollution (p033).",
+   "Cultural and intergenerational values used to justify conservation (p004, p016)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify when supporting clean energy implies a system transition rather than energy-only development (p001, p017).",
+   "Clarify whether to assign pollutant subtopics from the identity of a cited rule when the passage does not name the pollutants (p012).",
+   "Clarify whether habitat descriptions in monument documents qualify without an explicit impact or protection claim (p016).",
+   "Clarify how to code an order title in a legal list when the operative action is outside the supplied excerpt (p019).",
+   "Clarify how to distinguish conditional rollback reviews and revocations paired with replacement measures from neutral review or policy reframing (p012, p020).",
+   "Clarify when industrial water treatment and an unquantified sustainability claim establish an environmental statement (p026).",
+   "Clarify when hot, dry weather affecting planting qualifies as extreme weather rather than routine business context (p027)."
+  ]
+ },
+ {
+  "missing": [
+   "Third-party assurance of environmental disclosures, including assurance scope and verifier qualifications (p012, p020)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p001: Clarify when EPA fuel economy testing is environmental regulation rather than energy efficiency alone.",
+   "p009: Clarify when paired industry acronyms are enough to establish an energy statement without expansions.",
+   "p011: Clarify that social-only GRI disclosures do not establish an environmental statement.",
+   "p012: Clarify whether excluding oil and gas assets from assurance scope counts as an energy statement.",
+   "p013, p014: Clarify when food rescue or a nutrition goal also establishes food waste reduction."
+  ]
+ }
+]

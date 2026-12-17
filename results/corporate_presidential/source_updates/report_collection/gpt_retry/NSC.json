@@ -1,0 +1,24 @@
+{
+ "company_id": "NSC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.norfolksouthern.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.norfolksouthern.com/content/dam/nscorp/pdf/esg-forms/2021-Norfolk-Southern-Environmental-Social-Governance-Report.pdf",
+    "title": "2021 Environmental, Social, and Governance Report ([norfolksouthern.com](https://www.norfolksouthern.com/content/dam/nscorp/pdf/esg-forms/2021-Norfolk-Southern-Environmental-Social-Governance-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 68160,
+  "output_tokens": 1821,
+  "web_search_calls": 9
+ },
+ "seconds": 52.4,
+ "error": "",
+ "at": "2026-11-19T17:02:32+00:00"
+}

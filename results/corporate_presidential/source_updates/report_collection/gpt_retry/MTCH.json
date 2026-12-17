@@ -1,0 +1,18 @@
+{
+ "company_id": "MTCH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://mtch.com/impact"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 80145,
+  "output_tokens": 1993,
+  "web_search_calls": 14
+ },
+ "seconds": 63.6,
+ "error": "",
+ "at": "2026-11-19T10:08:08+00:00"
+}

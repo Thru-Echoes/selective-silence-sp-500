@@ -1,0 +1,32 @@
+{
+ "company_id": "AJG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.ajg.com/-/media/files/us/corporate-social-responsibility/csr-report-2018.pdf",
+    "title": "2018–2019 Corporate Social Responsibility: Blueprint for Better ([ajg.com](https://www.ajg.com/-/media/files/us/corporate-social-responsibility/csr-report-2018.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.ajg.com/us/-/media/files/us/about-us/gallagher-sustainability-report.pdf",
+    "title": "2020/2021 Lasting Impact Sustainability Report ([ajg.com](https://www.ajg.com/us/-/media/files/us/about-us/gallagher-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.ajg.com/us/-/media/files/gallagher/us/about-us/gallagher-2021-2022-lasting-impact-sustainability-report.pdf",
+    "title": "2021/2022 Lasting Impact Sustainability Report ([ajg.com](https://www.ajg.com/us/-/media/files/gallagher/us/about-us/gallagher-2021-2022-lasting-impact-sustainability-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42307,
+  "output_tokens": 1144,
+  "web_search_calls": 5
+ },
+ "seconds": 29.0,
+ "error": "",
+ "at": "2026-11-19T10:22:01+00:00"
+}

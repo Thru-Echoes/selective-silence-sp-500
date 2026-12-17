@@ -1,0 +1,39 @@
+{
+ "company_id": "CRL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.criver.com/about-us/about-us-overview/corporate-citizenship/esg-library-reports-disclosures-and-statements"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://ir.criver.com/static-files/0b42cebe-32fd-4e66-a4c1-8e6510901076",
+    "title": "2025 Corporate Citizenship Report — covers 2024–2025; published March 27, 2026. ([ir.criver.com](https://ir.criver.com/static-files/0b42cebe-32fd-4e66-a4c1-8e6510901076))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://assets.www.criver.com/storage-account-container/noindex/corporate/cr-2023-corporate-citizenship-report.pdf",
+    "title": "2023 Corporate Citizenship Report — covers 2022–2023. ([assets.www.criver.com](https://assets.www.criver.com/storage-account-container/noindex/corporate/cr-2023-corporate-citizenship-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://assets.www.criver.com/storage-account-container/noindex/corporate/CR-2021-corporate-citizenship-report.pdf",
+    "title": "2021 Corporate Citizenship Report — includes some information from earlier years. ([assets.www.criver.com](https://assets.www.criver.com/storage-account-container/noindex/corporate/CR-2021-corporate-citizenship-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://assets.www.criver.com/storage-account-container/noindex/corporate-citizenship-report.pdf",
+    "title": "2019 Corporate Citizenship Report — inaugural report; covers information through 2019. ([assets.www.criver.com](https://assets.www.criver.com/storage-account-container/noindex/corporate-citizenship-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33947,
+  "output_tokens": 1120,
+  "web_search_calls": 4
+ },
+ "seconds": 21.6,
+ "error": "",
+ "at": "2026-11-19T06:46:30+00:00"
+}

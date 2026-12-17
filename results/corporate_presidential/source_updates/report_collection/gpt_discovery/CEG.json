@@ -1,0 +1,44 @@
+{
+ "company_id": "CEG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.constellationenergy.com/impact/sustainability/sustainability-report.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.constellationenergy.com/content/dam/constellationenergy/pdfs/impact/sustainability/csr/Constellation-2026-Sustainability-Report.pdf",
+    "title": "2026 Constellation Sustainability Report — newest available ([constellationenergy.com](https://www.constellationenergy.com/impact/sustainability/sustainability-report.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.constellationenergy.com/content/dam/constellationenergy/pdfs/impact/sustainability/csr/Constellation-2025-Sustainability-Report.pdf",
+    "title": "2025 Constellation Sustainability Report ([constellationenergy.com](https://www.constellationenergy.com/impact/sustainability/sustainability-report.html))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.constellationenergy.com/content/dam/constellationenergy/pdfs/impact/sustainability/csr/Constellation-2024-Sustainability-Report.pdf",
+    "title": "2024 Constellation Sustainability Report ([constellationenergy.com](https://www.constellationenergy.com/content/dam/constellationenergy/pdfs/impact/sustainability/csr/Constellation-2024-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.constellationenergy.com/content/dam/constellationenergy/pdfs/impact/sustainability/csr/Constellation-2023-Sustainability-Report.pdf",
+    "title": "2023 Constellation Sustainability Report ([constellationenergy.com](https://www.constellationenergy.com/content/dam/constellationenergy/pdfs/Constellation-2023-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.constellationenergy.com/content/dam/constellationenergy/pdfs/Constellation-2022-Sustainability-Report.pdf",
+    "title": "2022 Constellation Sustainability Report — inaugural report; no Constellation reports for 2015–2020 were found ([constellationenergy.com](https://www.constellationenergy.com/content/dam/constellationenergy/pdfs/Constellation-2022-Sustainability-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 39942,
+  "output_tokens": 1336,
+  "web_search_calls": 5
+ },
+ "seconds": 24.9,
+ "error": "",
+ "at": "2026-11-19T05:57:06+00:00"
+}

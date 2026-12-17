@@ -1,0 +1,18 @@
+{
+ "company_id": "TFX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.teleflex.com/la/en/about-us/csr/index.html"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 47592,
+  "output_tokens": 923,
+  "web_search_calls": 6
+ },
+ "seconds": 29.1,
+ "error": "",
+ "at": "2026-11-19T10:12:12+00:00"
+}

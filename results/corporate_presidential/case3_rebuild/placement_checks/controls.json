@@ -1,0 +1,62 @@
+{
+ "size_control": {
+  "train_units": 715,
+  "test_units": 744,
+  "train_kind": "pres_speech",
+  "test": "spoken units of documents not used for training",
+  "vote_size": 15,
+  "clusters_left_out": [
+   3,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "vote": {
+   "units_scored": 712,
+   "units_left_out": 32,
+   "in_own_cluster": 0.9269662921348315,
+   "adjusted_rand": 0.8337389039801116
+  },
+  "head": {
+   "units_scored": 712,
+   "units_left_out": 32,
+   "in_own_cluster": 0.8230337078651685,
+   "adjusted_rand": 0.632933352029014
+  }
+ },
+ "inheritance_and_spoken_only": [
+  {
+   "pair": "A-B",
+   "reference_clusters_k12": 0.9853988675943443,
+   "company_placements_k12": 0.9811917119311299,
+   "reference_rule_k_all_units": 0.9893538219493279,
+   "reference_rule_k_spoken_units": 0.9966100528718524,
+   "reference_rule_k_written_units": 0.9567301825346205
+  },
+  {
+   "pair": "A-C",
+   "reference_clusters_k12": 0.9628247390466099,
+   "company_placements_k12": 0.9270565680625359,
+   "reference_rule_k_all_units": 0.9774106543242853,
+   "reference_rule_k_spoken_units": 0.994635517281054,
+   "reference_rule_k_written_units": 0.9451072376959601
+  },
+  {
+   "pair": "B-C",
+   "reference_clusters_k12": 0.9619672060183954,
+   "company_placements_k12": 0.9392503849310769,
+   "reference_rule_k_all_units": 0.9725769779603947,
+   "reference_rule_k_spoken_units": 0.9938520613706578,
+   "reference_rule_k_written_units": 0.9136756796530225
+  }
+ ],
+ "schema_version": "1.0",
+ "map": "env_pres_unit_core_centred",
+ "cut": "kmeans_12 (rule_now)",
+ "head_setting": "reap_1024_256_d0.1",
+ "code_commit": "3c1c649dba6d0c43613bac9588e4ca4421202d81",
+ "code_dirty": false,
+ "created_at_utc": "2026-11-25T21:06:47+00:00"
+}

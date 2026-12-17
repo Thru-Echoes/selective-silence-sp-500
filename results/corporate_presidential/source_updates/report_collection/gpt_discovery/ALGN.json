@@ -1,0 +1,35 @@
+{
+ "company_id": "ALGN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.aligntech.com/about/corporate_accountability",
+   "https://www.aligntech.com/about/corporate_accountability/swiss"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.aligntech.com/documents/Align%202025%20Sustainability%20Report%20Swiss%20Final.pdf",
+    "title": "Align Technology Switzerland GmbH Sustainability Report Financial Year 2025"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.aligntech.com/documents/Align%202024%20Sustainability%20Report%20Swiss%20Final_June%2013%202025_v1%20final.pdf",
+    "title": "Align Technology Switzerland GmbH Sustainability Report Financial Year 2024"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.aligntech.com/documents/Align%202023%20Sustainability%20Report%20%28v1%20June%2024%202024%29_final%20-%20Signed%20SB%20KS%20JT%201.pdf",
+    "title": "Align Technology Switzerland GmbH Sustainability Report Financial Year 2023"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29583,
+  "output_tokens": 1106,
+  "web_search_calls": 3
+ },
+ "seconds": 21.7,
+ "error": "",
+ "at": "2026-11-19T06:11:34+00:00"
+}

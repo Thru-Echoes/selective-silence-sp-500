@@ -1,0 +1,22 @@
+{
+ "company_id": "STI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://filecache.investorroom.com/mr5ir_truist/122/download/Final-CR-Report-6262019%20suntrust.pdf",
+    "title": "SunTrust Banks, Inc. Corporate Responsibility Report 2018"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 36095,
+  "output_tokens": 740,
+  "web_search_calls": 4
+ },
+ "seconds": 21.2,
+ "error": "",
+ "at": "2026-11-19T16:49:50+00:00"
+}

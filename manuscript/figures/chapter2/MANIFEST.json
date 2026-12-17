@@ -1,0 +1,144 @@
+{
+ "schema_version": "1.0",
+ "script": "scripts/run_chapter2_figures.py",
+ "code_commit": "2a32a52239ccad49d05510d002e4b389c31a2f9f",
+ "script_differs_from_commit": false,
+ "draw_order_seed": 0,
+ "figures": [
+  {
+   "stem": "fig2-1-reap-pipeline",
+   "files": [
+    "fig2-1-reap-pipeline.png",
+    "fig2-1-reap-pipeline.pdf",
+    "fig2-1-reap-pipeline.svg"
+   ],
+   "width_in": 5.62,
+   "png_pixels": [
+    1989,
+    1132
+   ],
+   "smallest_text_pt_at_text_width": 9.0,
+   "inputs": []
+  },
+  {
+   "stem": "fig2-2-between-set-agreement",
+   "files": [
+    "fig2-2-between-set-agreement.png",
+    "fig2-2-between-set-agreement.pdf",
+    "fig2-2-between-set-agreement.svg"
+   ],
+   "width_in": 7.4,
+   "png_pixels": [
+    2219,
+    1030
+   ],
+   "smallest_text_pt_at_text_width": 7.9,
+   "inputs": [
+    {
+     "path": "results/ai_art/between_set_reliability.csv",
+     "sha256": "936d5767483d527775d7f1c6e3d63c07987215a1962dfadb70faef4931f97471"
+    },
+    {
+     "path": "results/korean_forest/between_set_reliability.csv",
+     "sha256": "b0e5e1af853a6d64bea5ce01a46182ce24747484ee96e6cc88ec3a0f1f54366b"
+    }
+   ]
+  },
+  {
+   "stem": "fig2-3-presidential-map-company-passages",
+   "files": [
+    "fig2-3-presidential-map-company-passages.png",
+    "fig2-3-presidential-map-company-passages.pdf",
+    "fig2-3-presidential-map-company-passages.svg"
+   ],
+   "width_in": 6.1,
+   "png_pixels": [
+    1983,
+    2365
+   ],
+   "smallest_text_pt_at_text_width": 9.0,
+   "inputs": [
+    {
+     "path": "results/corporate_presidential/case3_rebuild/head/env_pres_unit_core_centred/map_positions.npz",
+     "sha256": "01f8337d18631afd0cb4fde944ca00d5558da38732543049d97a4c3c71fa6860"
+    },
+    {
+     "path": "results/corporate_presidential/case3_rebuild/speech_map/env_pres_unit_core_centred/clusters_by_rule.csv",
+     "sha256": "6491975771139bab22ce86556d56f52a5a04f096bc09f260cc7e4b48d30a2407"
+    },
+    {
+     "path": "results/corporate_presidential/case3_rebuild/speech_map/env_pres_unit_core_centred/clusters.csv",
+     "sha256": "5deb18874f805cc6459161af81b76bfe897899c590537fea54b1ed936e577eee"
+    },
+    {
+     "path": "results/corporate_presidential/case3_rebuild/cut_exploration/placed.csv.gz",
+     "sha256": "678d52a1c1738cca8bb108b120c49a5403a2943e22b81d7dee3a9edc8cc56f8d"
+    },
+    {
+     "path": "results/corporate_presidential/case3_rebuild/head/env_pres_unit_core_centred/placed_by_rule.csv.gz",
+     "sha256": "cbf50f27c8b460ff778de2e3191e96943d671b074d0366851819370332781949"
+    }
+   ]
+  },
+  {
+   "stem": "fig2-3b-presidential-map-by-speaker",
+   "files": [
+    "fig2-3b-presidential-map-by-speaker.png",
+    "fig2-3b-presidential-map-by-speaker.pdf",
+    "fig2-3b-presidential-map-by-speaker.svg"
+   ],
+   "width_in": 5.62,
+   "png_pixels": [
+    1988,
+    1378
+   ],
+   "smallest_text_pt_at_text_width": 9.0,
+   "inputs": [
+    {
+     "path": "results/corporate_presidential/case3_rebuild/head/env_pres_unit_core_centred/map_positions.npz",
+     "sha256": "01f8337d18631afd0cb4fde944ca00d5558da38732543049d97a4c3c71fa6860"
+    },
+    {
+     "path": "results/corporate_presidential/case3_rebuild/speech_map/env_pres_unit_core_centred/clusters_by_rule.csv",
+     "sha256": "6491975771139bab22ce86556d56f52a5a04f096bc09f260cc7e4b48d30a2407"
+    },
+    {
+     "path": "results/corporate_presidential/case3_rebuild/speech_map/env_pres_unit_core_centred/clusters.csv",
+     "sha256": "5deb18874f805cc6459161af81b76bfe897899c590537fea54b1ed936e577eee"
+    }
+   ]
+  },
+  {
+   "stem": "fig2-a1-speech-map-before-after-centring",
+   "files": [
+    "fig2-a1-speech-map-before-after-centring.png",
+    "fig2-a1-speech-map-before-after-centring.pdf",
+    "fig2-a1-speech-map-before-after-centring.svg"
+   ],
+   "width_in": 5.62,
+   "png_pixels": [
+    1988,
+    1481
+   ],
+   "smallest_text_pt_at_text_width": 9.0,
+   "inputs": [
+    {
+     "path": "results/corporate_presidential/case3_rebuild/ARCHIVE/2026-11-23_earlier-3200-passage-maps/speech_map/speech/layout.csv",
+     "sha256": "05642753590e345d3048ea8ae403f70bd1d71443a6b326c8dc2b5f8e9155bbbe"
+    },
+    {
+     "path": "results/corporate_presidential/case3_rebuild/ARCHIVE/2026-11-23_earlier-3200-passage-maps/speech_map/speech/clusters.csv",
+     "sha256": "323c9af59259a4a01f187249dbca6c900af31a8d5a9a77c90b0b926373c88018"
+    },
+    {
+     "path": "results/corporate_presidential/case3_rebuild/ARCHIVE/2026-11-23_earlier-3200-passage-maps/speech_map/speech_centred/layout.csv",
+     "sha256": "df00372178bc45882def018666cfab1977aade941751b3e83a08cfc27849d89c"
+    },
+    {
+     "path": "results/corporate_presidential/case3_rebuild/ARCHIVE/2026-11-23_earlier-3200-passage-maps/speech_map/speech_centred/clusters.csv",
+     "sha256": "dd480a77f2c6314bec7e8668e110988665889237d8018a2f5f6ba47a4e57c5c7"
+    }
+   ]
+  }
+ ]
+}

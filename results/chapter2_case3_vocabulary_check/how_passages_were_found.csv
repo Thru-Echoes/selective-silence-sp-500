@@ -1,0 +1,31 @@
+part,found_by,passages,share_of_passages,sampled,coded_environmental,share_of_environmental_passages
+calls,four lists and an earlier list,13022,0.13178,13022,1741,0.89847
+calls,four lists only,5287,0.0535,5287,36,0.01619
+calls,four lists and next to a keyword match,373,0.00377,373,17,0.00755
+calls,an earlier list only,6730,0.0681,6730,77,0.03748
+calls,next to a keyword match only,2248,0.02275,2248,28,0.01527
+calls,nothing,71159,0.72009,3525,2,0.02504
+reports,four lists and an earlier list,117140,0.67094,23556,15830,0.96694
+reports,four lists only,14513,0.08313,2937,201,0.0123
+reports,four lists and next to a keyword match,2244,0.01285,438,98,0.0055
+reports,an earlier list only,4383,0.0251,894,93,0.00537
+reports,next to a keyword match only,4343,0.02488,848,70,0.0044
+reports,nothing,31967,0.1831,1625,28,0.0055
+pres_speech,four lists and an earlier list,4606,0.06773,4606,2394,0.80739
+pres_speech,four lists only,2613,0.03842,2613,97,0.03272
+pres_speech,four lists and next to a keyword match,292,0.00429,292,48,0.01619
+pres_speech,an earlier list only,4101,0.0603,4101,156,0.05263
+pres_speech,next to a keyword match only,2253,0.03313,2253,50,0.01686
+pres_speech,nothing,54143,0.79613,2648,11,0.07422
+pres_written,four lists and an earlier list,2152,0.17935,2152,1044,0.83188
+pres_written,four lists only,1949,0.16243,1949,62,0.0494
+pres_written,four lists and next to a keyword match,109,0.00908,109,18,0.01434
+pres_written,an earlier list only,465,0.03875,465,26,0.02072
+pres_written,next to a keyword match only,392,0.03267,392,5,0.00398
+pres_written,nothing,6932,0.57771,339,5,0.07967
+all sources,four lists and an earlier list,136920,0.38742,43336,21009,0.95263
+all sources,four lists only,24362,0.06893,12786,396,0.01358
+all sources,four lists and next to a keyword match,3018,0.00854,1212,181,0.00609
+all sources,an earlier list only,15679,0.04436,12190,352,0.01114
+all sources,next to a keyword match only,9236,0.02613,5741,153,0.00623
+all sources,nothing,164201,0.46461,8137,46,0.01034

@@ -1,0 +1,371 @@
+{
+  "plan_id": "env-discourse-fe-v1",
+  "status": "draft",
+  "registered_by": null,
+  "question": "Within the same company, how do the shares of environmental language features change across presidential terms, and does the change differ between earnings calls and reports?",
+  "outcomes": [
+    {
+      "name": "label",
+      "field": "label",
+      "positive_values": [
+        "neither"
+      ],
+      "negate": true,
+      "reliability": "stable",
+      "description": "uses the ESG or sustainability label"
+    },
+    {
+      "name": "climate_or_carbon",
+      "field": "climate_vocabulary",
+      "positive_values": [
+        "explicit_climate",
+        "technical_carbon"
+      ],
+      "negate": false,
+      "reliability": "stable",
+      "description": "explicit climate words or technical carbon terms"
+    },
+    {
+      "name": "explicit_climate",
+      "field": "climate_vocabulary",
+      "positive_values": [
+        "explicit_climate"
+      ],
+      "negate": false,
+      "reliability": "stable",
+      "description": "names climate change, the climate crisis or global warming"
+    },
+    {
+      "name": "central",
+      "field": "env_role",
+      "positive_values": [
+        "central"
+      ],
+      "negate": false,
+      "reliability": "drifted",
+      "description": "environment is the main subject"
+    },
+    {
+      "name": "passing_or_boilerplate",
+      "field": "env_role",
+      "positive_values": [
+        "passing",
+        "boilerplate"
+      ],
+      "negate": false,
+      "reliability": "drifted",
+      "description": "environment in passing or in stock wording"
+    },
+    {
+      "name": "policy_reference",
+      "field": "policy_reference",
+      "positive_values": [
+        "none"
+      ],
+      "negate": true,
+      "reliability": "drifted",
+      "description": "refers to a law, rule, regulation, president or agreement"
+    },
+    {
+      "name": "any_anchor",
+      "field": "verifiability",
+      "positive_values": [
+        "none"
+      ],
+      "negate": true,
+      "reliability": "stable",
+      "description": "offers a standard, assurance or company metric"
+    },
+    {
+      "name": "promotional",
+      "field": "tone",
+      "positive_values": [
+        "promotional"
+      ],
+      "negate": false,
+      "reliability": "stable",
+      "description": "promotional tone"
+    },
+    {
+      "name": "claim_cue",
+      "field": "claim_cues",
+      "positive_values": [
+        "none"
+      ],
+      "negate": true,
+      "reliability": "drifted",
+      "description": "a cue of a promotional or hard-to-check claim"
+    }
+  ],
+  "models": [
+    {
+      "model_id": "primary",
+      "role": "primary",
+      "estimator": "lpm_within",
+      "fixed_effects": [
+        "company",
+        "coding_batch"
+      ],
+      "reference_term": "biden",
+      "reference_venue": "reports",
+      "term_by_venue": true,
+      "sector_split": "none",
+      "weights": "passage",
+      "exclude_strata": [],
+      "description": "Company and coding-batch fixed effects; term, venue and term-by-venue indicators",
+      "replicates": null
+    },
+    {
+      "model_id": "cell_weights",
+      "role": "sensitivity",
+      "estimator": "lpm_within",
+      "fixed_effects": [
+        "company",
+        "coding_batch"
+      ],
+      "reference_term": "biden",
+      "reference_venue": "reports",
+      "term_by_venue": true,
+      "sector_split": "none",
+      "weights": "company_cell",
+      "exclude_strata": [],
+      "description": "As primary, but each company-term-venue cell has weight 1, so talkative companies do not dominate",
+      "replicates": null
+    },
+    {
+      "model_id": "company_by_venue",
+      "role": "sensitivity",
+      "estimator": "lpm_within",
+      "fixed_effects": [
+        "company_venue",
+        "coding_batch"
+      ],
+      "reference_term": "biden",
+      "reference_venue": "reports",
+      "term_by_venue": true,
+      "sector_split": "none",
+      "weights": "passage",
+      "exclude_strata": [],
+      "description": "Separate company effects per venue: compares each company's calls with its own calls and reports with its own reports",
+      "replicates": null
+    },
+    {
+      "model_id": "no_census",
+      "role": "sensitivity",
+      "estimator": "lpm_within",
+      "fixed_effects": [
+        "company",
+        "coding_batch"
+      ],
+      "reference_term": "biden",
+      "reference_venue": "reports",
+      "term_by_venue": true,
+      "sector_split": "none",
+      "weights": "passage",
+      "exclude_strata": [
+        "company_panel_census",
+        "company_panel_census2",
+        "company_panel_census3"
+      ],
+      "description": "Drops the census strata, which were coded last",
+      "replicates": null
+    },
+    {
+      "model_id": "sector_split",
+      "role": "sensitivity",
+      "estimator": "lpm_within",
+      "fixed_effects": [
+        "company",
+        "coding_batch"
+      ],
+      "reference_term": "biden",
+      "reference_venue": "reports",
+      "term_by_venue": true,
+      "sector_split": "utilities_energy_vs_other",
+      "weights": "passage",
+      "exclude_strata": [],
+      "description": "Adds a term-by-sector-group interaction: utilities and energy against all other sectors",
+      "replicates": null
+    },
+    {
+      "model_id": "conditional_logit",
+      "role": "sensitivity",
+      "estimator": "conditional_logit",
+      "fixed_effects": [
+        "company"
+      ],
+      "reference_term": "biden",
+      "reference_venue": "reports",
+      "term_by_venue": true,
+      "sector_split": "none",
+      "weights": "passage",
+      "exclude_strata": [],
+      "description": "Logit conditioned on company, for binary outcomes near 0 or 1 where a linear model fits poorly",
+      "replicates": null
+    }
+  ],
+  "contrasts": [
+    {
+      "name": "calls_obama_to_trump_1",
+      "kind": "term_change_in_venues",
+      "term_a": "obama",
+      "term_z": "trump_1",
+      "venues": [
+        "calls_prepared",
+        "calls_answers",
+        "calls_questions"
+      ],
+      "sector_group": null,
+      "models": null
+    },
+    {
+      "name": "calls_trump_1_to_biden",
+      "kind": "term_change_in_venues",
+      "term_a": "trump_1",
+      "term_z": "biden",
+      "venues": [
+        "calls_prepared",
+        "calls_answers",
+        "calls_questions"
+      ],
+      "sector_group": null,
+      "models": null
+    },
+    {
+      "name": "calls_biden_to_trump_2",
+      "kind": "term_change_in_venues",
+      "term_a": "biden",
+      "term_z": "trump_2",
+      "venues": [
+        "calls_prepared",
+        "calls_answers",
+        "calls_questions"
+      ],
+      "sector_group": null,
+      "models": null
+    },
+    {
+      "name": "calls_trump_1_to_trump_2",
+      "kind": "term_change_in_venues",
+      "term_a": "trump_1",
+      "term_z": "trump_2",
+      "venues": [
+        "calls_prepared",
+        "calls_answers",
+        "calls_questions"
+      ],
+      "sector_group": null,
+      "models": null
+    },
+    {
+      "name": "reports_biden_to_trump_2",
+      "kind": "term_change_in_venues",
+      "term_a": "biden",
+      "term_z": "trump_2",
+      "venues": [
+        "reports"
+      ],
+      "sector_group": null,
+      "models": null
+    },
+    {
+      "name": "reports_trump_1_to_trump_2",
+      "kind": "term_change_in_venues",
+      "term_a": "trump_1",
+      "term_z": "trump_2",
+      "venues": [
+        "reports"
+      ],
+      "sector_group": null,
+      "models": null
+    },
+    {
+      "name": "calls_prepared_biden_to_trump_2",
+      "kind": "term_change_in_venues",
+      "term_a": "biden",
+      "term_z": "trump_2",
+      "venues": [
+        "calls_prepared"
+      ],
+      "sector_group": null,
+      "models": null
+    },
+    {
+      "name": "calls_answers_biden_to_trump_2",
+      "kind": "term_change_in_venues",
+      "term_a": "biden",
+      "term_z": "trump_2",
+      "venues": [
+        "calls_answers"
+      ],
+      "sector_group": null,
+      "models": null
+    },
+    {
+      "name": "calls_questions_biden_to_trump_2",
+      "kind": "term_change_in_venues",
+      "term_a": "biden",
+      "term_z": "trump_2",
+      "venues": [
+        "calls_questions"
+      ],
+      "sector_group": null,
+      "models": null
+    },
+    {
+      "name": "calls_minus_reports_biden_to_trump_2",
+      "kind": "calls_minus_reports_change",
+      "term_a": "biden",
+      "term_z": "trump_2",
+      "venues": [
+        "calls_prepared",
+        "calls_answers",
+        "calls_questions"
+      ],
+      "sector_group": null,
+      "models": null
+    },
+    {
+      "name": "calls_minus_reports_trump_1_to_trump_2",
+      "kind": "calls_minus_reports_change",
+      "term_a": "trump_1",
+      "term_z": "trump_2",
+      "venues": [
+        "calls_prepared",
+        "calls_answers",
+        "calls_questions"
+      ],
+      "sector_group": null,
+      "models": null
+    }
+  ],
+  "inference": {
+    "resampling_unit": "company",
+    "replicates": 2000,
+    "seed": 20261124,
+    "interval_level": 0.95,
+    "cluster_robust_se": true,
+    "adjustment": "holm",
+    "adjustment_family": "outcomes_within_contrast_and_model"
+  },
+  "data": {
+    "codes_file": "results/corporate_presidential/env_discourse/inline/codes.csv",
+    "codes_sha256": "pending",
+    "codebook": "env-discourse-v1.2",
+    "coding_pass": "re_code_2026_11",
+    "sector_file": "results/corporate_presidential/case3_rebuild/extension/company_set.csv",
+    "passages": 0
+  },
+  "always_excluded_strata": [
+    "passing_cluster",
+    "substantive_cluster",
+    "passing_cluster_by_term"
+  ],
+  "reporting_rules": [
+    "The headline is the primary model's calls_biden_to_trump_2 and calls_minus_reports_biden_to_trump_2 contrasts; all others are reported in full alongside.",
+    "Every contrast is reported for every outcome and model, significant or not.",
+    "recast_as_efficiency is not an outcome until its definition is settled.",
+    "Outcomes marked drifted are reported only after the re-code; their reliability is then updated to re_coded.",
+    "Results are citable only after the second-coder check on the same codebook version."
+  ]
+}

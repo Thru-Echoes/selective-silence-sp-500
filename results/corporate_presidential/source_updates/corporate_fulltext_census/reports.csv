@@ -1,0 +1,1013 @@
+record_id,doc_id,company_slug,industry,year,in_pool,side,status,pages,passages,kept,kept_two_ids
+001d40b2-13ed-4f5e-bcc5-507bba7d1b56,cs-bc33747ccc,tencent_music_entertainment_group,Media & Communications,2025,False,explore,ok,65,286,67,24
+00645a52-2156-4068-a5b6-cb41b518a081,cs-1d7b9332ee,perenti,Materials & Mining,2025,False,explore,ok,28,103,38,22
+009d749a-f1cf-4c9e-98bb-a58da17ec0bb,cs-1c042eb6d0,nutrien,Agriculture & Food,2025,False,explore,ok,80,322,117,65
+012af92e-0163-4bcc-946d-075852d93464,cs-3143d3668f,kyndryl,Technology,2025,False,reserve,ok,57,170,39,29
+014de5bb-f86a-4de5-a4f7-afc67b7c77a5,cs-aafdec4b1e,exxonmobil,Energy,2017,True,explore,ok,151,421,157,85
+022a5150-9f21-4d5f-8d9e-c8c3946ebba9,cs-9974407aa7,balchem_corporation,Agriculture & Food,2025,False,explore,ok,24,69,24,12
+02a0f204-8ca9-4e08-b9e9-8bb2f0bfc766,cs-6ecfcb13a5,salesforce,Technology,2025,False,explore,ok,96,314,162,104
+02da7dfc-db28-4237-a677-5f729de06633,cs-9a4fadb46b,edison_international,Utilities,2025,False,explore,ok,125,518,356,225
+02e0bb51-2696-4b3b-8244-d789fb65edd7,cs-8b86d8d142,surfshark,Technology,2025,False,reserve,ok,48,77,14,8
+03469598-8906-4162-aa5b-39d7d4827774,cs-b7bcc9e345,hankook_tire__technology,Manufacturing,2025,False,reserve,ok,92,505,125,56
+03d08faa-9877-4e78-bc10-5e8216616462,cs-8445acd756,mondelz_international,Agriculture & Food,2025,False,reserve,ok,60,341,123,67
+04005364-64be-4e10-9552-ad3f392ea6be,cs-cfe02ff16c,hitachi_rail,Transportation & Logistics,2025,False,explore,ok,108,496,123,64
+040730ff-1705-4071-885e-89499c1e9e46,cs-89ad5f3cfb,epr_properties,Real Estate,2025,False,reserve,ok,49,127,59,33
+04350f25-19df-48d8-8a92-f0e3b0b99623,cs-783c7b5222,crown_castle,Technology,2025,False,reserve,ok,23,64,40,22
+04b8888a-b3cf-4262-aa31-0418d77b6c03,cs-d6b4ec6082,perpetua_resources,Materials & Mining,2025,False,reserve,ok,50,156,36,24
+0562c0e0-eaf9-4032-8023-7b7cd811ff7e,cs-3099051b50,aviation_capital_group,Financial Services,2025,True,explore,ok,68,132,35,22
+05a9debc-c9a9-4d2a-a3e2-fa10b10cb742,cs-5df9660741,elevate_textiles,Manufacturing,2025,False,explore,ok,36,75,36,19
+05b126d8-983b-4ae7-95df-f9d089d71026,cs-9384560784,jpmorgan_chase,Financial Services,2021,True,reserve,ok,78,513,115,54
+05f954ed-3128-45fb-9821-b2c5ae55dbdf,cs-365627d766,conocophillips,Energy,2025,True,explore,ok,91,297,187,135
+06418bee-c970-4968-87ee-2d810b3c6910,cs-2035023103,genesys,Technology,2025,False,explore,ok,72,208,66,45
+08122049-1544-43e0-bf39-99b44f19b63f,cs-728ac5dbca,colebrook_bosson_saunders,Professional Services,2025,False,reserve,ok,41,136,70,32
+0885e628-be90-4b1e-9498-9062bd57afe7,cs-afec820f34,ugi_corporation,Utilities,2025,False,explore,ok,35,97,59,34
+0887cf1d-7e3c-4ab5-80b2-4de7ed9c2bf9,cs-63ba578444,the_redwoods_group,Financial Services,2022,True,explore,ok,16,20,5,4
+08e0079b-302f-480b-9d84-65c03ad7366a,cs-c6fc6c2f68,amalgamated_financial,Financial Services,2018,False,reserve,ok,7,22,5,4
+09752687-d0f4-4e01-9a2c-facdbe52eeb4,cs-770ebdac6c,samsung_electronics,Technology,2025,False,explore,ok,87,509,134,73
+099a00c8-48f8-477c-8e0d-4d75ab05ce8f,cs-f8f111214f,bit.bio,Healthcare,2025,False,explore,ok,16,40,18,11
+09adc041-903e-4661-8d2c-43f1ea26b9cc,cs-56ef69deb8,keilhauer,Manufacturing,2025,False,explore,ok,12,34,17,10
+09c27a84-f4af-4ad3-bf51-a8819b9cc313,cs-cd3538be06,microsoft,Technology,2017,True,explore,ok,116,393,6,1
+09e0df77-f608-4755-b092-a1ba8fcc8541,cs-da4a1ae007,eco_material_technologies,Manufacturing,2025,False,explore,ok,20,81,40,23
+09f03df8-d0f4-4cb4-adb4-a158caac8ef2,cs-923295e8d2,nike,Consumer & Retail,2015,False,reserve,ok,193,655,12,1
+0a01f259-a55f-488f-93dc-d573acf7eba7,cs-3a9c8da5fe,mezzacorona_group,Agriculture & Food,2025,False,reserve,ok,24,48,16,12
+0a109690-d650-421f-ab0f-afd5065c5e4d,cs-621317d8af,natura_co,Consumer & Retail,2022,True,explore,ok,1100,3202,102,44
+0a9dba21-352d-4fdc-a5c7-8ba97d0b0bb7,cs-c4ac865bb9,coway,Consumer & Retail,2025,False,reserve,ok,146,733,134,67
+0aafec0b-2997-46ac-9e64-26d4c9a9a726,cs-b8027baba4,boston_consulting_group,Professional Services,2025,False,reserve,ok,126,379,143,97
+0b24929f-43ba-4523-bad1-a48a941badf3,cs-e7b1cd3f74,vermont_creamery,Agriculture & Food,2020,False,explore,ok,9,17,1,0
+0bf3608a-0765-4d2b-bc2e-298289a06b18,cs-3f9215c7e3,grandbridge_energy,Utilities,2025,False,explore,ok,30,77,65,28
+0c0642f2-a8ae-4848-ad23-b9374b20a189,cs-6b107446b1,tc_energy,Energy,2025,False,explore,ok,166,594,490,246
+0cc15d1f-2836-42d1-8de6-2651b28df5d2,cs-f27eab549a,vermont_creamery,Agriculture & Food,2022,True,explore,ok,21,34,4,0
+0cd0b69d-b2e0-4b5f-8b21-c31d275aef78,cs-f98d3029c5,unilever,Consumer & Retail,2015,True,explore,ok,60,185,3,0
+0cf47442-e541-4862-9bb8-5946a26bff73,cs-135a212bcf,bxp,Real Estate,2025,True,explore,ok,85,230,122,74
+0d089d46-a242-4d0c-b98a-5cc52a2a347c,cs-beca4cb292,bellevue_gold,Materials & Mining,2025,False,reserve,ok,37,164,76,44
+0d0a4d92-f8eb-4cef-9c21-d4c15119172f,cs-56c067e0bf,nike,Consumer & Retail,2022,True,explore,ok,108,439,12,5
+0d13073a-2082-4965-b59c-09487714d60e,cs-4b44991e76,microsoft,Technology,2024,True,reserve,ok,168,536,12,3
+0d251481-2a56-409e-afd6-297243694a67,cs-b989e4bd92,apple_inc,Technology,2015,False,reserve,ok,118,369,2,1
+0d6c4e13-257b-4905-9c2d-b0641de0e736,cs-125f6dc941,nestl,Agriculture & Food,2012,True,explore,ok,53,142,34,16
+0e1fdd81-08d4-4974-8767-8283abf45584,cs-4ee055cf0a,armstrong_world_industries,Manufacturing,2025,True,reserve,ok,68,243,94,51
+0e45db2a-3777-4200-a9f5-3a7eb4c73a86,cs-6e4822bde7,canon,Manufacturing,2025,False,reserve,ok,100,457,136,79
+0eb6602e-c361-4494-8a84-b565c1938321,cs-cb7d17261c,flowserve_corporation,Manufacturing,2025,True,reserve,ok,73,243,123,48
+0f2bc551-906d-4534-80c6-c567e237f18d,cs-a14d2e031f,tesla,Manufacturing,2021,False,explore,ok,453,1571,238,110
+0f575b08-b376-403f-983b-2a5251d4c1cf,cs-3e36f5687a,nespresso,Agriculture & Food,2023,False,explore,ok,36,137,55,27
+0f5ffddd-8bb3-4126-9373-a408fcd0f8a3,cs-e2d6dcea74,reworld,Professional Services,2025,False,reserve,ok,35,106,77,47
+0fba6013-acf8-4014-826e-9e7b0dd36206,cs-82dfee8290,meta,Technology,2024,True,reserve,ok,94,243,130,71
+1058a968-d453-445c-8938-05aff412b614,cs-69956ca054,samsara_inc.,Technology,2025,False,reserve,ok,41,58,21,16
+10991c84-d614-4a41-8189-36a5fce9c0a0,cs-881edee9eb,apple_inc,Technology,2016,True,reserve,ok,84,321,4,1
+109c4266-de8a-40ce-b107-9220060dd222,cs-b216066862,stora_enso,Materials & Mining,2025,False,reserve,ok,223,1184,256,140
+10b5f2ae-792a-4009-8756-9c04b8829ad9,cs-dbf9ee94eb,target,Consumer & Retail,2022,True,explore,ok,108,568,157,86
+10b79e50-1251-48d3-916c-efd5c11954ac,cs-62a3edb20f,logicalis,Technology,2025,False,reserve,ok,36,103,31,12
+10c8504c-5209-49df-ae92-ef6f9c3d45fd,cs-ba728a0a2f,constellium,Manufacturing,2025,False,reserve,ok,94,272,98,55
+1141a888-0b8b-4d9b-bf0d-bf6ead3091c2,cs-2bf2193b8f,manitoba_hydro,Utilities,2025,False,reserve,ok,41,114,51,20
+117bfa36-a830-4330-b018-8e2a2d8882e2,cs-47fe3f1c3b,fibra_macquarie_mxico,Real Estate,2025,False,explore,ok,94,232,120,47
+11fff940-12f1-4225-9bc8-bc9f300f01df,cs-b9ec86129d,bp,Energy,2024,True,reserve,ok,574,1928,707,468
+125555a6-1aeb-4b8f-b173-431964694bbb,cs-9c3fc7e9aa,eastman_chemical_company,Manufacturing,2025,False,reserve,ok,86,279,132,66
+125e144c-0a3a-4bd5-a119-bff7012e051a,cs-3e1ec39542,ipg,Manufacturing,2025,False,explore,ok,19,64,35,18
+12ce43b9-501f-4f1a-bfc9-b56b364eea93,cs-f91f99bd4a,risen_energy,Energy,2025,False,reserve,ok,95,656,281,79
+12df9120-b804-47f6-b425-bc5960d9db61,cs-09f0384b85,chemours,Manufacturing,2025,True,explore,ok,111,303,96,52
+12eca6e7-d2de-4085-8929-5f416566ce46,cs-992c77246c,terrepower,Manufacturing,2025,False,reserve,ok,39,86,37,15
+130d2c03-39a9-4d2e-96ce-6a51af821c8c,cs-e2df8967b4,innovation_center_for_u.s._dairy,Agriculture & Food,2025,True,explore,ok,62,244,81,54
+1485d97d-6f14-4736-8619-548673b2a7e8,cs-3da0b08ece,blackrock,Financial Services,2025,True,explore,ok,163,710,12,4
+14a03b5c-13e3-48ef-99c6-0de0700a1918,cs-a42082101e,vicom_limited,Professional Services,2025,True,explore,ok,118,419,110,56
+14f95437-2f43-495a-93df-764bc190f241,cs-cb9c1b7c2e,banyan_group,Consumer & Retail,2025,False,reserve,ok,37,157,58,33
+1637dd60-0882-424b-92fe-1889e125c201,cs-2c219bec63,netflix,Technology,2018,False,explore,ok,73,242,0,0
+16736ab0-dd72-425a-a6c7-b65b7512998b,cs-75f4e3e92f,ferrero,Agriculture & Food,2025,False,explore,ok,125,495,137,57
+168bb25e-7bdd-40cc-a982-e6c3538bf045,cs-110a17f040,google,Technology,2021,True,reserve,ok,105,397,14,7
+16a3c357-574d-415d-9fd8-47eca18f4751,cs-c67108572e,coca_cola,Consumer & Retail,2021,True,reserve,ok,173,374,20,2
+1717b72b-024e-423f-85e8-a5ffe4808073,cs-6014c7ba28,tennant_company,Manufacturing,2025,False,explore,ok,57,153,50,33
+174c8225-cfce-41ca-a1eb-11662c3ddb09,cs-b2112a0401,performance_shipping,Transportation & Logistics,2025,False,explore,ok,51,169,46,22
+189cb061-dbdd-4235-b2fa-687ec0d023b9,cs-7f09825973,select_water_solutions,Energy,2025,False,explore,ok,48,164,62,23
+18b0e874-ac6c-47ab-8517-7092dbe2675a,cs-2eab7402b9,intel,Technology,2025,False,explore,ok,64,250,90,52
+194d2044-bbe2-492f-97d1-86eff4fdddaf,cs-61f12afd5c,jpmorgan_chase,Financial Services,2024,True,explore,ok,38,255,208,118
+19850522-4d8d-4219-aa9e-aeeaeed0c45e,cs-a0a9340a22,coca_cola,Consumer & Retail,2016,True,explore,ok,202,704,41,4
+19a4a5ee-d976-490c-8af3-bd1b29e2bf72,cs-142e008a7b,grosvenor,Real Estate,2025,False,reserve,ok,40,135,93,51
+19a6c6eb-77cd-41d1-a5bd-93db5ac3d117,cs-4e3c7d46e3,unilever,Consumer & Retail,2016,False,explore,ok,64,171,2,0
+19a85f6d-bedb-4566-b242-5079ecce6fac,cs-694c8d76ba,montrose_environmental_group,Professional Services,2025,False,reserve,ok,72,197,54,29
+1ab8927e-f657-4e7c-84e2-411fa15a4edb,cs-b972422d8e,owens_corning,Manufacturing,2025,False,reserve,ok,385,1242,355,215
+1acfe48b-c177-454c-8fd8-1ab52c6872c3,cs-e8b42acc0c,vermont_creamery,Agriculture & Food,2023,True,explore,ok,15,24,9,5
+1b083042-587d-4a6e-8940-f06aba6c98cf,cs-09ed6cda47,solva,Financial Services,2025,False,reserve,ok,126,350,42,25
+1b207907-199f-44eb-93a5-6ffd5dcb0c6a,cs-4468024cc8,teck,Materials & Mining,2025,False,explore,ok,103,532,237,84
+1b27abc7-3c18-4da5-821c-22d3bdfa0a94,cs-086f251198,pepsico,Consumer & Retail,2015,True,explore,ok,174,488,24,7
+1b82bb41-59f7-49d1-baa5-df3d5d32ce30,cs-a3ff21e453,elevate_services,Professional Services,2025,True,explore,ok,12,20,2,2
+1bdfe2c4-a02c-4963-bc92-2c8f0a07f260,cs-3788b70298,udr_inc.,Real Estate,2025,False,reserve,ok,75,235,100,55
+1be7a51e-c587-4d18-9602-19aee4ec216e,cs-90cb629c35,unilever,Consumer & Retail,2025,True,explore,ok,330,1542,231,118
+1c123d77-d548-4c62-a7c9-091a4ca380fb,cs-7221848c16,coursera,Technology,2023,True,explore,ok,118,459,5,1
+1c5ec908-0487-4530-a3a6-560b26bbe3ad,cs-4947db27da,avanza_bank_holding,Financial Services,2025,False,reserve,ok,143,728,61,27
+1c654435-e584-4683-b4c1-29dbda78f690,cs-fb77e79c4a,blackrock,Financial Services,2021,False,reserve,ok,131,592,5,1
+1c736179-9d57-4aa8-acc6-3f28c731f011,cs-66f659809d,digital_edge,Technology,2025,False,explore,ok,43,134,55,38
+1cd21f6b-c202-449d-b453-0d068dcaada0,cs-adff65f8b4,abb,Manufacturing,2025,True,explore,ok,132,452,170,99
+1ce2de36-6e2e-4542-a665-e26bf7c92755,cs-38c30fbaf1,grove_collaborative,Consumer & Retail,2025,False,explore,ok,72,213,77,52
+1d6a0781-113b-4a05-9c31-faacc656d765,cs-cc3c585da2,universal_display_corporation,Manufacturing,2025,False,reserve,ok,75,142,30,19
+1d86f513-61c8-4f32-8320-aecbbad2f231,cs-16f49419c6,amalgamated_financial,Financial Services,2025,True,reserve,ok,179,576,54,13
+1d8b5449-c016-4b62-9f81-b7732c3b90ee,cs-2fd74f00a2,chevron,Energy,2019,True,explore,ok,120,505,193,115
+1d989f82-56c1-4f78-8278-801730f0e1cd,cs-b2c6ead0f2,clarivate,Technology,2025,False,reserve,ok,32,89,13,8
+1de04019-63f7-43f6-a218-cc7bdc1c313a,cs-b8227028cc,cirrus_logic,Technology,2025,True,explore,ok,68,186,86,55
+1e304c2d-66a8-4056-8913-604859385f61,cs-49e58bab74,conduit_holdings,Financial Services,2025,False,explore,ok,82,215,96,48
+1e3cbbb7-f8ec-4a2f-bb34-44a73a1f8db3,cs-54a06e2f80,bp,Energy,2016,True,explore,ok,457,1870,560,251
+1e98fdfa-a02e-4591-b606-540a927083a8,cs-8ba5bfc947,domo_chemicals,Manufacturing,2025,False,reserve,ok,61,206,76,49
+1ecca852-2214-4659-990b-ddb93cddffc3,cs-21c05030d4,hi3g_denmark,Technology,2025,False,explore,ok,24,62,33,12
+1f461328-41a4-4630-9e37-1bebef8ecaa5,cs-9387a44d11,nestl,Agriculture & Food,2024,True,explore,ok,38,167,91,57
+1f6c39a5-979c-4094-9643-371c0b7bc391,cs-f994fdbd24,tesla,Manufacturing,2016,True,explore,ok,131,435,77,33
+1f8fe5e0-5c7f-4637-9601-02a5234bdfa9,cs-2d31707a18,finning,Professional Services,2025,False,explore,ok,54,193,78,47
+1fa57a80-9575-4af1-9c9d-e850feb8ab62,cs-15a5f94fba,n.e._chemcat,Manufacturing,2025,False,reserve,ok,20,164,39,20
+1fb26443-1584-4213-889f-ef395df86b9a,cs-76f10173f4,w._p._carey,Real Estate,2025,False,explore,ok,67,199,76,50
+1fdf5ce3-6437-44d4-9db0-466adf92f8e4,cs-dcf90ae673,crown_holdings,Manufacturing,2025,False,reserve,ok,40,130,55,35
+201b168f-fc63-429b-aa76-30503892e33b,cs-2591e8f751,genuine_parts_company,Professional Services,2025,True,explore,ok,32,167,52,35
+20211065-dc52-4304-aac6-d1406979c4a0,cs-60a92f3155,sleep_number,Consumer & Retail,2025,False,explore,ok,62,167,39,24
+20386383-66c2-4dbd-b871-4f7024c87a1a,cs-2328325ce3,tesla,Manufacturing,2017,True,explore,ok,254,948,351,198
+205506f4-f937-4620-8f32-b34e4f2dbded,cs-7ff272ff8a,the_redwoods_group,Financial Services,2021,False,reserve,ok,24,0,0,0
+20745cec-a1ef-4c0c-ac15-91b9167e7f2c,cs-42b6e1d1d3,frontier_real_estate_investment_corporation,Real Estate,2025,False,explore,ok,34,162,37,25
+209b2668-9558-4941-bc7b-65180807b22e,cs-9f8252f458,alcoa_corporation,Materials & Mining,2025,False,explore,ok,137,406,113,56
+20b14118-d75a-41f1-b7da-8ceec379843e,cs-84d5308697,millerknoll,Manufacturing,2025,False,explore,ok,109,275,80,38
+20ed6825-2846-4200-9f82-0cf4359dce33,cs-45fb73e965,trinasolar,Energy,2025,False,explore,ok,72,300,151,76
+211f563e-bec3-4019-9213-37cd9f44f571,cs-7d64c9bc12,tesla,Manufacturing,2024,True,explore,ok,132,447,150,77
+2120432f-1deb-4ff6-aaf3-257a8fb66a1b,cs-d1da063bf4,valens_semiconductor,Technology,2025,False,explore,ok,46,137,27,12
+214fc126-3b5d-4836-b17c-14320307b26a,cs-22c60ee3dc,sagard_sas,Financial Services,2025,False,reserve,ok,27,118,66,48
+217773d9-9c82-4467-ada2-0f7d7d4f8d40,cs-fb344e61a2,covia_holdings,Materials & Mining,2025,False,reserve,ok,38,157,26,19
+219e0082-361d-46a7-940a-eb5c13bfd194,cs-c23435203a,aercap,Transportation & Logistics,2025,False,reserve,ok,71,240,71,41
+22095ff0-f155-4191-98e9-268671353944,cs-c11af89731,bp,Energy,2022,False,reserve,ok,561,1795,736,471
+221d4a8c-a66e-4d08-8f1b-cbaf299d22ef,cs-810e839adc,google,Technology,2015,False,explore,ok,125,355,4,1
+22348ccc-1f86-4eeb-8dab-4ac55515d05e,cs-0339e4915b,igo,Materials & Mining,2025,False,explore,ok,54,371,126,83
+2246f5d3-33bc-4f24-a9f9-4ba1278a7484,cs-ae301362b5,microsoft,Technology,2023,True,explore,ok,116,362,10,4
+22e838d2-7260-48d9-a41b-9e689beb1cb7,cs-fa18ce3c9b,united_therapeutics,Healthcare,2020,False,explore,ok,169,518,7,0
+22fbba3a-ebe0-4129-b46c-a5e4f30cfa87,cs-dc34facd02,silicius_real_estate,Real Estate,2025,False,explore,ok,73,374,95,51
+23127cbe-a124-41d6-89ba-ef2013686590,cs-8be064d75b,ecopetrol_s.a.,Energy,2025,True,explore,ok,403,1713,747,334
+23f432f4-9de0-4bf8-b91c-90dc1a3b9d28,cs-92f7d32fc2,europi_property_group,Real Estate,2025,False,reserve,ok,88,286,40,28
+2447787e-e138-4a14-951b-60d7df3ad5e5,cs-497650bc0d,extendicare,Healthcare,2025,False,reserve,ok,24,77,1,0
+2473b6f3-2525-4568-aacb-c339c63f7654,cs-2639c3bbde,mlc,Manufacturing,2025,False,reserve,ok,43,142,37,17
+24ab9662-d561-4d47-bc5f-2a75f143f1af,cs-cee9a793f3,liberty_mutual,Financial Services,2025,False,reserve,ok,81,222,65,28
+24d57699-f190-4a74-87aa-46483c735226,cs-8458e15248,veralto,Professional Services,2025,False,reserve,ok,96,342,93,40
+2535fd48-6357-4f65-b657-297b1b2d5551,cs-a5467e62e2,ardent_mills,Agriculture & Food,2025,True,explore,ok,58,162,18,13
+254242f4-4b8b-4d05-9004-f500bcbac601,cs-bda11eaea2,summit_hotel_properties,Real Estate,2025,False,reserve,ok,42,79,24,14
+2592edfd-fce1-4923-9e86-2c60cc14dd86,cs-f29777e257,allbirds,Consumer & Retail,2024,True,explore,ok,116,447,31,16
+26221bed-82f2-4b5d-bff6-e884b8b01147,cs-2e1a1b214d,rsb_group,Manufacturing,2025,False,explore,ok,75,286,71,40
+278ee94d-d5c5-4ff6-a4c9-6bde9acdb66b,cs-570b6ba0ba,cmc_corporation,Professional Services,2025,False,explore,ok,10,34,0,0
+279a6971-a878-4934-a8e7-ee045427570c,cs-62455eaba9,warrior_met_coal,Materials & Mining,2025,True,explore,ok,43,80,26,12
+27a86740-02f2-428c-809f-443b49f4f427,cs-0b13440860,trupanion,Financial Services,2025,False,explore,ok,52,77,17,6
+27bf0103-f05f-4307-848c-df3febe49b2d,cs-61d118eff5,silicon_labs,Technology,2025,False,explore,ok,42,226,116,61
+284f6fe9-68f9-467c-b0ab-48d0fa804759,cs-e98f86fd75,nike,Consumer & Retail,2023,True,reserve,ok,107,417,12,5
+2864cc38-3404-42b1-8be8-658a1729140a,cs-eeb4093658,atrenew,Consumer & Retail,2025,False,reserve,ok,56,437,82,32
+28a15ca2-4db9-4849-9c36-56547dce5c94,cs-58e5ebba6b,unilever,Consumer & Retail,2018,True,reserve,ok,254,1010,53,30
+290e327f-f099-4bed-8e81-e97128c15816,cs-d16fef2a0b,vermillion_energy,Energy,2025,False,reserve,ok,83,360,197,123
+299eb031-45c9-476b-b07d-059a95b6e286,cs-517e30439c,johnson_johnson,Healthcare,2023,False,explore,ok,151,496,4,2
+2a076b59-1c2e-46f4-afb9-7a8fe0ffaf75,cs-a172d0684c,basin_electric_power_cooperative,Utilities,2025,False,explore,ok,28,62,42,30
+2a3ea88b-0e64-4ce3-8a11-79641ab04013,cs-62249d869b,carlisle_companies,Manufacturing,2025,False,reserve,ok,60,113,62,32
+2a8b3598-3ce4-49ff-b561-2abc60961ec0,cs-9b9b2f8179,vici_properties,Real Estate,2025,False,reserve,ok,58,202,85,42
+2a9ffe52-e850-4339-a981-027a958d8ea4,cs-eb6b0b7c8f,miniso,Consumer & Retail,2025,False,reserve,ok,165,364,70,40
+2b32020f-e7e1-45a1-b71c-ac76aa6562d5,cs-c11a6030d3,chevron,Energy,2015,True,explore,ok,141,547,214,128
+2b38f666-6c1b-4f70-85b9-4489437bd311,cs-40fccc56eb,nouveau_monde_graphite_inc.,Materials & Mining,2025,False,explore,ok,77,293,174,67
+2bc73438-e2c1-4d30-acbe-1d56a16dc5b9,cs-9296479c13,simpson_manufacturing_co._inc.,Manufacturing,2025,False,reserve,ok,51,152,48,19
+2bc89734-5eaf-4908-a050-db7cd27a0848,cs-1ce82e76b3,vita_coco,Agriculture & Food,2025,True,explore,ok,163,570,26,6
+2c799ebd-42de-4af6-8b90-bca3dbbfb294,cs-53fa67ac4e,nokian_tyres,Manufacturing,2025,True,explore,ok,103,426,144,72
+2c861de4-7294-474f-b53a-9ba7b047bbe8,cs-422fd8ac8a,shell,Energy,2024,True,reserve,ok,481,2362,1182,755
+2d32f080-230f-4f07-af69-1c22249ed5bf,cs-ff350148fd,unilever,Consumer & Retail,2017,True,explore,ok,231,969,40,19
+2d5ed678-6a02-4c57-80d5-79d7ac2a3871,cs-fed13528bf,element_fleet_management_corp.,Professional Services,2025,True,explore,ok,49,152,84,45
+2dac1278-ce70-4a3b-aeda-2161f6d0d86b,cs-a3626ad10a,liberty_tire_recycling,Professional Services,2025,True,explore,ok,51,122,34,17
+2dafa97d-4f02-4797-9747-d994e5370edb,cs-0aa5bf9eef,ventas,Real Estate,2025,False,reserve,ok,50,189,40,21
+2db178ca-19ba-4bb1-874e-a437745d98d8,cs-41fabee54b,microsoft,Technology,2022,True,reserve,ok,116,372,10,5
+2db85c02-7bc5-470d-ae08-d3e36c09b8e4,cs-c676c25d19,allbirds,Consumer & Retail,2022,True,explore,ok,150,563,69,35
+2dc0ffc8-4da3-48a7-8572-ef571855deb0,cs-3742dbbc8e,gntner,Manufacturing,2025,False,reserve,ok,37,90,42,25
+2dcf7ca9-8bcf-47bb-93d3-3ebaf8981976,cs-b066e18006,martinrea_international,Manufacturing,2025,False,reserve,ok,52,141,54,43
+2e430e37-fd9d-4b09-aa4e-81d9b5141742,cs-bd213e915b,kawasaki_heavy_industries,Manufacturing,2025,False,reserve,ok,54,474,169,98
+2e49579b-66a8-4723-9661-7240cb49d637,cs-4f3723e418,centerpoint_energy,Utilities,2025,False,reserve,ok,106,328,237,104
+2eccdb75-310f-4c48-86fb-484174564014,cs-ab86f631c9,safe_bulkers_inc.,Transportation & Logistics,2025,False,reserve,ok,117,280,90,55
+2f3839a6-bb09-4ea1-b590-fdcc88bd38ea,cs-fcc24de72f,seventh_generation,Consumer & Retail,2020,True,explore,ok,34,47,24,8
+2f8f8304-f358-4da9-a1d7-fd593910ae46,cs-b9989d56be,silvercorp_metals,Materials & Mining,2025,False,reserve,ok,128,444,97,61
+2fc57ee5-6378-4322-90c7-41d5e6a2e50c,cs-cbb99ebb88,xcmg_machinery,Manufacturing,2025,False,explore,ok,61,280,85,45
+31226459-db43-49b1-b85c-13c8f2340461,cs-0998b4198a,maravai_lifesciences,Healthcare,2025,False,explore,ok,48,132,22,16
+3126ab88-40cd-409c-904d-fcf76b117fe7,cs-164b2b7f33,amp,Financial Services,2025,True,explore,ok,80,326,139,87
+3186a3c4-ccf8-4df6-a738-e580f64db3cd,cs-cec1efe5ce,kite_realty_group,Real Estate,2025,True,explore,ok,47,148,41,20
+318a1db2-c52a-4574-b20d-a915b0b27c56,cs-b6395d86aa,benchmark,Manufacturing,2025,True,explore,ok,95,235,57,32
+31d873ae-4909-4c26-90bd-ce34f641c21d,cs-9acda2d3d4,iss_international_spa,Professional Services,2025,False,explore,ok,154,476,70,27
+321b27be-3c4f-4cb4-bced-9a0c390bdb21,cs-e48c82719e,daisue_construction_co.,Professional Services,2025,False,reserve,ok,48,192,29,19
+3226ca57-9372-4081-8f0a-4653acc37bb0,cs-db40be7a8b,dexerials_corporation,Manufacturing,2025,True,explore,ok,52,499,68,35
+324cb85d-0bf4-4f8a-9190-2af7d105a3b0,cs-a1b45f763a,exxonmobil,Energy,2020,True,reserve,ok,148,406,159,89
+334579d7-3d4c-4152-a12f-e450cbdf541e,cs-f82726d5ec,advanced_inhalation_rituals,Manufacturing,2025,False,explore,ok,25,47,7,1
+334d6003-c901-492f-bf17-c5c7239470da,cs-9f95913e83,veeva_systems,Technology,2025,False,reserve,ok,7,20,1,0
+338b8a36-3265-427a-a528-83bd9d85d65f,cs-b92c53a9b4,jpmorgan_chase,Financial Services,2018,True,explore,ok,32,102,15,13
+33983891-33ed-473e-a797-536f1639e8f8,cs-9d5a4ef829,flexential,Technology,2025,False,explore,ok,43,86,17,11
+33f3129e-aee7-4a30-8498-7fa242f7c0f4,cs-c3e732f51f,ey_canada,Professional Services,2025,False,reserve,ok,73,164,30,16
+3442e237-ef63-436c-9383-3f66a5bc7d92,cs-1720b31d31,nike,Consumer & Retail,2017,False,reserve,ok,98,405,11,1
+34542f66-1340-4c18-8b34-03de9894496f,cs-e192f749e5,pan_ocean,Transportation & Logistics,2025,False,reserve,ok,115,464,122,85
+34773daf-48a5-4727-b2cc-cf14ccd771fd,cs-b668fbad1e,toyoda_gosei,Manufacturing,2025,False,reserve,ok,82,414,107,51
+34a82152-2810-4459-afca-169de1cb79ef,cs-82ac331495,exl,Professional Services,2025,True,explore,ok,59,185,68,41
+34bd7c1e-35a2-487f-b12e-028d41d62837,cs-fd4b556012,amalgamated_financial,Financial Services,2022,True,explore,ok,151,515,28,13
+359169cd-87e1-4ae4-b656-3a35e5869d7a,cs-e55520b28c,amazon,Consumer & Retail,2022,True,explore,ok,194,621,11,6
+35c1c2c6-f7e0-4398-8dd1-86738d7debc0,cs-cee8693c64,netflix,Technology,2024,False,reserve,ok,83,280,0,0
+35cd0c85-7b85-4bf8-8ce3-273db7ddd5a6,cs-81ce8cf3c6,donaldson_company,Manufacturing,2025,False,reserve,ok,73,181,75,39
+3614211a-9c7e-4271-bc09-8b4547a9f186,cs-bf5f0278d3,jpmorgan_chase,Financial Services,2023,True,explore,ok,88,663,181,106
+36239e22-5dff-45b3-ba91-9b48f12eb787,cs-1e416a1b79,united_imaging_healthcare,Healthcare,2025,False,explore,ok,108,347,39,19
+3673a4c5-d347-4fde-83a0-68a7ec62849b,cs-69f18d19ea,amazon,Consumer & Retail,2023,True,reserve,ok,81,304,7,4
+36797b1b-f0d6-4473-89a7-22c70fd4f170,cs-8d6c63feea,pepsico,Consumer & Retail,2024,True,reserve,ok,605,2275,43,13
+36e62203-0068-441b-992f-23990e1a6f43,cs-084b4d9a13,google,Technology,2016,True,reserve,ok,131,485,6,3
+3704dd76-df17-4379-9f0f-eb6c8c126881,cs-3896e098f5,fluence_energy,Energy,2025,True,explore,ok,97,255,137,90
+372b682a-21d6-4909-af9f-beeb06f5f8d7,cs-9b8f06569a,kilroy,Real Estate,2025,False,reserve,ok,76,221,130,65
+3740aff1-de19-4a9d-ab22-fda11f2017de,cs-780f5d0b4d,vita_coco,Agriculture & Food,2023,False,reserve,ok,158,552,21,7
+375a255c-103f-423a-8562-6d03dafabf29,cs-27cd9ed3a6,vital_farms,Agriculture & Food,2023,True,explore,ok,303,818,15,7
+37b55bd3-ecaf-46a2-a957-bd03989d3435,cs-73c2e61080,cyrusone,Technology,2025,False,explore,ok,104,394,205,139
+38ade463-940d-4bad-9752-f11932f485ab,cs-eec5502107,natura_co,Consumer & Retail,2025,True,explore,ok,193,567,100,29
+39b37f05-d6dc-4b56-bd83-622fcb29ed42,cs-20a14ab594,paccar,Manufacturing,2025,False,explore,ok,33,79,35,27
+3a624e9f-9775-4e01-a251-bc843432dd79,cs-98679c2d22,coupa,Technology,2025,False,reserve,ok,63,163,53,36
+3a6607d2-0787-4315-97e7-14a7d5f28337,cs-8307afb6ad,sovos,Technology,2025,False,explore,ok,41,99,16,6
+3ad06564-f52b-4d59-a3a2-a77cce2eb97e,cs-4317978a66,3m,Manufacturing,2014,True,reserve,ok,84,457,104,57
+3b1d6118-9f3f-41b5-a956-589763c18946,cs-119e29e4ca,us_foods,Agriculture & Food,2025,False,explore,ok,57,183,76,43
+3b40b39d-c6d4-4280-9e7a-264300a80f5e,cs-04e733bd0b,netflix,Technology,2025,False,explore,ok,83,297,0,0
+3b7ed476-94ef-4114-9a52-efd0e4070b91,cs-5321e39589,goodyear_tire__rubber,Manufacturing,2025,False,reserve,ok,92,376,187,87
+3bd1b6b9-ec31-43ac-96a3-bb4369d60649,cs-e12db45271,natura_co,Consumer & Retail,2016,True,reserve,ok,44,107,14,6
+3c2f9365-0946-44b5-ad8e-b1a81bcaa130,cs-2bfd0ec678,united_therapeutics,Healthcare,2019,False,reserve,ok,210,668,8,0
+3c48c721-1217-4d25-a105-b5d59f36496c,cs-f194c9b68a,equity_residential,Real Estate,2025,False,explore,ok,73,229,133,79
+3c8c20a4-a58c-40a9-8d5a-bb30d7e27682,cs-651dc091b1,onespaworld_holdings,Consumer & Retail,2025,False,explore,ok,26,48,6,2
+3c9813d1-163c-4868-b733-20cf65e48f51,cs-9d8210a281,s.t._corporation,Manufacturing,2025,False,explore,ok,56,262,23,12
+3ca06d31-6228-4119-8f01-926fc1bf9209,cs-12ec26a9d6,oxylabs,Technology,2025,False,explore,ok,51,142,24,17
+3cb0bc40-4168-4b86-9900-e67c86d6382a,cs-fb6524297d,allbirds,Consumer & Retail,2023,True,explore,ok,645,2082,71,35
+3da9e19e-d504-4e26-b3ca-ef913a4a49f9,cs-e0641c8182,nestl,Agriculture & Food,2021,False,explore,ok,28,66,59,34
+3dae1c07-6746-4bfc-aa66-3a4ffa1651ef,cs-38f38a0b6c,grove_collaborative,Consumer & Retail,2020,True,reserve,ok,53,115,36,23
+3dbb05f4-1427-4ba7-bbeb-36ed6e1269bd,cs-3d64740550,johnson_controls,Manufacturing,2025,False,reserve,ok,91,302,164,140
+3dcd7b23-78fa-48a9-8114-4f4cb6fa6611,cs-b220000d26,intertek,Professional Services,2025,True,explore,ok,136,613,97,57
+3e2eabee-104f-48ee-8e6e-d1cd6a5822c3,cs-5dc0ba7079,sd_worx,Professional Services,2025,False,explore,ok,74,272,60,42
+3e342038-5b2d-446b-b136-a2013bc084a0,cs-b861a427bf,jabil,Manufacturing,2025,False,explore,ok,81,315,62,30
+3e46d37e-a39c-4873-aedc-c1440574d9d8,cs-19cd43dd4e,cnh,Manufacturing,2025,True,explore,ok,140,421,59,25
+3ea24298-26f3-48f0-8bef-0e9c014c0bcd,cs-9a19e815e7,netflix,Technology,2023,False,reserve,ok,87,275,0,0
+3ee75f38-82f2-449c-8aac-804594fa5c4a,cs-0ae73c70d0,southwire,Manufacturing,2025,False,reserve,ok,73,239,74,44
+3eeb7bd2-734c-42ec-a1a6-b4cb8f5dc5a2,cs-f3280eca37,fastenal,Transportation & Logistics,2025,False,explore,ok,74,223,47,19
+3f59db51-8ab8-49f0-8fda-443808ef896e,cs-6b6e68709e,sunstone_hotel_investors,Real Estate,2025,False,explore,ok,66,208,87,38
+3faf5895-2aa6-41fc-bfdf-0a0e2d0df72d,cs-697949c3d6,bp,Energy,2023,False,reserve,ok,561,1679,710,488
+4070fab5-94ee-445e-9e23-0e8f864eda07,cs-a280917cfd,first_quantum,Materials & Mining,2025,False,explore,ok,74,315,85,49
+40897fe8-c469-46e1-81bd-c91cce2439cc,cs-f75edbbb2a,beach_energy,Energy,2025,False,reserve,ok,152,658,374,154
+4105ae7e-ec30-41c8-b330-524c768ea4ea,cs-48086b480d,barilla_group,Agriculture & Food,2025,True,explore,ok,144,530,161,101
+410a0d98-4146-40bb-9df4-0bccd77f8ba7,cs-a9506c20ed,mitsubishi_corporation,Financial Services,2025,False,explore,ok,240,1536,406,236
+41706286-b2f9-4035-9480-2869bf007751,cs-76b6cdaf43,nvidia,Technology,2025,False,reserve,ok,40,111,29,20
+41d70205-e532-4214-bbc8-4c6ccde9ca42,cs-fddf0a81b8,natura_co,Consumer & Retail,2018,True,explore,ok,122,350,76,48
+4213679b-5efd-4387-904c-d0190d3c9d6f,cs-07247fb89e,3m,Manufacturing,2016,True,reserve,ok,173,560,121,71
+42187bec-bccb-4fb0-a203-8216330dbd21,cs-86cfb96100,shangri-la_group,Consumer & Retail,2025,False,reserve,ok,113,400,185,66
+422bd784-fa38-4bb4-83ec-8a258dd8feda,cs-94f9ff4143,lyondellbasell,Manufacturing,2025,False,reserve,ok,152,550,321,161
+426cce19-bb74-4ad7-ad33-3f0cf90b1110,cs-eb8c9b7d4c,fortinet,Technology,2025,False,reserve,ok,61,232,72,43
+4281ff12-9808-4935-b15e-9b8a71f48e56,cs-3a8043928f,seventh_generation,Consumer & Retail,2021,True,reserve,ok,20,29,17,10
+4284562b-d9f4-4553-87e1-dcc95f035e19,cs-156095fa89,sterling_infrastructure,Professional Services,2025,True,explore,ok,49,156,32,8
+42953759-467b-4bf6-8ec2-976e84b3905f,cs-aac40099ca,ben_jerry_s,Agriculture & Food,2020,True,explore,ok,36,4,3,0
+429b452b-7967-43ee-84d3-083bdeba7bcf,cs-a2032903ff,black_hills_corp.,Utilities,2025,False,explore,ok,78,273,194,110
+42b85ca0-7ae5-4193-9937-ed3d4b8ebaed,cs-22cc10757d,nnn_reit,Real Estate,2025,False,reserve,ok,35,86,11,5
+42ee734a-ab4f-42e6-bfd8-ab540a670073,cs-ff7ecff302,furukawa_electric_group,Manufacturing,2025,True,explore,ok,177,717,157,92
+4321cde1-d80b-485b-bbc9-b495f841fb63,cs-2d7a025c61,goldmining,Materials & Mining,2025,False,reserve,ok,76,209,61,20
+433d23e1-02ca-4e8e-a0e0-9a0ac4b65883,cs-ada746c7f4,mks_inc.,Technology,2025,False,explore,ok,35,93,42,24
+43c61265-a602-442c-bfa3-31b8c0222cb1,cs-fb31723a6b,marti,Technology,2025,False,reserve,ok,80,153,65,41
+43f5ad38-751b-4d47-a2ff-c9f17e0e579d,cs-1c23d88b74,caesars_entertainment,Consumer & Retail,2025,True,explore,ok,57,147,31,19
+43f9160e-8a3f-41c2-a3a6-7e948580f865,cs-6327fe885e,united_therapeutics,Healthcare,2024,True,explore,ok,131,589,9,0
+43fe9807-43a4-4090-bd57-fc2e4d66cb30,cs-057fd1eebc,grove_collaborative,Consumer & Retail,2022,False,explore,ok,123,497,6,4
+440b2953-9aca-44d5-8024-9408b0858b67,cs-6a981e7074,taikisha,Professional Services,2025,False,explore,ok,145,623,102,51
+44290735-0147-4f83-a79c-70326eca7404,cs-b29b93f7d6,orion,Manufacturing,2025,False,explore,ok,76,266,153,100
+44b3e657-3515-404e-9b2e-cfefbc1f6cc1,cs-14babbd042,exxonmobil,Energy,2023,True,explore,ok,169,612,217,128
+45827ecd-d8c4-48e3-905c-d9d6360fcc21,cs-624bfc350a,meritage_home,Real Estate,2025,False,explore,ok,71,197,117,35
+458d3b25-648c-4965-8a4d-f5c320afe424,cs-31c5af36e7,astec_industries,Manufacturing,2025,False,reserve,ok,40,91,14,9
+45de0298-041e-4e3d-83e2-d296713ea425,cs-435f4fefc2,alliance_resource_partners,Materials & Mining,2025,False,explore,ok,23,53,30,17
+45e97ced-1107-4b20-a556-f234249da1f6,cs-1124b28f33,sunstar_group,Manufacturing,2025,False,explore,ok,32,66,15,9
+46724238-f5d6-4e83-92be-b4e75d6e3c1b,cs-d17ffd8b6b,cologix,Technology,2025,True,explore,ok,61,128,38,20
+46e01017-35f9-4f64-a31c-acec8d2c0190,cs-d9ca88f042,amalgamated_financial,Financial Services,2024,False,explore,ok,165,565,58,17
+47072009-2f3d-40bb-a9a0-df230f4077d9,cs-8fc24ee627,amalgamated_financial,Financial Services,2023,True,explore,ok,148,489,33,14
+4740a9c7-3582-4f42-8d71-f080fd62b502,cs-33cd5e85c6,natura_co,Consumer & Retail,2023,True,explore,ok,1033,3094,88,38
+4793d901-fc27-439b-aac4-3048ecc63f5c,cs-e93ff7912e,specialized_packaging_group,Manufacturing,2025,False,reserve,ok,40,57,16,9
+47ec9419-fbb5-4134-8329-5c47fc4de29d,cs-8de34fc7eb,boeing,Manufacturing,2025,False,explore,ok,66,231,40,20
+48510b06-6f57-4d7c-8435-361676445aa1,cs-fd3f8bf929,natura_co,Consumer & Retail,2024,True,explore,ok,847,2302,65,28
+48802866-e58e-497e-8baa-2ef454e307c6,cs-a971cff331,united_therapeutics,Healthcare,2021,False,reserve,ok,123,538,7,0
+48a10adc-eb20-434b-aeb4-5613b9d0636f,cs-5b090daaef,northern_oil_and_gas,Energy,2025,False,explore,ok,44,126,55,33
+48a337bd-56b1-452b-9738-bb03eabaedbd,cs-b81e49f53e,warby_parker,Consumer & Retail,2020,True,explore,ok,69,153,8,6
+48c25737-3fb7-4545-bde2-842aa9673b8d,cs-1aaa2fcca0,ifm_investors,Financial Services,2025,False,reserve,ok,130,449,183,107
+490abcf1-2c4d-4426-8b0c-741e20228f2a,cs-2f8cdb62e7,hbx_group,Technology,2025,False,explore,ok,187,789,148,87
+49498c3b-a271-48e0-b73c-7188ac190732,cs-58dc5b834a,amazon,Consumer & Retail,2015,False,explore,ok,90,312,6,1
+495743f5-639d-4745-9cf6-3be7e4a9e51b,cs-56d2449690,unilever,Consumer & Retail,2022,False,reserve,ok,316,837,120,77
+49960af5-2fbc-4fed-8111-62be7c0a8147,cs-2775cc8513,baxter_international,Healthcare,2025,False,explore,ok,60,283,103,60
+499b0709-e125-4068-b3fb-8d19f704aa7f,cs-47d86b99f0,nespresso,Agriculture & Food,2025,True,explore,ok,36,128,48,23
+499b2656-65f7-414e-8282-255e208edf6d,cs-cea834f0d9,carlisle_companies,Manufacturing,2025,True,explore,ok,60,113,62,32
+49fd1354-5488-49ce-bf17-32ccf857518e,cs-c65d0b44ac,cal-maine_foods,Agriculture & Food,2025,False,reserve,ok,40,88,32,18
+4a2d4c62-fde0-417b-a855-9064088b898c,cs-45d6be3e21,waterdrop_inc.,Technology,2025,False,reserve,ok,56,287,44,19
+4a40704a-ad01-4910-9af0-3bcd1d531329,cs-af12714635,monday.com,Technology,2025,False,reserve,ok,38,77,10,6
+4a652c4d-2a08-4781-8f7c-1e7fee32e7a0,cs-03a2570142,mazda_motor_of_america,Manufacturing,2025,True,reserve,ok,63,225,17,7
+4ae0d962-d5ed-41e6-a3a9-963f016da720,cs-417c0415ef,hexagon_composites,Manufacturing,2025,True,reserve,ok,234,767,237,135
+4bd909dd-dca8-4884-81b1-baac37ce4423,cs-bccb4c8a39,chevron,Energy,2022,True,explore,ok,124,466,214,137
+4be78d30-d0a2-4b79-bc04-a9caf7a3977b,cs-b10f536ac7,grove_collaborative,Consumer & Retail,2024,True,explore,ok,143,547,13,4
+4c19326a-1211-4d1d-90c0-edc1fadac471,cs-125731ebe3,ben_jerry_s,Agriculture & Food,2021,False,reserve,ok,34,109,42,27
+4c4c84ba-0f61-49da-8d60-bf96bae83049,cs-e48e874614,glencore,Materials & Mining,2025,False,explore,ok,70,284,52,16
+4cb1e748-ce4e-4782-83cb-2800ce493ce5,cs-96fa722c6e,everbridge,Technology,2025,False,explore,ok,35,80,26,8
+4d0fede7-7173-4f34-8eea-26c76e216a1f,cs-79028be93f,host_hotels__resorts,Real Estate,2025,False,reserve,ok,66,268,93,52
+4d1bc2a3-2dbf-4365-8ecc-c9a80c30bad8,cs-c843c77af3,sun_chemical,Manufacturing,2025,False,explore,ok,58,88,32,19
+4d25f559-8677-4aed-8515-355325eed3e4,cs-d394e71948,link_logistics,Real Estate,2025,True,explore,ok,27,60,31,22
+4d2bbc6c-ed51-4548-9cb7-e260e68d0835,cs-076762098b,yum_china_holdings,Consumer & Retail,2025,True,explore,ok,49,244,60,39
+4d2e5535-1f18-415e-8460-1f8f03225f03,cs-5cb69f3f41,seventh_generation,Consumer & Retail,2024,True,reserve,ok,21,101,64,32
+4d2f3ec1-4d7a-4fe4-892c-be32ba26a88d,cs-ea09bc1292,westlake_corporation,Manufacturing,2025,False,explore,ok,87,251,86,47
+4d766ca5-4433-4a43-971d-77585826b412,cs-9d41bd910f,google,Technology,2024,True,reserve,ok,111,421,11,6
+4dd7173b-eeae-49ac-88a9-0f85ecde380d,cs-6cb7d09cdc,star_bulk_carriers,Transportation & Logistics,2025,False,explore,ok,84,299,75,46
+4e14d6cb-08b9-4fb7-8e91-5d3def7e0699,cs-0b0a2287dd,apotex,Healthcare,2025,False,reserve,ok,35,65,12,7
+4e4ac616-0459-459f-a89d-7f42c0aa1900,cs-176621eae6,gategroup,Transportation & Logistics,2025,True,explore,ok,51,254,68,38
+4e4e880f-7cda-4b4f-a6f6-a9957f231885,cs-aa7ea1bb9d,unifirst_corporation,Professional Services,2025,False,explore,ok,87,185,26,13
+4e58007b-1569-40cf-b450-6b2d4547a946,cs-27d19b09a4,techem,Technology,2025,False,reserve,ok,123,429,157,63
+4e6d293c-308d-439c-81f7-82d7ac9837c8,cs-44d6a5d73e,grove_collaborative,Consumer & Retail,2019,True,explore,ok,9,10,3,1
+4f59c414-3112-413a-97b6-295f0b2ad687,cs-6eb684dcea,coeur,Materials & Mining,2025,False,explore,ok,99,301,59,28
+4fd0d1de-bdb1-4bbe-b280-b7e40d897e37,cs-c8c4f6c886,target,Consumer & Retail,2021,True,reserve,ok,105,532,141,101
+50291ca4-44fd-447f-be62-fee1105d4636,cs-8c7efb92f7,tyler_technologies,Technology,2025,False,explore,ok,59,140,26,21
+5035610a-5bf4-4454-9b36-91de401a7eb3,cs-305d212375,freudenberg_performance_materials,Manufacturing,2025,False,reserve,ok,82,135,52,36
+503fe9ae-a7cf-4606-ac89-fab00919b7f9,cs-f8eeaf4c4a,branofilter,Manufacturing,2025,False,explore,ok,34,79,17,8
+508a52dd-2ad4-4b69-9f3f-79671c434ced,cs-7966b9c0a7,target,Consumer & Retail,2024,True,reserve,ok,50,230,93,34
+50cd0fcd-1995-4bd8-b698-4b9e5c95044c,cs-68f7f91dbc,stg_logistics,Transportation & Logistics,2025,False,explore,ok,32,87,19,14
+50d67372-ece5-4a2e-859d-b7b12b6fd007,cs-51b7239dc3,kimball_electronics,Manufacturing,2025,False,reserve,ok,81,271,74,34
+51064951-7e8c-438a-bef9-d8a0c10e3cd8,cs-0c6c9eac79,paine_schwartz_partners,Financial Services,2025,False,explore,ok,53,406,186,106
+5121dc3e-f8a3-45e4-8efd-76d9da3b44c1,cs-2cdf995587,united_natural_foods,Agriculture & Food,2025,False,explore,ok,69,243,91,45
+512d060d-d1e9-4226-8f63-9ccf500b4134,cs-bffab978e3,apple_inc,Technology,2022,True,reserve,ok,82,323,3,1
+515b2ddd-1d46-43d6-96e4-bbdcebe079f6,cs-197c7ac403,johnson_johnson,Healthcare,2019,True,explore,ok,127,463,3,2
+51683ee1-a03e-42b4-a5da-6c3ffa427617,cs-8982f42ce0,suntory_beverage__food_europe,Agriculture & Food,2025,False,explore,ok,71,184,37,16
+51983ae8-20b9-4126-a88e-cb1caec8d856,cs-fd60255db7,luxshare_precision_industry_company,Manufacturing,2025,False,explore,ok,99,399,104,62
+51b75dc5-f16e-463e-865b-56862013ce77,cs-6971b3dbc2,apple_hospitality_reit,Real Estate,2025,False,reserve,ok,63,164,53,26
+51b7e5fe-ed8e-402a-876f-f0c78e367db4,cs-6a1458d195,johnson_johnson,Healthcare,2017,True,explore,ok,113,420,4,1
+51ec939e-bdda-4534-8161-7bd09de3c37f,cs-4473f5e7a5,veeva_systems,Technology,2016,False,explore,ok,125,496,2,0
+51fa18d4-078e-47f4-99a4-cb52b302ebfa,cs-6870199358,naughtone,Manufacturing,2025,False,explore,ok,52,76,56,41
+523570bd-a7d8-47a1-aea8-29a795486437,cs-c4a09bc180,ben_jerry_s,Agriculture & Food,2016,True,explore,ok,16,112,21,12
+5242c735-c52f-46ff-bcc6-c88e765b214c,cs-e9c30cf19c,birla_carbon,Manufacturing,2025,True,reserve,ok,75,238,205,69
+5296729e-e179-4f69-8fe1-fe0a55d53057,cs-a814ffdfd3,valicor_environmental_services,Professional Services,2025,False,reserve,ok,15,45,13,6
+535a8ab0-d324-4d76-93fd-d2b750e5c2a5,cs-ae9ba62c83,james_hardie,Manufacturing,2025,True,reserve,ok,49,247,69,38
+539678d3-7f84-45f4-832a-f71818664301,cs-23538cd8bb,eckert__ziegler,Healthcare,2025,True,explore,ok,63,218,58,35
+53f5e08b-fa90-4a91-b470-b2a30e08ff62,cs-6fbd0bfc47,centuri,Professional Services,2025,False,explore,ok,56,129,76,30
+542054ed-06fe-4574-8aaf-a731ac16c23a,cs-d7fdb50d98,microsoft,Technology,2020,True,explore,ok,118,370,6,2
+5452e19a-491d-4936-8626-e2c0ff00f3b1,cs-51c41a6ee3,nestl,Agriculture & Food,2020,True,explore,ok,57,303,55,30
+5470f59c-6521-4e81-b6ad-c0aac14e7eec,cs-b41a48b8e8,kemira,Manufacturing,2025,True,explore,ok,272,1042,289,131
+54718e74-3de1-4570-9ee0-6c9e2b2fac20,cs-c7291a5cca,piper_sandler,Financial Services,2025,False,explore,ok,52,130,23,14
+54765980-b889-4aa6-8032-5f7835bb1138,cs-315882dcde,kinder_morgan,Energy,2025,False,explore,ok,149,489,301,229
+54e56dbc-9739-4aca-bb06-fa61d79cb25e,cs-3eec00e73d,natura_co,Consumer & Retail,2019,True,reserve,ok,125,406,74,34
+5522cffd-4b02-48ab-abfb-b4f50646ecc5,cs-6b6584a2fa,interloop,Manufacturing,2025,False,explore,ok,110,240,43,22
+555239a8-841d-49f8-9506-50774914e33b,cs-ee1464e0fb,bloomberg,Financial Services,2025,False,explore,ok,34,93,68,51
+55710343-5dc2-4aad-af9e-7ae7774d5b19,cs-552bc9b0da,nike,Consumer & Retail,2019,True,explore,ok,104,377,11,1
+55944470-192d-40e2-b519-8bd52ee9d371,cs-443eadc9b3,fuji_chemical_industries,Manufacturing,2025,False,explore,ok,46,137,11,8
+56168cfe-aa94-47fc-8b1f-5db8d9d89dc5,cs-f16b29f747,3m,Manufacturing,2012,False,reserve,ok,107,245,54,30
+56231baf-8e6e-4c8a-b4e8-c682a1a5b198,cs-52e4dcd1a3,vattenfall,Utilities,2025,False,explore,ok,221,1230,588,369
+567c8cc9-0b8b-41b8-a260-4263962a7a03,cs-7647ba77cd,idorsia,Healthcare,2025,False,reserve,ok,76,176,30,15
+568b3c14-72bd-4ecb-8396-11a79d2f9d1a,cs-3b8e765a45,mizuho_financial_group,Financial Services,2025,False,explore,ok,35,130,87,35
+568c4ace-8283-40bc-94f9-7f40aef7dd25,cs-2d81fbc797,insulet,Healthcare,2025,False,explore,ok,81,139,31,17
+56ea567d-19da-443b-8919-56d0d8578f20,cs-c62f566217,diodes_incorporated,Technology,2025,False,explore,ok,67,318,71,30
+56fd37da-b95f-4c3e-8ea4-ea273139d525,cs-b032b92406,amazon,Consumer & Retail,2021,False,reserve,ok,80,274,11,2
+5714608a-2b69-4284-9d67-2a937def18a0,cs-5700f3c856,boardwalk_reit,Real Estate,2025,True,explore,ok,39,173,72,36
+579d3942-f1af-4173-9bb7-24548bbdad61,cs-b54486fa84,williams,Energy,2025,False,reserve,ok,141,475,224,150
+57d1945b-d611-40ea-a9be-be96f1db97fe,cs-e374f978b9,hecla_mining_company,Materials & Mining,2025,False,explore,ok,96,297,63,31
+580d7fd2-422b-48d6-846b-947e069599fa,cs-eef655cc9c,labcorp,Healthcare,2025,False,reserve,ok,60,204,55,23
+5835b851-8f82-449c-a034-2695950257c6,cs-da31ef7081,hni_corporation,Manufacturing,2025,True,explore,ok,35,79,35,15
+588f9fd7-bd7e-4787-b6fd-e5e7b458a0cf,cs-3333eed646,essential_utilities_inc.,Utilities,2025,True,explore,ok,78,176,67,37
+58b95257-eb34-4191-9389-7f1348fc429e,cs-f1d6369093,ag_growth_international,Manufacturing,2025,False,reserve,ok,77,256,114,61
+5913e635-fa18-4b16-9aca-21ae15d29a48,cs-56e38f6ada,tsui_wah_holdings,Consumer & Retail,2025,False,explore,ok,101,218,60,37
+5931d1d5-4a7d-41a8-9618-f69cb17233a4,cs-d2b791bed1,fmc_corporation,Agriculture & Food,2025,False,explore,ok,83,262,95,49
+5967ec8e-84ee-48fc-a3f2-adf116839bc5,cs-6d5d7632aa,lightspeed,Technology,2025,True,explore,ok,41,125,22,13
+5970528d-48d6-4f76-ba31-f6d0c6f1f9d9,cs-04b1921bde,skistar,Consumer & Retail,2025,False,explore,ok,169,661,130,71
+59d38982-e415-45c2-91ea-2d78d6727a71,cs-0a8dbca817,atpi,Professional Services,2025,False,explore,ok,54,113,50,34
+5a14074f-9e6d-4b90-8379-96661c9bd6cd,cs-b71497d82e,billerud,Materials & Mining,2025,False,reserve,ok,215,1103,247,125
+5a7192ef-439d-4fd0-bf00-c6fa460c9b9d,cs-acff340d1b,urban_edge_properties,Real Estate,2025,False,reserve,ok,62,185,64,34
+5b205d1c-b13b-405f-bfeb-b3fe85e49f24,cs-b884070911,tcl_technology,Technology,2025,False,reserve,ok,69,350,120,57
+5b695bf8-c686-4a43-b363-3a273a1f4353,cs-b27ae0e22a,niq,Technology,2025,False,reserve,ok,42,104,10,7
+5bb5ffac-1a42-4c3d-ba96-1e56ca864de0,cs-7c468cea16,unilever,Consumer & Retail,2019,False,reserve,ok,279,905,57,32
+5bc97ec5-9997-4f34-a613-b3889571705b,cs-25285c1133,enbridge,Energy,2025,False,reserve,ok,116,546,390,270
+5bca4279-00b3-4b09-bf0e-1e1bb96b5c31,cs-512102bf45,sbm_offshore,Energy,2025,False,explore,ok,308,1133,293,160
+5beb85fd-d9c2-44c1-a0d9-7df6acb3f577,cs-8975992207,the_redwoods_group,Financial Services,2024,True,explore,ok,22,47,7,4
+5c0dd132-c3b1-4ae2-92c5-e7f906645a0b,cs-12a69cd89e,pepsico,Consumer & Retail,2020,True,reserve,ok,667,2389,30,9
+5c375194-91a8-4c1b-b32d-36aead734b73,cs-c7b6df10c2,banner_bank,Financial Services,2025,False,explore,ok,35,111,17,8
+5d074f30-f60d-4e75-b706-b8110fbb9e24,cs-5832d61741,pool_corporation,Transportation & Logistics,2025,False,reserve,ok,32,66,19,9
+5d1ef00c-dba0-4f61-9f4b-b9379284a9a9,cs-1ec74a1d0f,coca_cola,Consumer & Retail,2015,True,reserve,ok,155,607,33,3
+5d3b7601-60ee-4ba0-a4ee-859abd668fd6,cs-68d5a76b50,wec_energy_group,Utilities,2025,False,reserve,ok,83,329,227,124
+5d3f8884-3ebd-40f0-a244-53cac287f490,cs-0e3bc52688,one_gas,Utilities,2025,False,reserve,ok,41,214,147,79
+5d680b32-5519-41b8-af5c-74e7ce07379a,cs-7d27d026f8,bp,Energy,2015,True,reserve,ok,384,1583,514,224
+5d91ed31-1c74-4727-9b33-428f1fe66022,cs-b813d544ed,genscript,Healthcare,2025,False,reserve,ok,106,318,75,40
+5dd0f9e4-6ae6-40ff-af20-c0e64b549699,cs-472075f35c,hanwa,Professional Services,2025,False,reserve,ok,52,459,108,39
+5eab0f92-5c4a-442f-a5c8-2bce2108a21d,cs-bfb7bd8115,japan_pulp__paper,Materials & Mining,2025,False,explore,ok,116,572,91,53
+5ee39235-42fc-46a4-a37e-298d67c747df,cs-2c5e0b2d06,interroll,Manufacturing,2025,False,explore,ok,68,223,71,56
+5fadfdcb-ebad-4794-bdd6-0a38d4ec8e91,cs-8d908ce841,spartannash,Agriculture & Food,2025,False,explore,ok,57,165,23,11
+60476ad7-7653-4e62-8d82-374883d4746b,cs-f3fda60cd1,kodiak_gas_services,Energy,2025,False,explore,ok,62,122,46,16
+605bafb2-c186-43e3-9035-7fe8317b0abb,cs-2d7654a606,unilever,Consumer & Retail,2021,True,explore,ok,240,1039,102,58
+60d65178-1e72-4048-b9bf-5bb607dc6b45,cs-4ff56570f6,google,Technology,2019,True,reserve,ok,97,389,11,5
+60df9e8a-8535-43d2-ac80-61289f16b3a1,cs-1158635268,3m,Manufacturing,2018,True,explore,ok,120,561,111,64
+60ff2e97-0cd3-4aca-bba4-4744ec630842,cs-0a94a3df70,alpha_hpa,Manufacturing,2025,True,explore,ok,36,63,22,12
+61068d3e-1360-4638-8c2f-a992b3fd138b,cs-de84b5679d,allbirds,Consumer & Retail,2021,True,explore,ok,43,83,62,40
+612a30b5-1328-4efc-90cd-05443df83d82,cs-4c08689fc3,united_therapeutics,Healthcare,2017,False,explore,ok,152,457,4,0
+61f22b1a-3cd1-47a9-a0c8-84edbcb5123c,cs-3bedc87bda,tesco,Consumer & Retail,2025,False,explore,ok,61,267,73,36
+62aa6c41-8daf-45ec-836c-76ce56b6a883,cs-526e522be7,grnges,Manufacturing,2025,True,explore,ok,181,768,189,133
+62aca8cf-51f3-4289-8e10-a64d2204b969,cs-9d8a872ec6,nike,Consumer & Retail,2018,False,reserve,ok,97,406,11,1
+62c502f7-6802-4fa1-84b0-a9d4e0bd9dbb,cs-62f1a130db,xerox,Technology,2025,False,explore,ok,112,348,77,44
+631b2c65-90b2-4c7e-a475-f5ae381c4ca8,cs-732e9ec2f5,exxonmobil,Energy,2025,True,explore,ok,159,564,227,131
+63570d95-31ca-44f5-8433-1c4d70af50a8,cs-e87aa31f77,pyxus,Agriculture & Food,2025,False,explore,ok,50,138,37,21
+63be9dfb-54db-44df-a28b-261837847799,cs-4a56d99f09,pepsico,Consumer & Retail,2025,False,explore,ok,11,43,7,5
+64581d62-b7ca-4e05-9db1-cd823289a3e9,cs-96cc55f0ce,bp,Energy,2017,True,explore,ok,292,1516,522,238
+64593d4a-0b25-488b-916b-93b688caf65c,cs-117f55a047,brambles,Transportation & Logistics,2025,False,explore,ok,44,215,63,26
+648894f1-6ae2-48c1-ab22-042cf7cd965e,cs-06c1da694d,integra_resources_corp.,Materials & Mining,2025,False,explore,ok,37,104,24,12
+64d2b89d-0a7b-489a-a01e-5e987a370d30,cs-089acf8a96,coursera,Technology,2024,False,explore,ok,144,504,4,1
+654ce75e-4d02-44ad-b71d-61203727fa61,cs-de92a86b6f,duni_group,Manufacturing,2025,True,explore,ok,184,807,114,62
+6583dab3-0ae2-43c3-ba67-d34b7ffcdedf,cs-eedc704a80,csquare,Technology,2025,False,reserve,ok,49,154,122,81
+65946289-2925-4052-aeff-68e7705c14c1,cs-b47f99d73b,plastipak,Manufacturing,2025,False,reserve,ok,40,122,26,16
+65b8b6ff-2839-4493-99e0-29a185f8a165,cs-e196590abb,hydro_one,Utilities,2025,False,reserve,ok,25,73,45,26
+65ca3c15-c8ac-4051-8c50-84dc2a7653bf,cs-821f90485e,mercer_international_inc.,Materials & Mining,2025,False,reserve,ok,92,281,132,75
+65d03330-ac47-45bc-a270-7eca33cf7fb2,cs-a8a10c2a70,woolworths_group,Consumer & Retail,2025,False,reserve,ok,42,200,53,34
+66024cda-f781-403e-90ee-d831d3c321de,cs-1e3f934e85,nestl,Agriculture & Food,2023,True,explore,ok,89,487,154,76
+660cdc59-47b3-46d9-b618-279119ea1a36,cs-42457419d4,berry_global_group,Manufacturing,2025,True,explore,ok,36,88,19,11
+6648fd9a-a324-4bc1-b1a5-c80f3a5ffb70,cs-4aff0a8324,tesla,Manufacturing,2020,True,reserve,ok,303,919,242,116
+66559b78-8067-46a3-b148-9104d9dafdb0,cs-3cf5a1c83e,blackrock,Financial Services,2022,False,reserve,ok,128,594,16,2
+666c4138-8d19-4b31-acc8-e0969d73bec8,cs-550dbb09bd,tosca,Professional Services,2025,False,reserve,ok,59,106,45,17
+66712d0e-c581-48a5-a456-af1cdfb7c09b,cs-e165ae6cca,methanex,Manufacturing,2025,False,reserve,ok,99,404,159,98
+66dfe6e3-7c96-4a6b-9240-8b91a256762c,cs-f0e9febda9,leonteq,Financial Services,2025,False,reserve,ok,77,253,55,39
+66f46e62-98e8-483e-82d7-84e2825e7ec3,cs-07aa0a8222,vital_farms,Agriculture & Food,2024,True,explore,ok,111,429,10,6
+67043524-b194-4fb4-a41e-20163331e110,cs-7dd777e4f6,semtech_corporation,Technology,2025,False,explore,ok,88,279,57,39
+673d26c7-4f63-419a-a50a-de1df786dd6d,cs-b4e91cc3fd,microsoft,Technology,2016,False,reserve,ok,121,428,6,1
+677c39f7-80f0-4d41-9d56-eac5372e784e,cs-7bf9b8dab2,treehouse_foods_inc.,Agriculture & Food,2025,False,reserve,ok,64,148,75,31
+67c489b4-7020-49a0-aeea-d3415274246a,cs-79519cb961,aisin_corporation,Manufacturing,2025,False,reserve,ok,101,450,107,58
+67e61269-bfe0-4168-b488-75ed04b7af9f,cs-a4402845ca,kao,Manufacturing,2025,False,reserve,ok,295,1861,271,122
+67eeb37d-8353-47ff-ae05-46b8d9c4d452,cs-09c83891f8,exxonmobil,Energy,2016,False,reserve,ok,187,528,151,79
+67ef992b-e0d6-4635-8be9-359f734c920a,cs-1147c44207,agnico_eagle,Materials & Mining,2025,True,explore,ok,111,354,71,41
+681f7a8a-d691-4e8d-81d6-76490d2e8f54,cs-b9b610b58c,rhea_vendors_group,Manufacturing,2025,False,explore,ok,74,481,109,49
+68c82667-14fd-49a2-bbde-61e5b45a9d89,cs-29b3434e52,hikvision,Technology,2025,True,explore,ok,122,251,76,48
+694c1e42-059f-40f7-9748-78a46796608f,cs-61e391034b,netflix,Technology,2022,False,reserve,ok,87,275,0,0
+6964bed0-f16a-4266-bd0c-f4dbac6ca7e9,cs-7a6281ee21,cooper_standard,Manufacturing,2025,False,explore,ok,109,292,28,20
+6973ca14-3b28-4cea-971a-5355ee0852fd,cs-95d93a24a0,3i_group,Financial Services,2025,False,explore,ok,220,936,114,54
+6a6328f8-d1c9-489a-b299-9a56287b8bc8,cs-5155053006,tesla,Manufacturing,2018,True,reserve,ok,275,966,299,130
+6a7224a6-e949-4ba6-8926-ebc06f5c6f5f,cs-76089203ff,united_therapeutics,Healthcare,2015,False,reserve,ok,190,568,8,0
+6aae8a04-6cf7-41c0-be76-10da480ddecf,cs-a526155b8d,exxonmobil,Energy,2015,False,explore,ok,147,402,141,71
+6b0523c4-e0d6-4828-a415-ceb1425f6d72,cs-5515031cfa,data_communications_management_corp.,Professional Services,2025,False,reserve,ok,44,98,31,14
+6ba01fdb-d700-4371-b86b-bb3a74660c08,cs-2fa95efa65,soundthinking,Technology,2025,False,explore,ok,69,120,1,0
+6c69ba67-9e05-4616-95b9-67a65dbf046c,cs-d8f0ad66e6,here_technologies,Technology,2025,False,reserve,ok,60,110,27,15
+6c85a545-9122-45fe-b92e-a582b297e8c5,cs-e2ca35b8b4,target,Consumer & Retail,2023,True,explore,ok,119,623,269,103
+6c91d085-1cdc-4fc9-bc58-323d4bc2ca8e,cs-c4b66e4038,pangea,Manufacturing,2025,False,reserve,ok,94,171,36,19
+6ca6efea-f7ac-4ab6-be12-1337773805e3,cs-f6e9e08b91,veris_residential,Real Estate,2025,False,reserve,ok,60,164,75,44
+6ccd52c1-efad-4c8a-ae1c-36aee2d56fff,cs-0b7a40fe0c,afyren,Healthcare,2025,False,reserve,ok,82,298,68,39
+6cf920d5-f833-4318-bf7e-ee8106361a04,cs-08418f3222,the_redwoods_group,Financial Services,2023,True,explore,ok,28,43,7,4
+6cfdfe07-826b-49f9-b357-f71c1c60337e,cs-82925772c8,gds_holdings,Technology,2025,False,reserve,ok,58,288,110,66
+6d07b337-b647-4e5a-9a18-c9c4d555a0d9,cs-6eb7537c15,pivot_energy,Energy,2025,False,explore,ok,48,73,62,39
+6d4f978d-fb57-4789-a23b-50d89cd2e3bd,cs-5fa6902b01,nippon_express_holdings,Transportation & Logistics,2025,False,explore,ok,65,333,82,46
+6d5d84b4-a5de-4d94-9cfb-ce3432fb8e32,cs-a2fe96ae96,usana,Healthcare,2025,False,explore,ok,48,110,22,12
+6d6d2275-ea81-4019-a2e3-446c6f3e0d8f,cs-62e9e68fd7,kia,Manufacturing,2025,False,reserve,ok,134,619,212,122
+6d7ffbe7-8e3b-4cf1-88fd-bc5090b3f3cd,cs-672faacc78,excelerate_energy,Energy,2025,False,explore,ok,47,133,73,36
+6dd0723c-aacb-4091-9e9c-9eb8a6890019,cs-0a4ca5c84f,ppg,Manufacturing,2025,False,reserve,ok,106,339,86,41
+6e15019c-8461-4cca-bba6-c4ab6dd19e3b,cs-6b6ffcc322,blackstone_energy_services,Professional Services,2025,False,explore,ok,65,137,99,73
+6e8c413a-b151-4e50-bc85-395b7cff8d7d,cs-c443dfd5a2,mazda,Manufacturing,2025,False,explore,ok,59,447,87,44
+6ea89312-9fe2-45f5-a0ca-caefa5f9a075,cs-0f3cd917d0,harmony_gold_mining_company,Materials & Mining,2025,False,explore,ok,151,608,126,74
+6ef99bd2-33eb-4e29-9b51-4bb5a61e2fe9,cs-169e879dfc,gold_royalty,Materials & Mining,2025,True,explore,ok,43,269,46,19
+6f335332-1171-4fe3-a7c6-d454a0196cc0,cs-f8a5d8c597,altus_group,Real Estate,2025,False,reserve,ok,67,199,22,8
+6f5f8266-cbad-4236-b4a9-654cd9cff2b5,cs-1ce13024ce,aji,Professional Services,2025,False,explore,ok,107,149,24,19
+6f8ba286-f64e-4b81-81bd-d9445bd8d17f,cs-15d804b6d7,iqvia,Healthcare,2025,True,reserve,ok,100,347,40,18
+6fcf9532-67bd-470a-a019-79989334eed0,cs-c208261351,kinross,Materials & Mining,2025,True,explore,ok,165,780,144,90
+6fd10820-3a94-4a0d-bbec-18fb8e4f11dd,cs-4371bc830e,isoenergy,Materials & Mining,2025,False,reserve,ok,32,66,12,7
+70327c93-2029-41ba-8691-a52b0890d67c,cs-e942d953d8,norbrook_holdings,Healthcare,2025,True,explore,ok,25,32,16,12
+704bf6d4-37eb-4039-a2c2-9b0191b4612a,cs-58261dba06,colnago,Manufacturing,2025,False,explore,ok,34,191,39,14
+7056efd8-7b7e-4fa0-a7fd-11796b47e886,cs-1e0c7d35dd,mary_kay,Manufacturing,2025,False,reserve,ok,44,99,13,2
+70c72e59-6ddc-46e1-9878-0071dea630ba,cs-1a7ed6b2d0,bluescope,Manufacturing,2025,True,explore,ok,36,150,78,48
+713aab49-cae6-428a-aa8e-618fc625d111,cs-7d6ed01ff3,ahlstrom,Materials & Mining,2025,True,explore,ok,88,325,78,35
+7155fee0-ef82-4158-868a-44a34c067517,cs-677d41f771,netflix,Technology,2015,False,reserve,ok,75,241,0,0
+71959563-10ef-40d3-9639-4df3b8d9add3,cs-fd9996a2ca,nespresso,Agriculture & Food,2020,True,explore,ok,11,66,21,12
+71986a09-45d1-42c2-bda2-6d4d4b736021,cs-90f7eca858,american_healthcare_reit,Real Estate,2025,False,explore,ok,28,68,15,9
+71ce7aab-2d2e-4e7a-af58-12796f8e281c,cs-abc1b02e89,adare_sec,Technology,2025,False,explore,ok,19,59,15,13
+722bce7c-ebff-42ec-afd9-166be6d32e91,cs-a1cef4911d,sweco,Professional Services,2025,True,explore,ok,158,635,160,88
+734e0ffa-f3d8-447a-9149-599051aa9ae2,cs-e2d27a663a,healthpeak,Real Estate,2025,False,explore,ok,72,341,112,59
+74ae12b5-6a68-4a75-bafc-2ef23b3b8c5c,cs-ae967ae7d0,ardagh_group,Manufacturing,2025,False,explore,ok,108,444,206,134
+74c0557e-81c5-4a59-98f7-a421228ffc01,cs-0f0792ddb8,lg_electronics,Technology,2025,False,explore,ok,169,772,168,98
+74c5346c-2078-4499-a1c9-b70df59a07af,cs-2963cdc699,matrix_renewables,Energy,2025,False,reserve,ok,34,85,68,33
+74f7a4dc-8bfa-41ae-817c-45d8df3bf90c,cs-b5400fb86f,kb_home,Real Estate,2025,True,reserve,ok,69,270,95,38
+75176908-5260-42d4-a9d4-6aa8d035abe0,cs-fbc7170858,samsung_display,Technology,2025,False,reserve,ok,210,836,205,90
+75239c3c-fdd2-4bb3-9af7-eea8038e1657,cs-8bd54ebba6,novelis,Manufacturing,2025,False,reserve,ok,83,145,68,46
+753ffc58-207e-4c7e-a0d1-ce1cbe7495a2,cs-710bff541c,ey,Professional Services,2025,True,explore,ok,115,477,135,56
+75973b96-7938-4dfe-ac04-c8afca45eeba,cs-355e70b0ea,meta,Technology,2020,True,explore,ok,53,265,147,85
+75ebbdf3-8f15-4c51-9c83-8bfd07151ca9,cs-42a6a8f9d9,credo,Technology,2025,True,explore,ok,48,108,37,15
+76178abb-5b7b-4dc9-88cb-fc5af404a1c5,cs-0c880504cd,j.d._irving,Materials & Mining,2025,True,explore,ok,72,330,109,50
+76fdb31b-403a-45f8-83bb-47ea473c2e4f,cs-51ebad93ae,microsoft,Technology,2019,True,explore,ok,146,489,6,1
+779d3f21-a383-4c55-b7b0-8376f0ac6c68,cs-7e5d75c759,builders_firstsource,Manufacturing,2025,False,reserve,ok,46,122,24,10
+7850665a-ee67-4785-a5f9-a25e9b4b4031,cs-088b78b510,caretrust,Real Estate,2025,False,reserve,ok,50,123,55,17
+78749865-9fb6-4f1a-a6ab-5e739078f0ce,cs-a3a3e96eac,pqe_group,Professional Services,2025,False,explore,ok,51,147,34,23
+78dc1c77-a9a1-4532-9e73-18b46257321b,cs-3e4122138e,johnson_johnson,Healthcare,2015,False,reserve,ok,106,357,4,1
+797c5833-ff27-4ba1-a23e-2c205dc45a98,cs-24bca839db,fastly,Technology,2025,True,explore,ok,28,101,54,28
+7993baf5-807c-4723-864f-c1d13a35e316,cs-e6a8bdf6bc,peckham_industries,Professional Services,2025,False,reserve,ok,67,78,31,19
+79e2602d-fc3e-4e8e-9fb3-59ebe3d43426,cs-05a6825a5c,elanders,Transportation & Logistics,2025,False,explore,ok,188,552,89,60
+7a01dbd5-1f0c-4e0a-9852-0a17b389df30,cs-d4f5255914,akva_group,Agriculture & Food,2025,False,reserve,ok,293,945,158,90
+7ae2e488-4581-408c-a086-1d2cb49ec829,cs-97432afc1d,granite,Professional Services,2025,True,explore,ok,132,379,90,42
+7afd9a81-3c81-430b-b0ea-0362ca43a09f,cs-dce5aa71b2,seventh_generation,Consumer & Retail,2016,True,reserve,ok,34,66,23,8
+7b852642-8eb4-47e4-afd4-fcaa94fc7de2,cs-42b0f64d6b,alfa_laval,Manufacturing,2025,False,explore,ok,81,551,118,66
+7b8760d0-89db-45c1-89a9-b5a4ad72e97c,cs-245a06bb2e,zoutman,Manufacturing,2025,False,reserve,ok,83,101,32,19
+7be34c75-9fe8-44e7-812d-128abdcf3723,cs-1c5d8cfd17,endava,Technology,2025,False,explore,ok,71,277,67,44
+7c165152-3037-409f-800b-f43fb6c1a6fd,cs-c07c36d173,republic_services,Professional Services,2025,False,explore,ok,34,90,54,28
+7cf9cad5-ef07-4087-8de1-8cbdae8dc29d,cs-93da0bc274,empark_group,Transportation & Logistics,2025,True,explore,ok,64,139,27,7
+7d32847b-4021-44aa-b616-5ac83414f012,cs-757855b6bd,diversified_energy,Energy,2025,False,reserve,ok,61,258,130,76
+7d5dad08-913f-4ccb-9999-b3b40f6f834a,cs-11a9b432cf,post_holdings,Agriculture & Food,2025,False,reserve,ok,49,188,51,23
+7d9e3458-ccef-4139-9505-2e9a781d065b,cs-279cd96dd3,matson,Transportation & Logistics,2025,False,reserve,ok,77,219,71,45
+7e18bfbc-3f0f-4072-a680-48587df26a6c,cs-528a6b8725,meta,Technology,2021,False,reserve,ok,25,59,23,11
+7eb59cc6-1b39-42b4-9fd9-6ae390c24bc5,cs-19ebc1352a,aris_mining,Materials & Mining,2025,False,explore,ok,40,135,15,7
+7ed5211f-a5a2-45a0-8452-69b08ab2bcd1,cs-a756e76a93,natura_co,Consumer & Retail,2021,False,reserve,ok,296,1541,44,14
+7f238733-dee1-43d5-9a1a-10e0d0634b9f,cs-9fb436eb01,centerspace,Real Estate,2025,False,explore,ok,73,179,48,26
+7f430d8a-c0b6-477e-9bc1-fff388390e05,cs-2480497df1,the_carlyle_group,Financial Services,2025,False,explore,ok,69,325,137,91
+7f67b705-7b69-42a5-9386-e47d73a81b77,cs-70acd69050,marimekko,Consumer & Retail,2025,False,explore,ok,130,495,104,68
+7ff8b460-56a3-4ab0-ae34-93f99ac3b3b7,cs-5e5dec30d6,coca_cola,Consumer & Retail,2017,True,explore,ok,166,701,41,3
+805c3ac1-96c4-44c9-bfbe-1f75f4418fd1,cs-efb3b7b0c9,chevron,Energy,2021,True,explore,ok,162,554,245,135
+80646f4a-9f5e-4314-8a12-100c6ea7c3e9,cs-7720e6f34e,fabrinet,Manufacturing,2025,True,explore,ok,57,164,16,11
+81312b60-e54d-453d-a23a-47cf1dd0ab74,cs-90bbfdcfa2,rockwool,Manufacturing,2025,True,reserve,ok,188,673,159,82
+823b4282-b97e-4230-9c4b-b67d37761675,cs-94161177e9,the_volvo_group,Manufacturing,2025,False,reserve,ok,220,855,184,104
+8257aa24-f831-40e2-80c0-88113ff2244b,cs-2d1501b1d5,coca_cola,Consumer & Retail,2024,True,explore,ok,222,547,25,5
+825dd928-639b-42a7-b98b-63b47035208e,cs-caa179f07d,pepsico,Consumer & Retail,2019,True,explore,ok,479,1707,31,9
+8260f875-ed20-48de-b322-f0d4bd4f8e3a,cs-6f8c71d0e0,equity_group,Financial Services,2025,True,explore,ok,140,345,139,64
+827f7d7e-c1de-4ef7-9f21-72a3126ef2e3,cs-0f6447c38d,johnson_johnson,Healthcare,2018,True,reserve,ok,116,427,3,2
+8291cdb4-39ec-4e2e-b199-a12262943a4b,cs-c368473893,arq,Manufacturing,2025,True,explore,ok,22,81,35,16
+829ea387-34e3-4058-a076-9a65b267d081,cs-900803b77c,heidelberg_materials,Manufacturing,2025,False,reserve,ok,346,1680,405,255
+83287db8-c392-401d-9930-f7bf7e45179d,cs-f1c319a6a1,vici_energy,Energy,2025,False,reserve,ok,31,69,58,24
+840f06e0-9eb5-40d1-b492-2edb751b3908,cs-672e4cdb06,spectrum_brands_holdings,Manufacturing,2025,False,explore,ok,77,155,46,26
+8415bcb2-81ff-4227-bc4a-60e47c726f96,cs-4ab7dcf03b,k92_mining,Materials & Mining,2025,False,explore,ok,56,157,27,19
+852261f8-85f6-4c71-ad8b-d623810fdbcf,cs-9d41a903b9,united_commercial_bank,Financial Services,2025,False,reserve,ok,136,298,49,28
+854ff070-85eb-4f9c-8245-d63221d53d7d,cs-cbff10ff4a,monro_inc.,Professional Services,2025,False,explore,ok,40,74,14,6
+85512842-6b10-4c58-a6f9-fd3fa32926c8,cs-8840127cde,rs_group,Professional Services,2025,False,reserve,ok,63,279,94,50
+85551d50-6753-45e5-9ebe-0385f718b1d1,cs-0b5595e9d8,westrock_coffee,Agriculture & Food,2025,False,reserve,ok,13,47,12,1
+85656504-0044-4b47-a924-d719e67d6666,cs-d9c24d5c0d,h.b._fuller,Manufacturing,2025,False,explore,ok,47,112,33,16
+85a694ec-14cb-49ca-bb22-ca87ffff631d,cs-e5d9d8a98e,nisource,Utilities,2025,False,explore,ok,100,232,106,59
+85d68cd0-7edf-4aed-b46c-a59fcf01a333,cs-c999b5f791,sinbon,Manufacturing,2025,False,explore,ok,234,773,194,112
+85e7a4ee-a733-4e1b-9661-fcc8b7515393,cs-bf363ef86c,regal_rexnord,Manufacturing,2025,False,explore,ok,58,142,47,28
+86a5723c-8735-4988-a644-fdfb3cc5807a,cs-d41b42d09e,ses,Technology,2025,False,explore,ok,66,225,84,56
+86dcc754-f002-40eb-9f9f-56d4b1da9808,cs-b2eb23900d,google,Technology,2020,True,explore,ok,127,460,11,6
+870c5d26-f501-4c69-a7c1-3fe653e7d99b,cs-e6575df7b2,dkk-toa_corporation,Manufacturing,2025,False,explore,ok,36,180,25,11
+8768bf72-3132-4846-827b-1e36c919762a,cs-b78ed4bb5e,lenovo,Technology,2025,True,explore,ok,145,458,156,84
+87795fce-cc79-4ead-b0e4-3d705a83b3c2,cs-46808ca45f,amalgamated_financial,Financial Services,2020,True,explore,ok,52,80,33,19
+877f8585-2dd2-4972-949e-70c474ab00cd,cs-7dbe7cfc51,black_diamond_group,Professional Services,2025,False,reserve,ok,20,51,9,6
+87810c4d-40f3-4b9d-b1d8-6f8e7a122808,cs-d794107bea,apple_inc,Technology,2025,True,explore,ok,126,497,300,216
+8791d7cc-4188-4642-b1c5-6f0f95a5adac,cs-e10907c9bc,ping_an_health,Healthcare,2025,False,explore,ok,54,272,66,23
+89652c96-680e-4d3e-98f2-afad0328181e,cs-e67ace8dc3,grupo_bimbo,Agriculture & Food,2025,False,reserve,ok,401,1151,156,82
+89b51014-8ce5-4e6a-ab36-7bf40a7c5574,cs-7ffc49d0d5,chevron,Energy,2017,True,explore,ok,129,522,194,120
+89d4c5b0-8a3a-42b7-b804-f8621b4ff91d,cs-968841bb18,coca_cola,Consumer & Retail,2025,True,reserve,ok,14,42,26,12
+89d50a9c-8b96-43c5-8b3a-4a5b49e8d605,cs-442bb5bc50,ikea,Consumer & Retail,2025,False,reserve,ok,57,266,142,60
+89de70e8-4928-4e55-b6cb-eb606695b059,cs-9951336796,netflix,Technology,2020,False,reserve,ok,78,244,0,0
+8a11e179-f553-47a1-a662-062b282bb1fd,cs-acf863cc60,vetter,Healthcare,2025,False,explore,ok,92,231,57,43
+8a1c605f-5595-4062-90a3-dc3f5c59472f,cs-1144fdc762,ralph_lauren_corporation,Consumer & Retail,2025,False,reserve,ok,111,327,62,38
+8a882f46-13e8-4dfa-8cd8-86f86f89d7b0,cs-c37855eac1,exxonmobil,Energy,2021,True,explore,ok,140,455,194,115
+8a9031bd-e2a3-44f5-b24f-95a0e599806d,cs-c2894bb810,penn_entertainment,Consumer & Retail,2025,False,explore,ok,51,236,46,28
+8b1d6f15-e5ed-4e05-a3eb-951ecfed2722,cs-11182c619a,intrepid_potash,Materials & Mining,2025,False,explore,ok,42,82,37,20
+8b1ecfde-361c-4094-84c9-cb9876200d60,cs-80b934ce49,smartcentres,Real Estate,2025,False,explore,ok,60,178,92,49
+8b4ffbae-784f-4108-99b9-4a0a5f32074f,cs-5178862f60,nestl,Agriculture & Food,2022,True,reserve,ok,23,76,65,38
+8b8b7bcc-4172-4fbc-8792-f896a9121f37,cs-ca57f779d0,bancfirst_corporation,Financial Services,2025,False,reserve,ok,23,41,2,1
+8bb2c01c-5d20-4e52-83e0-356d5b621f6e,cs-ed58ead3fd,global_foundries,Manufacturing,2025,False,explore,ok,120,435,87,39
+8c0bffdb-9a70-478f-8619-0554142d4419,cs-bbe1c25776,coca_cola,Consumer & Retail,2023,True,explore,ok,224,552,26,7
+8c39bb6e-8bae-4acc-ac50-5c4413c7233b,cs-440aba3fa2,jaggaer,Technology,2025,False,reserve,ok,58,125,39,21
+8cdea4e5-0bfb-47c7-a3e7-1d3e5635f536,cs-78f1750a03,primo_brands,Agriculture & Food,2025,False,reserve,ok,61,280,68,28
+8cf5b197-78d8-455d-a19f-69dbad7da9b2,cs-f95da0588d,star7,Professional Services,2025,False,explore,ok,179,442,34,24
+8d218117-7b36-4ddd-b976-207f53f4958e,cs-7aab4574db,geo40,Materials & Mining,2025,True,explore,ok,18,46,13,5
+8d28e9c8-ba9a-4293-8e3a-d9e79289e3e5,cs-13d90d471a,vita_coco,Agriculture & Food,2022,True,explore,ok,207,719,21,6
+8d8c54e2-f4a4-4968-96a3-5a9baff1662f,cs-c93c302bf3,pepsico,Consumer & Retail,2021,True,explore,ok,586,2166,22,4
+8e0c4246-662b-4a39-9d8c-fbbbec699ed2,cs-9dd82460e5,blackrock,Financial Services,2020,False,explore,ok,140,623,3,0
+8e775ac5-6f89-49fd-9143-c78f2f0b6277,cs-ef794b501e,aura,Materials & Mining,2025,False,reserve,ok,95,272,45,15
+8e9bae56-0590-4b96-b364-f8b5e7725a53,cs-e60e9fa3be,ring_container_technologies,Manufacturing,2025,False,reserve,ok,28,143,30,23
+8eb72a72-57f5-4fc6-928c-60cd5e551ba3,cs-4c77ceb32f,revvity_inc.,Healthcare,2025,False,explore,ok,62,160,24,13
+8ec5aadb-b897-4285-8756-eb168ec98838,cs-462efdb649,emergent_biosolutions,Healthcare,2025,False,explore,ok,41,119,5,5
+8eeda55f-8305-4a20-b87e-246ec72968c5,cs-7cdfa036b6,medtronic,Healthcare,2025,False,reserve,ok,73,271,34,21
+8f5ae907-6943-4273-9dbf-305130253f21,cs-0370546dd9,pebblebrook_hotel_trust,Real Estate,2025,False,reserve,ok,86,219,110,52
+8f9cf65d-e009-4a03-b8d7-bd6b01440a2a,cs-d65074c821,franklin_energy,Professional Services,2025,True,explore,ok,33,82,59,38
+8fff0aff-e77a-4d87-b1c9-79a999700db6,cs-1ea86d6161,solenis,Manufacturing,2025,False,explore,ok,108,335,74,41
+900bead0-e3c7-4f08-9a75-4529e08f15d9,cs-314625bb08,baozun,Professional Services,2025,True,explore,ok,102,246,68,47
+90108520-88df-4376-9d86-1e97e797a1d4,cs-60eb18326e,essex_solutions,Manufacturing,2025,True,explore,ok,29,51,16,11
+903391f8-cbfd-4b39-9b9f-879c94382caa,cs-a6107e63c0,bic,Manufacturing,2025,True,explore,ok,33,61,33,9
+90369c99-c556-4bd0-9158-9264261c8242,cs-9a9683002b,dystar,Manufacturing,2025,False,reserve,ok,108,266,36,16
+9051e318-bb02-4646-814a-1fcd03a466a4,cs-f4b396ff88,cheniere,Energy,2025,False,explore,ok,49,154,96,53
+90d222ee-8ecb-4826-9cb8-f62a571057f4,cs-7a5c75c2b4,clearesult,Utilities,2025,True,explore,ok,35,55,35,17
+90df5e5f-4c53-4cdf-926f-47c5bfdb57c0,cs-57ba9bc9f1,apple_inc,Technology,2017,False,explore,ok,104,392,3,1
+90f67047-6079-4b97-8163-12623f9094fd,cs-25458600b7,ben_jerry_s,Agriculture & Food,2018,False,explore,ok,12,85,27,15
+90fa6ec5-1441-44c8-9473-b1cb0037caf5,cs-fa86b44335,mapletree_industrial_trust,Real Estate,2025,False,reserve,ok,44,296,127,74
+90fc20ff-551e-432c-aa44-ffcc15bc7491,cs-0acdaff140,fortis_inc.,Utilities,2025,False,explore,ok,20,91,55,39
+91227639-a173-4a2d-b645-053f1125b485,cs-cb57d58816,ubs_group,Financial Services,2025,False,explore,ok,130,515,308,173
+9145628e-8bc1-420e-b1db-22c89c7510aa,cs-318a26886d,kyocera_corporation,Manufacturing,2025,False,reserve,ok,86,333,64,30
+91feb78b-1bd8-475b-b048-eba09a2fd3ad,cs-e44105155d,caribbean_utilities_company,Utilities,2025,False,explore,ok,41,101,57,37
+928429e7-4ded-45c4-8223-4eec0b563d05,cs-1755695107,netflix,Technology,2021,False,explore,ok,95,293,0,0
+92a7d867-7d71-42e0-bf7c-0d80d070eda6,cs-64c116514a,bp,Energy,2019,True,reserve,ok,467,1450,560,309
+92c1f16c-16e0-4d95-9584-fe1a94d78779,cs-7d6ebffb4a,cirion_technologies,Technology,2025,True,explore,ok,70,201,43,27
+92cb47d5-450c-42ce-846d-6d22aa009ad4,cs-943e32ab87,vita_coco,Agriculture & Food,2024,True,explore,ok,110,412,24,6
+9354826d-cf6b-462b-8182-76e7a042597b,cs-6fde8109b4,fuji_oil_co.,Agriculture & Food,2025,False,explore,ok,161,812,378,67
+9367fe27-b83f-4448-91df-e38c81a22fb4,cs-adf798f73b,atlas_air_worldwide,Transportation & Logistics,2025,False,explore,ok,43,175,59,28
+93c09b3e-1cf0-4e79-922a-001d2557bb94,cs-8e6bae26ab,chevron,Energy,2016,True,reserve,ok,127,500,196,123
+94410c28-8190-43e1-a3e2-24d21d2fc788,cs-c20c1b3e9e,seventh_generation,Consumer & Retail,2019,False,reserve,ok,9,0,0,0
+946b9f59-9068-4b57-ac19-ed582d3e96fc,cs-d5b13cf4ca,blackrock,Financial Services,2019,False,explore,ok,119,567,5,0
+94765d11-128b-4df3-a784-1e13f74624e2,cs-9c97af5c5d,technology_one,Technology,2025,False,explore,ok,32,150,51,27
+94c59135-fe41-471e-a9f8-a9db6e3f7c5c,cs-fdebe2d214,pepsico,Consumer & Retail,2022,True,explore,ok,549,2246,28,5
+950bb13c-f282-453c-baa9-96601bb8947a,cs-fd4da0aa21,bp,Energy,2021,True,explore,ok,733,1921,718,361
+954b5af8-f953-4cfe-81e7-3a5b3479aa73,cs-3c19fd9240,the_redwoods_group,Financial Services,2016,False,reserve,ok,13,39,0,0
+956680ac-2c26-41a6-94ab-a6609cb7fc82,cs-f07d082562,goose_live_events,Media & Communications,2025,False,explore,ok,16,18,13,8
+95beb046-c1f3-4a97-be03-552c3d75487d,cs-275875395e,domtar,Materials & Mining,2025,False,explore,ok,66,132,36,20
+95c59f18-6d51-4827-abf0-665bc1a1133e,cs-5c00d4420e,advanced_drainage_systems,Manufacturing,2025,True,explore,ok,79,273,97,45
+9670c601-a962-4f93-9190-be1f139bc89c,cs-223f066018,wormald,Professional Services,2025,False,reserve,ok,20,53,7,2
+96c544c7-ea5b-46f0-9390-43a333f3c18a,cs-18c98ac7de,navigator_gas,Transportation & Logistics,2025,False,explore,ok,63,121,59,36
+96f05f38-2595-4b48-8ed5-77eb58d2295a,cs-99251035e7,skanska,Professional Services,2025,False,explore,ok,232,982,141,85
+96f8192a-fd5b-4906-8bab-58cc9e6136ce,cs-4363b8967c,post_holdings,Agriculture & Food,2025,False,explore,ok,49,188,51,23
+971b2820-bcae-42fe-9213-596ca70e7624,cs-0187bb7fce,nespresso,Agriculture & Food,2024,False,reserve,ok,20,92,31,14
+97280de2-8674-4424-9ff3-262437b8f70a,cs-8787d24780,pets_at_home_group,Consumer & Retail,2025,False,reserve,ok,56,196,61,32
+985438c6-26c5-4e55-a393-f8d09925d0d7,cs-01f6862885,kraft_heinz,Agriculture & Food,2025,False,explore,ok,14,54,21,5
+987d004c-f7d2-4e72-8739-47b14d0c84f1,cs-f309025dd1,alnylam,Healthcare,2025,False,explore,ok,104,355,46,21
+98981700-8f27-41ff-91db-360638fb1754,cs-9e481964af,energy_vault,Energy,2025,False,explore,ok,66,293,231,96
+9929e8f2-5b77-48f3-ba88-3f1b309ff592,cs-e304763bc9,micron_technology,Technology,2025,False,explore,ok,89,298,93,57
+9988f293-76bc-4868-b39c-051f35687942,cs-dd0d188db6,target,Consumer & Retail,2020,True,reserve,ok,120,484,140,98
+99be0022-f0de-483a-8f48-49b3b4c3b702,cs-d7e74ba03e,coherent,Technology,2025,True,explore,ok,83,403,119,66
+99d2f82e-4bf9-4d56-85cb-9348ed945812,cs-e05be3f950,ballard_power_systems,Energy,2025,False,reserve,ok,60,168,70,53
+99df51ae-9c6a-495d-a12c-f0a03534be96,cs-4042b63e54,grant_thornton,Professional Services,2025,False,reserve,ok,76,243,73,42
+99ffbc0b-8c56-487d-bd40-1602989064e2,cs-17a2291d29,yonderland,Consumer & Retail,2025,False,explore,ok,99,348,192,76
+9a84bb10-d3dd-4fcb-817a-2340b822fab1,cs-e3c811e823,sany_heavy_industry,Manufacturing,2025,False,explore,ok,57,248,76,25
+9ab82b8f-e1b1-41e6-8736-dd24397ae76b,cs-783a1d3b3f,chevron,Energy,2024,True,explore,ok,146,606,246,146
+9b80dc8d-2c63-4dbd-9f6f-221f73601ab0,cs-93d186f4b2,bp,Energy,2020,False,explore,ok,676,1693,623,366
+9b9d7f32-8988-4350-a96e-22bb124a9ba5,cs-83bfe30acd,southern_glazers_wine__spirits,Agriculture & Food,2025,False,reserve,ok,25,56,8,7
+9b9e8920-27ec-4f88-8494-aa64e1a3e315,cs-d0787a7b93,apple_inc,Technology,2023,True,explore,ok,80,320,4,2
+9c0caeda-3305-43e1-af6c-a75bae00a488,cs-70054b8c6c,fuelcell_energy,Energy,2025,False,reserve,ok,69,238,179,123
+9c65cdcc-d1e7-4cad-a236-644ffbef0fc6,cs-c9417801c8,kilroy_realty,Real Estate,2025,False,reserve,ok,76,221,130,65
+9ccc6e3d-415e-459f-9d94-53c4f0863978,cs-9574406855,nike,Consumer & Retail,2024,True,explore,ok,140,511,14,5
+9d2d4976-e4ff-4d46-9e90-4735afb0f0b7,cs-078d24c2a8,pinnacle_investment_management,Financial Services,2025,False,reserve,ok,49,190,74,38
+9d58564d-3c8e-4b4c-9ac4-80e9353dfdaf,cs-238930eb21,cornerstone_relocation_group,Professional Services,2025,False,explore,ok,24,43,4,3
+9d664f4c-8198-4675-82f2-5b05f283eddb,cs-14b30e8b1e,sunopta,Agriculture & Food,2025,False,explore,ok,51,80,20,6
+9d7c60dd-f42a-4948-bb7e-83ab4f3489d2,cs-9ef58d050a,johnson_johnson,Healthcare,2016,False,reserve,ok,113,400,3,2
+9d85d6b9-2fe5-4f17-a57c-f8a46da500e6,cs-e66c521c45,sepro,Manufacturing,2025,False,reserve,ok,28,98,15,6
+9dbc9f4d-f9f8-453b-8350-10c239e2b466,cs-004fe54d8a,kraton_corporation,Manufacturing,2025,True,explore,ok,64,250,75,41
+9e0329f0-5543-49ce-aa90-c84d113b0fd2,cs-da9f833826,vf_corporation,Consumer & Retail,2025,False,explore,ok,57,163,45,23
+9e2aacbd-1003-4718-b32a-f2ef1309f455,cs-fc7ff585fe,nouryon,Manufacturing,2025,False,reserve,ok,106,345,126,74
+9e3d0c67-b982-4d9c-9510-b96de8e73209,cs-c0d93f7972,united_therapeutics,Healthcare,2018,False,explore,ok,210,668,8,0
+9ef36c87-226f-479e-9d6a-a78ed9225a2d,cs-0e0dadd158,rockwell_automation,Technology,2025,False,explore,ok,82,230,69,32
+9f53bbcb-0450-4d8d-94d4-5732c3661c58,cs-12febc9908,hanwha_aerospace,Manufacturing,2025,True,reserve,ok,114,530,81,39
+9f7cdfee-6ac6-4995-a731-e0383a066d86,cs-246380ecc1,hitachi_vantara,Technology,2025,True,explore,ok,79,243,91,57
+a03b962e-7ad4-43db-8344-81ffe2a32a1a,cs-ec42b85d76,google,Technology,2022,True,explore,ok,127,476,13,7
+a03e238b-7f02-41ac-aab6-3744c3fa4309,cs-5d5f8c0b51,citigroup,Financial Services,2025,False,explore,ok,67,296,124,55
+a06a1a30-8fa8-43e8-9644-978da316727c,cs-2d31fc194c,nespresso,Agriculture & Food,2019,True,explore,ok,11,65,20,10
+a081cef6-417f-4489-981f-54e993d5acaf,cs-630dfd90d7,clean_harbors,Professional Services,2025,False,explore,ok,20,87,25,17
+a0c022bd-5067-40bd-bad7-c78821787901,cs-a10d4e727d,ben_jerry_s,Agriculture & Food,2022,True,reserve,ok,8,86,29,20
+a0f098e1-4e57-4665-b05a-78e0497be3cd,cs-c3150bfc4a,belden,Technology,2025,True,explore,ok,53,115,20,13
+a1041287-68ce-49b4-a14e-a6766e371c23,cs-47b10245fb,target,Consumer & Retail,2019,True,explore,ok,91,318,64,29
+a16689de-8690-47b8-91fd-d626b1cfb236,cs-c430f4d266,jpmorgan_chase,Financial Services,2022,False,explore,ok,74,466,110,55
+a17728e5-5e04-409c-9a86-b535bc732981,cs-000877ac54,angel_yeast,Agriculture & Food,2025,False,reserve,ok,45,175,44,32
+a28cbeff-8e3e-461e-aee8-0e98f2e434b9,cs-616b9c0d55,vital_farms,Agriculture & Food,2022,True,explore,ok,108,419,14,5
+a2e63e52-8170-485f-a4ef-e0825fed8426,cs-57d9c6a8da,honda_motor_co.,Manufacturing,2025,False,explore,ok,218,816,127,82
+a306a200-93c4-477f-99ed-0679dd7640f6,cs-9f958d1325,novagold,Materials & Mining,2025,False,explore,ok,82,251,66,26
+a3289138-d59d-4cb7-a1bd-805fc5348fa2,cs-dc42da3903,concentrix_corporation,Professional Services,2025,False,explore,ok,103,248,67,31
+a347f909-b4e7-41c0-a76c-c6881d8c46b7,cs-82dc98b31d,amh,Real Estate,2025,True,explore,ok,49,118,46,29
+a370bc25-e908-4f3e-9ed0-8b115f3dddcb,cs-d8ad28ecca,global_payments,Financial Services,2025,False,reserve,ok,53,167,45,23
+a37828ca-d5fc-4a4f-a431-cd9a5a8317d0,cs-61704c34c2,coca_cola,Consumer & Retail,2018,True,explore,ok,244,707,35,3
+a4643ae9-b473-4f4f-9cc5-ea3bfaa09dd2,cs-ea4651e4cc,chevron,Energy,2025,True,explore,ok,151,646,250,146
+a545f634-1e65-4f22-a63c-b74cc5baacd4,cs-ca0cbd62d1,oppy,Agriculture & Food,2025,False,explore,ok,11,37,22,16
+a6d81d7f-4016-49ee-94b0-5383d75ea0d4,cs-033d349e76,interface,Manufacturing,2025,True,explore,ok,98,248,107,56
+a7604f7c-d613-41c3-9364-533c81ce4fa8,cs-89e090ac6e,bristow,Transportation & Logistics,2025,False,explore,ok,48,160,50,25
+a7a722bb-fe23-4ddd-bd44-6f89c67bf023,cs-5af957bab0,jupiter_mines,Materials & Mining,2025,False,explore,ok,112,323,23,16
+a7a8ba8d-49de-4f1f-9fb4-6694589fec82,cs-b67357eaa1,baker_mckenzie,Professional Services,2025,False,explore,ok,37,108,43,28
+a7ba765a-bc77-488d-a680-60d87e1a1217,cs-bb94c794fb,henlius,Healthcare,2025,False,reserve,ok,64,368,58,23
+a809a860-19b3-4a2a-b177-a8ab91e234b9,cs-89572310eb,engie,Energy,2025,True,explore,ok,109,435,255,181
+a81c98e4-adec-483e-96a3-1f33cfb406d8,cs-3ddf055c95,blackrock,Financial Services,2023,True,explore,ok,109,543,11,3
+a82a98a6-e70b-42a6-8a70-abfce17cc084,cs-bce7aac1b3,coursera,Technology,2025,False,explore,ok,170,591,3,1
+a87acdf3-b41f-4d99-8b7b-be5a069fe513,cs-f55a21833f,hologic,Healthcare,2025,False,reserve,ok,112,402,95,46
+a8845487-589a-489f-bef4-fa56ce5a8f5c,cs-6bdcc39b10,hanwha_vision,Manufacturing,2025,False,reserve,ok,97,416,36,16
+a89df44f-42f2-4a8d-9685-b634fee2860c,cs-def2c1e304,alectra,Utilities,2025,False,reserve,ok,18,51,26,13
+a91fb460-e6ae-45b3-8aa8-01bbe3be254a,cs-32c920cb26,mccain_foods,Agriculture & Food,2025,False,reserve,ok,81,219,79,41
+a935f260-9516-44b6-815f-3344f2dcfbf2,cs-e3a04b6f01,umh_properties_inc.,Real Estate,2025,False,explore,ok,40,84,39,34
+a960b1a0-0eb2-4495-8ff4-6b7a062a1c7e,cs-899c7659b5,modine,Manufacturing,2025,False,reserve,ok,46,168,54,30
+a9ef4de4-f693-4a23-90e7-9caea9d7945f,cs-1aed34082e,atmus_filtration_technologies,Manufacturing,2025,False,explore,ok,56,138,15,8
+a9f3f38f-3174-4729-9f52-2a5f63a5f09c,cs-d0c28e1127,jpmorgan_chase,Financial Services,2015,True,explore,ok,28,90,18,11
+aa1dccd8-70d8-4000-b519-c31535bc9e0e,cs-2be68c95a5,new_gold,Materials & Mining,2025,False,explore,ok,66,257,53,33
+aa72f8bf-2dc7-4dc8-9dc2-b6aaeb902e54,cs-1bb62c0b5b,ben_jerry_s,Agriculture & Food,2015,True,explore,ok,15,102,17,10
+aaa49374-ed9c-4902-94f4-2ce523bd92ba,cs-83669b4f02,illuminate_usa,Energy,2025,False,explore,ok,25,64,33,14
+aad61bea-93c4-4c43-b4b6-3ddbc8e6b496,cs-76b3bf7bad,rubicon_organics,Manufacturing,2025,False,reserve,ok,33,81,29,14
+ab303998-590a-45eb-93b7-1b93fd78820f,cs-75b915fcc0,nn_inc.,Manufacturing,2025,True,explore,ok,40,50,18,10
+ab55fd15-f96b-439b-b749-19752c40d8d3,cs-adc69634d5,gentherm,Manufacturing,2025,True,explore,ok,41,110,40,25
+ab91a306-5f81-4dd2-85d6-74f6390a89de,cs-065e4bdbc1,teekay,Transportation & Logistics,2025,False,reserve,ok,40,117,35,21
+ab96ecc4-e2f5-4c84-b247-39611263a1a0,cs-cb3531f469,wuxi_biologics,Healthcare,2025,False,reserve,ok,148,533,118,77
+aba107af-2e2b-4f33-9754-154bd5e462a1,cs-a2bd872753,curia_global_inc.,Healthcare,2025,False,reserve,ok,44,91,18,11
+aba4db23-98ed-4cd0-9612-2b326c4baeab,cs-85c8200af8,equinox_gold,Materials & Mining,2025,False,reserve,ok,122,231,44,22
+ac01612f-dd6d-4113-bacf-f1a6be09e7ae,cs-ce40e17f16,sabra_health_care_reit,Real Estate,2025,False,reserve,ok,61,135,42,17
+ad219669-358d-446c-8958-d6bf0acffd58,cs-3d209925c3,te_connectivity,Technology,2025,True,explore,ok,64,235,83,54
+ad3302a1-9533-4e34-9066-8f573f416a71,cs-bfdec84da3,irhythm_technologies,Healthcare,2025,False,explore,ok,57,150,14,7
+ad33d839-a122-4a07-8312-5e24ff8232df,cs-fade66eede,amazon,Consumer & Retail,2018,False,reserve,ok,85,317,7,2
+ad63b8d9-2f22-42ad-8d25-1e754e7c59f2,cs-94cd23a7e3,vital_farms,Agriculture & Food,2021,True,explore,ok,118,447,11,2
+ad9be1d1-9e14-4589-89d5-9f98d7d0531f,cs-7fe3cc8b44,aes_corporation,Utilities,2025,False,reserve,ok,60,204,98,54
+ae40d32a-aeb3-45d2-b1e5-e8e066d8d5db,cs-7c5d7abf33,dupont,Manufacturing,2025,False,reserve,ok,150,510,187,104
+ae5283b1-5b77-4b48-bc98-a85d99ef5c5e,cs-103d785226,jpmorgan_chase,Financial Services,2020,True,explore,ok,59,197,89,62
+ae85690f-5003-478b-83c1-1ddb9e2e9aaa,cs-995c27bb94,agree_realty,Real Estate,2025,False,reserve,ok,45,163,59,22
+ae8dfcb5-0e80-40ad-bb6e-136a0f6e6dca,cs-13f5c89d42,jpmorgan_chase,Financial Services,2016,False,explore,ok,28,117,21,14
+aefc33f6-f570-4dd1-a5ad-3cbbe58b42fa,cs-5cccd0c1c2,apple_inc,Technology,2020,False,explore,ok,101,392,2,1
+af96ed33-5484-4355-8f84-54b7db41f01d,cs-3eae49b293,united_therapeutics,Healthcare,2023,True,explore,ok,121,539,8,0
+afa0f336-bbb3-43bf-b631-f28586dfac20,cs-ad981d9b89,enersys,Manufacturing,2025,False,reserve,ok,51,124,72,38
+aff3ea9a-7a73-4bd4-9378-b05460f901b2,cs-4258eb4ac0,johnson_johnson,Healthcare,2021,True,explore,ok,158,497,4,2
+b08e32fd-1cf1-4f45-be9b-b5841b80a5cd,cs-bd2d7050b4,meta,Technology,2023,True,explore,ok,60,99,58,30
+b09bd010-46df-4b68-8941-2c500e3b1c3c,cs-6468bcb891,natura_co,Consumer & Retail,2020,False,explore,ok,431,1381,38,11
+b0f186bc-b222-4f53-b12e-7c093e051dc5,cs-8235460cad,enviri_corporation,Professional Services,2025,False,explore,ok,30,147,28,14
+b164e96c-8bd3-483b-b053-0cc566fbce77,cs-3957af8280,amalgamated_financial,Financial Services,2019,True,explore,ok,52,86,21,16
+b1689186-db09-4864-b43c-b05ef56015a8,cs-19a4430513,coca_cola,Consumer & Retail,2022,True,explore,ok,240,556,23,6
+b1c4a82a-ad6b-4a4d-9b99-d7ebb7e009c8,cs-51da6e73f9,the_lovesac_company,Consumer & Retail,2025,False,reserve,ok,64,230,85,48
+b1f29bb7-b4dc-4833-9b95-fbec248a2283,cs-0d027c5948,swedbank,Financial Services,2025,True,explore,ok,386,2036,308,170
+b293e48f-22f6-4372-a0d8-cc3094067c78,cs-545319fd35,advancion_corporation,Manufacturing,2025,False,explore,ok,81,224,64,36
+b29b6bf7-5add-43ce-b618-f016c9ab8472,cs-75f6bf1e7b,apple_inc,Technology,2018,False,reserve,ok,123,468,2,1
+b29b9524-3410-4cf6-b8eb-128c660893be,cs-d886b631de,3r,Professional Services,2025,True,explore,ok,49,135,41,33
+b2c807e0-a15a-448d-aebb-38620dacc0ac,cs-1c9f6fe5f7,gildan,Manufacturing,2025,True,explore,ok,64,266,50,20
+b2cbde5f-fffb-4a98-afde-796e8edbe7ee,cs-ea47fa34df,dte_energy_co.,Utilities,2025,True,explore,ok,77,296,227,143
+b397bae5-144e-4b22-b744-bb1dba2f0e65,cs-c7933321e7,galiano_gold,Materials & Mining,2025,False,reserve,ok,84,220,32,17
+b3c7aaf0-7360-4706-b3c2-84553b899709,cs-91f2fad739,apa_corporation,Energy,2025,False,explore,ok,18,59,26,13
+b3ded403-9bf3-4f97-8f11-a934bc25e396,cs-51a5a324a6,transition_industries,Manufacturing,2025,True,explore,ok,23,68,12,3
+b42018ad-d569-49ed-b259-d1c2cb1c4fcb,cs-36ffb96330,heimar,Real Estate,2025,False,explore,ok,87,160,46,33
+b4228e0f-d5a3-4e2f-9388-19ae18f1bd33,cs-996833cc77,johnson_johnson,Healthcare,2022,False,reserve,ok,135,464,4,2
+b462d80e-5acd-4bcc-982a-74f13218b1dc,cs-23ecece977,endeavor_group,Media & Communications,2025,False,reserve,ok,73,508,26,15
+b4d41566-e5a0-477c-bb40-07b8466937b2,cs-3830388b32,naas_technology_inc.,Technology,2025,False,explore,ok,105,300,185,136
+b4fbbf47-f802-43eb-b4fd-b80c43eeb194,cs-ec0ee4627c,greencore_group,Agriculture & Food,2025,False,explore,ok,25,138,84,52
+b50fa592-f3cb-4d9c-9780-3809aa95c639,cs-3f2e3b4707,seanergy_maritime_holdings_corp.,Transportation & Logistics,2025,False,explore,ok,54,417,90,30
+b51eb40d-34d5-4165-b28f-a3c996aedaf6,cs-2682c61fd3,apple_inc,Technology,2021,True,reserve,ok,105,405,2,1
+b5222119-87f4-4655-86b1-f0ce750a8722,cs-4c888e2b08,c.h._robinson,Transportation & Logistics,2025,True,explore,ok,57,132,31,19
+b52b7dcb-9c19-401f-9314-6b12501cc91d,cs-ae3e96d48b,netflix,Technology,2016,False,reserve,ok,72,247,0,0
+b5347f12-a110-4337-afd2-5f682592da0b,cs-ddbd8deedd,cleanair,Manufacturing,2025,False,reserve,ok,73,119,43,26
+b60178c5-17d4-408a-8957-311a62af3ec1,cs-a47258586d,toyota,Manufacturing,2025,False,explore,ok,45,155,100,55
+b6415602-28db-4e97-bbd2-25035b0a460b,cs-59bfa6a76d,veeva_systems,Technology,2023,True,reserve,ok,7,18,1,0
+b661a5ad-eb83-4e5e-9800-082ec58e63b4,cs-524a6c813a,pathward,Financial Services,2025,False,explore,ok,40,120,18,16
+b6878a02-17eb-486a-b8e3-075318d86760,cs-930e67f5af,full_truck_alliance_co.,Transportation & Logistics,2025,False,reserve,ok,47,189,45,21
+b6c11964-eac3-47e3-a511-a40a6c2080fa,cs-08172ecd3f,eqt_corporation,Energy,2025,False,explore,ok,137,849,354,197
+b78f5875-fd52-4c2c-9d45-7c9625823049,cs-dcc37d9580,wayfair,Consumer & Retail,2025,False,explore,ok,22,60,18,11
+b7a0fc6e-bb02-4cf7-8b22-0d040147beec,cs-2863bcef23,swiss_re,Financial Services,2025,True,explore,ok,123,475,318,209
+b7f5de28-6482-4fd4-8818-e2bcfc0a7957,cs-39821ce77a,synagro,Professional Services,2025,False,reserve,ok,48,135,41,30
+b80b00c4-1ada-46d5-a470-50c44ddcc404,cs-c57a377708,google,Technology,2023,True,explore,ok,123,462,15,9
+b83839bf-a96e-4a3e-b929-1c8e95cb33eb,cs-e50d7601dc,salto_systems,Technology,2025,False,explore,ok,64,200,52,32
+b83e572c-dfb6-4ba8-bc48-cd854064ac99,cs-d4273c88de,firstenergy,Utilities,2025,False,explore,ok,61,159,104,40
+b8a7e258-eb1f-46b7-9485-c1a9a4031b0e,cs-ccbc6fb318,exxonmobil,Energy,2018,True,explore,ok,153,446,163,85
+b9177f2a-7333-4f12-b5bd-6931cb6c6f04,cs-85b2f3de7a,alektum_group,Financial Services,2025,False,explore,ok,27,82,8,5
+b9ae39c6-c5a4-4f20-ac15-fe58c0b37a61,cs-d8b848d844,innospec,Manufacturing,2025,False,explore,ok,56,192,61,37
+ba5fe232-851f-40b6-842a-3a707a8c2507,cs-1903313a9e,valeo_foods,Agriculture & Food,2025,False,reserve,ok,56,145,37,23
+ba870fa0-b158-45f4-aebd-4367d20bafb3,cs-4dc89bab24,bwx_technologies,Manufacturing,2025,True,reserve,ok,65,187,46,25
+baa43dea-8cbd-48ac-aaf2-38af842c95c2,cs-71d3d6a072,northern_arc,Financial Services,2025,False,explore,ok,47,153,14,10
+bac3558f-f93b-40e1-bf68-ecfd006f09fb,cs-14490ef021,valicor,Professional Services,2025,True,explore,ok,14,37,11,7
+bb4fe855-1faf-46cd-bbc7-d867c2dd6e27,cs-80aa91eede,tesla,Manufacturing,2023,True,explore,ok,251,853,188,83
+bbf167c8-bdb5-4b9c-86c4-36beed796c23,cs-73e4eaf0c1,pricesmart,Consumer & Retail,2025,False,reserve,ok,57,145,13,5
+bc196338-fe27-4343-97ef-e23417e62961,cs-f534efb46c,kone_corporation,Manufacturing,2025,True,explore,ok,54,245,84,53
+bc6ca897-00d9-4170-8394-90d4e8ee2cc7,cs-37b13b4300,vodafone_group,Technology,2025,False,explore,ok,248,1468,125,64
+bca43002-9972-4244-b2aa-2b573e48afe3,cs-c7bd7c5f22,veeva_systems,Technology,2024,True,explore,ok,6,19,2,1
+bd8fc7c8-40e3-489b-a744-0b0ff96beaa6,cs-4169e88802,natura_co,Consumer & Retail,2015,False,explore,ok,22,103,13,7
+bdbb54c1-6eb5-4a86-91be-d4d50663a115,cs-3a8fb5eac4,national_vision,Consumer & Retail,2025,False,reserve,ok,61,178,17,8
+bdc9354e-3874-41c3-96f6-312542684302,cs-9a2b8cc29b,amer_sports,Consumer & Retail,2025,False,reserve,ok,63,223,69,38
+bdd98eb4-334f-42f4-96ce-40c9b884218c,cs-95fd48b5e5,ping_an,Financial Services,2025,False,reserve,ok,190,765,318,231
+bf116cdb-bd39-456a-868f-b3c3fc3eb923,cs-406f4a955f,adams_street,Financial Services,2025,False,reserve,ok,20,55,12,5
+bf20989f-352b-415d-a237-15adf81e22b2,cs-9536e7ba97,the_redwoods_group,Financial Services,2015,False,explore,ok,10,29,1,0
+bf422ac1-3780-4f6b-af9f-f318806d0b05,cs-417d744eef,ant_group,Technology,2025,True,explore,ok,55,171,23,11
+bfa49daa-c3ff-48f3-b427-5d61d4a0d3e6,cs-b104e2dea5,emerson,Manufacturing,2025,True,explore,ok,111,408,207,131
+bfb9cc4a-2135-4fec-97ae-560f0bc70de6,cs-0f1943ab5b,knowles_corporation,Manufacturing,2025,False,reserve,ok,33,81,21,12
+bfc0b014-af3d-4ff7-9df0-2d551024ec54,cs-dd84355cb6,casio_computer_co.,Manufacturing,2025,False,explore,ok,53,471,15,7
+bfeec0a4-86b6-42ee-a343-16d49b32c5ab,cs-57ea2745c4,asetek,Manufacturing,2025,False,explore,ok,34,130,32,15
+bffff712-b01b-4344-8b54-351bf21f733f,cs-dc60e09643,bkv,Energy,2025,False,reserve,ok,166,329,164,101
+c055871e-0922-431f-b4fe-644e60c23043,cs-dd9856f6d6,yanfeng,Manufacturing,2025,False,reserve,ok,71,164,58,23
+c0b3b772-71ee-4e25-a81c-bb5230a47fad,cs-13ff1ef6ff,secure_waste_infrastructure_corp.,Professional Services,2025,False,explore,ok,47,150,54,29
+c0e758cc-b392-422a-8285-43e980e11c5c,cs-ef6c7647b8,svenska_handelsbanken,Financial Services,2025,False,explore,ok,388,1634,224,94
+c101d4bf-29eb-4e32-a7f1-a756987f5ed6,cs-042dbd0924,cameco,Materials & Mining,2025,False,explore,ok,106,398,230,117
+c127a16d-cd2c-442e-8956-0bf8c5ab8dac,cs-89af6fa5dd,samsung_sdi,Manufacturing,2025,False,reserve,ok,139,850,257,126
+c136b199-8967-429b-82b0-b2a4f17a6a51,cs-0e4b6b5735,caledonia_mining_corporation,Materials & Mining,2025,False,explore,ok,35,175,45,24
+c16bb006-3cda-4193-924a-bdaaaee6cd50,cs-736f6f7e8b,google,Technology,2017,True,explore,ok,98,373,10,5
+c180f625-927d-4fb5-adcd-fcc2e13637dd,cs-315b8177b0,the_vita_group,Manufacturing,2025,False,explore,ok,61,258,97,64
+c1975eb9-788d-499e-b66b-dc96f69c107c,cs-784dea61d9,united_therapeutics,Healthcare,2025,True,explore,ok,139,585,8,1
+c1ea4a68-fd67-404d-9261-3dc5f281eac8,cs-3a6f8249c3,lg_chem,Manufacturing,2025,False,explore,ok,127,400,155,97
+c29cb3c5-38ec-4462-a4be-5e6e2b99a0b0,cs-9c9f7a3902,allbirds,Consumer & Retail,2025,True,explore,ok,132,500,22,14
+c2dfa0e6-e8fb-4021-b0ce-80857f770437,cs-7910070a8c,agc,Manufacturing,2025,False,reserve,ok,98,522,129,65
+c30a3a4d-492d-4495-b8ba-409b1801b35e,cs-e44338046d,ingersoll_rand,Manufacturing,2025,True,explore,ok,75,331,133,71
+c33a2a26-e10d-4160-b074-759d36255a8b,cs-232719418e,pepsico,Consumer & Retail,2023,True,explore,ok,503,1882,44,6
+c3c2020c-88f0-4801-b45f-7ffd08f3a159,cs-b00adda868,pepsico,Consumer & Retail,2018,True,reserve,ok,516,1699,27,7
+c3f84bcc-142b-4ea6-acf7-928b59a8cd06,cs-3a658bfc30,chevron,Energy,2018,True,reserve,ok,129,543,203,121
+c46d0189-7e1d-48c9-9511-bab1ac57c905,cs-a001a05b7d,oceanagold,Materials & Mining,2025,False,reserve,ok,61,245,88,22
+c514bccb-07ef-4090-8fe8-a4a56b169c66,cs-f85aa93db3,saab,Manufacturing,2025,False,explore,ok,228,1056,174,96
+c529d4ab-6bc4-4e92-9afa-9b3aaf1a0550,cs-98e18a498a,lubrizol,Manufacturing,2025,False,explore,ok,12,22,13,7
+c534da89-f7a1-4fc3-9395-840e81320ff5,cs-907a3e2060,albemarle,Manufacturing,2025,True,explore,ok,79,175,50,31
+c5482e44-77c3-4b0e-b968-3af88f0eb52f,cs-2d1a21f05d,3m,Manufacturing,2021,True,reserve,ok,230,810,205,107
+c584ef91-e3f2-4226-9b35-d0d17fef0ed6,cs-c5cbe16010,ziff_davis,Technology,2025,False,reserve,ok,85,140,32,15
+c5983869-843b-4ab6-b868-51d025891046,cs-8bff506e5d,trip.com_group,Consumer & Retail,2025,False,reserve,ok,69,336,50,28
+c5f0718c-ad02-46d9-9290-93604c680e21,cs-c2a66e240d,siegfried_holding_ag,Healthcare,2025,False,explore,ok,59,204,59,35
+c63d9b9e-17a8-49ce-ab1f-c2dbfd4ee49e,cs-e78583ba9d,travel__leisure_co.,Consumer & Retail,2025,False,explore,ok,81,223,63,38
+c6c3f13f-b9c9-45e7-9c9f-b81beb3ff3e2,cs-1e63175e1a,netflix,Technology,2019,False,reserve,ok,82,251,0,0
+c74c8c83-e5a6-4246-ae40-2a0379d9f094,cs-b103f15893,the_redwoods_group,Financial Services,2017,False,reserve,ok,13,58,1,0
+c75d23aa-debc-4944-9fa7-d59fb7fd671f,cs-762e7d08ee,hyundai_motor,Manufacturing,2025,False,reserve,ok,145,871,320,185
+c7ebc508-7cdc-480a-86d4-d8524fa67fa3,cs-9303922e2e,meta,Technology,2025,False,explore,ok,74,170,97,57
+c80a3341-63a8-49ca-b947-da03d46b2917,cs-9faa3344a6,brunswick_corporation,Manufacturing,2025,False,explore,ok,62,151,35,21
+c8371dba-8f97-4796-801b-525d26c1bb92,cs-94a2e3c758,google,Technology,2018,True,explore,ok,105,398,10,5
+c863814f-a8df-4484-8f25-b99b4d7f9d81,cs-28e5c921df,warby_parker,Consumer & Retail,2024,False,explore,ok,309,1137,9,3
+c86cacdc-7df9-4b37-bd6e-16c9e77c5bde,cs-51a307910b,phinia,Manufacturing,2025,False,explore,ok,93,173,61,40
+c899be31-3349-455d-ba4d-e347a273bd28,cs-cb360588de,google,Technology,2025,False,explore,ok,120,429,362,262
+c8cede7b-c298-4973-833a-c42c4d710472,cs-3c8154d074,chevron,Energy,2020,True,explore,ok,142,588,205,127
+c8d53bfb-e125-441e-ba99-79f4480ee1d2,cs-d5a19a0d6b,seventh_generation,Consumer & Retail,2017,True,explore,ok,24,29,8,4
+c8f04f6e-8264-48fd-a236-9fa74b2e6533,cs-0358b99e52,installed_building_products,Professional Services,2025,False,explore,ok,38,114,47,31
+c91f7df0-4821-42f5-aaa2-12151cee0284,cs-a51f64c7bd,avalonbay_communities,Real Estate,2025,False,explore,ok,88,290,134,80
+c921a491-f415-453e-a6fc-16e982984e7a,cs-a61231426b,unilever,Consumer & Retail,2020,True,reserve,ok,222,940,77,38
+c955b290-8147-4b40-bc24-2c468f3a0937,cs-8ee57cd29d,genesis_energy,Energy,2025,False,reserve,ok,50,97,36,16
+c96f842c-0e46-45a8-89cb-feaaebef1303,cs-712f63a67a,tesla,Manufacturing,2015,True,explore,ok,103,432,129,53
+c9764941-d8f4-41c0-b21d-31e2a95f55c9,cs-29afbdcf53,apple_inc,Technology,2024,True,explore,ok,80,308,3,2
+c9794b07-1752-4197-adc2-b6dc1626f031,cs-00bd26a366,microsoft,Technology,2018,True,explore,ok,129,443,4,1
+c97b5e7f-9a6e-46d4-ad58-f37f83b205ee,cs-6b647126c1,united_therapeutics,Healthcare,2016,False,explore,ok,157,514,5,0
+c9e6da6d-9f5a-4994-8786-91bf38b88434,cs-586d5cd39a,ben_jerry_s,Agriculture & Food,2019,True,explore,ok,15,92,32,20
+caa49d1f-8dde-4b92-8d6b-d1c8e8adb7a9,cs-415e5be953,baker_hughes,Energy,2025,False,reserve,ok,122,768,346,178
+caafda7f-f71c-4af5-812e-df082ea605c8,cs-2cbb3c3ad1,ford,Manufacturing,2024,False,reserve,ok,209,955,481,324
+cac423d4-6e34-4d1f-940c-a736eaa76ba6,cs-de156eefc5,exxonmobil,Energy,2024,True,explore,ok,171,603,224,132
+cb09600e-418d-4a64-ba00-1a8e3289cb03,cs-c76de48042,coca_cola,Consumer & Retail,2019,True,reserve,ok,264,735,27,3
+cb116e24-8c3c-49e8-8ac3-1a7bb7995923,cs-2aff1887c8,modivcare,Healthcare,2025,False,explore,ok,60,175,47,26
+cb4bb9e2-1adc-4845-93c8-819ac6c803f9,cs-b79a54bce7,talos_energy,Energy,2025,False,reserve,ok,96,306,205,132
+cb664652-2ed1-4a8f-8a47-a3b69bb711ba,cs-1a363f6e9c,coles_group,Consumer & Retail,2025,True,explore,ok,75,383,150,76
+cb897539-924c-44cc-8685-5d5ced64483f,cs-23426531b4,microsoft,Technology,2021,True,explore,ok,116,380,7,2
+cbbed8ca-1779-48a3-8706-0be492d7785d,cs-e2a3963a51,nielsen,Technology,2025,False,reserve,ok,42,212,111,68
+cbd7e26b-85c3-4abe-a093-12c27df707cc,cs-9ce9bd8237,innofactor,Technology,2025,False,explore,ok,120,367,64,23
+cbfe9061-41d2-475d-b29f-3bf07edfb8ac,cs-55b43d7e9c,sonova,Healthcare,2025,False,explore,ok,80,303,94,46
+cc1aa402-6e9b-4077-945d-6ebc7d42294c,cs-5b712e58fe,veeva_systems,Technology,2020,False,explore,ok,116,397,0,0
+cc2bb885-2127-41a9-beaa-a5bd117be27e,cs-03aeb3e3d0,amazon,Consumer & Retail,2016,False,reserve,ok,85,311,7,2
+cc378aa4-3b71-46ed-8e1e-772ac7e216e4,cs-8e66e252d5,ecovyst,Manufacturing,2025,False,reserve,ok,32,149,35,24
+cc59f626-6e45-4854-9bbc-d8848eee73f7,cs-6121628a1a,g_mining_ventures,Materials & Mining,2025,False,explore,ok,97,268,46,26
+cc636699-9d2b-466d-a427-ded7777a0567,cs-a14dd2103e,ennoconn,Technology,2025,True,explore,ok,103,435,110,78
+cc974c59-0dee-4458-8366-68bcd9dada5e,cs-348dc3189b,coursera,Technology,2022,True,explore,ok,122,494,3,2
+cd40567d-8816-4b12-8df6-6beaee3db717,cs-df010ecec5,koppers_holdings,Manufacturing,2025,False,explore,ok,63,206,52,28
+cd4f06b0-b2bc-4504-bbf3-543d95eccede,cs-673bfb78c1,taseko_mines_limited,Materials & Mining,2025,False,reserve,ok,55,172,39,23
+cd7e4b6d-c5fe-4127-a8c6-ca275ed3136d,cs-b915143b59,elis,Professional Services,2025,False,reserve,ok,146,829,218,103
+cd98f303-5ec9-4e43-9103-6bf439c6388e,cs-f5b88ea18d,wns,Professional Services,2025,False,reserve,ok,160,434,92,46
+cdfd84b8-5086-4a42-8737-f959cda0baef,cs-c0c307602a,simtra_biopharma_solutions,Healthcare,2025,False,explore,ok,54,130,27,16
+ce41a3ac-6059-4722-af50-63791e7b55ef,cs-16e60111d6,smg_swiss_marketplace_group,Technology,2025,False,reserve,ok,54,178,76,53
+ce44a0a1-6270-4428-893b-7a8ed1f8497f,cs-97c4e2f565,getty_realty_corp.,Real Estate,2025,False,explore,ok,48,128,56,26
+ce54216e-aa08-4e92-b093-1a2134b81a21,cs-f7055ee62b,cht_group,Manufacturing,2025,False,reserve,ok,89,364,118,73
+ce7bf991-3487-4c23-9fd0-32718e56d2a6,cs-0345c819d6,veeam,Technology,2025,False,explore,ok,38,113,21,14
+ce80f225-8369-4d63-9f1e-c1e2f10fe6a0,cs-15a002f420,tesla,Manufacturing,2022,True,reserve,ok,129,508,182,90
+cf2f4833-b82f-48b9-8247-59f888aa200b,cs-064761f435,amazon,Consumer & Retail,2020,False,reserve,ok,83,301,9,2
+cf603a10-b78c-4f2d-a237-9292a01bdc7e,cs-e47a93db97,capreit,Real Estate,2025,False,explore,ok,76,290,147,66
+cfa35539-5b9d-404d-ab02-c61d2aee42f1,cs-b375cc57ef,the_redwoods_group,Financial Services,2019,True,explore,ok,13,43,3,2
+cfe2174f-6be4-481a-86dc-aea8ad9bb8f5,cs-35083b6c46,old_dominion_freight_line,Transportation & Logistics,2025,False,reserve,ok,27,95,19,11
+cff4dc06-164f-4887-9ea3-65eb10557714,cs-9e0c260f75,american_water,Utilities,2025,False,reserve,ok,104,274,78,50
+d02a5984-207e-4b9f-9a57-48e0d35e6924,cs-20e715b237,aker_solutions,Energy,2025,False,reserve,ok,208,722,216,129
+d0458b12-271b-4b42-849d-1df3a4511b92,cs-9a10704876,tricon,Transportation & Logistics,2025,False,explore,ok,44,183,74,31
+d071d6f2-d207-49a7-bc3d-0b9ad242cdd3,cs-1ff4c946e6,centerra_gold,Materials & Mining,2025,False,explore,ok,75,284,120,43
+d13097aa-55fe-4d8e-88ae-815df58c7f96,cs-ecc394cc7c,idexx_laboratories,Healthcare,2025,False,explore,ok,47,227,41,18
+d161e6fc-45e2-4e6f-b106-2d868e4302b9,cs-20f4cb3ef6,nice,Technology,2025,False,explore,ok,57,195,27,15
+d16ea353-2033-42d8-9ff2-4d41c25c2bec,cs-6c2c3f3998,guess,Consumer & Retail,2025,False,explore,ok,111,703,152,83
+d17ace18-bc93-4f24-8202-e78f99106f31,cs-df9dc81fe9,amazon,Consumer & Retail,2024,True,explore,ok,94,341,8,6
+d189b394-31c2-4219-90db-5e6e80cbdfeb,cs-783caa0315,ameren,Utilities,2025,True,reserve,ok,33,82,68,43
+d194fe88-cfc6-47fc-98d0-a5aaa898517d,cs-78bff5e9aa,mp_evans,Agriculture & Food,2025,False,explore,ok,92,225,94,35
+d1b085e1-86af-43fe-bc5b-e353bba54678,cs-086e2615b5,saba,Manufacturing,2025,False,explore,ok,27,60,21,14
+d1f53f40-a91e-4b39-a400-5dedd83295fb,cs-bf1e6b4705,minerals_technologies,Manufacturing,2025,False,reserve,ok,83,269,89,46
+d2061db6-6daf-4edd-b341-9009a5933f1b,cs-0e64acabee,newmont_corporation,Materials & Mining,2025,False,reserve,ok,112,432,64,26
+d207078d-22b5-4f6f-84f8-3782d9064319,cs-a958ee8c0c,core_molding_technologies,Manufacturing,2025,False,explore,ok,47,91,17,9
+d21b7d1b-74fb-4d7a-90fc-735042b29dc5,cs-f13c7e2194,braze,Technology,2025,False,reserve,ok,22,50,24,17
+d225df3c-effd-40bc-add5-9cf000cca2b9,cs-5cab0a3753,the_csl_group,Transportation & Logistics,2025,False,reserve,ok,64,224,76,43
+d22e3d0d-b3f5-4762-8f70-6badd1f8af06,cs-95f8330dab,cornerstone_building_brands,Manufacturing,2025,True,explore,ok,69,188,52,32
+d2bdb527-1508-4315-aa65-c9d645f1f681,cs-5d9890b0a7,coopercompanies,Healthcare,2025,True,explore,ok,25,85,11,5
+d2d6bd06-2c88-4bb8-ba25-ff6ee281ea26,cs-65f36b516b,vizsla_silver,Materials & Mining,2025,False,explore,ok,24,103,20,10
+d2dbc086-0e55-4f97-b2fd-b1d4e3bd48ea,cs-05db70084e,infrabuild,Manufacturing,2025,False,explore,ok,70,255,84,51
+d2dcb6f2-cf00-4987-92ff-21ffe1d8858e,cs-0555a53559,fortuna,Materials & Mining,2025,False,explore,ok,106,372,109,61
+d2e9299f-45e0-47b2-8e3e-463e202fcf66,cs-5db729716e,amalgamated_financial,Financial Services,2021,True,explore,ok,223,778,21,7
+d2ec4904-d817-49e8-a23d-17952c35236e,cs-005db8a148,healthcare_realty_trust,Real Estate,2025,False,explore,ok,57,101,40,15
+d37642b1-083a-4897-baa6-5699528f5633,cs-d69f0ffd93,shell,Energy,2023,True,explore,ok,98,433,304,232
+d3a06560-bcd7-428c-a68b-cff7bf64f6c2,cs-e3b9ea80ad,microsoft,Technology,2015,False,reserve,ok,134,433,6,1
+d3f5a609-85eb-4e56-b093-4db639745c5e,cs-ad84a83942,capstone_copper,Materials & Mining,2025,True,explore,ok,121,398,108,59
+d434314d-866e-456c-b551-95d56c95749a,cs-58aca563d8,systemair,Manufacturing,2025,False,explore,ok,152,583,138,80
+d43f04ef-d657-4e53-962d-be0e0dc59f5f,cs-156603676a,movado_group,Manufacturing,2025,False,explore,ok,60,144,6,4
+d469c4c3-9b82-4870-8a94-370736810ad2,cs-4b1da67a1d,tesla,Manufacturing,2019,True,explore,ok,418,1314,323,143
+d4864722-824d-417c-969c-0b90cd0fe081,cs-3fe08a0450,jumbo_interactive,Technology,2025,False,explore,ok,48,119,22,17
+d556b0c5-2938-474d-acaf-172eee264aa3,cs-5d93b6c925,lundin_gold,Materials & Mining,2025,True,explore,ok,96,279,66,36
+d55fc35c-1c28-43a7-8378-973e04e63e90,cs-bddd99a588,serko,Technology,2025,False,explore,ok,79,257,192,88
+d5a6a718-62f7-470b-8bfd-38164feeec59,cs-15e8fb76c3,hd_hyundai_marine_solution,Transportation & Logistics,2025,False,explore,ok,135,691,184,92
+d6495b2a-763a-4511-b201-ed9a7777c911,cs-c3ed993ac1,torex_gold,Materials & Mining,2025,False,reserve,ok,80,389,76,51
+d6ab0111-5acf-4099-bdb3-b6fedb1ed604,cs-01398a1245,dexcom_inc.,Healthcare,2025,False,explore,ok,96,206,37,21
+d6ad35ea-c755-45b5-b59c-8f826a2f90c3,cs-653ee4e951,zte_corporation,Technology,2025,False,explore,ok,143,627,162,60
+d6ae7171-c940-4802-b91a-b98954e359bc,cs-63c206ed86,target,Consumer & Retail,2025,False,explore,ok,111,395,68,33
+d76279e4-1965-4da6-93c3-9904fcc4f88e,cs-c7d01643ee,jpmorgan_chase,Financial Services,2017,True,explore,ok,32,146,19,15
+d7716739-1053-4006-baf5-226adbf502cc,cs-e0efbfc4bd,international_public_partnerships,Financial Services,2025,False,explore,ok,46,195,131,71
+d7a1357b-b186-44a0-bdd3-3f25fd0ed463,cs-3d19da9ad3,lifezone_metals,Materials & Mining,2025,False,explore,ok,27,48,9,6
+d845e027-9c68-4008-8924-30dc6e2ae511,cs-7c8c3e8acf,meta,Technology,2019,False,explore,ok,17,101,55,30
+d84b84ae-8af7-47ef-84a7-8a9d86aa13de,cs-ea0cf83aa4,fulton_bank,Financial Services,2025,False,reserve,ok,55,239,29,16
+d860aed7-3e1d-49a1-bdb7-d149114553a3,cs-d6be8b017b,glp_j-reit,Real Estate,2025,True,explore,ok,48,138,35,20
+d8dd2d64-3eb9-4acd-ab02-e2d46b0a9ce4,cs-180b8c3044,asda,Consumer & Retail,2025,False,explore,ok,23,74,27,19
+d8f14beb-f74f-4cdd-ae3b-38122b1067ea,cs-274f7ea9aa,ford,Manufacturing,2023,True,explore,ok,119,548,242,169
+d903a2ff-af83-42e1-93e7-b2fa25a2b451,cs-db589bb465,canada_nickel,Materials & Mining,2025,False,reserve,ok,164,346,124,78
+d93ec645-d483-4682-9d1a-5aa15540665a,cs-7ea17496bc,johnson_johnson,Healthcare,2020,False,explore,ok,137,471,4,1
+d9f54eff-e3c9-4c8a-9c15-06dbd16d3fe7,cs-9a593fe590,lkq,Professional Services,2025,False,reserve,ok,62,251,107,60
+dab64972-ebbb-41fd-a35c-d611085e7f19,cs-537e503811,spl_labs,Professional Services,2025,False,reserve,ok,42,55,43,8
+dae02b08-a5d1-4a82-a936-d1e4e8542bf7,cs-f02920ebd8,coca_cola,Consumer & Retail,2020,True,reserve,ok,207,684,31,5
+db13a7c5-7b53-4729-91d6-5eb3b8e152ba,cs-e95edc0a6b,pepsico,Consumer & Retail,2016,True,reserve,ok,168,487,21,5
+db344aed-4e52-422b-b3ac-a2709ad55a75,cs-6f2326bd74,ben_jerry_s,Agriculture & Food,2024,True,explore,ok,8,19,10,5
+db4bc1bf-3ade-47b6-8b70-43e624693b14,cs-5d290227c8,collective_mining,Materials & Mining,2025,True,explore,ok,18,33,8,4
+dba75394-560a-4205-aac8-1324d9ea127e,cs-a2699eb426,graftech,Manufacturing,2025,False,reserve,ok,20,67,26,14
+dbacc08b-18f0-4c86-b0ba-63dd12e051c9,cs-b02ee72ed4,amazon,Consumer & Retail,2025,True,explore,ok,57,324,169,136
+dc8aa32f-ada8-4d8d-9b11-3cc3899005e4,cs-092b687050,toyota,Manufacturing,2025,False,explore,ok,45,155,100,55
+dc8b69b0-ae0f-4e69-b3e0-8f37dab818a0,cs-834be36254,white_cap,Manufacturing,2025,False,explore,ok,60,136,31,19
+dca21d2c-8217-47e8-9331-ae8b03e6eee2,cs-236b103aec,johnson_johnson,Healthcare,2025,True,explore,ok,130,455,5,2
+dcc9ae56-08f5-43be-ba69-5dee5481736f,cs-b2815d24f8,assent,Professional Services,2025,False,reserve,ok,19,63,9,5
+dce39c4d-691e-4fe7-a409-69127cd12cd3,cs-5dac135133,nipsea_group,Manufacturing,2025,False,explore,ok,79,238,46,25
+dcf47bf4-c92f-4985-908a-acfc558a0416,cs-c7543a084f,exxonmobil,Energy,2019,True,explore,ok,158,460,156,89
+dcf61a0a-3401-43ca-8a22-430e477f070a,cs-b9c58f3721,quest_diagnostics,Healthcare,2025,False,explore,ok,45,141,20,11
+dd6fc976-76f0-43b4-93aa-e4e9c1a124fe,cs-f4f737be71,piramal_pharma,Healthcare,2025,False,reserve,ok,71,430,91,48
+dd87b679-41ff-4ab0-b138-f2e02f782bbb,cs-a89c5c4c6f,grove_collaborative,Consumer & Retail,2023,True,explore,ok,136,531,13,4
+ddcae2c7-30eb-42c4-8e2d-df668e677c92,cs-ab9d728f5f,assurant,Financial Services,2025,False,explore,ok,67,280,104,28
+ddf9e3a5-c493-44f1-94bd-f5e721d99f45,cs-8be37f63a0,abralatas,Manufacturing,2025,False,explore,ok,51,118,29,14
+de377367-169a-4f69-aed3-73212af79d45,cs-3886df1b43,philip_morris_international,Manufacturing,2025,False,explore,ok,28,72,12,8
+de3c90eb-eca6-4ce3-8a21-5c7a611d9221,cs-2a6c27358d,ls_cable__system,Manufacturing,2025,True,explore,ok,113,660,131,69
+deebf879-4d5b-4796-9848-934ada70cee1,cs-ccab35c63f,grove_collaborative,Consumer & Retail,2021,False,reserve,ok,85,216,52,28
+df04f63a-28fc-419a-bae6-94ed4ebbf932,cs-0c9013b8b1,worthington_steel,Materials & Mining,2025,False,reserve,ok,52,117,27,12
+df37a49a-4c67-4c98-9086-fbdc50d3c7e6,cs-75cf9a3295,johnson_service_group,Professional Services,2025,True,explore,ok,42,123,47,21
+df609fbc-6f4e-425a-9483-0bb976b8096c,cs-d80bae0fe5,commercial_metals_company,Manufacturing,2025,True,explore,ok,89,202,74,44
+df947b70-9c8a-4827-aedd-c5256c8a6370,cs-889b44fdb6,the_redwoods_group,Financial Services,2018,False,reserve,ok,13,48,1,1
+dfc117a1-bfcc-4a83-9772-473ca58693e3,cs-cf4c311653,solaredge,Energy,2025,False,reserve,ok,29,19,5,3
+e04f158a-48be-4d3d-9202-9bbdf3a5fcf3,cs-805a947a02,national_fuel,Energy,2025,False,explore,ok,95,339,176,103
+e0ac551e-e4c6-4e6a-80b4-b14a9bbdc59c,cs-a8b7c7e4f1,civitas_resources,Energy,2025,False,explore,ok,44,102,51,32
+e0df80db-46ff-49f9-8825-3eee45d61eb4,cs-775cea2e2b,unilever,Consumer & Retail,2024,True,reserve,ok,425,968,123,68
+e0e4ef6d-3423-4a79-9653-9368344113d3,cs-133a9e07ec,atnorth,Technology,2025,False,reserve,ok,40,98,43,22
+e0f2d82c-7f5d-47de-9dcb-4c8daa5745aa,cs-5146670215,arevon,Energy,2025,False,reserve,ok,42,93,47,40
+e100f97c-9b90-494f-b599-5f7f3cfcbdd3,cs-239556e166,kaiser_aluminum_corporation,Manufacturing,2025,False,explore,ok,33,48,10,4
+e1397b64-4029-42ff-a144-b0a076f42c5d,cs-afc6b20ce5,novo_resources_corp,Materials & Mining,2025,False,reserve,ok,40,88,16,5
+e1592d6c-3b3d-47ac-b864-101c9f9cc081,cs-6d75a90870,alexandria_real_estate_equities_inc.,Real Estate,2025,False,reserve,ok,35,172,94,66
+e19e76eb-7f49-4065-bcd5-1258a9b7200e,cs-4ecf41129a,noul,Healthcare,2025,False,reserve,ok,54,222,20,11
+e1f5e468-8dac-4de1-920b-6d3349dfc12f,cs-b8a59b9db5,antaisolar,Manufacturing,2025,True,explore,ok,57,226,81,38
+e2a0291c-cf92-4822-8b4e-44cc03445651,cs-a69e1ccb7d,mueller_water_products,Manufacturing,2025,False,explore,ok,67,189,51,24
+e2d5c7be-6c43-4d83-90f5-64d28aa69551,cs-d3feb46531,valeura_energy,Energy,2025,False,reserve,ok,139,274,143,58
+e2dea9fe-3cdd-4743-bab6-30dda4b4cfe2,cs-47547613d5,sumitomo_metal_mining_co.,Materials & Mining,2025,False,reserve,ok,160,635,167,70
+e3c99b3e-ff8d-43a9-85d8-4129d7c4642f,cs-8253b81359,cornish_metals,Materials & Mining,2025,True,explore,ok,28,162,31,18
+e47d1cf8-2d03-4266-b381-a42de4ff6934,cs-7691df8eab,pepsico,Consumer & Retail,2017,True,explore,ok,527,1678,31,7
+e4b14fc8-46b4-4603-9708-a512ff897ea9,cs-ed095cfa55,worthington_enterprises_inc.,Manufacturing,2025,False,reserve,ok,60,184,48,21
+e4c191f2-1db2-4fe0-b2dd-df883c8fa4ac,cs-7f9bd75451,nestl,Agriculture & Food,2025,False,explore,ok,50,151,41,18
+e4fbcbea-e128-4dcb-a830-4c36b20202df,cs-d1194ee0d2,viatris,Healthcare,2025,False,explore,ok,88,437,56,23
+e51af815-c312-461d-acd7-e933789d3961,cs-4b7a916aec,johnson_johnson,Healthcare,2024,False,explore,ok,182,600,5,2
+e533e615-dd72-485f-a487-8f7ab41b8660,cs-dfd0b895ad,nyk,Transportation & Logistics,2025,False,reserve,ok,137,629,215,112
+e5355cf3-082d-4630-8b9e-741f91e0f2a3,cs-23beac25b9,the_greenbrier_companies_inc.,Manufacturing,2025,False,reserve,ok,78,217,85,48
+e53705eb-6b86-46ea-958b-1124f513904c,cs-4c3ffba57b,stag_industrial,Real Estate,2025,False,explore,ok,22,126,55,35
+e575fab5-eb25-4269-8099-f4b938540942,cs-22edf8deaa,abbott,Healthcare,2025,False,reserve,ok,98,365,74,43
+e5891e49-74fa-4d35-8e9b-0070f2d96af6,cs-72a2a28005,skf,Manufacturing,2025,False,explore,ok,69,387,189,137
+e5954fd7-d7db-45d9-9ab8-0f8d9793bd39,cs-5980d38066,hansa_biopharma,Healthcare,2025,False,explore,ok,19,49,5,3
+e66d15b1-da2f-4c33-b65f-fe519e9de7d6,cs-52e71b42fa,boldyn_networks,Technology,2025,False,explore,ok,60,205,43,21
+e70fc6b2-270d-4957-9b43-8dbf53b2018f,cs-f437e48e6b,california_water_service_group,Utilities,2025,False,explore,ok,102,320,102,47
+e7215714-9693-4652-973f-4bb2f8155ea5,cs-226e1b1bb3,bona,Manufacturing,2025,False,reserve,ok,25,127,45,29
+e75eb2d7-60a8-4aa7-a4de-e92676d241ee,cs-4e2556f3d6,azenta,Healthcare,2025,True,reserve,ok,42,124,42,28
+e76d564a-a208-4570-b83b-1ce8cdca835b,cs-0746933581,veeva_systems,Technology,2017,False,reserve,ok,106,391,1,0
+e77a2d8b-9a96-4651-8cef-054fa4615b83,cs-7577d18dfa,rockwell_automation,Technology,2025,False,reserve,ok,82,230,69,32
+e7811137-98d4-420f-b881-900761b912be,cs-ff8ec2adca,oneok,Energy,2025,False,reserve,ok,117,344,204,88
+e7b8bac7-9e75-4455-af24-25c45ba9a9af,cs-a95d773c71,3m,Manufacturing,2020,True,explore,ok,127,669,205,114
+e8b58dbe-1090-4ef8-835e-90dc0ebaf2b1,cs-05b8362987,nabaltec_ag,Manufacturing,2025,False,explore,ok,68,232,55,29
+e8d1494a-7eb4-4d22-ac50-48cf6ed29846,cs-745f3c31b8,ben_jerry_s,Agriculture & Food,2017,True,explore,ok,15,97,21,8
+e9df0f0b-04b8-4473-a27a-168569ff45d1,cs-f011852c46,primaris,Real Estate,2025,False,reserve,ok,47,149,71,34
+ea0a8a40-fddb-4b0a-a3a4-d729db6f70b3,cs-7b256dc3eb,unilever,Consumer & Retail,2023,False,explore,ok,397,897,124,74
+ea694b1d-3af1-4ce0-b8fb-7c52ce6b7410,cs-3cde51047a,netflix,Technology,2017,False,explore,ok,73,235,0,0
+ea83c1c0-7dca-4ec6-a71c-13d1e57abef8,cs-592207c81d,west_fraser,Materials & Mining,2025,False,reserve,ok,100,273,117,73
+ec55322d-0d69-45c3-8d65-550dc4f72fb5,cs-bd66ea35d9,wheaton_precious_metals,Materials & Mining,2025,False,explore,ok,102,342,98,52
+ec5abf69-c4ad-4886-ba17-34dd393f426f,cs-fa54eb6a01,phibro_animal_health_corporation,Healthcare,2025,False,explore,ok,53,119,21,14
+ec5e3e2b-3619-4a2c-9631-be5c1e16e7ec,cs-ff6c6b3edd,natura_co,Consumer & Retail,2017,True,reserve,ok,152,394,74,42
+ec670376-99ae-4b37-bf9d-4a6025ff3212,cs-1220d4dfe4,totalenergies,Energy,2025,False,reserve,ok,120,442,360,286
+ec8b6186-f963-4565-a022-b05e40721a04,cs-124393f725,yprime,Technology,2025,False,reserve,ok,45,103,26,13
+ecc2505b-88f5-4af2-a38c-c30c896b1a11,cs-7b39d16d33,atlas_corp.,Transportation & Logistics,2025,False,explore,ok,32,150,51,29
+ed00cd03-9f95-4f4f-98d3-5319db0799dc,cs-b5f10c22cd,hm_group,Consumer & Retail,2025,True,explore,ok,87,720,142,82
+ed060693-5e5a-43e8-b370-1dd8a4cdaa73,cs-fa877bcf9b,anglogold,Materials & Mining,2025,False,explore,ok,109,569,76,40
+ed5b7419-d655-4111-abbd-02735dd294e7,cs-3fc9932705,kinetik_holdings,Energy,2025,True,explore,ok,92,362,135,88
+edc57bee-31ae-4860-83dd-c5935a5f1a10,cs-5b4e7a3c32,nike,Consumer & Retail,2020,True,explore,ok,110,430,10,2
+ee3c99ba-b142-4b72-a4ee-f1bc1c2ed528,cs-94af8b219c,chevron,Energy,2023,True,reserve,ok,135,574,234,146
+ee4f1031-9f5f-441a-acdc-e5bbf02af0e6,cs-7c2457b07e,cbre,Real Estate,2025,False,reserve,ok,154,537,253,121
+eea382ce-4717-4395-b0e0-94b1225bb6bd,cs-97cb856e52,polyconcept_north_america_pcna,Manufacturing,2025,False,explore,ok,15,41,26,12
+eebb647b-c290-46f3-bcd9-4e08980c0cc7,cs-687766ecd4,mag_silver,Materials & Mining,2025,False,explore,ok,62,172,50,24
+eeca7ee2-0cb0-4cb9-8aab-bf6217a60042,cs-8d039b9119,pan_american_silver,Materials & Mining,2025,False,explore,ok,95,392,119,98
+ef105a86-2eb1-44a2-b32c-bc1ade1e88bf,cs-163ae65f80,allied,Real Estate,2025,False,explore,ok,58,280,99,64
+ef554fb6-03f4-45b5-8e31-59057959e59a,cs-64bc14d512,exxon_mobil,Energy,2025,False,explore,ok,72,333,120,54
+efe48806-b516-4963-af62-0d5877519ff0,cs-28704b4355,flix,Transportation & Logistics,2025,False,reserve,ok,64,237,85,58
+eff1d53e-6ab2-4a01-a65e-f6ed9d223f81,cs-db8719658b,sato,Real Estate,2025,False,reserve,ok,40,153,56,37
+eff5d397-9cce-4433-acee-95162ac3297a,cs-dc6711bd38,apple_inc,Technology,2019,False,reserve,ok,96,377,2,1
+f03353ee-8426-4e9e-9622-c2a6e9d4fe61,cs-5daa973866,polestar,Manufacturing,2025,False,explore,ok,165,430,199,136
+f06f5fb8-6cde-41de-8601-34e3cd439aee,cs-c7e62189cb,billion_electric,Technology,2025,True,explore,ok,135,509,155,98
+f0706725-eb02-43e3-a948-bd7a11b51f91,cs-1e24cd152d,lindt__sprngli,Manufacturing,2025,False,reserve,ok,155,592,122,56
+f07ee65d-1c40-4ffd-936e-c714f687d1b1,cs-77ade9ad12,brixmor_property_group,Real Estate,2025,True,explore,ok,61,182,74,46
+f091bf1c-43b8-4720-b299-ee25347d628a,cs-e18b404e66,amazon,Consumer & Retail,2017,False,reserve,ok,85,312,7,2
+f09e4edf-0dd0-4995-a315-131cc5deb402,cs-426c725136,sas,Technology,2025,False,reserve,ok,120,514,87,57
+f0cae3ee-35ca-41df-be47-18b25c661a17,cs-16855e644b,hanon_systems,Manufacturing,2025,True,explore,ok,109,474,146,81
+f0dcecb1-a965-46b0-9420-3f26774e98e0,cs-5da1fe0cce,baby_bunting,Consumer & Retail,2025,False,explore,ok,54,193,35,22
+f0f8630c-a5f5-4638-88db-6e8085a58b09,cs-79798e8806,yokogawa_electric_corporation,Manufacturing,2025,False,explore,ok,73,382,116,68
+f0f90720-6859-4248-af12-1daeb487178a,cs-f32b325093,ascent_resources,Energy,2025,False,reserve,ok,51,158,69,39
+f186ed18-23ca-4603-867e-ea8e569ef862,cs-e2f876cf7a,sherritt,Materials & Mining,2025,False,reserve,ok,30,103,27,19
+f1c2f34a-83dd-41f3-b2ec-907f744eb6ec,cs-997190fc33,amazon,Consumer & Retail,2019,False,reserve,ok,89,330,7,2
+f1de820d-ec3f-4b86-a48d-1c33a98833e1,cs-c5936a9b1f,tesla,Manufacturing,2025,True,reserve,ok,145,475,151,73
+f2289635-5e83-4efa-b549-46e9dd81ebad,cs-ec55bbcce7,pentair,Manufacturing,2025,False,reserve,ok,48,136,56,31
+f23da0ca-6cd9-468d-be7e-517067ec6dd8,cs-1214ea5782,bp,Energy,2018,True,explore,ok,345,1378,521,289
+f277cb4f-63d9-4348-86c9-cb7d38f504e9,cs-e826e0954c,warby_parker,Consumer & Retail,2022,False,explore,ok,132,488,4,0
+f2dbd104-8659-446d-9f37-1165fa84ead9,cs-6a70665789,amdocs,Technology,2025,True,explore,ok,170,468,118,67
+f38c834c-bd7f-401e-82f1-fe8eab429554,cs-4590104e5d,om_seating,Manufacturing,2025,False,reserve,ok,23,56,15,7
+f3b1e77d-ad25-4f6e-97e4-07c8628e50e7,cs-38b61cef6e,amcor,Manufacturing,2025,False,reserve,ok,142,425,140,73
+f426f96d-b874-4dd2-8b99-470e8cb4c53c,cs-dbc44a13a4,vontier_corporation,Technology,2025,False,explore,ok,68,237,89,44
+f4559a47-3477-4b83-8f3e-7ea90a5ffeca,cs-e3e8769a89,port_of_melbourne,Transportation & Logistics,2025,False,explore,ok,72,275,81,51
+f475c78b-442c-42f0-b0a2-7ac8af55a9f0,cs-61bc437517,potlatchdeltic,Materials & Mining,2025,False,reserve,ok,33,97,38,20
+f480a488-04fa-4ef9-9f3b-f0fd5a343147,cs-2436958495,clicks_group_limited,Consumer & Retail,2025,False,explore,ok,46,184,70,47
+f4ffc95a-9333-4e59-bb31-2dc9ad96ee1a,cs-d9c7fb6208,united_therapeutics,Healthcare,2022,True,reserve,ok,119,536,9,0
+f542a2ed-520b-4cd6-9dee-01aa869d5270,cs-012839e27d,nike,Consumer & Retail,2025,True,reserve,ok,111,430,14,7
+f5679f32-7bdb-43eb-b43f-a42e5ba788f3,cs-a3678aea2b,yangtze_optical_fibre_and_cable,Manufacturing,2025,False,reserve,ok,63,308,92,57
+f569d20d-4849-4afd-8665-1c85dda5068c,cs-7841ffefd7,getinge,Manufacturing,2025,False,explore,ok,186,721,62,47
+f5fbed23-274d-4ae1-9685-6a4440b00830,cs-779efc9cd1,tokyo_tatemono_group,Real Estate,2025,False,explore,ok,106,544,159,75
+f6438c2e-8858-4385-9056-f0b0b4c75d36,cs-1f03b9cae6,stratasys,Manufacturing,2025,False,explore,ok,99,224,64,35
+f653df19-c4af-4b15-9b42-d9cb69f27ebd,cs-e873515567,multichoice_group,Media & Communications,2025,False,explore,ok,52,183,35,18
+f6acdf65-c3c7-4290-bac7-a94d3846b7ef,cs-7f9d02a19b,freedom_holding_corp,Financial Services,2025,True,explore,ok,121,430,94,52
+f6af2b0d-b666-4af9-9eab-0912c80bf1cd,cs-b140614ab1,persistent_systems_limited,Technology,2025,False,reserve,ok,133,766,187,126
+f6c1c481-8f87-4f2f-8780-0a92761c1227,cs-73b23f0c8c,acco_brands,Manufacturing,2025,True,explore,ok,37,91,18,12
+f6cc874d-bb68-4a46-9d52-a778c36bd08b,cs-2f2a5dec09,amalgamated_financial,Financial Services,2017,True,reserve,ok,13,35,7,5
+f70c9695-37de-40e1-a4fd-b7a2faad4fb0,cs-98a4d56823,scania,Manufacturing,2025,False,explore,ok,176,737,173,94
+f79255ee-407f-4267-b774-a0d013d20f71,cs-825d0e6a91,thor_explorations,Materials & Mining,2025,False,explore,ok,93,176,31,8
+f8a4832e-dab1-489d-aa4f-7fcc45bdc08e,cs-c70f2d3a66,choice_hotels_international,Consumer & Retail,2025,False,explore,ok,82,218,80,49
+f8bcff36-9784-4d9f-b0ee-5406c6f99e28,cs-dd2440edbc,fosun_international,Financial Services,2025,False,reserve,ok,99,548,95,56
+f91f078f-786f-4bb2-b020-88b7d77ee9c7,cs-9ee45a083d,ben_jerry_s,Agriculture & Food,2023,True,reserve,ok,8,65,20,13
+f94498ac-6fac-4d6d-9c7c-e484aa6c1c00,cs-0429763a80,warby_parker,Consumer & Retail,2019,False,explore,ok,58,124,8,6
+f971733d-c497-46f9-983a-271d6cde926b,cs-42179300ab,warby_parker,Consumer & Retail,2025,False,reserve,ok,130,475,8,3
+f99b4563-3a2c-449a-aefa-8f93a7c83803,cs-65ab1e7700,seventh_generation,Consumer & Retail,2022,True,explore,ok,27,127,110,67
+f99c2772-cf77-4a81-a378-85cd4b5d5fbf,cs-278cdf3db8,bell_partners,Real Estate,2025,False,reserve,ok,17,11,2,0
+f9d30b38-f0c9-4fad-baa9-a71a81753229,cs-e74859915c,lactalis_canada,Agriculture & Food,2025,False,reserve,ok,47,161,37,20
+fa8de98d-6957-414b-9aa6-6d29f2e4445b,cs-fe4c64b1f7,osisko,Materials & Mining,2025,False,explore,ok,80,231,72,37
+fad15472-f8bb-4c1d-97db-cb3966a4ad64,cs-dea23b48fa,mitsui__co.,Financial Services,2025,False,reserve,ok,297,1260,304,149
+fad991c7-b5b0-46ac-b4ef-d79357d01d90,cs-3ea5e7efee,vermont_creamery,Agriculture & Food,2021,False,reserve,ok,22,42,6,4
+fb58e837-7c5f-40f3-a7da-bd31aa7ab3f1,cs-3b9bb639da,jpmorgan_chase,Financial Services,2019,True,explore,ok,36,118,30,18
+fb83a818-386f-4de2-b81d-4f8b051fba83,cs-e9e805928d,lunit,Healthcare,2025,True,explore,ok,66,251,18,13
+fb9324ee-06f5-44c1-b641-9ebe674794b6,cs-26b4a99d4f,vermont_creamery,Agriculture & Food,2019,False,explore,ok,2,0,0,0
+fc1d3425-2384-4218-9239-677159ce7d88,cs-7db455fa72,nike,Consumer & Retail,2016,False,reserve,ok,99,417,12,1
+fcf80e85-580e-4471-a73c-4539457561b6,cs-0929e5858d,exxonmobil,Energy,2022,True,explore,ok,144,486,196,117
+fd4176eb-b508-4415-851d-28b0b3a416b0,cs-3c10306d70,domtar,Manufacturing,2025,True,explore,ok,66,132,36,20
+fda278de-4162-4941-9191-695d4dbe4bbb,cs-f964dbc7fa,nok_corporation,Manufacturing,2025,False,explore,ok,47,163,36,14
+fda81511-6c98-478b-9245-b8cfa3b58d41,cs-ab5ebc5e73,axalta_coating_systems,Manufacturing,2025,True,explore,ok,75,225,95,57
+fdc741a2-edf2-4f16-a7d6-4c7de1f5ee1d,cs-1fe6b16bbb,blackrock,Financial Services,2024,False,explore,ok,43,141,19,7
+fdf054ae-8e5a-4e28-9017-4bca09043ee1,cs-b683bec156,gates,Manufacturing,2025,False,explore,ok,65,198,70,30
+fe739fe6-ebe2-41a0-ac46-579d57084149,cs-5716dec16e,seventh_generation,Consumer & Retail,2015,True,explore,ok,6,13,3,2
+fe84cc7a-744d-4545-9ea5-0f2792da0186,cs-0f46117e4d,seventh_generation,Consumer & Retail,2018,True,explore,ok,58,71,18,9
+fe8bcc8e-7422-43c3-8ec3-d232b14ffbaf,cs-1d638dc2b9,nike,Consumer & Retail,2021,True,reserve,ok,109,384,10,2
+fe941515-a64d-48f0-b313-103b393f0280,cs-b2b4204d94,warby_parker,Consumer & Retail,2023,True,explore,ok,121,454,5,1
+fef48f27-14ed-4bb4-89e5-0cabc0bb9344,cs-bffe9e764f,chevron_phillips_chemical,Manufacturing,2025,True,explore,ok,122,245,97,28
+ff0fecd8-f7f9-4134-b815-49bbbf7d4e72,cs-3e4a772b7c,eib_group,Financial Services,2025,False,reserve,ok,258,607,292,135
+ff1920cb-f786-477d-91f9-dbfa65b1ea2c,cs-69c2be6294,rak_ceramics,Manufacturing,2025,False,reserve,ok,66,264,105,50
+ff602d4c-2a14-46fb-bd88-877891307155,cs-6296169fd1,plexus,Manufacturing,2025,False,reserve,ok,63,145,55,26
+ff8330dd-f581-4c0f-8716-0137f952a831,cs-018aad6802,vital_farms,Agriculture & Food,2025,True,reserve,ok,129,486,10,6
+ff8a6e45-f388-453c-b3e1-72aee3ccbda5,cs-026c4e6f21,range_resources,Energy,2025,False,reserve,ok,88,272,110,67
+ffe0c109-d3ca-4f4a-9e41-d168a95c2f88,cs-13b1d37211,n-ix,Technology,2025,False,explore,ok,27,44,7,5
+ffebdd54-1853-40b0-8e6a-0f04f28a5f62,cs-e1813fd841,repligen,Healthcare,2025,False,explore,ok,49,195,44,17
+ffec21c9-b58b-4350-a105-dbb906c24a7c,cs-74bfd75859,qube_research__technologies,Financial Services,2025,False,explore,ok,23,52,7,5

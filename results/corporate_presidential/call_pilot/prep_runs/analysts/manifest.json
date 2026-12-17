@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "attempts": 1,
+      "file": "reap_data:call_pilot/prep_review/runs/noise/review.json",
+      "finish_reasons": [
+        "stop"
+      ],
+      "job": "noise",
+      "model": "gpt-6.2-sol",
+      "sha256": "31351cb51402a989d623fd39fe9eab31427727973acf9b8ae08bf06ac56ffd05",
+      "status": "done",
+      "tokens": 90598
+    },
+    {
+      "attempts": 1,
+      "file": "reap_data:call_pilot/prep_review/runs/geometry/review.json",
+      "finish_reasons": [
+        "stop"
+      ],
+      "job": "geometry",
+      "model": "gpt-6.2-sol",
+      "sha256": "925c88150479f6bbe67b6ea8134b6a46a8808f85e6e4d41dacce9f93d13d1b63",
+      "status": "done",
+      "tokens": 92107
+    },
+    {
+      "attempts": 1,
+      "file": "reap_data:call_pilot/prep_review/runs/validity/review.json",
+      "finish_reasons": [
+        "stop"
+      ],
+      "job": "validity",
+      "model": "gpt-6.2-sol",
+      "sha256": "95586fd582deab6dffe9f83eeebfdfd1ca56d8ec3b652dbd4f54ca935870b343",
+      "status": "done",
+      "tokens": 91784
+    }
+  ],
+  "stage": "analysts",
+  "tokens_spent": 274489
+}

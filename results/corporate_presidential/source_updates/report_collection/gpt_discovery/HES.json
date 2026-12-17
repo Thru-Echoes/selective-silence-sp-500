@@ -1,0 +1,59 @@
+{
+ "company_id": "HES",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://test.hess.com/sustainability/sustainability-reports/csr-report-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReports/PDF/NYSE_HES_2022.pdf",
+    "title": "2022 Sustainability Report — newest report found. Hess said it would not publish separate 2023 or 2024 reports; no 2025 Hess Corporation report was found. ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReports/PDF/NYSE_HES_2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.hess.com/docs/default-source/sustainability/hess-2021-sustainability-report.pdf",
+    "title": "2021 Sustainability Report ([hess.com](https://www.hess.com/docs/default-source/sustainability/hess-2021-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.hess.com/docs/default-source/sustainability/hess-2020-sustainability-report.pdf",
+    "title": "2020 Sustainability Report ([hess.com](https://www.hess.com/docs/default-source/sustainability/hess-2020-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.hess.com/docs/default-source/sustainability/hess-2019-sustainability-report.pdf",
+    "title": "2019 Sustainability Report ([hess.com](https://www.hess.com/docs/default-source/sustainability/hess-2019-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HES_2018.pdf",
+    "title": "2018 Sustainability Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HES_2018.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HES_2017.pdf",
+    "title": "2017 Sustainability Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HES_2017.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.hess.com/docs/default-source/gri/hess-corporation-sustainability-report-2016.pdf?sfvrsn=a077786b_4",
+    "title": "2016 Sustainability Report ([hess.com](https://www.hess.com/docs/default-source/gri/hess-corporation-sustainability-report-2016.pdf?sfvrsn=a077786b_4))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HES_2015.pdf",
+    "title": "2015 Corporate Sustainability Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HES_2015.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 65050,
+  "output_tokens": 2074,
+  "web_search_calls": 10
+ },
+ "seconds": 48.0,
+ "error": "",
+ "at": "2026-11-19T04:21:07+00:00"
+}

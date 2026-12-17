@@ -1,0 +1,35 @@
+{
+ "codebook": "env-discourse-v1",
+ "model": "gpt-6.2-sol",
+ "reasoning_effort": "low",
+ "map": "env_pres_unit_core_centred",
+ "cut": "two_level",
+ "per_cell": 3,
+ "words": 160,
+ "passages_coded": 48,
+ "fit_items": 24,
+ "usage_codes": {
+  "prompt": 14620,
+  "completion": 9912,
+  "reasoning": 0,
+  "attempts": 6,
+  "seconds": 118.5
+ },
+ "usage_fit": {
+  "prompt": 16885,
+  "completion": 1455,
+  "reasoning": 0,
+  "attempts": 6,
+  "seconds": 27.8
+ },
+ "wall_seconds": 48.6,
+ "codebook_problems": [
+  "Passage 3 describes enabling farmers through a partnership, but there is no partner-enablement agency code; company_enables_customers is the closest fit. Passage 2 names a 2030 goals umbrella without stating an individual environmental target.",
+  "Passage 5 asks about current customer interest in a potential practice, not a confirmed action. Passage 8 gives a commercial rollout timeline, not an environmental performance target; future_target is the closest available code.",
+  "Passage 8 uses ESG boilerplate without stating any environmental content; env_role has no option for absent environmental content.",
+  "Passage 1 describes a future investment need rather than a stated target. Passage 6 describes environmental harms without quantifying them or stating a value, commitment, or action, so value_statement is the closest available code.",
+  "Passage 8 asks about ESG generally without stating an environmental position or action; the codebook has no option for absent environmental content or specificity.",
+  "Passage 3 makes an observational claim about temperature trends, not a value statement, commitment, action, or quantified environmental claim. The required specificity field uses value_statement as the closest available fallback."
+ ],
+ "status": "EXPLORATORY pilot"
+}

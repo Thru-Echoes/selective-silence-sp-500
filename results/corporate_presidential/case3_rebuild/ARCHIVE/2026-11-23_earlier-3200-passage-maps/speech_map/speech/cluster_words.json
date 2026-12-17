@@ -1,0 +1,83 @@
+{
+ "schema_version": "1.0",
+ "name": "speech",
+ "note": "terms that set each cluster apart (class-based tf-idf on the map-forming passages)",
+ "words": {
+  "0": [
+   "growth",
+   "energy",
+   "customers",
+   "million",
+   "expect",
+   "strong",
+   "business",
+   "power",
+   "gas",
+   "demand",
+   "performance",
+   "market"
+  ],
+  "1": [
+   "business",
+   "market",
+   "energy",
+   "oil",
+   "gas",
+   "seeing",
+   "growth",
+   "terms",
+   "fuel",
+   "prices",
+   "demand",
+   "price"
+  ],
+  "2": [
+   "energy",
+   "climate",
+   "jobs",
+   "world",
+   "oil",
+   "american",
+   "country",
+   "america",
+   "change",
+   "climate change",
+   "states",
+   "work"
+  ],
+  "3": [
+   "guess",
+   "wondering",
+   "thinking",
+   "carbon",
+   "energy",
+   "terms",
+   "gas",
+   "business",
+   "wanted",
+   "seeing",
+   "curious",
+   "mentioned"
+  ],
+  "4": [
+   "energy",
+   "gas",
+   "carbon",
+   "certainly",
+   "generation",
+   "plan",
+   "customers",
+   "projects",
+   "transition",
+   "power",
+   "forward",
+   "need"
+  ]
+ },
+ "clusters_with_presidential_and_company_speech": [],
+ "mixed_rule": "a cluster where presidential speech is between 10% and 90% of the passages",
+ "share_of_presidential_passages_in_those_clusters": 0.0,
+ "layout_seed_position": 39,
+ "built_at_utc": "2026-11-22T00:52:32+00:00",
+ "code_commit": "414d5dfd24de95868da0436cb4159d164aad402b"
+}

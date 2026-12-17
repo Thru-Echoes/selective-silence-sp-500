@@ -1,0 +1,64 @@
+{
+ "company_id": "MDT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.medtronic.com/en-us/our-impact/impact-reporting.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/customer-support-services/principles-ethics/integrated-performance-report-2015.pdf",
+    "title": "Medtronic 2015 Integrated Performance Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/customer-support-services/principles-ethics/integrated-performance-report-2016.pdf",
+    "title": "Medtronic Integrated Performance Report 2016"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.medtronic.com/content/dam/medtronic-wide/public/brand-corporate-assets/company-story/2018-integrated-performance-report.pdf",
+    "title": "Medtronic 2018 Integrated Performance Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/customer-support-services/principles-ethics/integrated-performance-report-2020_ci_corpmark_mdt.pdf",
+    "title": "Medtronic Integrated Performance Report 2020"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.medtronic.com/content/dam/medtronic-wide/public/brand-corporate-assets/resources/2021-integrated-report_corpmark_mdt.pdf",
+    "title": "Medtronic 2021 Integrated Performance Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.medtronic.com/content/dam/medtronic-wide/public/brand-corporate-assets/resources/2022-integrated-report_corpmark_mdt.pdf",
+    "title": "Medtronic 2022 Integrated Performance Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://asiapac.medtronic.com/content/dam/medtronic-wide/public/brand-corporate-assets/resources/2023-sustainability-report_corpmark_mdt.pdf",
+    "title": "Medtronic 2023 Sustainability Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.medtronic.com/content/dam/medtronic-wide/public/brand-corporate-assets/resources/2024-impact-report_corpmark_mdt.pdf",
+    "title": "Medtronic FY24 Impact Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.medtronic.com/content/dam/medtronic-wide/public/brand-corporate-assets/resources/2025-impact-report_corpmark_mdt.pdf",
+    "title": "Medtronic FY25 Impact Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33788,
+  "output_tokens": 1172,
+  "web_search_calls": 4
+ },
+ "seconds": 24.5,
+ "error": "",
+ "at": "2026-11-19T16:52:03+00:00"
+}

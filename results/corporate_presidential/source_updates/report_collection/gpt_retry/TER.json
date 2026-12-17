@@ -1,0 +1,44 @@
+{
+ "company_id": "TER",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.teradyne.com/company/corporate-responsibility/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.teradyne.com/wp-content/uploads/2022/12/Teradyne-2022-CSR-Report.pdf",
+    "title": "2022 Corporate Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.teradyne.com/wp-content/uploads/2023/12/Teradyne-CSR-Report-2023.pdf",
+    "title": "2023 Corporate Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.teradyne.com/wp-content/uploads/2024/10/Teradyne-CSR-Report-2024.pdf",
+    "title": "2024 Corporate Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.teradyne.com/wp-content/uploads/2025/09/Teradyne-CSR-Report-2025.pdf",
+    "title": "2025 Corporate Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.teradyne.com/wp-content/uploads/2026/11/Teradyne-2026-CRR-Report.pdf",
+    "title": "2026 Corporate Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 76622,
+  "output_tokens": 2541,
+  "web_search_calls": 11
+ },
+ "seconds": 61.0,
+ "error": "",
+ "at": "2026-11-19T16:48:56+00:00"
+}

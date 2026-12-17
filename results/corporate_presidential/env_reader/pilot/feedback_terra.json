@@ -1,0 +1,77 @@
+[
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "p014: Distinguishing non-environmental framing from opposition to environmental protection when a pipeline's water impact is dismissed."
+  ]
+ },
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "p013: Whether listing energy-sector expertise as a membership consideration constitutes an energy statement.",
+   "p026: Whether monument land withdrawal implies environmental protection when protected objects are unspecified."
+  ]
+ },
+ {
+  "missing": [
+   "Environmental justice, including distributional equity and community participation."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "p014: Whether naming clean air and water laws as disclosure authorities warrants air and water subtopics."
+  ]
+ },
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "Whether a financial statement about a water infrastructure segment counts as water: p011.",
+   "Renewable power contracts without explicit climate framing: p029."
+  ]
+ },
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "p013: Whether renewable fuel standards belong under climate when emissions are not mentioned.",
+   "p029: Utility demand is discussed without identifying electricity or another utility service."
+  ]
+ },
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "p008: Whether context-identified landfill volumes alone count as a waste statement.",
+   "p014: Whether investment in zero-emission technologies implies climate support without explicit climate framing.",
+   "p019: LLS likely means Louisiana Light Sweet crude, but the acronym is not expanded."
+  ]
+ },
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "p008: Whether unexplained IRP and PPA acronyms sufficiently establish an energy subject.",
+   "p013: Upstream exploration suggests oil and gas without naming either.",
+   "p025: Whether transformer supply lead times count as an electricity-system statement."
+  ]
+ },
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "p002: Environmental training inferred from context despite passage's predominant workplace-safety focus.",
+   "p006: Product component disposal regulations do not specify environmental harm or waste type.",
+   "p020: GRI reporting is environmental only because context identifies the report's coverage.",
+   "p025: Stance for reporting financed emissions targets and renewable investments without explicit endorsement."
+  ]
+ },
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "Reporting-scope footnotes may require context to identify the environmental metric (p002)."
+  ]
+ }
+]

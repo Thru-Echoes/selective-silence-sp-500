@@ -1,0 +1,22 @@
+{
+ "company_id": "WRB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://s22.q4cdn.com/912518152/files/doc_financials/2019/ar/WR-Berkley-Sustainability-Report-Full-2019-Final.pdf",
+    "title": "2019 Sustainability Report (published in 2020). Berkley cites this PDF link, but its current accessibility could not be verified. ([berkley.com](https://berkley.com/sites/g/files/xkzibx106/files/2022-09/Climate%20Risk%20Survey%20Response%202021%20Consolidated%20final%20clean%208.30.2021.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 47675,
+  "output_tokens": 1385,
+  "web_search_calls": 6
+ },
+ "seconds": 33.0,
+ "error": "",
+ "at": "2026-11-19T10:28:40+00:00"
+}

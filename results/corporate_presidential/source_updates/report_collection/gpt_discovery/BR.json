@@ -1,0 +1,54 @@
+{
+ "company_id": "BR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.broadridge.com/about/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://www.broadridge.com/_assets/pdf/broadridge-sustainability-report-2026.pdf",
+    "title": "2026 Sustainability Report — newest available ([broadridge.com](https://www.broadridge.com/_assets/pdf/broadridge-sustainability-report-2026.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.broadridge.com/_assets/pdf/broadridge-sustainability-report-2025.pdf",
+    "title": "2025 Sustainability Report ([broadridge.com](https://www.broadridge.com/_assets/pdf/broadridge-sustainability-report-2025.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.broadridge.com/_assets/pdf/broadridge-sustainability-report-2024.pdf",
+    "title": "2024 Sustainability Report ([broadridge.com](https://www.broadridge.com/_assets/pdf/broadridge-sustainability-report-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.broadridge.com/_assets/pdf/broadridge-sustainability-report-2023.pdf",
+    "title": "2023 Sustainability Report ([broadridge.com](https://www.broadridge.com/_assets/pdf/broadridge-sustainability-report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.broadridge.com/_assets/pdf/broadridge-sustainability-report-2022.pdf",
+    "title": "2022 Sustainability Report ([broadridge.com](https://www.broadridge.com/_assets/pdf/broadridge-sustainability-report-2022.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.broadridge.com/_assets/pdf/broadridge-sustainability-report-2021.pdf",
+    "title": "2021 Sustainability Report ([broadridge.com](https://www.broadridge.com/_assets/pdf/broadridge-sustainability-report-2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.broadridge.com/_assets/pdf/broadridge-sustainability-report-2020.pdf",
+    "title": "2020 Sustainability Report — Broadridge describes this as its first sustainability report; no qualifying reports for 2015–2019 were found. ([broadridge.com](https://www.broadridge.com/_assets/pdf/broadridge-sustainability-report-2020.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29799,
+  "output_tokens": 1163,
+  "web_search_calls": 3
+ },
+ "seconds": 21.0,
+ "error": "",
+ "at": "2026-11-19T06:07:05+00:00"
+}

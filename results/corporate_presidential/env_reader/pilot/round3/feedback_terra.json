@@ -1,0 +1,29 @@
+[
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "p017: Whether tariffs on unspecified environmental goods count without a stated environmental role.",
+   "p028: Whether mandatory public involvement in monument planning always constitutes environmental justice.",
+   "p032: Whether an unexplained reference to gas affecting transaction growth establishes an energy statement.",
+   "p039: Whether semiconductor investment responding to renewable-energy demand counts as a clean-energy statement."
+  ]
+ },
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "p001: Whether continued adoption of low-power products implicitly states energy efficiency.",
+   "p021: Whether drilling and well completions alone establish an oil and gas business.",
+   "p026: Whether unspecified utilities imply energy rather than water services.",
+   "p038: Whether supplier environmental risk assessments belong under sustainability_esg."
+  ]
+ },
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "p001: Whether dangerous-goods disposal under EHS regulations establishes an environmental pathway."
+  ]
+ }
+]

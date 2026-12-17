@@ -1,0 +1,44 @@
+{
+ "company_id": "NEE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.investor.nexteraenergy.com/sustainability/sustainability-resources"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://www.nexteraenergy.com/content/dam/nee/us/en/pdf/NextEra-Energy-Sustainability-Report-2024.pdf",
+    "title": "2024 Sustainability Report — newest consolidated report found ([nexteraenergy.com](https://www.nexteraenergy.com/content/dam/nee/us/en/pdf/NextEra-Energy-Sustainability-Report-2024.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/Sustainability/Sustainability%202023/CORPORATE%20REPORT_SUSTAINABILITY_vFINAL.pdf",
+    "title": "2023 Sustainability Report ([investor.nexteraenergy.com](https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/Sustainability/Sustainability%202023/CORPORATE%20REPORT_SUSTAINABILITY_vFINAL.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/Sustainability/nee-112210-corporate-report-2022-esg.pdf",
+    "title": "2022 Environmental, Social and Governance Report ([investor.nexteraenergy.com](https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/Sustainability/nee-112210-corporate-report-2022-esg.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/Sustainability/2021%20NEE%20ESG%20Report.pdf",
+    "title": "2021 Environmental, Social and Governance Report ([investor.nexteraenergy.com](https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/Sustainability/2021%20NEE%20ESG%20Report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/Sustainability/2020%20NEE%20ESG%20Report%20with%20TCFD%20Index.pdf",
+    "title": "2020 Environmental, Social and Governance Report ([investor.nexteraenergy.com](https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/Sustainability/2020%20NEE%20ESG%20Report%20with%20TCFD%20Index.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 53264,
+  "output_tokens": 1554,
+  "web_search_calls": 8
+ },
+ "seconds": 35.5,
+ "error": "",
+ "at": "2026-11-19T06:16:11+00:00"
+}

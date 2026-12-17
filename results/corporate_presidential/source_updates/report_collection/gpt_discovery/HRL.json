@@ -1,0 +1,74 @@
+{
+ "company_id": "HRL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.hormelfoods.com/global-impact/global-impact-reporting/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.hormelfoods.com/wp-content/uploads/Hormel-Foods-2025-Global-Impact-Report_Final.pdf",
+    "title": "2025 Global Impact Report — newest available; released October 14, 2026 ([hormelfoods.com](https://www.hormelfoods.com/newsroom/press-releases/hormel-foods-releases-20th-annual-global-impact-report/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.hormelfoods.com/wp-content/uploads/Hormel-Foods-2024-Global-Impact-Report.pdf",
+    "title": "2024 Global Impact Report ([hormelfoods.com](https://www.hormelfoods.com/wp-content/uploads/Hormel-Foods-2024-Global-Impact-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.hormelfoods.com/wp-content/uploads/Hormel-Foods-2023-Global-Impact-Report.pdf",
+    "title": "2023 Global Impact Report ([hormelfoods.com](https://www.hormelfoods.com/wp-content/uploads/Hormel-Foods-2023-Global-Impact-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.hormelfoods.com/wp-content/uploads/Hormel-2022-Global-Impact-Report.pdf",
+    "title": "2022 Global Impact Report ([hormelfoods.com](https://www.hormelfoods.com/wp-content/uploads/Hormel-2022-Global-Impact-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.hormelfoods.com/wp-content/uploads/Hormel-Foods-Global-Impact-Report-2021.pdf",
+    "title": "2021 Global Impact Report ([hormelfoods.com](https://www.hormelfoods.com/wp-content/uploads/Hormel-Foods-Global-Impact-Report-2021.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.hormelfoods.com/wp-content/uploads/Hormel-Foods-2020-CR-Report.pdf",
+    "title": "2020 Corporate Responsibility Report ([hormelfoods.com](https://www.hormelfoods.com/wp-content/uploads/Hormel-Foods-2020-CR-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HRL_2019.pdf",
+    "title": "2019 Corporate Responsibility Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HRL_2019.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HRL_2018.pdf",
+    "title": "2018 Corporate Responsibility Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HRL_2018.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HRL_2017.pdf",
+    "title": "2017 Corporate Responsibility Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HRL_2017.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HRL_2016.pdf",
+    "title": "2016 Corporate Responsibility Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HRL_2016.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HRL_2015.pdf",
+    "title": "2015 Corporate Responsibility Report ([responsibilityreports.com](https://www.responsibilityreports.com/Company/hormel-foods-corp))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59208,
+  "output_tokens": 2006,
+  "web_search_calls": 8
+ },
+ "seconds": 42.7,
+ "error": "",
+ "at": "2026-11-19T04:17:33+00:00"
+}

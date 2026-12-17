@@ -1,0 +1,35 @@
+{
+ "company_id": "EQIX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.equinix.com/about/sustainability/document-center",
+   "https://investor.equinix.com/about-equinix/annual-reports-proxy"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn:aaid:aem:715b97da-c445-4556-8923-f1c2c98f5d53/Sustainability-Report-2019.pdf",
+    "title": "Equinix Sustainability Report 2019 ([delivery-p112322-e1154416.adobeaemcloud.com](https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn:aaid:aem:715b97da-c445-4556-8923-f1c2c98f5d53/Sustainability-Report-2019.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_5aa07998df365d4c3afc50f9ba1a9099/equinix/db/2197/23485/file/Equinix-Inc_2023-Sustainability-Report.pdf",
+    "title": "Equinix Sustainability Report 2023 ([investor.equinix.com](https://investor.equinix.com/about-equinix/annual-reports-proxy))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn:aaid:aem:50ec63a7-2b52-4a4a-90a9-514a5516e30c/Equinix-Inc_2024-Sustainability-Report.pdf",
+    "title": "Equinix Sustainability Report 2024 ([delivery-p112322-e1154416.adobeaemcloud.com](https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn:aaid:aem:50ec63a7-2b52-4a4a-90a9-514a5516e30c/Equinix-Inc_2024-Sustainability-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50665,
+  "output_tokens": 1976,
+  "web_search_calls": 7
+ },
+ "seconds": 38.0,
+ "error": "",
+ "at": "2026-11-19T05:53:57+00:00"
+}

@@ -1,0 +1,32 @@
+{
+ "company_id": "AMT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://pardot.americantower.com/l/25692/2022-07-20/799sn8/25692/1704410727ztZWIAdF/atc_responsibility_american_tower_2021_sustainability_report.pdf",
+    "title": "2021 Sustainability Report — link availability not verified ([nature.com](https://www.nature.com/articles/s41558-025-02494-9?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://pardot.americantower.com/l/25692/2023-07-19/7l27l4/25692/1704409610oPhsMlfz/atc_responsibility_american_tower_2022_sustainability_report.pdf",
+    "title": "2022 Sustainability Report — link availability not verified ([oecd.org](https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/02/the-environmental-sustainability-of-communication-networks_66fe3a2a/d1cb2210-en.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://pardot.americantower.com/l/25692/2024-07-16/7vpwpl/25692/1721136244NRF47Zs7/american_tower_2023_sustainability_executive_report.pdf",
+    "title": "2023 Sustainability Executive Report — link availability not verified ([kth.diva-portal.org](https://kth.diva-portal.org/smash/get/diva2%3A1984266/FULLTEXT01.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 65415,
+  "output_tokens": 2498,
+  "web_search_calls": 9
+ },
+ "seconds": 48.8,
+ "error": "",
+ "at": "2026-11-19T10:36:06+00:00"
+}

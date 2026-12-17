@@ -1,0 +1,65 @@
+{
+ "company_id": "MA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.mastercard.com/global/en/for-the-world/about-us/reports-policies-and-statements.html",
+   "https://www.mastercard.com/ge/en/for-the-world/about-us/reports-policies-and-statements.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.mastercard.com/content/dam/mccom/shared/for-the-world/corporate-impact/pdfs/mastercard-2025-impact-report.pdf",
+    "title": "Mastercard 2025 Impact Report (newest available; published July 2026) ([preview.mastercard.com](https://preview.mastercard.com/content/dam/mccom/shared/for-the-world/corporate-impact/pdfs/mastercard-2025-impact-report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.mastercard.com/content/dam/mccom/shared/for-the-world/corporate-impact/pdfs/mastercard-2024-impact-report.pdf",
+    "title": "Mastercard 2024 Impact Report ([mastercard.com](https://www.mastercard.com/global/en/for-the-world/about-us/reports-policies-and-statements.html))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://stage.mastercard.com/content/dam/mccom/shared/for-the-world/corporate-impact/pdfs/mastercard-esg-sustainabilty-report-2023.pdf",
+    "title": "Mastercard 2023 Environmental, Social and Governance Report ([stage.mastercard.com](https://stage.mastercard.com/content/dam/mccom/shared/for-the-world/corporate-impact/pdfs/mastercard-esg-sustainabilty-report-2023.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s25.q4cdn.com/479285134/files/doc_downloads/governance_docs/2023/mastercard-esg-report-2022.pdf",
+    "title": "Mastercard 2022 Environmental, Social and Governance Report ([s25.q4cdn.com](https://s25.q4cdn.com/479285134/files/doc_downloads/governance_docs/2023/mastercard-esg-report-2022.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s25.q4cdn.com/479285134/files/doc_downloads/2022/mastercard-sustainability-report-2021.pdf",
+    "title": "Corporate Sustainability Report 2021 ([s25.q4cdn.com](https://s25.q4cdn.com/479285134/files/doc_downloads/2022/mastercard-sustainability-report-2021.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.mastercard.us/content/dam/public/mastercardcom/na/global-site/documents/mastercard-sustainability-report-2020.pdf",
+    "title": "Corporate Sustainability Report 2020 ([mastercard.us](https://www.mastercard.us/content/dam/public/mastercardcom/na/global-site/documents/mastercard-sustainability-report-2020.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.mastercard.us/content/dam/mccom/global/aboutus/Sustainability/mastercard-sustainability-report-2019.pdf",
+    "title": "Corporate Sustainability Report 2019 ([mastercard.us](https://www.mastercard.us/content/dam/mccom/global/aboutus/Sustainability/mastercard-sustainability-report-2019.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://d306pr3pise04h.cloudfront.net/attachments/cop_2019/478855/original/Mastercard_2018_Corporate_Sustainability_Report.pdf?1569342285=",
+    "title": "Corporate Sustainability Report 2018 (UN Global Compact copy) ([unglobalcompact.org](https://unglobalcompact.org/participation/report/cop/active/432861))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.mastercard.ca/content/dam/public/mastercardcom/na/global-site/documents/mastercard-sustainability-report-2017.pdf",
+    "title": "Corporate Sustainability Report 2017 (Mastercard's first corporate sustainability report; no 2015 or 2016 reports found) ([latam.mastercard.com](https://latam.mastercard.com/content/dam/public/mastercardcom/lac/co/home/vision/una-compania-responsable/pdf-02/mastercard-sustainability-report-2017.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 70807,
+  "output_tokens": 2644,
+  "web_search_calls": 12
+ },
+ "seconds": 60.1,
+ "error": "",
+ "at": "2026-11-19T06:32:10+00:00"
+}

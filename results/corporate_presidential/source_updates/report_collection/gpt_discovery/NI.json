@@ -1,0 +1,69 @@
+{
+ "company_id": "NI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.nisource.com/sustainability/reports-and-policies"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2025/nisource2025sustainabilityreport.pdf",
+    "title": "NiSource 2025 Sustainability Report — newest available ([nisource.com](https://www.nisource.com/news/article/nisource-releases-2025-sustainability-report-highlighting-progress-to-shape-a-more-sustainable-energy-future?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2024/nisource-2024sustainabilityreport.pdf",
+    "title": "NiSource 2024 Sustainability Report ([nisource.com](https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2024/nisource-2024sustainabilityreport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2023/nisource_2024-esg_report.pdf",
+    "title": "NiSource 2024 ESG Report — primarily covers 2023 performance ([nisource.com](https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2023/nisource_2024-esg_report.pdf?sfvrsn=8922e151_26))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2023/nisource_2023_esg_report.pdf",
+    "title": "NiSource 2023 ESG Report — interim report covering 2022 and 2023 developments ([businesswire.com](https://www.businesswire.com/news/home/20231030429879/en/NiSource-Releases-Its-2023-ESG-Report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2021/2021-integrated-annual-report.pdf",
+    "title": "NiSource 2021 Integrated Annual Report ([nisource.com](https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2021/2021-integrated-annual-report.pdf?sfvrsn=91481d51_8))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2020/72731-nis-screen-opt.pdf",
+    "title": "2020 Integrated Annual Report ([nisource.com](https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2020/72731-nis-screen-opt.pdf?sfvrsn=d37f3e51_11))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2018/2018climatereport-final.pdf",
+    "title": "2018 Climate Report ([nisource.com](https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2018/2018climatereport-final.pdf?sfvrsn=78ad4f51_12))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2017/2017-integrated-annual-report.pdf",
+    "title": "2017 Integrated Annual Report ([nisource.com](https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2017/2017-integrated-annual-report.pdf?sfvrsn=35876951_38))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2016/2016-integrated-annual-report-pdf.pdf",
+    "title": "2016 Integrated Annual Report ([nisource.com](https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2016/2016-integrated-annual-report-pdf.pdf?sfvrsn=a8929252_63))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2015/2015-sustainability-report_final.pdf",
+    "title": "2015 Sustainability Report ([nisource.com](https://www.nisource.com/docs/librariesprovider2/sustainability-archives/2015/2015-sustainability-report_final.pdf?sfvrsn=3b85b552_48))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55069,
+  "output_tokens": 2744,
+  "web_search_calls": 8
+ },
+ "seconds": 49.3,
+ "error": "",
+ "at": "2026-11-19T04:23:08+00:00"
+}

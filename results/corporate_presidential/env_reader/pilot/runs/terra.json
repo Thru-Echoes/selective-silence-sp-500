@@ -1,0 +1,109 @@
+{
+ "reader": "terra",
+ "model": "gpt-6.1-terra",
+ "reasoning_effort": "low",
+ "codebook": "env-concepts-v1",
+ "codebook_sha256": "9e44f0d9039cdb439c363ed775891f6ec7a80098b75ba50594267f290a546603",
+ "passages": 244,
+ "batch_size": 30,
+ "tokens": {
+  "prompt": 64776,
+  "completion": 11624,
+  "reasoning": 490
+ },
+ "seconds": 143.5,
+ "requests": [
+  {
+   "batch": 0,
+   "attempt": 1,
+   "errors": [],
+   "prompt": 8295,
+   "completion": 1245,
+   "reasoning": 0,
+   "reported_model": "gpt-6.1-terra",
+   "finish_reason": "stop"
+  },
+  {
+   "batch": 1,
+   "attempt": 1,
+   "errors": [],
+   "prompt": 7904,
+   "completion": 1448,
+   "reasoning": 93,
+   "reported_model": "gpt-6.1-terra",
+   "finish_reason": "stop"
+  },
+  {
+   "batch": 2,
+   "attempt": 1,
+   "errors": [],
+   "prompt": 9222,
+   "completion": 1336,
+   "reasoning": 0,
+   "reported_model": "gpt-6.1-terra",
+   "finish_reason": "stop"
+  },
+  {
+   "batch": 3,
+   "attempt": 1,
+   "errors": [],
+   "prompt": 10864,
+   "completion": 1371,
+   "reasoning": 47,
+   "reported_model": "gpt-6.1-terra",
+   "finish_reason": "stop"
+  },
+  {
+   "batch": 4,
+   "attempt": 1,
+   "errors": [],
+   "prompt": 7459,
+   "completion": 1424,
+   "reasoning": 117,
+   "reported_model": "gpt-6.1-terra",
+   "finish_reason": "stop"
+  },
+  {
+   "batch": 5,
+   "attempt": 1,
+   "errors": [],
+   "prompt": 6558,
+   "completion": 1523,
+   "reasoning": 96,
+   "reported_model": "gpt-6.1-terra",
+   "finish_reason": "stop"
+  },
+  {
+   "batch": 6,
+   "attempt": 1,
+   "errors": [],
+   "prompt": 4164,
+   "completion": 1366,
+   "reasoning": 44,
+   "reported_model": "gpt-6.1-terra",
+   "finish_reason": "stop"
+  },
+  {
+   "batch": 7,
+   "attempt": 1,
+   "errors": [],
+   "prompt": 8293,
+   "completion": 1655,
+   "reasoning": 62,
+   "reported_model": "gpt-6.1-terra",
+   "finish_reason": "stop"
+  },
+  {
+   "batch": 8,
+   "attempt": 1,
+   "errors": [],
+   "prompt": 2017,
+   "completion": 256,
+   "reasoning": 31,
+   "reported_model": "gpt-6.1-terra",
+   "finish_reason": "stop"
+  }
+ ],
+ "code_commit": "6385436a2e5e52ea53df05483a41e74ff5d24fd9",
+ "finished_at_utc": "2026-11-22T23:45:14+00:00"
+}

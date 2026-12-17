@@ -1,0 +1,69 @@
+{
+ "company_id": "TSS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.globalpayments.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://assets.tsys.com/Assets/TSYS/downloads/br_tsys-global-citizenship-2016.pdf",
+    "title": "TSYS Global Citizenship 2016 Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.tsysprime.com/Assets/TSYS/downloads/br_tsys-global-citizenship-2017.pdf",
+    "title": "TSYS Global Citizenship 2017 Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://assets.tsys.com/Assets/TSYS/downloads/br_tsys-global-citizenship-2018.pdf",
+    "title": "TSYS 2018 Global Citizenship Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_ab8f3d4feaadc45c48365bcb2616f019/globalpayments/db/2315/21032/report/GPN_2020_Corporate-Responsibility-Report.pdf",
+    "title": "Global Payments 2020 Global Responsibility Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_43075bc64568448bfd54eb1baa5e9bde/globalpayments/db/2315/21031/report/GPN_2021_Global_Responsibility_Report.pdf",
+    "title": "Global Payments 2021 Global Responsibility Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_43075bc64568448bfd54eb1baa5e9bde/globalpayments/db/2315/21030/report/gpn-2022-global-responsibility-report_website.pdf",
+    "title": "Global Payments 2022 Global Responsibility Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_8da64f028c709798bfeae306fd8c0d52/globalpayments/files/pages/globalpayments/db/2305/description/GPN_2023_Global_Responsibility_Report.pdf",
+    "title": "Global Payments 2023 Global Responsibility Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_3f766207108a71652f3a815baac59e66/globalpayments/db/2315/21252/report/2024_GP_GRR.pdf",
+    "title": "Global Payments 2024 Global Responsibility Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_9c5ca5f691dfa70cb7ef2c9d345c37ef/globalpayments/files/pages/sustainability/2025_Global_Responsibility_Report.pdf",
+    "title": "Global Payments 2025 Global Responsibility Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_43075bc64568448bfd54eb1baa5e9bde/globalpayments/db/2315/21442/report/261028_GPN_Responsibility_Report_Draft4_Compressed_V2.pdf",
+    "title": "Global Payments 2026 Global Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 75720,
+  "output_tokens": 2634,
+  "web_search_calls": 9
+ },
+ "seconds": 63.9,
+ "error": "",
+ "at": "2026-11-19T16:44:49+00:00"
+}

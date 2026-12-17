@@ -1,0 +1,75 @@
+{
+ "company_id": "ADS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://sustainability.breadfinancial.com/resource-hub",
+   "https://investor.breadfinancial.com/financials/annual-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://sustainability.breadfinancial.com/static-files/5049d57e-26b5-422f-ac69-6515f3072129",
+    "title": "2015 Corporate Responsibility Report ([sustainability.breadfinancial.com](https://sustainability.breadfinancial.com/resource-hub?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://sustainability.breadfinancial.com/static-files/d51b08c5-064a-41e9-8720-2799ae4c9ea1",
+    "title": "2016 Corporate Responsibility Report ([sustainability.breadfinancial.com](https://sustainability.breadfinancial.com/static-files/d51b08c5-064a-41e9-8720-2799ae4c9ea1))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://investor.breadfinancial.com/static-files/72533225-a63c-4f53-aa4a-0ba639244bfa",
+    "title": "2017 Corporate Responsibility Report ([investor.breadfinancial.com](https://investor.breadfinancial.com/static-files/72533225-a63c-4f53-aa4a-0ba639244bfa?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://sustainability.breadfinancial.com/static-files/44f69d14-3344-482f-8684-cad5c9501831",
+    "title": "2018 Sustainability Report ([sustainability.breadfinancial.com](https://sustainability.breadfinancial.com/resource-hub?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://investor.breadfinancial.com/static-files/6831d57d-95b3-4cdf-8123-84e15e5654df",
+    "title": "2019 ESG Performance Report ([investor.breadfinancial.com](https://investor.breadfinancial.com/static-files/6831d57d-95b3-4cdf-8123-84e15e5654df?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://investor.breadfinancial.com/static-files/41774a58-268b-4527-ad2a-c93295e6772f",
+    "title": "2020 ESG Performance Report ([investor.breadfinancial.com](https://investor.breadfinancial.com/static-files/41774a58-268b-4527-ad2a-c93295e6772f?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://sustainability.breadfinancial.com/static-files/274124bb-ee78-47c8-84d1-5f72c46f9301",
+    "title": "2021 ESG Report ([sustainability.breadfinancial.com](https://sustainability.breadfinancial.com/resource-hub?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://investor.breadfinancial.com/static-files/ccfb9e12-a85d-459b-abd8-4bc1719d72c3",
+    "title": "2022 ESG Report ([investor.breadfinancial.com](https://investor.breadfinancial.com/static-files/ccfb9e12-a85d-459b-abd8-4bc1719d72c3?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://sustainability.breadfinancial.com/static-files/e0d1839f-809f-4584-8ea0-8e8f9cff97a8",
+    "title": "2023 Sustainability Report ([sustainability.breadfinancial.com](https://sustainability.breadfinancial.com/resource-hub?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://sustainability.breadfinancial.com/static-files/9bd1dcc6-167a-47cc-ad1a-f75d62660f52",
+    "title": "2024 Sustainability Report ([sustainability.breadfinancial.com](https://sustainability.breadfinancial.com/resource-hub?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://investor.breadfinancial.com/static-files/f2e31ffb-5fa9-4f1a-af96-b4eb3dfa0e18",
+    "title": "2025 Sustainability Report ([investor.breadfinancial.com](https://investor.breadfinancial.com/static-files/f2e31ffb-5fa9-4f1a-af96-b4eb3dfa0e18?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 25169,
+  "output_tokens": 2779,
+  "web_search_calls": 8
+ },
+ "seconds": 61.7,
+ "error": "",
+ "at": "2026-11-19T16:50:53+00:00"
+}

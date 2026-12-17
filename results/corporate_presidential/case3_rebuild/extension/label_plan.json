@@ -1,0 +1,92 @@
+{
+ "schema_version": "1.0",
+ "table_build": {
+  "seconds": 1077.3,
+  "peak_memory_bytes": 8722825216,
+  "passages": 1824262
+ },
+ "design": "the rates of labels/design.json, derived from the audit of the first build, applied to the extended table",
+ "selected_by_design": 261544,
+ "selected_and_labelled": 97686,
+ "still_to_label": 163858,
+ "still_to_label_by_group": {
+  "calls_answers": 69458,
+  "calls_prepared": 52760,
+  "calls_questions": 41640
+ },
+ "pilot": {
+  "run_record": "run_design_gpt-6.1-terra_low_20261122T031100.json",
+  "passages": 2000,
+  "failed": 0,
+  "requests": 50,
+  "seconds": 108.6,
+  "workers": 12,
+  "input_tokens": 512140,
+  "output_tokens": 92053,
+  "input_tokens_per_passage": 256.1,
+  "output_tokens_per_passage": 46.0,
+  "passages_per_second": 18.42
+ },
+ "estimate_for_the_rest": {
+  "note": "an estimate from the pilot's rates, not a measurement",
+  "input_tokens": 42000000,
+  "output_tokens": 7500000,
+  "hours_at_the_pilot_rate": 2.5
+ },
+ "in_scope_among_labelled_call_passages_by_route": {
+  "first_build": {
+   "keyword": {
+    "labelled": 29860,
+    "in_scope": 26124
+   },
+   "next_to_a_match": {
+    "labelled": 9698,
+    "in_scope": 2183
+   },
+   "no_route": {
+    "labelled": 6294,
+    "in_scope": 107
+   },
+   "other_environment": {
+    "labelled": 742,
+    "in_scope": 26
+   },
+   "wider_energy": {
+    "labelled": 25771,
+    "in_scope": 10931
+   },
+   "wider_other": {
+    "labelled": 2828,
+    "in_scope": 162
+   }
+  },
+  "added": {
+   "keyword": {
+    "labelled": 670,
+    "in_scope": 544
+   },
+   "next_to_a_match": {
+    "labelled": 287,
+    "in_scope": 51
+   },
+   "no_route": {
+    "labelled": 208,
+    "in_scope": 2
+   },
+   "other_environment": {
+    "labelled": 13,
+    "in_scope": 0
+   },
+   "wider_energy": {
+    "labelled": 711,
+    "in_scope": 209
+   },
+   "wider_other": {
+    "labelled": 111,
+    "in_scope": 2
+   }
+  }
+ },
+ "built_at_utc": "2026-11-22T03:12:21+00:00",
+ "code_commit": "b1209268951ebfff49abca88905759d049b6b1e2"
+}

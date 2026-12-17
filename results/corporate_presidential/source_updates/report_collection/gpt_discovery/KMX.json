@@ -1,0 +1,49 @@
+{
+ "company_id": "KMX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://socialresponsibility.carmax.com/responsibility-report.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s27.q4cdn.com/743947716/files/doc_presentations/2025/Jul/12/2025-CarMax-Responsibility-Report_-07-11-25.pdf",
+    "title": "2025 Responsibility Report ([s27.q4cdn.com](https://s27.q4cdn.com/743947716/files/doc_presentations/2025/Jul/12/2025-CarMax-Responsibility-Report_-07-11-25.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://investors.carmax.com/files/doc_presentations/2024/May/CarMax_2024-ESG-Report_2024-5-17.pdf",
+    "title": "2024 Responsibility Report ([investors.carmax.com](https://investors.carmax.com/files/doc_presentations/2024/May/CarMax_2024-ESG-Report_2024-5-17.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s27.q4cdn.com/743947716/files/doc_presentations/2023/May/12/2023-carmax-responsibility-report-2023_rev_012524.pdf",
+    "title": "2023 Responsibility Report ([s27.q4cdn.com](https://s27.q4cdn.com/743947716/files/doc_presentations/2023/May/12/2023-carmax-responsibility-report-2023_rev_012524.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s27.q4cdn.com/743947716/files/doc_downloads/2022/06/CarMax-Responsibility_Report_2022_FINAL_06272022.pdf",
+    "title": "2022 Responsibility Report ([s27.q4cdn.com](https://s27.q4cdn.com/743947716/files/doc_downloads/2022/06/CarMax-Responsibility_Report_2022_FINAL_06272022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s27.q4cdn.com/743947716/files/doc_downloads/2021/06/v2/CarMax-2021-Responsibility-Report-FINAL.pdf",
+    "title": "2021 Responsibility Report ([s27.q4cdn.com](https://s27.q4cdn.com/743947716/files/doc_downloads/2021/06/v2/CarMax-2021-Responsibility-Report-FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://socialresponsibility.carmax.com/pdf/CarMax%202019%20Responsibility.pdf",
+    "title": "2019 Responsibility Report ([socialresponsibility.carmax.com](https://socialresponsibility.carmax.com/pdf/CarMax%202019%20Responsibility.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51262,
+  "output_tokens": 1819,
+  "web_search_calls": 7
+ },
+ "seconds": 35.1,
+ "error": "",
+ "at": "2026-11-19T06:45:01+00:00"
+}

@@ -1,0 +1,22 @@
+{
+ "company_id": "BBBY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://bedbathandbeyond.gcs-web.com/static-files/be6c5112-3ae1-4290-9d9e-1c9948e2ed27",
+    "title": "2020 ESG Report ([prnewswire.com](https://www.prnewswire.com/news-releases/bed-bath--beyond-launches-esg-strategy-and-makes-bold-commitments-to-support-people-community-and-planet-in-journey-to-home-happier-301284192.html))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51288,
+  "output_tokens": 1833,
+  "web_search_calls": 9
+ },
+ "seconds": 50.8,
+ "error": "",
+ "at": "2026-11-19T16:54:01+00:00"
+}

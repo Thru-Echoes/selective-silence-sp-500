@@ -1,0 +1,75 @@
+{
+ "company_id": "PLD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.prologis.com/impact-sustainability/additional-resources",
+   "https://www.prologis-reit.co.jp/en/esg/reporting.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://prologis.getbynder.com/asset/37205422-834b-4975-8d88-f4a1d0882472/Prologis-2025-26-Global-Impact-Sustainability-Report.pdf",
+    "title": "2025–26 Global Impact & Sustainability Report (newest available) ([prologis-reit.co.jp](https://www.prologis-reit.co.jp/en/esg/reporting.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://prologis.getbynder.com/m/4e832274a5346909/original/Prologis-2024-25-Global-Impact-Sustainability-Report.pdf",
+    "title": "2024–25 Global Impact & Sustainability Report ([prologis.getbynder.com](https://prologis.getbynder.com/m/4e832274a5346909/original/Prologis-2024-25-Global-Impact-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://prologis.getbynder.com/m/7237b06a0408e0f7/original/Prologis-2023-24-ESG-Report.pdf",
+    "title": "2023–24 ESG Report ([prtimes.jp](https://prtimes.jp/main/html/rd/p/000000104.000095695.html?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://prologis.getbynder.com/m/341c024f0b023afa/original/Prologis-2022-23-ESG-Report.pdf",
+    "title": "2022–23 ESG Report ([prologis.getbynder.com](https://prologis.getbynder.com/m/bc47efe3494c6da/original/2024-Second-Party-Opinion-SPO.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://prologis.getbynder.com/m/40de827ea131cc4/original/2021-22-Prologis-ESG-Report.pdf",
+    "title": "2021–22 ESG Report ([saturna.com](https://www.saturna.com/sites/saturna.com/files/2025-05/SaturnaSustainableFunds-ImpactReport-2022b-web.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.prologis.com/sites/corporate/files/documents/2021/09/2020-sustainability-report.pdf",
+    "title": "2020 Sustainability Report ([prologis.com](https://www.prologis.com/sites/corporate/files/documents/2021/09/2020-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.prologis.com/sites/corporate/files/documents/2020/06/2019-prologis-esg-impact-report.pdf",
+    "title": "2019 ESG Impact Report ([prologis.com](https://www.prologis.com/sites/corporate/files/documents/2020/06/2019-prologis-esg-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.prologis.com/esg-report/2018",
+    "title": "2018 ESG Impact Report (online report; current availability could not be verified) ([mlszksz.hu](https://www.mlszksz.hu/?p=2879&v=35b5282113b8&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://prologis.getbynder.com/m/10c8bf7b4af3adf1/original/Prologis_2017_SustainabilityReport_180530_FINAL.pdf",
+    "title": "2017 Sustainability Report ([prologis.getbynder.com](https://prologis.getbynder.com/m/10c8bf7b4af3adf1/original/Prologis_2017_SustainabilityReport_180530_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://prologis.getbynder.com/m/0a6fa29618a465f4/original/Prologis_2016_SustainabilityReport.pdf",
+    "title": "2016 Sustainability Report ([prologis.getbynder.com](https://prologis.getbynder.com/m/0a6fa29618a465f4/original/Prologis_2016_SustainabilityReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://prologis.getbynder.com/m/1008b9b37470e94a/original/2015-Sustainability-Report.pdf",
+    "title": "2015 Sustainability Report ([prologis.getbynder.com](https://prologis.getbynder.com/m/1008b9b37470e94a/original/2015-Sustainability-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 84161,
+  "output_tokens": 2852,
+  "web_search_calls": 14
+ },
+ "seconds": 73.4,
+ "error": "",
+ "at": "2026-11-19T06:30:25+00:00"
+}

@@ -1,0 +1,30 @@
+{
+ "company_id": "ETSY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.etsy.com/governance-impact-reporting/impact-reporting-and-resources",
+   "https://investors.etsy.com/sec-filings/integrated-annual-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.etsy.com/progress-report/2015/",
+    "title": "Etsy Progress Report 2015"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://investors.etsy.com/_assets/_0b0227f947295382a60bc8e7a1d3d1e1/etsy/db/1016/10067/pdf/2025%2BEtsy%2C%2BInc.%2BClimate%2BIndex%2B_fv.pdf",
+    "title": "2025 Etsy, Inc. Climate Index"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30455,
+  "output_tokens": 709,
+  "web_search_calls": 4
+ },
+ "seconds": 22.6,
+ "error": "",
+ "at": "2026-11-19T10:15:06+00:00"
+}

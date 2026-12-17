@@ -1,0 +1,55 @@
+{
+ "company_id": "AEE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.amereninvestors.com/corporate-governance/Sustainability-Reporting/default.aspx",
+   "https://www.ameren.com/sustainability/policy"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s21.q4cdn.com/448935352/files/doc_document_list/2026/Jul/30/AEE-sustainability-impact-report-823841.pdf",
+    "title": "2025 Sustainability and Impact Report ([s21.q4cdn.com](https://s21.q4cdn.com/448935352/files/doc_document_list/2026/Jul/30/AEE-sustainability-impact-report-823841.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s21.q4cdn.com/448935352/files/doc_downloads/2025/05/2024_Sustainability_Impact_Report.pdf",
+    "title": "2024 Sustainability and Impact Report ([s21.q4cdn.com](https://s21.q4cdn.com/448935352/files/doc_downloads/2025/05/2024_Sustainability_Impact_Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s21.q4cdn.com/448935352/files/doc_downloads/2024/05/2024_ameren_sustainability_report.pdf",
+    "title": "Reliable: 2024 Sustainability Report ([s21.q4cdn.com](https://s21.q4cdn.com/448935352/files/doc_downloads/2024/05/2024_ameren_sustainability_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s21.q4cdn.com/448935352/files/doc_downloads/2023/05/18/2023_ameren_sustainability_report.pdf",
+    "title": "2023 Ameren Sustainability Report ([s21.q4cdn.com](https://s21.q4cdn.com/448935352/files/doc_downloads/2023/05/18/2023_ameren_sustainability_report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s21.q4cdn.com/448935352/files/doc_downloads/2022/2022_Ameren_Sustainability_Report.pdf",
+    "title": "Transforming for Our Future: 2022 Sustainability Report ([s21.q4cdn.com](https://s21.q4cdn.com/448935352/files/doc_downloads/2022/2022_Ameren_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s21.q4cdn.com/448935352/files/doc_downloads/esg/2021/05/Ameren_2021_Sustainability_Report.pdf",
+    "title": "Leading the Way to a Sustainable Energy Future: 2021 Sustainability Report ([s21.q4cdn.com](https://s21.q4cdn.com/448935352/files/doc_downloads/esg/2021/05/Ameren_2021_Sustainability_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://s21.q4cdn.com/448935352/files/doc_financials/annual_report/2019/AMS200200080_2020-CSR-Report.pdf",
+    "title": "Our Sustainability Story: Customers at the Center — 2020 Ameren Sustainability Report ([s21.q4cdn.com](https://s21.q4cdn.com/448935352/files/doc_financials/annual_report/2019/AMS200200080_2020-CSR-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 70207,
+  "output_tokens": 2192,
+  "web_search_calls": 9
+ },
+ "seconds": 51.9,
+ "error": "",
+ "at": "2026-11-19T06:04:46+00:00"
+}

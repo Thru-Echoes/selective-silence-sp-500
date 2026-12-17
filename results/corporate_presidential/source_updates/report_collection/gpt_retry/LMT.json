@@ -1,0 +1,39 @@
+{
+ "company_id": "LMT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://sustainability.lockheedmartin.com/sustainability/disclosure-hub/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "http://www.lockheedmartin.com/content/dam/lockheed/data/corporate/documents/Sustainability/2015-sustainability-report.pdf",
+    "title": "2015 Sustainability Report: Science of Citizenship — original link; access unverified. ([lup.lub.lu.se](https://lup.lub.lu.se/luur/download?fileOId=8893285&func=downloadFile&recordOId=8893284&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "http://www.lockheedmartin.com/content/dam/lockheed/data/corporate/documents/Sustainability/sustainability-report-2016-web.pdf",
+    "title": "2016 Sustainability Report: The Science of Citizenship — original link; access unverified. ([pdfcoffee.com](https://pdfcoffee.com/ensayo-argumentativo-lockheed-martin-2-pdf-free.html?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/documents/sustainability/Lockheed_Martin_Sustainability_Report_Full_2017.pdf",
+    "title": "2017 Sustainability Report: The Science of Citizenship. ([lockheedmartin.com](https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/documents/sustainability/Lockheed_Martin_Sustainability_Report_Full_2017.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/documents/sustainability/Lockheed_Martin_Sustainability_Report_Full_2019.pdf",
+    "title": "2019 Sustainability Report: The Science of Citizenship — original link; access unverified. ([journals.sagepub.com](https://journals.sagepub.com/doi/abs/10.1089/space.2022.0002?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 74331,
+  "output_tokens": 3225,
+  "web_search_calls": 11
+ },
+ "seconds": 71.2,
+ "error": "",
+ "at": "2026-11-19T10:04:56+00:00"
+}

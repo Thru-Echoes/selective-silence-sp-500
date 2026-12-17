@@ -1,0 +1,75 @@
+{
+ "company_id": "MTD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.mt.com/us/en/home/your-partner-in-precision/sustainability-at-mettler-toledo/progress-overview.html",
+   "https://investor.mt.com/financials/annual-reports/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.mt.com/dam/sustainability/crr-2026/METTLER_TOLEDO_Corporate_Responsibility_Report_2026.pdf",
+    "title": "Corporate Responsibility Report 2026 — newest available ([mt.com](https://www.mt.com/us/en/home/your-partner-in-precision/sustainability-at-mettler-toledo/progress-overview.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.mt.com/dam/sustainability/CRR-2025/METTLER_TOLEDO_Corporate_Responsibility_Report_2025.pdf",
+    "title": "Corporate Responsibility Report 2025 ([mt.com](https://www.mt.com/dam/sustainability/CRR-2025/METTLER_TOLEDO_Corporate_Responsibility_Report_2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.mt.com/dam/sustainability/CRR-2024/METTLER_TOLEDO-Corporate_Responsibility_Report-2024.pdf",
+    "title": "Corporate Responsibility Report 2024 ([mt.com](https://www.mt.com/dam/sustainability/CRR-2024/METTLER_TOLEDO-Corporate_Responsibility_Report-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.mt.com/dam/sustainability/crr-2026/MT-CRR_2023-Cov2022.pdf",
+    "title": "Corporate Responsibility Report 2023 ([mt.com](https://www.mt.com/dam/sustainability/crr-2026/MT-CRR_2023-Cov2022.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s202.q4cdn.com/258391627/files/doc_financials/2022/ar/METTLER_TOLEDO-Corporate_Responsibility_Report_H_2022.pdf",
+    "title": "Corporate Responsibility Report 2022 ([s202.q4cdn.com](https://s202.q4cdn.com/258391627/files/doc_financials/2022/ar/METTLER_TOLEDO-Corporate_Responsibility_Report_H_2022.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s202.q4cdn.com/258391627/files/doc_financials/2021/ar/METTLER_TOLEDO-Corporate_Responsibility_Report_H_2021.pdf",
+    "title": "Corporate Responsibility Report 2021 ([s202.q4cdn.com](https://s202.q4cdn.com/258391627/files/doc_financials/2021/ar/METTLER_TOLEDO-Corporate_Responsibility_Report_H_2021.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.mt.com/dam/sustainability/crr-2026/MTCRR-2020_CY2019.pdf",
+    "title": "Corporate Responsibility Report 2020 ([mt.com](https://www.mt.com/dam/sustainability/crr-2026/MTCRR-2020_CY2019.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://s202.q4cdn.com/258391627/files/doc_financials/2018/ar/METTLER_TOLEDO_Corporate_Responsibility_Report_2018_updated.pdf",
+    "title": "Corporate Responsibility 2018 Report ([s202.q4cdn.com](https://s202.q4cdn.com/258391627/files/doc_financials/2018/ar/METTLER_TOLEDO_Corporate_Responsibility_Report_2018_updated.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.mt.com/dam/sustainability/Sustain_rep_18/Sustainability_Report_2017.pdf",
+    "title": "Sustainability Report 2017 ([mt.com](https://www.mt.com/dam/sustainability/Sustain_rep_18/Sustainability_Report_2017.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MTD_2016.pdf",
+    "title": "Sustainability Report 2016 — third-party PDF mirror ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MTD_2016.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.mt.com/dam/sustainability/crr-2026/MT-CRR_2016_Cov2014-2015.pdf",
+    "title": "Sustainability Report covering 2014–2015 ([mt.com](https://www.mt.com/dam/sustainability/crr-2026/MT-CRR_2016_Cov2014-2015.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 71890,
+  "output_tokens": 2648,
+  "web_search_calls": 10
+ },
+ "seconds": 65.2,
+ "error": "",
+ "at": "2026-11-19T04:18:09+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "company_id": "PCAR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.paccar.com/esg/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.paccar.com/media/3200/sasb-esg-combined-report-february2022.pdf",
+    "title": "PACCAR SASB-ESG Report, February 2022 (company PDF link found, but not independently accessible during this search) ([sec.gov](https://www.sec.gov/Archives/edgar/data/75362/000119312523146985/d477344dex101.htm?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s202.q4cdn.com/173635405/files/doc_downloads/ESG/2023/sasb-esg-combined-report-july-2023-rev1.pdf",
+    "title": "PACCAR SASB-ESG Report 2023 ([s202.q4cdn.com](https://s202.q4cdn.com/173635405/files/doc_downloads/ESG/2023/sasb-esg-combined-report-july-2023-rev1.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 98617,
+  "output_tokens": 2406,
+  "web_search_calls": 14
+ },
+ "seconds": 67.9,
+ "error": "",
+ "at": "2026-11-19T10:04:15+00:00"
+}

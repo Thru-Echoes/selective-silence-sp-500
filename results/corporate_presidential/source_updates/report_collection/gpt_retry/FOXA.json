@@ -1,0 +1,16 @@
+{
+ "company_id": "FOXA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 34428,
+  "output_tokens": 773,
+  "web_search_calls": 4
+ },
+ "seconds": 24.9,
+ "error": "",
+ "at": "2026-11-19T10:10:04+00:00"
+}

@@ -1,0 +1,64 @@
+{
+ "company_id": "KMI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://kindermorgan.com/Safety-Environment/Sustainability/Sustainability-Reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2025_Sustainability_Report.pdf",
+    "title": "2025 Sustainability Report — newest available ([kindermorgan.com](https://kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2025_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2024_Sustainability_Report.pdf",
+    "title": "2024 Sustainability Report ([kindermorgan.com](https://kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2024_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2023_Sustainability_Report.pdf",
+    "title": "2023 Sustainability Report ([kindermorgan.com](https://kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2023_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2022-ESG-Report.pdf",
+    "title": "2022 Environmental, Social, and Governance Report ([kindermorgan.com](https://www.kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2022-ESG-Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2021_ESG_Report.pdf",
+    "title": "2021 Environmental, Social, and Governance Report ([kindermorgan.com](https://kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2021_ESG_Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2020-ESG-Report.pdf",
+    "title": "2020 Environmental, Social, and Governance Report ([kindermorgan.com](https://www.kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2020-ESG-Report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2019_ESG_Report.pdf",
+    "title": "2019 Environmental, Social, and Governance Report ([kindermorgan.com](https://kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2019_ESG_Report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.kindermorgan.com/WWWKM/media/Documents/2018_ESG_Report_1.pdf",
+    "title": "2018 Environmental, Social, and Governance Report ([kindermorgan.com](https://www.kindermorgan.com/WWWKM/media/Documents/2018_ESG_Report_1.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2017_ESG_Report.pdf",
+    "title": "2017 Environmental, Social, and Governance Report. Kinder Morgan identifies this as its first stand-alone ESG report; no qualifying report was found for 2015 or 2016. ([kindermorgan.com](https://www.kindermorgan.com/WWWKM/media/Safety-Environmental/documents/2017_ESG_Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 34348,
+  "output_tokens": 1532,
+  "web_search_calls": 4
+ },
+ "seconds": 29.4,
+ "error": "",
+ "at": "2026-11-19T04:19:36+00:00"
+}

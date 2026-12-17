@@ -1,0 +1,363 @@
+{
+  "A": [
+    "agilent technologies",
+    "agilent"
+  ],
+  "AAL": [
+    "american airlines"
+  ],
+  "ADI": [
+    "analog devices",
+    "analog"
+  ],
+  "ADSK": [
+    "autodesk"
+  ],
+  "AEE": [
+    "ameren"
+  ],
+  "AEP": [
+    "american electric power"
+  ],
+  "AES": [
+    "aes"
+  ],
+  "AJG": [
+    "arthur j gallagher",
+    "arthur"
+  ],
+  "ALB": [
+    "albemarle"
+  ],
+  "AMAT": [
+    "applied materials",
+    "applied"
+  ],
+  "APA": [
+    "apa"
+  ],
+  "ARE": [
+    "alexandria real estate equities",
+    "alexandria"
+  ],
+  "AVB": [
+    "avalonbay communities",
+    "avalonbay"
+  ],
+  "AVGO": [
+    "avago",
+    "broadcom"
+  ],
+  "AXON": [
+    "taser",
+    "axon enterprise",
+    "axon"
+  ],
+  "AXP": [
+    "american express"
+  ],
+  "BK": [
+    "bny mellon",
+    "bny",
+    "bank of new york mellon",
+    "bank"
+  ],
+  "CCI": [
+    "crown castle",
+    "crown"
+  ],
+  "CCL": [
+    "carnival"
+  ],
+  "CHD": [
+    "church & dwight",
+    "church"
+  ],
+  "CMI": [
+    "cummins"
+  ],
+  "COO": [
+    "cooper companies",
+    "cooper"
+  ],
+  "COP": [
+    "conocophillips"
+  ],
+  "CPT": [
+    "camden property",
+    "camden"
+  ],
+  "CTSH": [
+    "cognizant technology solutions",
+    "cognizant"
+  ],
+  "D": [
+    "dominion",
+    "dominion energy"
+  ],
+  "DD": [
+    "dupont",
+    "du pont",
+    "dowdupont",
+    "dupont de nemours"
+  ],
+  "DE": [
+    "deere"
+  ],
+  "DHI": [
+    "dr horton"
+  ],
+  "DIS": [
+    "walt disney",
+    "walt"
+  ],
+  "DTE": [
+    "dte energy"
+  ],
+  "DUK": [
+    "duke energy",
+    "duke"
+  ],
+  "EFX": [
+    "equifax"
+  ],
+  "EMR": [
+    "emerson electric",
+    "emerson"
+  ],
+  "EQR": [
+    "equity residential",
+    "equity"
+  ],
+  "ES": [
+    "northeast utilities",
+    "eversource energy",
+    "eversource"
+  ],
+  "EVRG": [
+    "evergy"
+  ],
+  "EXC+POM": [
+    "exelon"
+  ],
+  "EXPE": [
+    "expedia"
+  ],
+  "EXR": [
+    "extra space storage",
+    "extra"
+  ],
+  "FAST": [
+    "fastenal"
+  ],
+  "FDX": [
+    "fedex"
+  ],
+  "FE": [
+    "firstenergy"
+  ],
+  "FTV": [
+    "fortive"
+  ],
+  "GD": [
+    "general dynamics"
+  ],
+  "GE": [
+    "general electric"
+  ],
+  "GEN": [
+    "symantec",
+    "nortonlifelock",
+    "norton",
+    "gen digital"
+  ],
+  "GNRC": [
+    "generac"
+  ],
+  "GS": [
+    "goldman sachs",
+    "goldman"
+  ],
+  "HAL": [
+    "halliburton"
+  ],
+  "HSY": [
+    "hershey"
+  ],
+  "IEX": [
+    "idex"
+  ],
+  "INCY": [
+    "incyte"
+  ],
+  "ITW": [
+    "illinois tool works",
+    "itw",
+    "illinois"
+  ],
+  "J": [
+    "jacobs solutions",
+    "jacobs"
+  ],
+  "LH": [
+    "labcorp"
+  ],
+  "LHX": [
+    "harris",
+    "l3harris technologies",
+    "l3harris"
+  ],
+  "LMT": [
+    "lockheed martin",
+    "lockheed"
+  ],
+  "LNC": [
+    "lincoln national",
+    "lincoln"
+  ],
+  "LOW": [
+    "lowes companies",
+    "lowes"
+  ],
+  "LRCX": [
+    "lam research"
+  ],
+  "LUV": [
+    "southwest airlines",
+    "southwest"
+  ],
+  "LYB": [
+    "lyondellbasell industries",
+    "lyondellbasell"
+  ],
+  "MCD": [
+    "mcdonalds"
+  ],
+  "MDLZ": [
+    "mondelez international",
+    "mondelez"
+  ],
+  "MGM": [
+    "mgm resorts international"
+  ],
+  "MOS": [
+    "mosaic"
+  ],
+  "NCLH": [
+    "norwegian cruise line",
+    "norwegian"
+  ],
+  "NEM": [
+    "newmont"
+  ],
+  "NOC": [
+    "northrop grumman",
+    "northrop"
+  ],
+  "NRG": [
+    "nrg energy"
+  ],
+  "NUE": [
+    "nucor"
+  ],
+  "ODFL": [
+    "old dominion freight line"
+  ],
+  "OXY": [
+    "occidental petroleum",
+    "occidental"
+  ],
+  "PEP": [
+    "pepsico",
+    "pepsi"
+  ],
+  "PKG": [
+    "packaging of america",
+    "packaging"
+  ],
+  "PNW": [
+    "pinnacle west capital",
+    "pinnacle"
+  ],
+  "PRGO": [
+    "perrigo"
+  ],
+  "PSA": [
+    "public storage"
+  ],
+  "PYPL": [
+    "paypal"
+  ],
+  "ROK": [
+    "rockwell automation",
+    "rockwell"
+  ],
+  "ROST": [
+    "ross stores",
+    "ross"
+  ],
+  "RSG": [
+    "republic services",
+    "republic"
+  ],
+  "SNPS": [
+    "synopsys"
+  ],
+  "SRE": [
+    "sempra"
+  ],
+  "STX": [
+    "seagate technology",
+    "seagate"
+  ],
+  "TMO": [
+    "thermo fisher scientific",
+    "thermo"
+  ],
+  "TPR": [
+    "coach",
+    "tapestry"
+  ],
+  "TSLA": [
+    "tesla"
+  ],
+  "UBER": [
+    "uber",
+    "uber technologies"
+  ],
+  "ULTA": [
+    "ulta beauty",
+    "ulta"
+  ],
+  "USB": [
+    "us bancorp"
+  ],
+  "VMC": [
+    "vulcan materials",
+    "vulcan"
+  ],
+  "VRSK": [
+    "verisk analytics",
+    "verisk"
+  ],
+  "VTR": [
+    "ventas"
+  ],
+  "WM": [
+    "waste management",
+    "waste"
+  ],
+  "WMB": [
+    "williams companies",
+    "williams"
+  ],
+  "XRX": [
+    "xerox"
+  ],
+  "XYL": [
+    "xylem"
+  ],
+  "YUM": [
+    "yum brands"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+ "company_id": "JNPR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.juniper.net/us/en/company/corporate-responsibility.html",
+   "https://www.hpe.com/us/en/living-progress/report.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://www.juniper.net/content/dam/www/assets/factsheet/us/en/2025/corporate-social-responsibility-report-2025.pdf",
+    "title": "Corporate Social Responsibility Report 2025 — newest Juniper-specific report found; covers 2024. HPE acquired Juniper in July 2025. ([juniper.net](https://www.juniper.net/content/dam/www/assets/factsheet/us/en/2025/corporate-social-responsibility-report-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.juniper.net/assets/uk/en/local/pdf/fact-sheets-backgrounder/3000071-en.pdf",
+    "title": "Corporate Social Responsibility Report 2024. ([juniper.net](https://www.juniper.net/assets/uk/en/local/pdf/fact-sheets-backgrounder/3000071-en.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s1.q4cdn.com/608738804/files/doc_downloads/2023/Juniper-Networks-CSR-report-2023.pdf",
+    "title": "Corporate Social Responsibility Report 2023. ([s1.q4cdn.com](https://s1.q4cdn.com/608738804/files/doc_downloads/2023/Juniper-Networks-CSR-report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s1.q4cdn.com/608738804/files/doc_downloads/2022/Juniper-Networks-CSR-Report-10-5-2022.pdf",
+    "title": "Corporate Social Responsibility Report 2022. ([s1.q4cdn.com](https://s1.q4cdn.com/608738804/files/doc_downloads/2022/Juniper-Networks-CSR-Report-10-5-2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s1.q4cdn.com/608738804/files/doc_downloads/2021/11/Juniper-Networks-CSR-Report-11-05-2021.pdf",
+    "title": "Corporate Social Responsibility Report 2021. ([s1.q4cdn.com](https://s1.q4cdn.com/608738804/files/doc_downloads/2021/11/Juniper-Networks-CSR-Report-11-05-2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.juniper.net/content/dam/www/assets/factsheet/us/en/juniper-corporate-citizenship-and-sustainability-report.pdf",
+    "title": "Corporate Citizenship and Sustainability Report, covering 2019. ([juniper.net](https://www.juniper.net/content/dam/www/assets/factsheet/us/en/juniper-corporate-citizenship-and-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://s1.q4cdn.com/608738804/files/doc_downloads/2019/JuniperNetworks_CCS-Report-2017-18-71019.pdf",
+    "title": "Corporate Citizenship and Sustainability Report, covering both 2017 and 2018. ([s1.q4cdn.com](https://s1.q4cdn.com/608738804/files/doc_downloads/2019/JuniperNetworks_CCS-Report-2017-18-71019.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://s1.q4cdn.com/608738804/files/doc_downloads/2019/JuniperNetworks_CCS-Report-2017-18-71019.pdf",
+    "title": "Corporate Citizenship and Sustainability Report, covering both 2017 and 2018. ([s1.q4cdn.com](https://s1.q4cdn.com/608738804/files/doc_downloads/2019/JuniperNetworks_CCS-Report-2017-18-71019.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://s1.q4cdn.com/608738804/files/doc_downloads/3000071-004-EN%5B2%5D.pdf",
+    "title": "Corporate Citizenship and Sustainability Report, covering both 2015 and 2016. ([s1.q4cdn.com](https://s1.q4cdn.com/608738804/files/doc_downloads/3000071-004-EN%5B2%5D.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://s1.q4cdn.com/608738804/files/doc_downloads/3000071-004-EN%5B2%5D.pdf",
+    "title": "Corporate Citizenship and Sustainability Report, covering both 2015 and 2016. ([s1.q4cdn.com](https://s1.q4cdn.com/608738804/files/doc_downloads/3000071-004-EN%5B2%5D.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 58999,
+  "output_tokens": 2301,
+  "web_search_calls": 7
+ },
+ "seconds": 41.9,
+ "error": "",
+ "at": "2026-11-19T06:25:22+00:00"
+}

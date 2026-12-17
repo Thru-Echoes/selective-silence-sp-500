@@ -1,0 +1,27 @@
+{
+ "company_id": "PSA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://s1.q4cdn.com/588671402/files/doc_downloads/2020/Sustainability-Report-vFinal.pdf",
+    "title": "Sustainability Report (inaugural report, published in 2020) ([s1.q4cdn.com](https://s1.q4cdn.com/588671402/files/doc_downloads/2020/Sustainability-Report-vFinal.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s1.q4cdn.com/588671402/files/doc_downloads/2021/06/2020-Sustainability-Report-vF2.pdf",
+    "title": "2021 Sustainability Report (includes 2020 performance) ([s1.q4cdn.com](https://s1.q4cdn.com/588671402/files/doc_downloads/2021/06/2020-Sustainability-Report-vF2.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30568,
+  "output_tokens": 1081,
+  "web_search_calls": 3
+ },
+ "seconds": 22.3,
+ "error": "",
+ "at": "2026-11-19T10:03:29+00:00"
+}

@@ -1,0 +1,39 @@
+{
+ "company_id": "PPL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.pplweb.com/sustainability/reports-disclosures/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.pplweb.com/wp-content/uploads/2018/09/PPL_2015-Sustainability-Report_ONLINE-UPDATED-LINKS.pdf",
+    "title": "PPL Corporation 2015 Sustainability Report ([pplweb.com](https://www.pplweb.com/wp-content/uploads/2018/09/PPL_2015-Sustainability-Report_ONLINE-UPDATED-LINKS.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.pplweb.com/wp-content/uploads/2018/07/ppl-corporation-2017-sustainability-report.pdf",
+    "title": "PPL Corporation 2017 Sustainability Report ([pplweb.com](https://www.pplweb.com/wp-content/uploads/2018/07/ppl-corporation-2017-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.pplweb.com/wp-content/uploads/2019/07/PPL-Corporate-Sustainability-Report-2018.pdf",
+    "title": "PPL Corporation 2018 Sustainability Report ([pplweb.com](https://www.pplweb.com/wp-content/uploads/2019/07/PPL-Corporate-Sustainability-Report-2018.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.pplweb.com/wp-content/uploads/2021/04/PPL-2020-Corporate-Sustainability-Report-FINAL.pdf",
+    "title": "PPL Corporation 2020 Sustainability Report ([pplweb.com](https://www.pplweb.com/wp-content/uploads/2021/04/PPL-2020-Corporate-Sustainability-Report-FINAL.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46541,
+  "output_tokens": 1452,
+  "web_search_calls": 7
+ },
+ "seconds": 33.7,
+ "error": "",
+ "at": "2026-11-19T10:02:34+00:00"
+}

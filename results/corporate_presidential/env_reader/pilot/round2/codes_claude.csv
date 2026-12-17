@@ -1,0 +1,122 @@
+id,environmental,subtopics,energy,stance,disaster_weather,concept,outside_codebook,uses_context,reader
+dcpd-DCPD-201300396|u1|s4,False,,True,neutral,False,government role in smart grids and encouraging clean energy,,False,claude
+dcpd-DCPD-201400471|u0|s6,False,,False,none,False,,,False,claude
+dcpd-DCPD-201400493|u23|s45,False,,False,none,False,,,False,claude
+dcpd-DCPD-201500262|u7|s22,False,,False,none,False,,,False,claude
+dcpd-DCPD-201600664|u20|s32,True,land_nature,False,pro_environmental,False,personal attachment to nature and passing it to grandchildren,,True,claude
+dcpd-DCPD-201600568|u11|s31,False,,False,none,False,,,False,claude
+dcpd-DCPD-201700566|u27|s31,False,,False,none,False,,,False,claude
+dcpd-DCPD-201800079|u0|s2,False,,False,none,False,,,False,claude
+dcpd-DCPD-201800075|u0|s9,False,,False,none,False,,,False,claude
+dcpd-DCPD-201900800|u9|s13,False,,False,none,False,,,False,claude
+dcpd-DCPD-202000595|u51|s73,False,,False,none,False,,,False,claude
+dcpd-DCPD-202000428|u259|s265,False,,False,none,False,,,False,claude
+dcpd-DCPD-202100867|u70|s87,False,,True,neutral,False,gasoline prices driven by OPEC supply,,False,claude
+dcpd-DCPD-202200301|u1|s10,False,,False,none,True,,resilient infrastructure against earthquakes and tsunamis,False,claude
+dcpd-DCPD-202200848|u0|s9,False,,False,none,False,,,False,claude
+dcpd-DCPD-202300022|u0|s4,False,,False,none,False,,,False,claude
+dcpd-DCPD-202400290|u0|s7,False,,False,none,False,,,False,claude
+dcpd-DCPD-202400798|u0|s5,False,,False,none,False,,,False,claude
+dcpd-DCPD-202500832|u0|s2,False,,False,none,False,,,False,claude
+dcpd-DCPD-202600281|u16|s19,False,,False,none,False,,,False,claude
+dcpd-DCPD-202600292|u90|s117,False,,False,none,False,,,False,claude
+dcpd-DCPD-201300384|s24,False,,False,none,False,,,False,claude
+dcpd-DCPD-201400487|s0,False,,False,none,False,,,False,claude
+dcpd-DCPD-201400872|s0,False,,False,none,False,,,False,claude
+dcpd-DCPD-201500185|s0,False,,False,none,False,,,False,claude
+dcpd-DCPD-201600621|s5,True,climate,False,pro_environmental,False,working group on climate impacts on national security,,False,claude
+dcpd-DCPD-201600245|s3,False,,False,none,False,,,False,claude
+dcpd-DCPD-201700030|s0,False,,False,none,False,,,False,claude
+dcpd-DCPD-201800838|s5,False,,False,none,False,,,False,claude
+dcpd-DCPD-201800238|s0,False,,False,none,False,,,False,claude
+dcpd-DCPD-201900880|s6,False,,False,none,False,,,False,claude
+dcpd-DCPD-202000772|s5,False,,True,neutral,False,tariffs on imported solar cells and modules,,False,claude
+dcpd-DCPD-202000583|s13,False,,False,none,False,,,False,claude
+dcpd-DCPD-202100834|s29,True,land_nature,False,pro_environmental,False,"monument landscape, archaeology and desert habitat",,False,claude
+dcpd-DCPD-202200697|s2,False,,False,none,False,,,False,claude
+dcpd-DCPD-202200234|s4,False,,False,none,False,,,False,claude
+dcpd-DCPD-202300731|s0,False,,True,neutral,False,clean energy economy for auto manufacturing jobs,,False,claude
+dcpd-DCPD-202401013|s4,False,,False,none,True,,,False,claude
+dcpd-DCPD-202400496|s4,False,,False,none,False,,,False,claude
+dcpd-DCPD-202500115|s9,True,climate,False,anti_environmental,False,revoking an order on climate change and migration,,True,claude
+dcpd-DCPD-202600086|s1,False,,False,none,True,,,False,claude
+dcpd-DCPD-202600226|s4,False,,False,none,False,,,False,claude
+sp500_call_turns|ADM|2013|3.0|t6|s10,False,,False,none,False,,,False,claude
+sp500_call_turns|DUK|2013|4.0|t2|s4,False,,True,neutral,False,retiring a nuclear plant and recovering nuclear and coal unit costs,,False,claude
+sp500_call_turns|VRTX|2014|2.0|t5|s6,False,,False,none,False,,,False,claude
+sp500_call_turns|AXP|2015|2.0|t2|s9,False,,False,none,False,,,False,claude
+sp500_call_turns|RSG|2016|1.0|t3|s6,False,,False,none,False,,"ordinary waste-collection and landfill business (pricing, volumes) with no environmental angle: no counterpart to 'energy' for waste or water industries",False,claude
+sp500_call_turns|HBAN|2016|1.0|t4|s7,False,,False,none,False,,,False,claude
+sp500_call_turns|GLW|2017|2.0|t5|s8,False,,False,none,False,,,False,claude
+sp500_transcripts|ROL|2018.0|1.0|2018-01-24|t5|s11,False,,True,neutral,False,gasoline price increases raising fleet costs,,False,claude
+sp500_call_turns|EL|2018|4.0|t3|s16,False,,False,none,False,,,False,claude
+sp500_call_turns|TGT|2019|2.0|t4|s29,False,,False,none,False,,,False,claude
+sp500_call_turns|ROP|2019|4.0|t3|s9,False,,False,none,False,,,False,claude
+sp500_call_turns|DXC|2021|2.0|t3|s13,False,,False,none,False,,,False,claude
+sp500_call_turns|PANW|2021|2.0|t1|s5,False,,False,none,False,,,False,claude
+sp500_call_turns|FLS|2021|4.0|t3|s10,False,,False,none,False,,,False,claude
+sp500_call_turns|JPM|2022|3.0|t3|s12,False,,False,none,False,,,False,claude
+sp500_call_turns|UNP|2023|1.0|t2|s3,False,,True,neutral,False,rail shipments of LPG and petroleum products,,False,claude
+sp500_call_turns|LII|2023|4.0|t5|s14,False,,False,none,False,,"refrigerant transition (R454B) and heat pump growth as business, climate link unstated",False,claude
+sp500_call_turns|VTR|2024|1.0|t3|s7,False,,False,none,False,,,False,claude
+sp500_call_turns|KR|2024|4.0|t3|s9,False,,False,none,False,,,False,claude
+fool_transcripts|4801|t1|s5,False,,False,none,False,,,False,claude
+fool_transcripts|8073|t0|s9,False,,False,none,False,,,False,claude
+sp500_call_turns|CMI|2013|3.0|t27|s38,False,,False,none,False,,,False,claude
+sp500_call_turns|VLO|2014|3.0|t162|s155,False,,False,none,False,,,False,claude
+sp500_call_turns|CNX|2014|1.0|t48|s57,False,,True,neutral,False,gas hedging and firm pipeline transportation capacity,,True,claude
+sp500_call_turns|AIG|2015|2.0|t74|s80,False,,False,none,False,,,False,claude
+sp500_call_turns|LYB|2016|3.0|t106|s98,False,,True,neutral,False,refinery run rates after an outage; gasoline pipeline explosion,,False,claude
+sp500_transcripts|REG|2016.0|1.0|2016-02-11|t74|s70,False,,False,none,False,,,False,claude
+sp500_call_turns|EXR|2017|3.0|t52|s46,False,,False,none,False,,,False,claude
+sp500_call_turns|HAL|2017|4.0|t23|s28,False,,False,none,False,,,False,claude
+sp500_call_turns|J|2018|3.0|t49|s62,False,,False,none,False,,,False,claude
+sp500_call_turns|VRSK|2019|1.0|t29|s33,False,,False,none,False,,,False,claude
+sp500_call_turns|MNST|2019|4.0|t20|s34,False,,False,none,False,,,False,claude
+sp500_call_turns|ZBH|2019|4.0|t8|s13,False,,False,none,False,,,False,claude
+sp500_call_turns|TEL|2021|4.0|t37|s48,False,,True,neutral,False,electrified powertrains for heavy trucks,,False,claude
+sp500_call_turns|MDLZ|2022|1.0|t70|s80,False,,False,none,False,,,False,claude
+sp500_call_turns|EXR|2022|1.0|t92|s83,False,,False,none,False,,,False,claude
+sp500_call_turns|DOW|2023|1.0|t49|s49,False,,False,none,False,,,False,claude
+sp500_call_turns|MNST|2024|3.0|t8|s26,False,,False,none,False,,,False,claude
+sp500_call_turns|LII|2023|4.0|t73|s75,False,,False,none,False,,,False,claude
+sp500_call_turns|MHK|2025|1.0|t75|s74,False,,False,none,False,,,False,claude
+fool_transcripts|8534|t11|s16,False,,True,neutral,False,deploying cash flow at high oil and gas prices during a conflict,,True,claude
+fool_transcripts|5093|t10|s18,False,,False,none,False,,,False,claude
+sp500_call_turns|OI|2013|3.0|t62|s57,False,,False,none,False,,,False,claude
+sp500_call_turns|GS|2014|3.0|t25|s28,False,,False,none,False,,,False,claude
+sp500_call_turns|LOW|2014|3.0|t31|s42,False,,False,none,False,,,False,claude
+sp500_call_turns|MNST|2015|1.0|t25|s37,False,,False,none,False,,,False,claude
+sp500_call_turns|SWKS|2016|2.0|t13|s13,False,,False,none,False,,,False,claude
+sp500_call_turns|AJG|2015|4.0|t113|s119,False,,False,none,False,,,False,claude
+sp500_transcripts|POOL|2017.0|4.0|2017-10-19|t17|s22,False,,False,none,False,,,False,claude
+sp500_call_turns|LMT|2018|1.0|t39|s41,False,,False,none,False,,,False,claude
+sp500_call_turns|AAPL|2018|3.0|t15|s25,False,,False,none,False,,,False,claude
+sp500_call_turns|COO|2019|2.0|t70|s74,False,,False,none,False,,,False,claude
+sp500_call_turns|TGT|2020|3.0|t25|s56,False,,False,none,False,,,False,claude
+sp500_call_turns|UA|2020|2.0|t59|s71,False,,False,none,False,,,False,claude
+sp500_call_turns|ALB|2020|4.0|t19|s26,False,,True,neutral,False,lithium demand driven by electric vehicle adoption,,False,claude
+sp500_call_turns|ETR|2022|3.0|t66|s71,False,,True,neutral,False,"utility securitization, grid resiliency case and rate plan",,False,claude
+sp500_call_turns|CPT|2021|4.0|t17|s28,False,,False,none,False,,,False,claude
+sp500_call_turns|APA|2023|2.0|t56|s55,False,,True,neutral,False,Permian well performance and drilling inventory,,False,claude
+sp500_call_turns|DTE|2023|4.0|t87|s86,False,,True,neutral,False,power purchase agreement earnings in a resource plan settlement,,False,claude
+sp500_call_turns|NTAP|2025|2.0|t92|s89,False,,False,none,False,,,False,claude
+sp500_call_turns|CTAS|2025|3.0|t13|s15,False,,False,none,False,,,False,claude
+fool_transcripts|5569|t26|s41,False,,False,none,False,,,False,claude
+fool_transcripts|7024|t25|s26,False,,False,none,False,,,False,claude
+rep-b22227ad61|pg67|s182,False,,False,none,False,,,False,claude
+rep-5a12ed7d09|pg40|s95,False,,False,none,False,,,False,claude
+rep-0f8a1f63ad|pg17|s35,False,,False,none,False,,,False,claude
+rep-fe0a083dcc|pg5|s7,False,,False,none,False,,,False,claude
+rep-fc389005f6|pg71|s192,True,waste_toxics_cleanup,False,pro_environmental,False,food rescue program framed around hunger and zero waste,food-waste reduction framed mainly as hunger relief,False,claude
+rep-83a1d5fbdc|pg52|s105,False,,False,none,False,,,False,claude
+rep-84556ec5b3|pg12|s49,True,waste_toxics_cleanup;sustainability_esg,True,pro_environmental,False,ESG goals on energy conservation and food waste reduction,resource efficiency without emissions framing has no home now that efficiency is dropped,False,claude
+rep-15368cf57a|pg17|s41,False,,False,none,False,,,False,claude
+rep-78027e0ba4|pg16|s69,False,,False,none,False,,,False,claude
+rep-cb1bd6495a|pg39|s119,False,,False,none,False,,,False,claude
+rep-c44af51e45|pg30|s68,False,,False,none,False,,,False,claude
+rep-92e6a3e446|pg19|s43,False,,False,none,False,,,False,claude
+rep-7787af0c67|pg10|s22,True,sustainability_esg,False,pro_environmental,False,sustainability plan to protect the planet,,False,claude
+rep-fa85f12be3|pg90|s209,False,,False,none,False,,,False,claude
+rep-c77f7d51c9|pg47|s88,False,,False,none,False,,,False,claude
+rep-de118cc530|pg103|s276,True,climate;waste_toxics_cleanup;sustainability_esg,True,neutral,False,"table of emissions intensity, renewable electricity, carbon credits and waste",,False,claude

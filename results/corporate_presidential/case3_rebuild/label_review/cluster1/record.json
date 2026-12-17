@@ -1,0 +1,78 @@
+{
+ "schema_id": "source-combinations-record/1.0",
+ "step": "chapter2_cluster1_profile",
+ "citability": "exploratory",
+ "script": "scripts/get_chapter2_cluster1_profile.py",
+ "code_commit": "59759c81d74266409a027e914c2b68b1df22899d",
+ "code_dirty": false,
+ "inputs": [
+  {
+   "role": "placed",
+   "path": "results/corporate_presidential/case3_rebuild/cut_exploration/placed.csv.gz",
+   "sha256": "678d52a1c1738cca8bb108b120c49a5403a2943e22b81d7dee3a9edc8cc56f8d",
+   "n_rows": null
+  },
+  {
+   "role": "years",
+   "path": "results/corporate_presidential/case3_rebuild/placement/env_pres_unit_core_centred/placed.csv.gz",
+   "sha256": "762b10ec40263a1ef7c2742874a06bf1222258c8aa5cf8919600e54cf21706d2",
+   "n_rows": null
+  },
+  {
+   "role": "map_sample",
+   "path": "$REAP_DATA/case3_rebuild/speech_map/env_pres_unit_core_centred/sample.parquet",
+   "sha256": "f8ae006f35ef29f5af890c928378e5498699e8340442a3b604ab483a612ba28e",
+   "n_rows": null
+  }
+ ],
+ "outputs": [
+  {
+   "role": "table",
+   "path": "results/corporate_presidential/case3_rebuild/label_review/cluster1/cluster1_reference.csv",
+   "sha256": "be7571d5b0572d1d5ea65dd17c8d34043b42447188b01044876cb6ca32319d8e",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/corporate_presidential/case3_rebuild/label_review/cluster1/cluster1_reference_detail.json",
+   "sha256": "6b2de65a9c66a4b89f816fcbd2ed46de9cf03b16c654f2785b5658cabaedcf53",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/corporate_presidential/case3_rebuild/label_review/cluster1/cluster1_company_by_year.csv",
+   "sha256": "c4bf9476b4435ba7bc43a94b00baaebeb156c48bab5961525e655ef34f80cfc1",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/corporate_presidential/case3_rebuild/label_review/cluster1/cluster1_company_by_term.csv",
+   "sha256": "a9469578eb46fd602dc15d41ae6f683f5e506ad81e73f8535f8f73ce4c44b12c",
+   "n_rows": null
+  }
+ ],
+ "seeds": {},
+ "parameters": {
+  "cluster": 1,
+  "cut": "chapter's k-means at K 12",
+  "rules": {
+   "vote": "kmeans_12__neighbour",
+   "head": "kmeans_12__head"
+  }
+ },
+ "environment": {
+  "python": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "scikit-learn": "1.8.0",
+  "sentence-transformers": "5.4.0",
+  "torch": "2.11.0",
+  "openai": "2.31.0",
+  "pydantic": "2.12.5"
+ },
+ "created_at_utc": "2026-11-26T00:19:17+00:00",
+ "notes": [
+  "Descriptive counts; no draw."
+ ]
+}

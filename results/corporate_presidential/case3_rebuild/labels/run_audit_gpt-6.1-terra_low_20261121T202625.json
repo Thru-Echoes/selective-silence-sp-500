@@ -1,0 +1,25 @@
+{
+ "schema_version": "1.0",
+ "rule": "c3-relevance-v2",
+ "model": "gpt-6.1-terra",
+ "reasoning_effort": "low",
+ "select": "audit",
+ "groups": [],
+ "tiers": [],
+ "batch_size": 40,
+ "workers": 2,
+ "selected": 2800,
+ "already_stored": 0,
+ "labelled": 80,
+ "failed": 0,
+ "requests": 2,
+ "seconds": 23.1,
+ "tokens": {
+  "prompt_tokens": 19727,
+  "completion_tokens": 3533,
+  "reasoning_tokens": 105
+ },
+ "batch_order_position": 35,
+ "finished_at_utc": "2026-11-21T20:26:25+00:00",
+ "code_commit": "537e598524fb8e2db719e39d658db30a6eb6702b"
+}

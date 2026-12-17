@@ -1,0 +1,59 @@
+{
+ "company_id": "DVN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.devonenergy.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://dvnweb-hfhahvbraba9feev.a01.azurefd.net/assets/documents/Sustainability/DVN_2025_SustainabilityReport.pdf",
+    "title": "2025 Sustainability Report — newest available; primarily covers 2024 ([devonenergy.com](https://www.devonenergy.com/about-our-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/470.sar.en.2024.pdf",
+    "title": "2024 Sustainability Report ([investors.devonenergy.com](https://investors.devonenergy.com/investors/press-releases/press-release-details/2024/Devon-Energy-Publishes-2024-Sustainability-Report/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/470.sar.en.2023.pdf",
+    "title": "2023 Sustainability Report ([investors.devonenergy.com](https://investors.devonenergy.com/investors/press-releases/press-release-details/2023/Devon-Energy-Publishes-2023-Sustainability-Report-and-Climate-Change-Assessment-Report/default.aspx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/470.sar.en.2022.pdf",
+    "title": "2022 Sustainability Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/d/NYSE_DVN_2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.devonenergy.com/documents/Sustainability/DVN_2021_SustainabilityReport.pdf",
+    "title": "2021 Sustainability Report ([devonenergy.com](https://www.devonenergy.com/news/2021/Devon-Energy-Announces-the-Release-of-Its-2021-Sustainability-Report))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/470.sar.en.2020.pdf",
+    "title": "2020 Sustainability Report ([sustainabilityreports.com](https://www.sustainabilityreports.com/devon-energy/2020/sustainability-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/470.sar.en.2019.pdf",
+    "title": "2019 Sustainability Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/d/NYSE_DVN_2019.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/5373506/20632015.pdf",
+    "title": "2018 Sustainability Report ([wikirate-production-storage.fra1.cdn.digitaloceanspaces.com](https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/5373506/20632015.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 76302,
+  "output_tokens": 3020,
+  "web_search_calls": 10
+ },
+ "seconds": 79.7,
+ "error": "",
+ "at": "2026-11-19T06:24:01+00:00"
+}

@@ -1,0 +1,24 @@
+{
+ "company_id": "FBIN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.fbin.com/corporate-responsibility/reporting/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.fbin.com/app/uploads/2023/06/2022-FBIN-ESG-Report.pdf",
+    "title": "2022 ESG Report ([fbin.com](https://www.fbin.com/app/uploads/2023/06/2022-FBIN-ESG-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 82271,
+  "output_tokens": 2227,
+  "web_search_calls": 14
+ },
+ "seconds": 73.2,
+ "error": "",
+ "at": "2026-11-19T16:48:36+00:00"
+}

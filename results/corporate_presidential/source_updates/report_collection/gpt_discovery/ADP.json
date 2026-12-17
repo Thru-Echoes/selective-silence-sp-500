@@ -1,0 +1,49 @@
+{
+ "company_id": "ADP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.adp.com/csr/our-csr-report/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://investors.adp.com/files/doc_downloads/adp-2025-corporate-responsibility-report.pdf",
+    "title": "Our Corporate Responsibility: Leadership by Design — July 2024–June 2025; issued November 2025; newest report found. ([investors.adp.com](https://investors.adp.com/files/doc_downloads/adp-2025-corporate-responsibility-report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://sustainability-iat.adp.com/pdf/ADP-2023-Corporate-Responsibility-Report.pdf",
+    "title": "Global Corporate Social Responsibility Report: The Power of People — July 2022–June 2023; issued May 2024. ([sustainability-iat.adp.com](https://sustainability-iat.adp.com/pdf/ADP-2023-Corporate-Responsibility-Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://pt.scribd.com/document/602870390/Adp-2021-Csr-Report",
+    "title": "Global Corporate Social Responsibility Report: Creating a Sustainable Future — FY2021; issued March 2022. Third-party report viewer. ([sustainabilityreports.com](https://www.sustainabilityreports.com/automatic-data-processing/2022/global-corporate-social-responsibility-report))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sustainabilityreports.com/automatic-data-processing/2020/global-corporate-social-responsibility-report",
+    "title": "Global Corporate Social Responsibility Report — July 2019–June 2020; issued November 2020. Third-party download page. ([sustainabilityreports.com](https://www.sustainabilityreports.com/automatic-data-processing/2020/global-corporate-social-responsibility-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.truevaluemetrics.org/DBpdfs/Companies/ADP/ADP-2019-Nov-Corporate-Responsibility-Report.pdf",
+    "title": "Global Corporate Social Responsibility Report: Innovating a Better Way to Work — FY2019; issued November 2019. Third-party PDF. ([sustainabilityreports.com](https://www.sustainabilityreports.com/automatic-data-processing/2019/global-corporate-social-responsibility-report))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.adp.com/-/media/USA-2015/About%20ADP/Corporate%20Social%20Responsibility/ADP%20Corporate%20Social%20Responsibility%20Report_February%202018.ashx?hash=009E37F1033D5E6EE17D67AFB5458436A06BED39&la=en",
+    "title": "Corporate Social Responsibility Report — includes FY2017 information; issued February 2018. ([adp.com](https://www.adp.com/-/media/USA-2015/About%20ADP/Corporate%20Social%20Responsibility/ADP%20Corporate%20Social%20Responsibility%20Report_February%202018.ashx?hash=009E37F1033D5E6EE17D67AFB5458436A06BED39&la=en))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 75507,
+  "output_tokens": 2155,
+  "web_search_calls": 9
+ },
+ "seconds": 50.0,
+ "error": "",
+ "at": "2026-11-19T07:30:52+00:00"
+}

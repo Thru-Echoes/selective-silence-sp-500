@@ -1,0 +1,39 @@
+{
+  "method": "reap",
+  "description": "Average pairwise distance matrices, then project via UMAP (our method)",
+  "n_seeds": 30,
+  "runtime_seconds": 140.85757437488064,
+  "peak_memory_mb": 126.20444679260254,
+  "consensus": {
+    "k": 13,
+    "silhouette_cell_D": 0.7565779936295337,
+    "trustworthiness": 0.9344237028597269,
+    "continuity": 0.8812519967820533,
+    "davies_bouldin": 0.24237868271184332,
+    "calinski_harabasz": 5460.566566972706
+  },
+  "headline_summary": {
+    "silhouette": 0.7565779936295337,
+    "silhouette_std": 0.0,
+    "trustworthiness": 0.9344237028597269,
+    "trustworthiness_std": 0.0,
+    "best_k": 13,
+    "best_k_std": 0.0
+  },
+  "s2s_summary": {
+    "ari_mean": 0.8175881192161263,
+    "ari_std": 0.08673903932536599,
+    "ami_mean": 0.8599652905641902,
+    "ami_std": 0.051827530378207684,
+    "nmi_mean": 0.8610133848221412,
+    "nmi_std": 0.05157074317823228
+  },
+  "s2c_summary": {
+    "ari_mean": 0.7146583218870369,
+    "ari_std": 0.029548024370656914,
+    "ami_mean": 0.7940287731977596,
+    "ami_std": 0.018005765310888214,
+    "nmi_mean": 0.7963924109370434,
+    "nmi_std": 0.017764035171392124
+  }
+}

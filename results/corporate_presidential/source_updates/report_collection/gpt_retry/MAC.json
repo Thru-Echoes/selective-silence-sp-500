@@ -1,0 +1,22 @@
+{
+ "company_id": "MAC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://assets.macerichepicenter.com/FileManager/Corporate/PageContent/Sustainability/MAC_SustainabilityReportComps_LowRes_2017_Final_R2.pdf",
+    "title": "Macerich 2017 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 78386,
+  "output_tokens": 1718,
+  "web_search_calls": 11
+ },
+ "seconds": 55.9,
+ "error": "",
+ "at": "2026-11-19T10:09:50+00:00"
+}

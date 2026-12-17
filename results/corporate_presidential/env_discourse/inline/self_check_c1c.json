@@ -1,0 +1,296 @@
+{
+ "check": "same-coder re-code c1c",
+ "passages": 64,
+ "drawn": "64 call passages, 16 per presidential term, not in earlier re-codes, salted hash order (salt recode-c1c); the coder saw no term",
+ "agreement_by_field": {
+  "env_role": 0.797,
+  "specificity": 0.453,
+  "time_frame": 0.75,
+  "target_year": 0.984,
+  "verifiability": 0.984,
+  "framing": 0.75,
+  "hedging": 0.953,
+  "agency": 0.672,
+  "climate_vocabulary": 0.859,
+  "label": 1.0,
+  "policy_reference": 0.922,
+  "policy_stance": 0.969,
+  "fossil_framing": 0.891,
+  "claim_cues": 0.953,
+  "tone": 0.859,
+  "tradeoff_acknowledged": 0.922,
+  "recast_as_efficiency": 0.781,
+  "analyst_move": 0.938
+ },
+ "kappa_by_field": {
+  "env_role": 0.679,
+  "specificity": 0.36,
+  "time_frame": 0.623,
+  "target_year": 0.66,
+  "verifiability": 0.661,
+  "framing": 0.703,
+  "hedging": 0.743,
+  "agency": 0.483,
+  "climate_vocabulary": 0.704,
+  "label": 1.0,
+  "policy_reference": 0.836,
+  "policy_stance": 0.933,
+  "fossil_framing": 0.701,
+  "claim_cues": 0.75,
+  "tone": 0.691,
+  "tradeoff_acknowledged": 0.572,
+  "recast_as_efficiency": 0.053,
+  "analyst_move": 0.846
+ },
+ "disagreements_by_field": {
+  "env_role": 13,
+  "specificity": 35,
+  "time_frame": 16,
+  "target_year": 1,
+  "verifiability": 1,
+  "framing": 16,
+  "hedging": 3,
+  "agency": 21,
+  "climate_vocabulary": 9,
+  "label": 0,
+  "policy_reference": 5,
+  "policy_stance": 2,
+  "fossil_framing": 7,
+  "claim_cues": 3,
+  "tone": 9,
+  "tradeoff_acknowledged": 5,
+  "recast_as_efficiency": 14,
+  "analyst_move": 4
+ },
+ "changes_by_field": {
+  "env_role": {
+   "one_value_among_several -> passing": 4,
+   "passing -> one_value_among_several": 4,
+   "central -> passing": 2,
+   "central -> one_value_among_several": 2,
+   "passing -> central": 1
+  },
+  "specificity": {
+   "none -> description_only": 18,
+   "named_action -> description_only": 8,
+   "quantified -> description_only": 2,
+   "general_commitment -> description_only": 2,
+   "named_action -> quantified": 2,
+   "none -> quantified": 2,
+   "general_commitment -> value_statement": 1
+  },
+  "time_frame": {
+   "aspiration_undated -> future_target": 3,
+   "future_target -> current_action": 3,
+   "current_action -> future_target": 3,
+   "current_action -> past_result": 3,
+   "none -> future_target": 1,
+   "aspiration_undated -> current_action": 1,
+   "past_result -> current_action": 1,
+   "past_result -> future_target": 1
+  },
+  "target_year": {
+   "2045 -> None": 1
+  },
+  "verifiability": {
+   "none -> external_standard_or_rating": 1
+  },
+  "framing": {
+   "growth_opportunity -> growth_opportunity|risk": 2,
+   "growth_opportunity|regulation_compliance -> growth_opportunity|reliability_affordability": 1,
+   "customer_demand|growth_opportunity|reliability_affordability -> customer_demand|reliability_affordability": 1,
+   "energy_security|reliability_affordability -> energy_security|regulation_compliance|reliability_affordability": 1,
+   "regulation_compliance -> regulation_compliance|risk": 1,
+   "growth_opportunity -> growth_opportunity|stewardship_moral": 1,
+   "growth_opportunity -> growth_opportunity|investor_demand": 1,
+   "reliability_affordability -> energy_security|reliability_affordability": 1,
+   "regulation_compliance -> cost_or_savings|regulation_compliance": 1,
+   "regulation_compliance -> growth_opportunity|regulation_compliance": 1,
+   "cost_or_savings|regulation_compliance -> cost_or_savings|energy_security": 1,
+   "customer_demand|growth_opportunity -> cost_or_savings|growth_opportunity": 1,
+   "growth_opportunity -> none": 1,
+   "growth_opportunity -> customer_demand": 1,
+   "reliability_affordability -> customer_demand": 1
+  },
+  "hedging": {
+   "none -> some": 2,
+   "some -> none": 1
+  },
+  "agency": {
+   "none -> company_acts": 10,
+   "none -> external_forces_drive": 8,
+   "external_forces_drive -> company_acts": 2,
+   "company_enables_others -> company_acts": 1
+  },
+  "climate_vocabulary": {
+   "none -> technical_carbon": 4,
+   "none -> euphemistic": 2,
+   "technical_carbon -> euphemistic": 1,
+   "technical_carbon -> none": 1,
+   "euphemistic -> technical_carbon": 1
+  },
+  "label": {},
+  "policy_reference": {
+   "named_law_or_rule -> generic_regulation": 3,
+   "international_agreement -> named_law_or_rule": 1,
+   "administration_or_president -> generic_regulation": 1
+  },
+  "policy_stance": {
+   "adaptive -> neutral": 1,
+   "critical -> neutral": 1
+  },
+  "fossil_framing": {
+   "bridge_or_cleaner_fossil -> none": 3,
+   "continued_reliance -> none": 2,
+   "continued_reliance -> transition_away": 1,
+   "bridge_or_cleaner_fossil -> continued_reliance": 1
+  },
+  "claim_cues": {
+   "vague_unverifiable_claim -> none": 3
+  },
+  "tone": {
+   "informational -> promotional": 4,
+   "promotional -> informational": 2,
+   "critical -> informational": 1,
+   "defensive -> informational": 1,
+   "promotional -> defensive": 1
+  },
+  "tradeoff_acknowledged": {
+   "True -> False": 3,
+   "False -> True": 2
+  },
+  "recast_as_efficiency": {
+   "True -> False": 12,
+   "False -> True": 2
+  },
+  "analyst_move": {
+   "clarify -> opportunity": 2,
+   "opportunity -> clarify": 1,
+   "challenge -> clarify": 1
+  }
+ },
+ "headline_shares_by_term": {
+  "biden": {
+   "passages": {
+    "original": 16.0,
+    "recode": 16.0
+   },
+   "central": {
+    "original": 0.562,
+    "recode": 0.5
+   },
+   "passing_or_boilerplate": {
+    "original": 0.125,
+    "recode": 0.188
+   },
+   "recast_as_efficiency": {
+    "original": 0.125,
+    "recode": 0.125
+   },
+   "esg_or_sustainability_label": {
+    "original": 0.312,
+    "recode": 0.312
+   },
+   "climate_or_carbon_words": {
+    "original": 0.312,
+    "recode": 0.375
+   },
+   "promotional": {
+    "original": 0.375,
+    "recode": 0.5
+   }
+  },
+  "obama": {
+   "passages": {
+    "original": 16.0,
+    "recode": 16.0
+   },
+   "central": {
+    "original": 0.375,
+    "recode": 0.312
+   },
+   "passing_or_boilerplate": {
+    "original": 0.5,
+    "recode": 0.438
+   },
+   "recast_as_efficiency": {
+    "original": 0.312,
+    "recode": 0.0
+   },
+   "esg_or_sustainability_label": {
+    "original": 0.062,
+    "recode": 0.062
+   },
+   "climate_or_carbon_words": {
+    "original": 0.125,
+    "recode": 0.188
+   },
+   "promotional": {
+    "original": 0.188,
+    "recode": 0.188
+   }
+  },
+  "trump_1": {
+   "passages": {
+    "original": 16.0,
+    "recode": 16.0
+   },
+   "central": {
+    "original": 0.688,
+    "recode": 0.688
+   },
+   "passing_or_boilerplate": {
+    "original": 0.188,
+    "recode": 0.188
+   },
+   "recast_as_efficiency": {
+    "original": 0.25,
+    "recode": 0.0
+   },
+   "esg_or_sustainability_label": {
+    "original": 0.125,
+    "recode": 0.125
+   },
+   "climate_or_carbon_words": {
+    "original": 0.062,
+    "recode": 0.125
+   },
+   "promotional": {
+    "original": 0.375,
+    "recode": 0.375
+   }
+  },
+  "trump_2": {
+   "passages": {
+    "original": 16.0,
+    "recode": 16.0
+   },
+   "central": {
+    "original": 0.375,
+    "recode": 0.312
+   },
+   "passing_or_boilerplate": {
+    "original": 0.375,
+    "recode": 0.438
+   },
+   "recast_as_efficiency": {
+    "original": 0.125,
+    "recode": 0.062
+   },
+   "esg_or_sustainability_label": {
+    "original": 0.25,
+    "recode": 0.25
+   },
+   "climate_or_carbon_words": {
+    "original": 0.188,
+    "recode": 0.188
+   },
+   "promotional": {
+    "original": 0.25,
+    "recode": 0.188
+   }
+  }
+ },
+ "overall": 0.858,
+ "caveat": "same coder after a context reset, without reading the original codes; still one coder, so this checks consistency, not reliability"
+}

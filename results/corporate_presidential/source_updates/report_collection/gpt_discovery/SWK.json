@@ -1,0 +1,44 @@
+{
+ "company_id": "SWK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.stanleyblackanddecker.com/impact/governance"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.stanleyblackanddecker.com/sites/default/files/2026-07/2025_sbd_impact_report_0.pdf",
+    "title": "2025 Impact Report: Operating with Discipline — newest available ([stanleyblackanddecker.com](https://www.stanleyblackanddecker.com/sites/default/files/2026-07/2025_sbd_impact_report_0.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.stanleyblackanddecker.com/sites/default/files/2025-08/2024_sbd_impact_report.pdf",
+    "title": "2024 Impact Report: Built for Sustainable Growth ([stanleyblackanddecker.com](https://www.stanleyblackanddecker.com/sites/default/files/2025-08/2024_sbd_impact_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.stanleyblackanddecker.com/sites/default/files/2025-01/2023_sbd_impact_report.pdf",
+    "title": "2023 Impact Report: Optimizing for Sustainable Performance ([stanleyblackanddecker.com](https://www.stanleyblackanddecker.com/sites/default/files/2025-01/2023_sbd_impact_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.stanleyblackanddecker.com/sites/default/files/2023-09/2022_sbd_esg_report.pdf",
+    "title": "2022 ESG Report: Focused on Impact ([stanleyblackanddecker.com](https://www.stanleyblackanddecker.com/sites/default/files/2023-09/2022_sbd_esg_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.stanleyblackanddecker.com/sites/default/files/2022-07/2021_esg_report.pdf",
+    "title": "2021 ESG Report: Growth With Purpose ([stanleyblackanddecker.com](https://www.stanleyblackanddecker.com/sites/default/files/2022-07/2021_esg_report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 43742,
+  "output_tokens": 1461,
+  "web_search_calls": 6
+ },
+ "seconds": 31.8,
+ "error": "",
+ "at": "2026-11-19T06:40:19+00:00"
+}

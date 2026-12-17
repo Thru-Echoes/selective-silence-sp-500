@@ -1,0 +1,69 @@
+{
+ "company_id": "BDX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.bd.com/en-us/about-bd/esg/transparency"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_Sustainability-Performance-Update-2015_EN.pdf",
+    "title": "2015 Sustainability Performance Update ([bd.com](https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_Sustainability-Performance-Update-2015_EN.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_Sustainability-Report-2016_EN.pdf",
+    "title": "2016 Sustainability Report ([bd.com](https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_Sustainability-Report-2016_EN.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_Sustainability-Performance-Update-2017_EN.pdf",
+    "title": "2017 Sustainability Performance Update ([bd.com](https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_Sustainability-Performance-Update-2017_EN.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_Sustainability-report-2019_EN1.pdf",
+    "title": "FY 2019 Sustainability Report ([bd.com](https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_Sustainability-report-2019_EN1.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_Sustainability-report-2020_EN2.pdf",
+    "title": "FY 2020 Sustainability Report ([bd.com](https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_Sustainability-report-2020_EN2.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_2021_ESG_Report.pdf",
+    "title": "BD 2021 ESG Report ([bd.com](https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_2021_ESG_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.bd.com/content/dam/bd-assets/bd-com/ga-assets/en-sea/document/policy/ethics-and-compliance/BD_ESG-Report_2022_EN.pdf",
+    "title": "FY 2022 Environmental, Social and Governance Report ([bd.com](https://www.bd.com/content/dam/bd-assets/bd-com/ga-assets/en-sea/document/policy/ethics-and-compliance/BD_ESG-Report_2022_EN.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/ethics-and-compliance/report/bd-2023-corporate-sustainability-report.pdf",
+    "title": "FY 2023 Corporate Sustainability Report, reissued November 2024 ([bd.com](https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/ethics-and-compliance/report/bd-2023-corporate-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/bd-sustainability-report-2024.pdf",
+    "title": "FY 2024 Corporate Sustainability Report ([bd.com](https://www.bd.com/content/dam/bd-assets/bd-com/emea-assets/en-uk/document/policy/Signed-BD-Carbon-Reduction-Plan.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/bd-sustainability-report-2025.pdf",
+    "title": "FY 2025 Corporate Sustainability Report ([bd.com](https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/bd-sustainability-report-2025.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 58916,
+  "output_tokens": 2324,
+  "web_search_calls": 8
+ },
+ "seconds": 53.7,
+ "error": "",
+ "at": "2026-11-19T16:41:59+00:00"
+}

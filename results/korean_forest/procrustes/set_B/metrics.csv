@@ -1,0 +1,2 @@
+method,trustworthiness,trustworthiness_std,silhouette,silhouette_std,best_k,best_k_std,seed_to_seed_ari_mean,seed_to_seed_ari_std,seed_to_consensus_ari_mean,n_seeds,runtime_seconds
+procrustes,0.9157705365755879,0.0,0.40982696413993835,0.0,30,0.0,0.662609047563455,0.14581730027515336,0.6881110651256318,30,7.887040999950841

@@ -1,0 +1,106 @@
+{
+ "status": "second-coder check of the passage codes (check 1); EXPLORATORY until reviewed",
+ "filled_workbook_sha256": "9cf6da75a087036c4abfe67d853af852bd890781cd9cb9c2567c7d3b71c1afcf",
+ "coded_by": "a human coder working independently (Oliver's report, 2026-11-24)",
+ "passages": 208,
+ "compared_with": "results/corporate_presidential/env_discourse/inline/codes_v12.csv",
+ "outcomes": {
+  "label": {
+   "agreement": 0.957,
+   "kappa": 0.891,
+   "share_human": 0.293,
+   "share_claude": 0.25
+  },
+  "climate_or_carbon": {
+   "agreement": 0.938,
+   "kappa": 0.797,
+   "share_human": 0.197,
+   "share_claude": 0.183
+  },
+  "explicit_climate": {
+   "agreement": 0.976,
+   "kappa": 0.724,
+   "share_human": 0.043,
+   "share_claude": 0.048
+  },
+  "central": {
+   "agreement": 0.88,
+   "kappa": 0.739,
+   "share_human": 0.308,
+   "share_claude": 0.399
+  },
+  "passing_or_boilerplate": {
+   "agreement": 0.861,
+   "kappa": 0.723,
+   "share_human": 0.514,
+   "share_claude": 0.404
+  },
+  "policy_reference": {
+   "agreement": 0.966,
+   "kappa": 0.918,
+   "share_human": 0.288,
+   "share_claude": 0.293
+  },
+  "any_anchor": {
+   "agreement": 0.99,
+   "kappa": 0.957,
+   "share_human": 0.135,
+   "share_claude": 0.125
+  },
+  "promotional": {
+   "agreement": 0.904,
+   "kappa": 0.786,
+   "share_human": 0.375,
+   "share_claude": 0.298
+  },
+  "claim_cue": {
+   "agreement": 0.976,
+   "kappa": 0.87,
+   "share_human": 0.111,
+   "share_claude": 0.096
+  },
+  "recast_as_efficiency": {
+   "agreement": 0.966,
+   "kappa": 0.703,
+   "share_human": 0.072,
+   "share_claude": 0.048
+  }
+ },
+ "env_role_claude_by_human": {
+  "boilerplate": {
+   "boilerplate": 1,
+   "central": 0,
+   "no_environmental_content": 0,
+   "one_value_among_several": 0,
+   "passing": 0
+  },
+  "central": {
+   "boilerplate": 0,
+   "central": 61,
+   "no_environmental_content": 0,
+   "one_value_among_several": 2,
+   "passing": 20
+  },
+  "no_environmental_content": {
+   "boilerplate": 0,
+   "central": 0,
+   "no_environmental_content": 2,
+   "one_value_among_several": 0,
+   "passing": 0
+  },
+  "one_value_among_several": {
+   "boilerplate": 0,
+   "central": 3,
+   "no_environmental_content": 0,
+   "one_value_among_several": 30,
+   "passing": 6
+  },
+  "passing": {
+   "boilerplate": 1,
+   "central": 0,
+   "no_environmental_content": 0,
+   "one_value_among_several": 3,
+   "passing": 79
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "company_id": "CBOE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cboe.com/about/corporate-stewardship"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://cdn.cboe.com/resources/aboutcboe/Cboe_ESG_Report_2019.pdf",
+    "title": "2019 Cboe Global Markets ESG Report — 2018 environmental data; also includes 2017 and partial 2019 information. ([cdn.cboe.com](https://cdn.cboe.com/resources/aboutcboe/cboe-esg-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 39060,
+  "output_tokens": 1782,
+  "web_search_calls": 6
+ },
+ "seconds": 40.6,
+ "error": "",
+ "at": "2026-11-19T10:13:43+00:00"
+}

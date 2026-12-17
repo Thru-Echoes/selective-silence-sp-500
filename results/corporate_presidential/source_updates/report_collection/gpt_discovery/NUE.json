@@ -1,0 +1,55 @@
+{
+ "company_id": "NUE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://nucor.com/resources/documents/",
+   "https://nucor.com/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://indd.adobe.com/view/cc4a577c-36f1-4ae0-a823-7e9f3f547ca5",
+    "title": "2025 Corporate Sustainability Report — newest available; Nucor-linked viewer, not a direct PDF ([nucor.com](https://nucor.com/resources/documents/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://downloads.ctfassets.net/aax1cfbwhqog/1sjMqwvmB35fkCkKEzKFpi/f0daf98fed1096251b31909841f8022c/2024_Sustainability_Report.pdf",
+    "title": "2024 Corporate Sustainability Report ([downloads.ctfassets.net](https://downloads.ctfassets.net/aax1cfbwhqog/1sjMqwvmB35fkCkKEzKFpi/f0daf98fed1096251b31909841f8022c/2024_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://indd.adobe.com/view/publication/6361ad20-51f5-466c-8903-4a1ce6ef2868/holr/publication-web-resources/pdf/2023_Sustainability_Report.pdf",
+    "title": "2023 Corporate Social Responsibility Report ([indd.adobe.com](https://indd.adobe.com/view/publication/6361ad20-51f5-466c-8903-4a1ce6ef2868/holr/publication-web-resources/pdf/2023_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.nucortubular.com/wp-content/uploads/2023/08/2022_Sustainability_Report.pdf",
+    "title": "2022 Corporate Social Responsibility Report ([nucortubular.com](https://www.nucortubular.com/wp-content/uploads/2023/08/2022_Sustainability_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://nucortubular.com/wp-content/uploads/2022/09/2021-Sustainability-Report-compressed.pdf",
+    "title": "2021 Corporate Social Responsibility Report ([nucortubular.com](https://nucortubular.com/wp-content/uploads/2022/09/2021-Sustainability-Report-compressed.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.nucortubular.com/wp-content/uploads/2020/11/2020_SR_DIGITAL_Reduced.pdf",
+    "title": "2020 Sustainability Report — covers calendar years 2018 and 2019 ([nucortubular.com](https://www.nucortubular.com/wp-content/uploads/2020/11/2020_SR_DIGITAL_Reduced.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://downloads.ctfassets.net/82pm4xe3l9lt/1ZSUq3D5mIkUCoW0G8QaO6/e8bc34f29cbf9070eb6704620e26bdfb/2017_Sustainability_Report.pdf",
+    "title": "2017 Sustainability Report ([downloads.ctfassets.net](https://downloads.ctfassets.net/82pm4xe3l9lt/1ZSUq3D5mIkUCoW0G8QaO6/e8bc34f29cbf9070eb6704620e26bdfb/2017_Sustainability_Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 79885,
+  "output_tokens": 2500,
+  "web_search_calls": 10
+ },
+ "seconds": 62.4,
+ "error": "",
+ "at": "2026-11-19T06:21:52+00:00"
+}

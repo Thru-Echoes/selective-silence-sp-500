@@ -1,0 +1,25 @@
+{
+ "company_id": "MKTX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.marketaxess.com/sustainability",
+   "https://investor.marketaxess.com/governance/governance-documents/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://www.marketaxess.com/explore/_pfcdn/assets/11002/contents/614876/b909c93c-720a-4a40-8448-b182182b4a91.pdf",
+    "title": "2023 ESG Report ([marketaxess.com](https://www.marketaxess.com/explore/_pfcdn/assets/11002/contents/614876/b909c93c-720a-4a40-8448-b182182b4a91.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29637,
+  "output_tokens": 728,
+  "web_search_calls": 3
+ },
+ "seconds": 17.3,
+ "error": "",
+ "at": "2026-11-19T10:38:39+00:00"
+}

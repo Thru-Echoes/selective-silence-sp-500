@@ -1,0 +1,61 @@
+id,environmental,subtopics,energy,stance,disaster_weather,concept,outside_codebook,uses_context,reader
+dcpd-DCPD-201300396|u1|s4,False,,True,neutral,False,Government support for smart grids and clean energy development,,False,sol
+dcpd-DCPD-201400820|u23|s51,True,climate;regulation_compliance,True,neutral,False,"Keystone XL review weighing jobs, fuel prices, and climate impacts",,True,sol
+dcpd-DCPD-201500262|u7|s22,False,,False,none,False,,,False,sol
+dcpd-DCPD-201600664|u20|s32,True,land_nature,False,pro_environmental,False,Conserving natural places for future generations,Family traditions and cultural attachment as motivations for conservation,True,sol
+dcpd-DCPD-201700879|u1|s7,True,land_nature;environmental_justice;regulation_compliance,False,anti_environmental,False,Opposition to monument restrictions and calls for local control,,False,sol
+dcpd-DCPD-201700805|u4|s7,False,,False,none,False,,,False,sol
+dcpd-DCPD-201800079|u0|s2,False,,False,none,False,,,False,sol
+dcpd-DCPD-202100867|u70|s87,False,,True,neutral,False,Gasoline prices attributed to OPEC supply restraint,,False,sol
+dcpd-DCPD-202200706|u0|s0,False,,False,none,False,,,False,sol
+dcpd-DCPD-202300728|u2|s17,False,,False,none,True,,,False,sol
+dcpd-DCPD-201500034|s3,True,climate;regulation_compliance,False,neutral,False,Infrastructure environmental review and climate resilience assessment,,False,sol
+dcpd-DCPD-201700204|s14,True,climate;air;land_nature;regulation_compliance,True,anti_environmental,False,Review for possible rollback of oil and gas environmental rules,,False,sol
+dcpd-DCPD-202000487|s12,False,,False,none,False,,,False,sol
+dcpd-DCPD-202000583|s13,False,,False,none,False,,,False,sol
+dcpd-DCPD-202100813|s1,False,,False,none,False,,,False,sol
+dcpd-DCPD-202100834|s29,True,land_nature,False,neutral,False,Wildlife and riparian habitat in the Bears Ears landscape,Archaeological and cultural resources on conservation lands,False,sol
+dcpd-DCPD-202300731|s0,True,climate,True,pro_environmental,False,Clean energy transition funding for auto plants and union jobs,"Job retention, wage quality, and worker priority during the energy transition",False,sol
+dcpd-DCPD-202400496|s4,False,,False,none,False,,,False,sol
+dcpd-DCPD-202500115|s9,False,,False,none,False,,,False,sol
+dcpd-DCPD-202600612|s1,True,water;land_nature;regulation_compliance,False,anti_environmental,False,Chesapeake Bay protection order revocation despite reported restoration progress,,False,sol
+sp500_call_turns|DUK|2013|4.0|t2|s4,False,,True,neutral,False,"Nuclear plant retirement, cost recovery, and generating fleet performance",,False,sol
+sp500_call_turns|OKE|2016|4.0|t6|s12,False,,True,neutral,False,Natural gas pipeline expansion and proposed takeaway capacity,,False,sol
+sp500_call_turns|GLW|2017|2.0|t5|s8,False,,False,none,False,,,False,sol
+sp500_call_turns|BR|2017|3.0|t5|s13,False,,False,none,False,,,False,sol
+sp500_transcripts|ROL|2018.0|1.0|2018-01-24|t5|s11,False,,True,neutral,False,Rising gasoline prices increase fleet expenses,,False,sol
+sp500_call_turns|NOV|2018|1.0|t5|s18,True,water;sustainability_esg,True,pro_environmental,False,Subsea seawater treatment marketed for more sustainable offshore operations,,False,sol
+sp500_call_turns|FMC|2020|3.0|t2|s5,False,,False,none,False,,Seasonal weather delays planting and affects agricultural inventories,False,sol
+sp500_call_turns|SMCI|2022|3.0|t3|s9,False,,False,none,False,,,False,sol
+sp500_call_turns|JPM|2022|3.0|t3|s12,False,,False,none,False,,,False,sol
+sp500_call_turns|UNP|2023|1.0|t2|s3,False,,True,neutral,False,Rail shipments of petroleum products and fuel surcharge revenue,,False,sol
+sp500_call_turns|CNX|2014|1.0|t48|s57,False,,True,neutral,False,"Natural gas hedging, transportation capacity, and geographic price arbitrage",,True,sol
+sp500_call_turns|KEY|2015|1.0|t125|s117,False,,True,neutral,False,Energy client financing and lender exposure after a price shock,,True,sol
+sp500_call_turns|LYB|2016|3.0|t106|s98,False,,True,neutral,False,Refinery throughput recovery after a power outage,Industrial disruptions and operational resilience without reported environmental harm,False,sol
+sp500_call_turns|APD|2017|4.0|t26|s39,False,,False,none,False,,,False,sol
+sp500_call_turns|OXY|2018|1.0|t22|s27,False,,True,neutral,False,Flexible oil and gas field development and well execution,,True,sol
+sp500_call_turns|J|2018|3.0|t49|s62,False,,False,none,False,,,False,sol
+sp500_call_turns|ES|2019|4.0|t25|s43,False,,True,neutral,False,Offshore wind construction contingencies and expected equity returns,,True,sol
+sp500_call_turns|TEL|2021|4.0|t37|s48,False,,True,neutral,False,High-voltage components for electrified heavy trucks,,False,sol
+sp500_call_turns|MS|2022|2.0|t28|s36,False,,False,none,False,,,False,sol
+sp500_call_turns|EXR|2022|1.0|t92|s83,False,,False,none,False,,,False,sol
+sp500_call_turns|BWA|2012|4.0|t17|s25,False,,True,neutral,False,Fuel economy testing and its effect on vehicle technology value,,False,sol
+sp500_call_turns|CAT|2014|1.0|t25|s29,False,,True,neutral,False,Rising U.S. coal output and potential demand for equipment parts,,False,sol
+sp500_call_turns|RF|2017|3.0|t75|s78,False,,False,none,False,,,False,sol
+sp500_transcripts|POOL|2017.0|4.0|2017-10-19|t17|s22,False,,False,none,False,,,False,sol
+sp500_call_turns|COO|2019|2.0|t70|s74,False,,False,none,False,,,False,sol
+sp500_call_turns|ALB|2020|4.0|t19|s26,False,,True,neutral,False,Electric vehicle battery demand and the lithium feedstock mix,,False,sol
+sp500_call_turns|SBAC|2020|4.0|t15|s14,False,,False,none,False,,,False,sol
+sp500_call_turns|APA|2023|2.0|t56|s55,False,,True,neutral,False,Permian oil well performance and remaining drilling inventory,,False,sol
+sp500_call_turns|DTE|2023|4.0|t87|s86,False,,True,neutral,False,Power purchase agreement compensation and timing of utility earnings,,False,sol
+sp500_call_turns|XYL|2024|2.0|t12|s18,True,waste_toxics_cleanup;regulation_compliance,False,neutral,False,Effects of overturning Chevron deference on federal PFAS cleanup,,False,sol
+rep-b0655db9d2|pg22|s43,False,,False,none,False,,,False,sol
+rep-ac80cb12ee|pg37|s103,True,sustainability_esg,False,neutral,False,External assurance scope for mining sustainability disclosures,,False,sol
+rep-fc389005f6|pg71|s192,True,waste_toxics_cleanup,False,pro_environmental,False,Food rescue donations to prevent food waste,,False,sol
+rep-84556ec5b3|pg12|s49,True,sustainability_esg;waste_toxics_cleanup,True,pro_environmental,False,"Sustainability participation, energy conservation training, and food waste reduction goals",,False,sol
+rep-d6c90cc5b2|pg55|s144,False,,False,none,False,,,False,sol
+rep-b4fa479e25|pg75|s160,True,waste_toxics_cleanup;regulation_compliance,False,pro_environmental,False,"Product chemical stewardship, supplier material compliance, and device recycling",,False,sol
+rep-c44af51e45|pg30|s68,False,,False,none,False,,,False,sol
+rep-7787af0c67|pg10|s22,True,sustainability_esg,False,pro_environmental,False,Environmental protection as a stated corporate sustainability goal,,False,sol
+rep-fa85f12be3|pg90|s209,False,,False,none,False,,,False,sol
+rep-1a22f28509|pg42|s94,True,climate,False,neutral,False,Verifier qualifications for auditing greenhouse gas emissions data,,False,sol

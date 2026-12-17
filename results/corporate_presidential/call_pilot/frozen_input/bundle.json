@@ -1,0 +1,131 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "P3",
+  "run_id": "corporate_presidential/call_pilot/frozen_input",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "b52571cee18132d7a5b86bf44954e9204854c1c6",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "pool_outside_repository",
+      "path": "reap_data:call_pilot/input_pool/pool.jsonl",
+      "sha256": "8e1da25e47c30ab28f269fc0afee1eef79ba1f48a1beffd6986dcccf97d7abfa",
+      "n_rows": 26132
+    },
+    {
+      "role": "relevance_labels",
+      "path": "results/corporate_presidential/call_pilot/relevance/full/labels.csv.gz",
+      "sha256": "ceb9a54f73a9f799c2957e8500aa7815a6cbb3981997895e6189483123767e53",
+      "n_rows": null
+    }
+  ],
+  "outputs": [
+    {
+      "role": "frozen_input",
+      "path": "results/corporate_presidential/call_pilot/frozen_input/frozen_input.csv.gz",
+      "sha256": "6c00e7723bbb15941ca378109cc3a16a13e5b6393c906f0839d8098b07eb3b48",
+      "n_rows": 10112
+    },
+    {
+      "role": "summary",
+      "path": "results/corporate_presidential/call_pilot/frozen_input/summary.json",
+      "sha256": "10745ed0ed88b513d8a6f53916018bc690d427c36b30c0762a48a8ecbbf5f4a5",
+      "n_rows": null
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/frozen_input/README.md",
+      "sha256": "e801a18c5f70373c8e4c0c586851b90c7e268296eb0e05d1abbab55d3ab00ac8",
+      "n_rows": null
+    },
+    {
+      "role": "rows_smoke-1000",
+      "path": "results/corporate_presidential/call_pilot/frozen_input/rows_smoke-1000.csv",
+      "sha256": "7e0175c95d4f6cbf39cb91d5da8d7ece65a5965237ceabcd06f1f77c34594ee1",
+      "n_rows": 1000
+    },
+    {
+      "role": "rows_smoke-2000",
+      "path": "results/corporate_presidential/call_pilot/frozen_input/rows_smoke-2000.csv",
+      "sha256": "b095ede79bc01116b03030828399f8005de8a1a972dfe36607774f289e22f460",
+      "n_rows": 2000
+    },
+    {
+      "role": "rows_2026-11-20",
+      "path": "results/corporate_presidential/call_pilot/frozen_input/rows_2026-11-20.csv",
+      "sha256": "62a5f3092cd868367ea8e2f7c3d40774d7e46088ec904099dfc8a0d495178624",
+      "n_rows": 5000
+    },
+    {
+      "role": "embeddings:e5_large_v2",
+      "path": "reap_cache:call_pilot_frozen/e5_large_v2/embeddings.npy",
+      "sha256": "3c808609900050cf00fee27b520efe8b47d6ea5858c8ac9d74aeef33cf36c673",
+      "n_rows": 10112
+    },
+    {
+      "role": "embeddings:openai_3_large",
+      "path": "reap_cache:call_pilot_frozen/openai_3_large/embeddings.npy",
+      "sha256": "9757ab445d239dff3d156afffeb48435d3f256e89fac424d4501e1540e8a4f72",
+      "n_rows": 10112
+    }
+  ],
+  "config": {
+    "cap_per_parent": 5,
+    "cap_salt": "frozen-cap-v0",
+    "relevant_values": [
+      "both",
+      "climate",
+      "energy"
+    ],
+    "relevance_model": "gpt-6.1-terra",
+    "encoders": [
+      {
+        "key": "e5_large_v2",
+        "model": "intfloat/e5-large-v2",
+        "provider": "local",
+        "revision": "f169b11e22de13617baa190a028a32f3493550b6",
+        "prefix": "query: ",
+        "max_tokens": 512,
+        "role": "candidate",
+        "note": "The AI-art case study's encoder (1,024 dimensions), with its 'query: ' prefix."
+      },
+      {
+        "key": "openai_3_large",
+        "model": "text-embedding-3-large",
+        "provider": "openai",
+        "revision": "api",
+        "prefix": "",
+        "max_tokens": 8191,
+        "role": "candidate",
+        "note": "OpenAI's largest embedding model (3,072 dimensions); rejects, never cuts, longer inputs."
+      }
+    ],
+    "snapshot_sizes": {
+      "smoke-1000": 1000,
+      "smoke-2000": 2000,
+      "2026-11-20": 5000
+    },
+    "sample_rule": "presidential up to a third; calls spread evenly across companies; salted-hash order (salt reap-sample-<version>)"
+  },
+  "seeds": [],
+  "models": [],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T06:05:19.371046Z",
+  "finished_at": "2026-11-20T06:05:20.326741Z"
+}

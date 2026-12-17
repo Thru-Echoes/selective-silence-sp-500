@@ -1,0 +1,8 @@
+case,pipeline,mark,top_two_share,topics_without_placed,reference_share_without_placed,total_variation
+AI-art,seed set A,chapter benchmark pipeline,0.806989674344718,13,0.493663594470046,0.6538132816989566
+AI-art,seed set B,chapter benchmark pipeline,0.8260524225575854,13,0.5115207373271888,0.6354336335984598
+AI-art,seed set C,chapter benchmark pipeline,0.7712470214455918,13,0.5529953917050691,0.736418523954715
+Korean plans,all placed pledges,computed for the chapter from the placement files of the Korean paper,0.6089049338146811,0,0.0,0.31493840211154767
+Korean plans,kept pledges,computed for the chapter from the placement files of the Korean paper,0.6937882764654418,0,0.0,0.297387412208833
+Presidents and companies,vote,exploratory,0.4953645926190052,0,0.0,0.1423006263917744
+Presidents and companies,head,exploratory,0.6974505259404529,1,0.012419503219871205,0.451154284012273

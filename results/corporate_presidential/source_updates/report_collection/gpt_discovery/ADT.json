@@ -1,0 +1,45 @@
+{
+ "company_id": "ADT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://newsroom.adt.com/sustainability",
+   "https://investor.adt.com/sustainability/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://newsroom-editor.adt.com/wp-content/uploads/2026/07/ADT-2025-Impact-Report.pdf",
+    "title": "2025 ADT Corporate Impact Report ([newsroom-editor.adt.com](https://newsroom-editor.adt.com/wp-content/uploads/2026/07/ADT-2025-Impact-Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://newsroom-editor.adt.com/wp-content/uploads/2025/06/ADT_2024_Impact_Report-Final.pdf",
+    "title": "2024 ADT Corporate Impact Report ([newsroom-editor.adt.com](https://newsroom-editor.adt.com/wp-content/uploads/2025/06/ADT_2024_Impact_Report-Final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://newsroom-editor.adt.com/wp-content/uploads/2024/11/ADT_2023_ESG_Report.pdf",
+    "title": "2023 Environmental, Social and Governance Report ([newsroom.adt.com](https://newsroom.adt.com/sustainability))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://newsroom-editor.adt.com/wp-content/uploads/2023/05/2022-ESG-Report.pdf",
+    "title": "2022 ESG Report ([s201.q4cdn.com](https://s201.q4cdn.com/833622905/files/doc_downloads/2023/ADT-2022-ESG-Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s201.q4cdn.com/833622905/files/doc_downloads/esg_docs/ADT_2021_ESG_Report.pdf",
+    "title": "2021 ESG Report ([s201.q4cdn.com](https://s201.q4cdn.com/833622905/files/doc_downloads/esg_docs/ADT_2021_ESG_Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 25455,
+  "output_tokens": 978,
+  "web_search_calls": 3
+ },
+ "seconds": 17.3,
+ "error": "",
+ "at": "2026-11-19T06:29:27+00:00"
+}

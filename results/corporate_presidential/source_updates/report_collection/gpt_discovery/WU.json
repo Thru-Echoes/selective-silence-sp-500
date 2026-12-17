@@ -1,0 +1,49 @@
+{
+ "company_id": "WU",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.westernunion.com/global/en/corporate/sustainability.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://www.westernunion.com/staticassets/media/2023-westernunion-2023-ESG-Report.pdf",
+    "title": "2023 ESG Report — newest qualifying report found; no standalone 2024 or 2025 report was found. The archive’s 2025 link is an annual report and proxy statement. ([westernunion.com](https://www.westernunion.com/global/en/corporate/sustainability.html))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.westernunion.com/staticassets/media/2022-Western-Union_2022-ESG-Report_WEB_vFINAL.1.pdf",
+    "title": "2022 Environmental, Social and Governance Report ([westernunion.com](https://www.westernunion.com/global/en/corporate/sustainability.html))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.westernunion.com/staticassets/media/2021-WU-ESG-Report-2021.pdf",
+    "title": "2021 Environmental, Social and Governance Report ([westernunion.com](https://www.westernunion.com/staticassets/media/2021-WU-ESG-Report-2021.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.westernunion.com/blogs-staticassets/R24-07.03.1/media/2020-Western-Union-ESG-Report.pdf",
+    "title": "2020 Environmental, Social and Governance Report ([westernunion.com](https://www.westernunion.com/blogs-staticassets/R24-07.03.1/media/2020-Western-Union-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://corporate.westernunion.com/wp-content/uploads/2021/06/2019-Western-Union-ESG-Report.pdf",
+    "title": "2019 Environmental, Social and Governance Report ([corporate.westernunion.com](https://corporate.westernunion.com/wp-content/uploads/2021/06/2019-Western-Union-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://corporate.westernunion.com/wp-content/uploads/2021/06/2018-Western-Union-ESG-Report.pdf",
+    "title": "2018 Environmental, Social and Governance Report — Western Union’s first ESG report; no qualifying reports for 2015–2017 were found. ([corporate.westernunion.com](https://corporate.westernunion.com/wp-content/uploads/2021/06/2018-Western-Union-ESG-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50656,
+  "output_tokens": 1571,
+  "web_search_calls": 7
+ },
+ "seconds": 38.3,
+ "error": "",
+ "at": "2026-11-19T07:25:20+00:00"
+}

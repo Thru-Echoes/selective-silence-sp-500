@@ -1,0 +1,54 @@
+{
+ "company_id": "NWL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.newellbrands.com/corporate-citizenship/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.newellbrands.com/corporate-citizenship/2025-CCR",
+    "title": "2025 Corporate Citizenship Report — company report link; the page could not be verified as a downloadable PDF. ([newellbrands.com](https://www.newellbrands.com/corporate-citizenship/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.newellbrands.com/dA/2bf0eb4a6a/asset/Newell-CCR-Report-2024.pdf",
+    "title": "2024 Corporate Citizenship Report ([newellbrands.com](https://www.newellbrands.com/dA/2bf0eb4a6a/asset/Newell-CCR-Report-2024.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.sustainabilityreports.com/newell-brands/2023/corporate-citizenship-report",
+    "title": "2023 Corporate Citizenship Report — third-party report page; a working direct PDF link was not verified. ([sustainabilityreports.com](https://www.sustainabilityreports.com/newell-brands/2023/corporate-citizenship-report))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.newellbrands.com/contentAsset/raw-data/12371821-f855-4859-8997-a8562ae500bf/asset/5c894e36-eebb-48de-8a5b-67198a4e60e9/5c894e36-eebb-48de-8a5b-67198a4e60e9/Newell-CCR-Report-2022-072623.pdf",
+    "title": "2022 Corporate Citizenship Report: Together As One ([newellbrands.com](https://www.newellbrands.com/contentAsset/raw-data/12371821-f855-4859-8997-a8562ae500bf/asset/5c894e36-eebb-48de-8a5b-67198a4e60e9/5c894e36-eebb-48de-8a5b-67198a4e60e9/Newell-CCR-Report-2022-072623.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.newellbrands.com/dA/8cfefe94d6/asset/newell-ccr-report-2021-final.pdf",
+    "title": "2021 Corporate Citizenship Report: Creating Shared Value ([newellbrands.com](https://www.newellbrands.com/dA/8cfefe94d6/asset/newell-ccr-report-2021-final.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.newellbrands.com/dA/df48ffd155/asset/newell-cc-report-2020-final.pdf",
+    "title": "2020 Corporate Citizenship Report: Building Better Together ([newellbrands.com](https://www.newellbrands.com/dA/df48ffd155/asset/newell-cc-report-2020-final.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.newellbrands.com/contentAsset/raw-data/e397d78606fb64f193397067bd9a500c/asset/ab708ac7-bdb5-4f93-ac52-d2ba1a8368fb/ab708ac7-bdb5-4f93-ac52-d2ba1a8368fb/2019-newellbrands-csr-vf.pdf",
+    "title": "2019 Corporate Social Responsibility Report — Newell’s inaugural CSR report. ([newellbrands.com](https://www.newellbrands.com/contentAsset/raw-data/e397d78606fb64f193397067bd9a500c/asset/ab708ac7-bdb5-4f93-ac52-d2ba1a8368fb/ab708ac7-bdb5-4f93-ac52-d2ba1a8368fb/2019-newellbrands-csr-vf.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 67125,
+  "output_tokens": 2230,
+  "web_search_calls": 9
+ },
+ "seconds": 59.6,
+ "error": "",
+ "at": "2026-11-19T06:22:52+00:00"
+}

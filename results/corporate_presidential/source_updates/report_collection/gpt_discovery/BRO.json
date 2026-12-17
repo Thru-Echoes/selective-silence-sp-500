@@ -1,0 +1,46 @@
+{
+ "company_id": "BRO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.bbrown.com/index.php/",
+   "https://us.bbrown.com/blog/2022-annual-report-2023-esg-report-now-available",
+   "https://bbrown.com/ie/insight/2024-annual-report-2025-global-impact-report/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://investor.bbrown.com/static-files/f5c65a89-8bda-4465-b8f9-9715c104d749",
+    "title": "2025 Global Impact Report — direct PDF; newest available ([investor.bbrown.com](https://investor.bbrown.com/static-files/f5c65a89-8bda-4465-b8f9-9715c104d749))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://fliphtml5.com/tdoli/xqgh/Brown_%26amp%3B_Brown%2C_Inc._2025_Global_Impact_Report/",
+    "title": "2025 Global Impact Report — online report ([fliphtml5.com](https://fliphtml5.com/tdoli/xqgh/Brown_%26amp%3B_Brown%2C_Inc._2025_Global_Impact_Report/2/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.sustainabilityreports.com/brown-and-brown/2023/global-impact-report",
+    "title": "2024 Global Impact Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/brown-and-brown/2023/global-impact-report))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.sustainabilityreports.com/brown-and-brown/2022/esg-report",
+    "title": "2023 ESG Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/brown-and-brown/2022/esg-report))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.sustainabilityreports.com/brown-and-brown/2021/esg-report",
+    "title": "2022 ESG Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/brown-and-brown/2021/esg-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 69801,
+  "output_tokens": 2011,
+  "web_search_calls": 9
+ },
+ "seconds": 54.9,
+ "error": "",
+ "at": "2026-11-19T06:44:52+00:00"
+}

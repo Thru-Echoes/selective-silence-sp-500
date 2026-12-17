@@ -1,0 +1,25 @@
+{
+ "company_id": "ECL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ecolab.com/en-us/corporate-responsibility/reporting-resources",
+   "https://ecolab.widencollective.com/portals/mfc4yeav/Ecolab-Report-Archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.ecolab.com/-/media/Widen/Sustainability/Corporate-Sustainability-Report/2022/2022-Ecolab-Corporate-Responsibility-Report_pdf.pdf",
+    "title": "2022 Ecolab Corporate Responsibility Report ([ecolab.com](https://www.ecolab.com/-/media/Widen/Sustainability/Corporate-Sustainability-Report/2022/2022-Ecolab-Corporate-Responsibility-Report_pdf.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46590,
+  "output_tokens": 1072,
+  "web_search_calls": 5
+ },
+ "seconds": 33.0,
+ "error": "",
+ "at": "2026-11-19T10:11:43+00:00"
+}

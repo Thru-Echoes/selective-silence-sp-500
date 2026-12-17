@@ -1,0 +1,503 @@
+{
+ "schema_id": "source-combinations-record/1.0",
+ "step": "chapter2_case3_benchmark_seed_agreement",
+ "citability": "exploratory",
+ "script": "scripts/run_chapter2_case3_benchmark.py",
+ "code_commit": "023fbb0d597aa015cd0dd0d29e384eb0c2ec2e4f",
+ "code_dirty": false,
+ "inputs": [
+  {
+   "role": "vectors",
+   "path": "$REAP_DATA/case3_rebuild/speech_map/env_pres_unit_core_centred/x.npy",
+   "sha256": "f81581bd74637f28b54ce8fa3b9d2e3addbd4c3f3c43bc34ea64b6f3bcc8d4e5",
+   "n_rows": null
+  },
+  {
+   "role": "sample",
+   "path": "$REAP_DATA/case3_rebuild/speech_map/env_pres_unit_core_centred/sample.parquet",
+   "sha256": "f8ae006f35ef29f5af890c928378e5498699e8340442a3b604ab483a612ba28e",
+   "n_rows": null
+  },
+  {
+   "role": "selection",
+   "path": "results/corporate_presidential/case3_rebuild/speech_map/env_pres_unit_core_centred/selection.json",
+   "sha256": "e267928c0627a24080755837309cc257ad3efac5b5d3eb8d0602c6421ce11cce",
+   "n_rows": null
+  },
+  {
+   "role": "seed_manifest",
+   "path": "reap:c81e08406344cd99efe64ea1babcd77ba33ee82b:manuscript/seeds/seed_manifest.json",
+   "sha256": "88cefb0271b5a3c2ae6ac3df4fa3aa9bcf76d06b9a268ceea8526d869a462699",
+   "n_rows": null
+  },
+  {
+   "role": "reap_script",
+   "path": "reap:c81e08406344cd99efe64ea1babcd77ba33ee82b:scripts/run_paper_benchmark.py",
+   "sha256": "4b995edd05c2c5a093557cfef959532dfd2297133d0cf704bbb3e310b1256e44",
+   "n_rows": null
+  },
+  {
+   "role": "reap_script",
+   "path": "reap:c81e08406344cd99efe64ea1babcd77ba33ee82b:scripts/run_bertopic_only.py",
+   "sha256": "7cbdbba5cedc3c6ef31ef8c38615ed88cbee54719aa9eb30714ad9b8903a2abc",
+   "n_rows": null
+  },
+  {
+   "role": "reap_script",
+   "path": "reap:c81e08406344cd99efe64ea1babcd77ba33ee82b:scripts/run_projection_head_oos.py",
+   "sha256": "1eb65b7e0ecb9bbef17d88a067f26657779b6ef7b462a93bbd30a0324e0a515d",
+   "n_rows": null
+  }
+ ],
+ "outputs": [
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/between_set_reliability.csv",
+   "sha256": "30b1142084de18dbe36cb4392366dcc834fa2f9b8cc2f42e24e8dd8aad0bbb34",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/combined_set_A/all_methods.csv",
+   "sha256": "4204853d8db524c5dc94996d8268fc7514f2239eb809ea55b286a07304981395",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/combined_set_B/all_methods.csv",
+   "sha256": "3ce333769bc0be7846d04c8fc08e566739c4da37f88938e074e2d69bddebaad3",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/combined_set_C/all_methods.csv",
+   "sha256": "c89ad9b2241200e6ae320939eaad3c7d5459de3a849761096cec0d60e282a674",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/pairwise_tests.csv",
+   "sha256": "45211cdb619cdfeb4f201dbd3e86b87a89ac48b3f1eb6ab6396a7f68a386c40d",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_A/bundle.json",
+   "sha256": "8eb5bd380a844752258d6f52e7a2007031fc9c842da6645bc6549b29d4cbd06c",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_A/cluster_persistence.json",
+   "sha256": "746c45844bc7f9e4702d0c9cf2e8948192c88ee37f406417f4126e36516ac66a",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_A/consensus.json",
+   "sha256": "8110bea62dc13d331ef8d5a474f4ed8559c34470525ba038766ce151883b5f43",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_A/consensus_distance_matrix.npy",
+   "sha256": "9dfb55e174420f7419391ebad15c43848db6ce1eb482608ba2e803e6a71106d3",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_A/consensus_embedding.npy",
+   "sha256": "bbc08c383690ac0c86219e385f56f2ee9b073a97d7893983b61f70ac5ad4eb2c",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_A/consensus_labels.npy",
+   "sha256": "ef2e64ee14aee89a9c8fa0d476e34607d4dc5d4ffe5509e258cf868acc3ef748",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_A/per_seed.csv",
+   "sha256": "6f8d89cfa5b717a8fb142ef294f2acf1d3e75899b435e6f7150e4c6bf668bdf7",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_A/s2c.csv",
+   "sha256": "b15fb3b51b432a961dda342847327902bd1ad85ae862617182a844aeb47b457f",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_A/s2s_ami.csv",
+   "sha256": "c79a5d7fc1f866e7a491d474ea413eecb605bc65b1d227b781f3559db18a74e4",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_A/s2s_ari.csv",
+   "sha256": "1077b4008440a28f0ebd8752ecce8c25b8051f3e13d9e6dd5dc64110a671590e",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_A/s2s_nmi.csv",
+   "sha256": "f54f20e0b0b4508c455ac5fb37590497c5fbb0f4a821bd968169405f2cba003b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_A/seed_labels.npy",
+   "sha256": "adeb5f0c3c542183b86f08f8eae6a9a7b09477228b3b3bdec543ae3a39bcefd6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_A/topic_metrics.json",
+   "sha256": "8096d317eee2151262acd7d6382da6ffda2a80b114dd3ef22d2b5604814d2177",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_B/bundle.json",
+   "sha256": "2fffaf7e31aa3ca7eaa2631a83c69707f08bec9859d5a8c92e752b9ef7f119e4",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_B/cluster_persistence.json",
+   "sha256": "b788d61e510f8f5c13a41bfedf5d4fe5160535f55292da63980a80c48c030a95",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_B/consensus.json",
+   "sha256": "660a8c99ac7604e3ebf4ff8a8aba2cdf0b08bdbf5e0ae3665c797238b61b04f3",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_B/consensus_distance_matrix.npy",
+   "sha256": "5ad302e971e644d2895cd5c80014541255e4bef79df6897c2725decbb5e9baa3",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_B/consensus_embedding.npy",
+   "sha256": "83d3b4d028fd89884e54b08735a44466c7a08e3a0c8a1a0c411d5423bf1366a3",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_B/consensus_labels.npy",
+   "sha256": "4c817d2061ec379e7b117d7b72f12257a33643cacec99f25323dfe7c19bf3def",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_B/per_seed.csv",
+   "sha256": "5d04969c3f9d3af09bf3d83cd87586a85350a4567538ec910b0589fdafb48dcf",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_B/s2c.csv",
+   "sha256": "31cdda4954d35972fd71b54423a6ab05ae26aaed6897dfd1aa0559e1a52201bc",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_B/s2s_ami.csv",
+   "sha256": "24d05fa85bd4315609fd4af28f8576ce195183ce5c64390624ad032ea58bc1e2",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_B/s2s_ari.csv",
+   "sha256": "77d724af98e24267f04c63ad2ccdc368d61d4b574896709a0a650cc33d86b526",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_B/s2s_nmi.csv",
+   "sha256": "7942f84193e30ea3db9efc4d222cb1e9bd07a9e824bc9a7c58497ad6dd10321b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_B/seed_labels.npy",
+   "sha256": "449929039e08a987a764b5b60ab397d5ad84e8a775bc5e8304295782128d8ab6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_B/topic_metrics.json",
+   "sha256": "40821c6af7667800b8861419aff9ee165353a8a50dde37202ebfa28fc9d10756",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_C/bundle.json",
+   "sha256": "d87c5130fb5461dcc6eb77d96e75dcc04c0085a26741512955be00c5a55856b2",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_C/cluster_persistence.json",
+   "sha256": "36ce57f8ed819072691cae1829f0914b325637e60d75c921c0247bcf3d2662a2",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_C/consensus.json",
+   "sha256": "44e65a1b510e05004480019c9566053813050942b3a8a7dd911ad4751c72dcd6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_C/consensus_distance_matrix.npy",
+   "sha256": "b65af336bfad9d362389ce7dd48ea50cbdf0edc7fa884f3c9fd3afdb0c2109b7",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_C/consensus_embedding.npy",
+   "sha256": "046762a6b36694bc5d6887862581a1ea95285d15c0aee19954c91ba4f62b7ac7",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_C/consensus_labels.npy",
+   "sha256": "76f9e69a66e295ddd67dc10eee366e21114d5669c876fa87ef63f9589edfaf11",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_C/per_seed.csv",
+   "sha256": "1bd96892cc3467e4aba244bb7a52244a08a9e24e39cf18f877fe7853527ea869",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_C/s2c.csv",
+   "sha256": "db6ba3733631b29f4017fef8d73875f4f2105fabc2b7805a3c7ed5a135f39807",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_C/s2s_ami.csv",
+   "sha256": "9d4137da811ab2aed920bc294cf642dc8b9efc1c516fcf78543c03572d046eae",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_C/s2s_ari.csv",
+   "sha256": "77b9984e9b57e2678bdf36c09143aabe0252dc0e6fba49e7e6dc30db32bc2530",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_C/s2s_nmi.csv",
+   "sha256": "f45a6546f445a7442ab75a4e3852d8853e05808c6fa69f8db1ccddc70372691d",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_C/seed_labels.npy",
+   "sha256": "c2b7309f3994417b121d59589ababccd3efd239fbfbf2227ceb625bb3737653a",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_C/topic_metrics.json",
+   "sha256": "aefa867774ef81f78afe84da7e50918df2fbd9e46e51720a74db06078d856cdd",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/timing_set_A.json",
+   "sha256": "b42ca33b82ce0bea37b5c346f1d67f9ea070b55d7250a95127da4e84efae3fdc",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/timing_set_B.json",
+   "sha256": "9547eb7fe7010eb45d9c40a0a1b69d87d88a6f2c99eda0859175638ddef24d54",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/timing_set_C.json",
+   "sha256": "ded9ab828256390b6da02151260d59c444b9cdcdc77ff91ac62bc429f3cc2f13",
+   "n_rows": null
+  }
+ ],
+ "seeds": {
+  "manifest": "REAP manuscript/seeds/seed_manifest.json",
+  "sets": {
+   "A": [
+    1884790947,
+    1206441759,
+    589233666,
+    949766833,
+    376381057,
+    1744035759,
+    269928035,
+    1759443864,
+    1868472089,
+    1452958465,
+    1698401433,
+    923594877,
+    874926060,
+    800993601,
+    406060346,
+    1611942755,
+    1920765303,
+    509457931,
+    1247518203,
+    1122313674,
+    260655260,
+    864930855,
+    1679695910,
+    682141862,
+    445714205,
+    668290747,
+    2013064847,
+    463123507,
+    1226639985,
+    94670597
+   ],
+   "B": [
+    576284297,
+    1090596917,
+    1358500413,
+    897067661,
+    1543694028,
+    1392060901,
+    665560566,
+    1850981829,
+    1307277270,
+    435419614,
+    191691902,
+    634813341,
+    20128628,
+    491250264,
+    595501913,
+    516973011,
+    2086367319,
+    369860607,
+    391210004,
+    1558382553,
+    1956764031,
+    1400835512,
+    768325487,
+    1938893942,
+    572446161,
+    1179927188,
+    918473387,
+    943451592,
+    1654545123,
+    1965023546
+   ],
+   "C": [
+    1358771201,
+    2099673713,
+    1524926174,
+    1402026785,
+    932349958,
+    387414390,
+    486819911,
+    452931745,
+    1704054369,
+    313092221,
+    2068378717,
+    236352693,
+    702198205,
+    1693555302,
+    236151329,
+    526414988,
+    2016582558,
+    1620829073,
+    1235395000,
+    801066801,
+    1509920334,
+    2144525803,
+    817135164,
+    915334790,
+    2013037902,
+    1380079893,
+    710159778,
+    40952229,
+    1624683955,
+    562047684
+   ]
+  }
+ },
+ "parameters": {
+  "n_components": 18.0,
+  "n_neighbors": 30.0,
+  "min_dist": 0.0,
+  "k_range": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "methods": [
+   "reap"
+  ],
+  "input_metric": "cosine",
+  "silhouette_metric": "euclidean",
+  "status": "EXPLORATORY. Added on 25 November 2026, after the AI-art and Korean benchmark results had been read. Protocol unchanged.",
+  "dataset": "presidential_env_core",
+  "reap_commit": "c81e08406344cd99efe64ea1babcd77ba33ee82b",
+  "reap_branch": "fix/projection-batch-of-one"
+ },
+ "environment": {
+  "python": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "scikit-learn": "1.8.0",
+  "sentence-transformers": "5.4.0",
+  "torch": "2.11.0",
+  "openai": "2.31.0",
+  "pydantic": "2.12.5",
+  "umap-learn": "0.5.12",
+  "numba": "0.65.0",
+  "pynndescent": "0.6.0",
+  "scipy": "1.17.1",
+  "hdbscan": "0.8.42",
+  "bertopic": "0.17.4",
+  "tensorflow": "2.21.0",
+  "gensim": "4.4.0",
+  "blas": "accelerate unknown"
+ },
+ "created_at_utc": "2026-11-25T18:47:46+00:00",
+ "notes": [
+  "consensus_distance_matrix.npy files are ignored by git (size); they are hashed here."
+ ]
+}

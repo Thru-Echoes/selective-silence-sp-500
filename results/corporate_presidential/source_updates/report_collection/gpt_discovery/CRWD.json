@@ -1,0 +1,29 @@
+{
+ "company_id": "CRWD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.crowdstrike.com/en-us/about-us/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://assets.crowdstrike.com/is/content/crowdstrikeinc/crowdstrike-fy26-sustainability-reportpdf",
+    "title": "FY26 Sustainability Report (newest available) ([assets.crowdstrike.com](https://assets.crowdstrike.com/is/content/crowdstrikeinc/crowdstrike-fy26-sustainability-reportpdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://companiesmarketcap.com/sustainability-reports/6369.sar.en.2025.pdf",
+    "title": "FY25 Sustainability Update (third-party PDF; download could not be verified) ([companiesmarketcap.com](https://companiesmarketcap.com/sgd/crowdstrike/sustainability-reports/))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 41631,
+  "output_tokens": 943,
+  "web_search_calls": 6
+ },
+ "seconds": 25.5,
+ "error": "",
+ "at": "2026-11-19T07:22:09+00:00"
+}

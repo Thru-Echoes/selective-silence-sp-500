@@ -1,0 +1,64 @@
+{
+ "company_id": "YUM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.yum.com/wps/portal/yumbrands/Yumbrands/impact/esg-library"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.yum.com/wps/wcm/connect/yumbrands/c5c68f92-ec56-4425-9b95-e345f1227e74/2025_Citizenship_Sustainability_Report.pdf?CVID=pXgeAVl&MOD=AJPERES",
+    "title": "2025 Global Citizenship & Sustainability Report — newest available ([yum.com](https://www.yum.com/wps/wcm/connect/yumbrands/c5c68f92-ec56-4425-9b95-e345f1227e74/2025_Citizenship_Sustainability_Report.pdf?CVID=pXgeAVl&MOD=AJPERES))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.yum.com/wps/wcm/connect/yumbrands/d6a6cee1-9c3b-4940-b58a-7908504767b2/R4GG%2B2024%2BReport.pdf?CVID=pw9P-38&MOD=AJPERES",
+    "title": "2024 Global Citizenship & Sustainability Report ([yum.com](https://www.yum.com/wps/wcm/connect/yumbrands/d6a6cee1-9c3b-4940-b58a-7908504767b2/R4GG%2B2024%2BReport.pdf?CVID=pw9P-38&MOD=AJPERES))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.yum.com/wps/wcm/connect/yumbrands/e0b6e0c9-8762-4d1f-95ee-64f6ea0569a5/R4GG2023FINAL.pdf?CVID=p9ERNrJ&MOD=AJPERES",
+    "title": "2023 Global Citizenship & Sustainability Report ([yum.com](https://www.yum.com/wps/wcm/connect/yumbrands/e0b6e0c9-8762-4d1f-95ee-64f6ea0569a5/R4GG2023FINAL.pdf?CVID=p9ERNrJ&MOD=AJPERES))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.yum.com/wps/wcm/connect/yumbrands/7792058c-7cd6-4819-b0d0-eee4ffbf1aeb/YSR-30018%2BR4G%2B2023%2BReport_102523.pdf?CVID=oPUWNC5&MOD=AJPERES",
+    "title": "2022 Global Citizenship & Sustainability Report ([yum.com](https://www.yum.com/wps/wcm/connect/yumbrands/7792058c-7cd6-4819-b0d0-eee4ffbf1aeb/YSR-30018%2BR4G%2B2023%2BReport_102523.pdf?CVID=oPUWNC5&MOD=AJPERES))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.yum.com/wps/wcm/connect/yumbrands/5c5d560b-8d77-4ea2-bdc0-bc9f595bdc2c/R4G-Report-2021.pdf?CVID=o9EO5zQ&MOD=AJPERES",
+    "title": "2021 Global Citizenship & Sustainability Report ([yum.com](https://www.yum.com/wps/wcm/connect/yumbrands/5c5d560b-8d77-4ea2-bdc0-bc9f595bdc2c/R4G-Report-2021.pdf?CVID=o9EO5zQ&MOD=AJPERES&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.yum.com/wps/wcm/connect/yumbrands/b9c0d469-b459-483f-b87b-aba32184002e/Citizenship-Report_FINAL-spreads-V2-082521.pdf?CVID=nLfZyTU&MOD=AJPERES",
+    "title": "2020 Global Citizenship & Sustainability Report ([yum.com](https://www.yum.com/wps/portal/yumbrands/Yumbrands/impact/esg-library/!ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziLQNNHQ2Ngw38LLxNHQ0CLS0NDcxDvQycwwz1C7IdFQGruHwn/))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.yum.com/wps/wcm/connect/yumbrands/1bde28d2-20db-4ff8-9e53-d63d3d44ac4d/2019-Citizenship-Update-Final-Readers-Spreads-120720.pdf?CVID=no-8yIs&MOD=AJPERES",
+    "title": "2019 Global Citizenship & Sustainability Report ([yum.com](https://www.yum.com/wps/portal/yumbrands/Yumbrands/impact/esg-library/!ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziLQNNHQ2Ngw38LLxNHQ0CLS0NDcxDvQycwwz1C7IdFQGruHwn/))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.yum.com/wps/wcm/connect/yumbrands/9b104e05-5c1f-4063-8e35-fef9ec1872e8/YSR-19501%2B2018%2BRecipe%2Bfor%2BGood%2BProgress%2BUpdate_SINGLE_PAGE_FINAL.pdf?CVID=mRKd2FV&MOD=AJPERES",
+    "title": "2018 Global Citizenship & Sustainability Progress Update ([yum.com](https://www.yum.com/wps/wcm/connect/yumbrands/9b104e05-5c1f-4063-8e35-fef9ec1872e8/YSR-19501%2B2018%2BRecipe%2Bfor%2BGood%2BProgress%2BUpdate_SINGLE_PAGE_FINAL.pdf?CVID=mRKd2FV&MOD=AJPERES))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.yum.com/wps/wcm/connect/yumbrands/86f6521a-a0a0-4928-aaff-b2674f44e9db/Yum-2017-Global-Citizenship-Sustainability-Report.pdf?CVID=orwyCGI&MOD=AJPERES",
+    "title": "2017 Global Citizenship & Sustainability Report ([yum.com](https://www.yum.com/wps/wcm/connect/yumbrands/86f6521a-a0a0-4928-aaff-b2674f44e9db/Yum-2017-Global-Citizenship-Sustainability-Report.pdf?CVID=orwyCGI&MOD=AJPERES))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51735,
+  "output_tokens": 2654,
+  "web_search_calls": 7
+ },
+ "seconds": 50.3,
+ "error": "",
+ "at": "2026-11-19T06:44:48+00:00"
+}

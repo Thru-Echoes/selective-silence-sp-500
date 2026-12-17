@@ -1,0 +1,952 @@
+{
+ "schema_version": "1.0",
+ "map": "env_pres_unit_core_centred",
+ "map_passages": 2174,
+ "rule": "placed when closer to the map than to the background by more than the source's threshold, in the cluster with the largest share of the vote (no minimum share); closeness is the mean similarity to the 5 nearest passages of other documents",
+ "reject_share": 0.95,
+ "keep_reference": 0.75,
+ "reject_shares_tried": {
+  "0.95": {
+   "pres_speech": 0.9554,
+   "pres_written": 0.9804
+  }
+ },
+ "thresholds": {
+  "calls_answers": -0.0422,
+  "calls_prepared": -0.0793,
+  "calls_questions": -0.0444,
+  "pres_speech": 0.0113,
+  "pres_written": -0.0234,
+  "reports": -0.0502
+ },
+ "threshold_set_on": {
+  "pres_speech": 100,
+  "pres_written": 100,
+  "calls_prepared": 100,
+  "calls_answers": 100,
+  "calls_questions": 100,
+  "reports": 100
+ },
+ "map_passages_passing": {
+  "pres_speech": {
+   "passages": 1459,
+   "pass": 1394
+  },
+  "pres_written": {
+   "passages": 715,
+   "pass": 701
+  }
+ },
+ "versions": {
+  "two_level": {
+   "clusters": 21,
+   "vote_size": 10,
+   "old_similarity_cutoff": 0.2565,
+   "by_kind_and_source": {
+    "control_near_miss|calls_answers": {
+     "passages": 200,
+     "pass_the_background_comparison": 27,
+     "placed": 27,
+     "to_cluster_kind": {
+      "presidents": 21,
+      "shared": 1,
+      "companies": 5
+     },
+     "placed_but_below_the_old_similarity_cutoff": 9
+    },
+    "control_near_miss|calls_prepared": {
+     "passages": 200,
+     "pass_the_background_comparison": 41,
+     "placed": 41,
+     "to_cluster_kind": {
+      "presidents": 31,
+      "shared": 3,
+      "companies": 7
+     },
+     "placed_but_below_the_old_similarity_cutoff": 27
+    },
+    "control_near_miss|calls_questions": {
+     "passages": 200,
+     "pass_the_background_comparison": 17,
+     "placed": 17,
+     "to_cluster_kind": {
+      "presidents": 17,
+      "shared": 0,
+      "companies": 0
+     },
+     "placed_but_below_the_old_similarity_cutoff": 8
+    },
+    "control_near_miss|pres_speech": {
+     "passages": 200,
+     "pass_the_background_comparison": 15,
+     "placed": 15,
+     "to_cluster_kind": {
+      "presidents": 14,
+      "shared": 1,
+      "companies": 0
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    },
+    "control_near_miss|pres_written": {
+     "passages": 200,
+     "pass_the_background_comparison": 20,
+     "placed": 20,
+     "to_cluster_kind": {
+      "presidents": 2,
+      "shared": 6,
+      "companies": 12
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    },
+    "control_near_miss|reports": {
+     "passages": 200,
+     "pass_the_background_comparison": 25,
+     "placed": 25,
+     "to_cluster_kind": {
+      "presidents": 20,
+      "shared": 0,
+      "companies": 5
+     },
+     "placed_but_below_the_old_similarity_cutoff": 15
+    },
+    "control_unrelated|calls_answers": {
+     "passages": 200,
+     "pass_the_background_comparison": 11,
+     "placed": 11,
+     "to_cluster_kind": {
+      "presidents": 9,
+      "shared": 0,
+      "companies": 2
+     },
+     "placed_but_below_the_old_similarity_cutoff": 3
+    },
+    "control_unrelated|calls_prepared": {
+     "passages": 200,
+     "pass_the_background_comparison": 23,
+     "placed": 23,
+     "to_cluster_kind": {
+      "presidents": 19,
+      "shared": 2,
+      "companies": 2
+     },
+     "placed_but_below_the_old_similarity_cutoff": 14
+    },
+    "control_unrelated|calls_questions": {
+     "passages": 200,
+     "pass_the_background_comparison": 10,
+     "placed": 10,
+     "to_cluster_kind": {
+      "presidents": 6,
+      "shared": 1,
+      "companies": 3
+     },
+     "placed_but_below_the_old_similarity_cutoff": 8
+    },
+    "control_unrelated|pres_speech": {
+     "passages": 200,
+     "pass_the_background_comparison": 7,
+     "placed": 7,
+     "to_cluster_kind": {
+      "presidents": 5,
+      "shared": 1,
+      "companies": 1
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    },
+    "control_unrelated|pres_written": {
+     "passages": 200,
+     "pass_the_background_comparison": 9,
+     "placed": 9,
+     "to_cluster_kind": {
+      "presidents": 1,
+      "shared": 3,
+      "companies": 5
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    },
+    "control_unrelated|reports": {
+     "passages": 200,
+     "pass_the_background_comparison": 13,
+     "placed": 13,
+     "to_cluster_kind": {
+      "presidents": 11,
+      "shared": 1,
+      "companies": 1
+     },
+     "placed_but_below_the_old_similarity_cutoff": 6
+    },
+    "out_of_sample|calls_answers": {
+     "passages": 606,
+     "pass_the_background_comparison": 471,
+     "placed": 471,
+     "to_cluster_kind": {
+      "presidents": 419,
+      "shared": 26,
+      "companies": 26
+     },
+     "placed_but_below_the_old_similarity_cutoff": 191
+    },
+    "out_of_sample|calls_prepared": {
+     "passages": 896,
+     "pass_the_background_comparison": 738,
+     "placed": 738,
+     "to_cluster_kind": {
+      "presidents": 617,
+      "shared": 55,
+      "companies": 66
+     },
+     "placed_but_below_the_old_similarity_cutoff": 444
+    },
+    "out_of_sample|calls_questions": {
+     "passages": 211,
+     "pass_the_background_comparison": 156,
+     "placed": 156,
+     "to_cluster_kind": {
+      "presidents": 144,
+      "shared": 4,
+      "companies": 8
+     },
+     "placed_but_below_the_old_similarity_cutoff": 109
+    },
+    "out_of_sample|reports": {
+     "passages": 13134,
+     "pass_the_background_comparison": 9853,
+     "placed": 9853,
+     "to_cluster_kind": {
+      "presidents": 6609,
+      "shared": 1033,
+      "companies": 2211
+     },
+     "placed_but_below_the_old_similarity_cutoff": 5358
+    },
+    "validation|pres_speech": {
+     "passages": 948,
+     "pass_the_background_comparison": 651,
+     "placed": 651,
+     "to_cluster_kind": {
+      "presidents": 607,
+      "shared": 39,
+      "companies": 5
+     },
+     "placed_but_below_the_old_similarity_cutoff": 1
+    },
+    "validation|pres_written": {
+     "passages": 209,
+     "pass_the_background_comparison": 165,
+     "placed": 165,
+     "to_cluster_kind": {
+      "presidents": 28,
+      "shared": 51,
+      "companies": 86
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    }
+   }
+  },
+  "islands": {
+   "clusters": 16,
+   "vote_size": 10,
+   "old_similarity_cutoff": 0.2535,
+   "by_kind_and_source": {
+    "control_near_miss|calls_answers": {
+     "passages": 200,
+     "pass_the_background_comparison": 27,
+     "placed": 27,
+     "to_cluster_kind": {
+      "presidents": 21,
+      "shared": 3,
+      "companies": 3
+     },
+     "placed_but_below_the_old_similarity_cutoff": 9
+    },
+    "control_near_miss|calls_prepared": {
+     "passages": 200,
+     "pass_the_background_comparison": 41,
+     "placed": 41,
+     "to_cluster_kind": {
+      "presidents": 28,
+      "shared": 8,
+      "companies": 5
+     },
+     "placed_but_below_the_old_similarity_cutoff": 28
+    },
+    "control_near_miss|calls_questions": {
+     "passages": 200,
+     "pass_the_background_comparison": 17,
+     "placed": 17,
+     "to_cluster_kind": {
+      "presidents": 15,
+      "shared": 2,
+      "companies": 0
+     },
+     "placed_but_below_the_old_similarity_cutoff": 9
+    },
+    "control_near_miss|pres_speech": {
+     "passages": 200,
+     "pass_the_background_comparison": 15,
+     "placed": 15,
+     "to_cluster_kind": {
+      "presidents": 14,
+      "shared": 1,
+      "companies": 0
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    },
+    "control_near_miss|pres_written": {
+     "passages": 200,
+     "pass_the_background_comparison": 20,
+     "placed": 20,
+     "to_cluster_kind": {
+      "presidents": 2,
+      "shared": 8,
+      "companies": 10
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    },
+    "control_near_miss|reports": {
+     "passages": 200,
+     "pass_the_background_comparison": 25,
+     "placed": 25,
+     "to_cluster_kind": {
+      "presidents": 20,
+      "shared": 4,
+      "companies": 1
+     },
+     "placed_but_below_the_old_similarity_cutoff": 13
+    },
+    "control_unrelated|calls_answers": {
+     "passages": 200,
+     "pass_the_background_comparison": 11,
+     "placed": 11,
+     "to_cluster_kind": {
+      "presidents": 8,
+      "shared": 1,
+      "companies": 2
+     },
+     "placed_but_below_the_old_similarity_cutoff": 4
+    },
+    "control_unrelated|calls_prepared": {
+     "passages": 200,
+     "pass_the_background_comparison": 23,
+     "placed": 23,
+     "to_cluster_kind": {
+      "presidents": 18,
+      "shared": 2,
+      "companies": 3
+     },
+     "placed_but_below_the_old_similarity_cutoff": 13
+    },
+    "control_unrelated|calls_questions": {
+     "passages": 200,
+     "pass_the_background_comparison": 10,
+     "placed": 10,
+     "to_cluster_kind": {
+      "presidents": 5,
+      "shared": 3,
+      "companies": 2
+     },
+     "placed_but_below_the_old_similarity_cutoff": 8
+    },
+    "control_unrelated|pres_speech": {
+     "passages": 200,
+     "pass_the_background_comparison": 7,
+     "placed": 7,
+     "to_cluster_kind": {
+      "presidents": 6,
+      "shared": 1,
+      "companies": 0
+     },
+     "placed_but_below_the_old_similarity_cutoff": 1
+    },
+    "control_unrelated|pres_written": {
+     "passages": 200,
+     "pass_the_background_comparison": 9,
+     "placed": 9,
+     "to_cluster_kind": {
+      "presidents": 2,
+      "shared": 6,
+      "companies": 1
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    },
+    "control_unrelated|reports": {
+     "passages": 200,
+     "pass_the_background_comparison": 13,
+     "placed": 13,
+     "to_cluster_kind": {
+      "presidents": 11,
+      "shared": 1,
+      "companies": 1
+     },
+     "placed_but_below_the_old_similarity_cutoff": 6
+    },
+    "out_of_sample|calls_answers": {
+     "passages": 606,
+     "pass_the_background_comparison": 471,
+     "placed": 471,
+     "to_cluster_kind": {
+      "presidents": 401,
+      "shared": 48,
+      "companies": 22
+     },
+     "placed_but_below_the_old_similarity_cutoff": 183
+    },
+    "out_of_sample|calls_prepared": {
+     "passages": 896,
+     "pass_the_background_comparison": 738,
+     "placed": 738,
+     "to_cluster_kind": {
+      "presidents": 575,
+      "shared": 112,
+      "companies": 51
+     },
+     "placed_but_below_the_old_similarity_cutoff": 434
+    },
+    "out_of_sample|calls_questions": {
+     "passages": 211,
+     "pass_the_background_comparison": 156,
+     "placed": 156,
+     "to_cluster_kind": {
+      "presidents": 143,
+      "shared": 7,
+      "companies": 6
+     },
+     "placed_but_below_the_old_similarity_cutoff": 108
+    },
+    "out_of_sample|reports": {
+     "passages": 13134,
+     "pass_the_background_comparison": 9853,
+     "placed": 9853,
+     "to_cluster_kind": {
+      "presidents": 5965,
+      "shared": 2537,
+      "companies": 1351
+     },
+     "placed_but_below_the_old_similarity_cutoff": 5162
+    },
+    "validation|pres_speech": {
+     "passages": 948,
+     "pass_the_background_comparison": 651,
+     "placed": 651,
+     "to_cluster_kind": {
+      "presidents": 595,
+      "shared": 54,
+      "companies": 2
+     },
+     "placed_but_below_the_old_similarity_cutoff": 4
+    },
+    "validation|pres_written": {
+     "passages": 209,
+     "pass_the_background_comparison": 165,
+     "placed": 165,
+     "to_cluster_kind": {
+      "presidents": 26,
+      "shared": 75,
+      "companies": 64
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    }
+   }
+  },
+  "rule_now": {
+   "clusters": 12,
+   "vote_size": 10,
+   "old_similarity_cutoff": 0.2565,
+   "by_kind_and_source": {
+    "control_near_miss|calls_answers": {
+     "passages": 200,
+     "pass_the_background_comparison": 27,
+     "placed": 27,
+     "to_cluster_kind": {
+      "presidents": 16,
+      "shared": 5,
+      "companies": 6
+     },
+     "placed_but_below_the_old_similarity_cutoff": 9
+    },
+    "control_near_miss|calls_prepared": {
+     "passages": 200,
+     "pass_the_background_comparison": 41,
+     "placed": 41,
+     "to_cluster_kind": {
+      "presidents": 18,
+      "shared": 15,
+      "companies": 8
+     },
+     "placed_but_below_the_old_similarity_cutoff": 27
+    },
+    "control_near_miss|calls_questions": {
+     "passages": 200,
+     "pass_the_background_comparison": 17,
+     "placed": 17,
+     "to_cluster_kind": {
+      "presidents": 12,
+      "shared": 5,
+      "companies": 0
+     },
+     "placed_but_below_the_old_similarity_cutoff": 8
+    },
+    "control_near_miss|pres_speech": {
+     "passages": 200,
+     "pass_the_background_comparison": 15,
+     "placed": 15,
+     "to_cluster_kind": {
+      "presidents": 10,
+      "shared": 5,
+      "companies": 0
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    },
+    "control_near_miss|pres_written": {
+     "passages": 200,
+     "pass_the_background_comparison": 20,
+     "placed": 20,
+     "to_cluster_kind": {
+      "presidents": 2,
+      "shared": 6,
+      "companies": 12
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    },
+    "control_near_miss|reports": {
+     "passages": 200,
+     "pass_the_background_comparison": 25,
+     "placed": 25,
+     "to_cluster_kind": {
+      "presidents": 9,
+      "shared": 10,
+      "companies": 6
+     },
+     "placed_but_below_the_old_similarity_cutoff": 15
+    },
+    "control_unrelated|calls_answers": {
+     "passages": 200,
+     "pass_the_background_comparison": 11,
+     "placed": 11,
+     "to_cluster_kind": {
+      "presidents": 5,
+      "shared": 3,
+      "companies": 3
+     },
+     "placed_but_below_the_old_similarity_cutoff": 3
+    },
+    "control_unrelated|calls_prepared": {
+     "passages": 200,
+     "pass_the_background_comparison": 23,
+     "placed": 23,
+     "to_cluster_kind": {
+      "presidents": 17,
+      "shared": 3,
+      "companies": 3
+     },
+     "placed_but_below_the_old_similarity_cutoff": 14
+    },
+    "control_unrelated|calls_questions": {
+     "passages": 200,
+     "pass_the_background_comparison": 10,
+     "placed": 10,
+     "to_cluster_kind": {
+      "presidents": 6,
+      "shared": 2,
+      "companies": 2
+     },
+     "placed_but_below_the_old_similarity_cutoff": 8
+    },
+    "control_unrelated|pres_speech": {
+     "passages": 200,
+     "pass_the_background_comparison": 7,
+     "placed": 7,
+     "to_cluster_kind": {
+      "presidents": 5,
+      "shared": 2,
+      "companies": 0
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    },
+    "control_unrelated|pres_written": {
+     "passages": 200,
+     "pass_the_background_comparison": 9,
+     "placed": 9,
+     "to_cluster_kind": {
+      "presidents": 1,
+      "shared": 3,
+      "companies": 5
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    },
+    "control_unrelated|reports": {
+     "passages": 200,
+     "pass_the_background_comparison": 13,
+     "placed": 13,
+     "to_cluster_kind": {
+      "presidents": 8,
+      "shared": 3,
+      "companies": 2
+     },
+     "placed_but_below_the_old_similarity_cutoff": 6
+    },
+    "out_of_sample|calls_answers": {
+     "passages": 606,
+     "pass_the_background_comparison": 471,
+     "placed": 471,
+     "to_cluster_kind": {
+      "presidents": 319,
+      "shared": 121,
+      "companies": 31
+     },
+     "placed_but_below_the_old_similarity_cutoff": 191
+    },
+    "out_of_sample|calls_prepared": {
+     "passages": 896,
+     "pass_the_background_comparison": 738,
+     "placed": 738,
+     "to_cluster_kind": {
+      "presidents": 428,
+      "shared": 244,
+      "companies": 66
+     },
+     "placed_but_below_the_old_similarity_cutoff": 444
+    },
+    "out_of_sample|calls_questions": {
+     "passages": 211,
+     "pass_the_background_comparison": 156,
+     "placed": 156,
+     "to_cluster_kind": {
+      "presidents": 115,
+      "shared": 30,
+      "companies": 11
+     },
+     "placed_but_below_the_old_similarity_cutoff": 109
+    },
+    "out_of_sample|reports": {
+     "passages": 13134,
+     "pass_the_background_comparison": 9853,
+     "placed": 9853,
+     "to_cluster_kind": {
+      "presidents": 4532,
+      "shared": 2990,
+      "companies": 2331
+     },
+     "placed_but_below_the_old_similarity_cutoff": 5358
+    },
+    "validation|pres_speech": {
+     "passages": 948,
+     "pass_the_background_comparison": 651,
+     "placed": 651,
+     "to_cluster_kind": {
+      "presidents": 456,
+      "shared": 191,
+      "companies": 4
+     },
+     "placed_but_below_the_old_similarity_cutoff": 1
+    },
+    "validation|pres_written": {
+     "passages": 209,
+     "pass_the_background_comparison": 165,
+     "placed": 165,
+     "to_cluster_kind": {
+      "presidents": 26,
+      "shared": 52,
+      "companies": 87
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    }
+   }
+  },
+  "islands_smaller": {
+   "clusters": 35,
+   "vote_size": 10,
+   "old_similarity_cutoff": 0.2569,
+   "by_kind_and_source": {
+    "control_near_miss|calls_answers": {
+     "passages": 200,
+     "pass_the_background_comparison": 27,
+     "placed": 27,
+     "to_cluster_kind": {
+      "presidents": 15,
+      "shared": 6,
+      "companies": 6
+     },
+     "placed_but_below_the_old_similarity_cutoff": 9
+    },
+    "control_near_miss|calls_prepared": {
+     "passages": 200,
+     "pass_the_background_comparison": 41,
+     "placed": 41,
+     "to_cluster_kind": {
+      "presidents": 20,
+      "shared": 12,
+      "companies": 9
+     },
+     "placed_but_below_the_old_similarity_cutoff": 28
+    },
+    "control_near_miss|calls_questions": {
+     "passages": 200,
+     "pass_the_background_comparison": 17,
+     "placed": 17,
+     "to_cluster_kind": {
+      "presidents": 12,
+      "shared": 4,
+      "companies": 1
+     },
+     "placed_but_below_the_old_similarity_cutoff": 9
+    },
+    "control_near_miss|pres_speech": {
+     "passages": 200,
+     "pass_the_background_comparison": 15,
+     "placed": 15,
+     "to_cluster_kind": {
+      "presidents": 11,
+      "shared": 4,
+      "companies": 0
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    },
+    "control_near_miss|pres_written": {
+     "passages": 200,
+     "pass_the_background_comparison": 20,
+     "placed": 20,
+     "to_cluster_kind": {
+      "presidents": 2,
+      "shared": 6,
+      "companies": 12
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    },
+    "control_near_miss|reports": {
+     "passages": 200,
+     "pass_the_background_comparison": 25,
+     "placed": 25,
+     "to_cluster_kind": {
+      "presidents": 17,
+      "shared": 2,
+      "companies": 6
+     },
+     "placed_but_below_the_old_similarity_cutoff": 16
+    },
+    "control_unrelated|calls_answers": {
+     "passages": 200,
+     "pass_the_background_comparison": 11,
+     "placed": 11,
+     "to_cluster_kind": {
+      "presidents": 7,
+      "shared": 1,
+      "companies": 3
+     },
+     "placed_but_below_the_old_similarity_cutoff": 3
+    },
+    "control_unrelated|calls_prepared": {
+     "passages": 200,
+     "pass_the_background_comparison": 23,
+     "placed": 23,
+     "to_cluster_kind": {
+      "presidents": 11,
+      "shared": 9,
+      "companies": 3
+     },
+     "placed_but_below_the_old_similarity_cutoff": 14
+    },
+    "control_unrelated|calls_questions": {
+     "passages": 200,
+     "pass_the_background_comparison": 10,
+     "placed": 10,
+     "to_cluster_kind": {
+      "presidents": 4,
+      "shared": 3,
+      "companies": 3
+     },
+     "placed_but_below_the_old_similarity_cutoff": 8
+    },
+    "control_unrelated|pres_speech": {
+     "passages": 200,
+     "pass_the_background_comparison": 7,
+     "placed": 7,
+     "to_cluster_kind": {
+      "presidents": 4,
+      "shared": 2,
+      "companies": 1
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    },
+    "control_unrelated|pres_written": {
+     "passages": 200,
+     "pass_the_background_comparison": 9,
+     "placed": 9,
+     "to_cluster_kind": {
+      "presidents": 0,
+      "shared": 4,
+      "companies": 5
+     },
+     "placed_but_below_the_old_similarity_cutoff": 0
+    },
+    "control_unrelated|reports": {
+     "passages": 200,
+     "pass_the_background_comparison": 13,
+     "placed": 13,
+     "to_cluster_kind": {
+      "presidents": 5,
+      "shared": 5,
+      "companies": 3
+     },
+     "placed_but_below_the_old_similarity_cutoff": 7
+    },
+    "out_of_sample|calls_answers": {
+     "passages": 606,
+     "pass_the_background_comparison": 471,
+     "placed": 471,
+     "to_cluster_kind": {
+      "presidents": 348,
+      "shared": 78,
+      "companies": 45
+     },
+     "placed_but_below_the_old_similarity_cutoff": 208
+    },
+    "out_of_sample|calls_prepared": {
+     "passages": 896,
+     "pass_the_background_comparison": 738,
+     "placed": 738,
+     "to_cluster_kind": {
+      "presidents": 483,
+      "shared": 162,
+      "companies": 93
+     },
+     "placed_but_below_the_old_similarity_cutoff": 456
+    },
+    "out_of_sample|calls_questions": {
+     "passages": 211,
+     "pass_the_background_comparison": 156,
+     "placed": 156,
+     "to_cluster_kind": {
+      "presidents": 117,
+      "shared": 26,
+      "companies": 13
+     },
+     "placed_but_below_the_old_similarity_cutoff": 111
+    },
+    "out_of_sample|reports": {
+     "passages": 13134,
+     "pass_the_background_comparison": 9853,
+     "placed": 9853,
+     "to_cluster_kind": {
+      "presidents": 4989,
+      "shared": 2346,
+      "companies": 2518
+     },
+     "placed_but_below_the_old_similarity_cutoff": 5532
+    },
+    "validation|pres_speech": {
+     "passages": 948,
+     "pass_the_background_comparison": 651,
+     "placed": 651,
+     "to_cluster_kind": {
+      "presidents": 512,
+      "shared": 128,
+      "companies": 11
+     },
+     "placed_but_below_the_old_similarity_cutoff": 3
+    },
+    "validation|pres_written": {
+     "passages": 209,
+     "pass_the_background_comparison": 165,
+     "placed": 165,
+     "to_cluster_kind": {
+      "presidents": 8,
+      "shared": 70,
+      "companies": 87
+     },
+     "placed_but_below_the_old_similarity_cutoff": 1
+    }
+   }
+  }
+ },
+ "controls_on_the_reporting_half": {
+  "unrelated": {
+   "pres_speech": {
+    "passages": 100,
+    "pass": 2
+   },
+   "pres_written": {
+    "passages": 100,
+    "pass": 4
+   },
+   "calls_prepared": {
+    "passages": 100,
+    "pass": 18
+   },
+   "calls_answers": {
+    "passages": 100,
+    "pass": 6
+   },
+   "calls_questions": {
+    "passages": 100,
+    "pass": 5
+   },
+   "reports": {
+    "passages": 100,
+    "pass": 8
+   }
+  },
+  "near_miss": {
+   "pres_speech": {
+    "passages": 100,
+    "pass": 5
+   },
+   "pres_written": {
+    "passages": 100,
+    "pass": 14
+   },
+   "calls_prepared": {
+    "passages": 100,
+    "pass": 23
+   },
+   "calls_answers": {
+    "passages": 100,
+    "pass": 17
+   },
+   "calls_questions": {
+    "passages": 100,
+    "pass": 9
+   },
+   "reports": {
+    "passages": 100,
+    "pass": 9
+   }
+  }
+ },
+ "sources_with_nothing_to_place": [],
+ "separation_on_the_reporting_half": {
+  "pres_speech": {
+   "unrelated": 0.968,
+   "near_miss": 0.942
+  },
+  "pres_written": {
+   "unrelated": 0.962,
+   "near_miss": 0.901
+  },
+  "calls_prepared": {
+   "unrelated": 0.915,
+   "near_miss": 0.88
+  },
+  "calls_answers": {
+   "unrelated": 0.934,
+   "near_miss": 0.887
+  },
+  "calls_questions": {
+   "unrelated": 0.936,
+   "near_miss": 0.91
+  },
+  "reports": {
+   "unrelated": 0.914,
+   "near_miss": 0.911
+  }
+ },
+ "embedding": {
+  "encoder": "intfloat/e5-large-v2",
+  "revision": "f169b11e22de13617baa190a028a32f3493550b6",
+  "prefix": "query: ",
+  "cached": 21404,
+  "encoded": 0
+ },
+ "built_at_utc": "2026-11-24T03:29:05+00:00",
+ "code_commit": "365a1840facc9a8395e19871cd9e4f20be0cfa86"
+}

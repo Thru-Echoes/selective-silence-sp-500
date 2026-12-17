@@ -1,0 +1,74 @@
+{
+ "company_id": "MHK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://mohawkind.com/sustainability/resources/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://mohawkind.com/_pdf/Mohawk_2025_Impact_Report.pdf",
+    "title": "Designed for Impact: 2025 Impact Report — newest available ([mohawkind.com](https://mohawkind.com/_pdf/Mohawk_2025_Impact_Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://mohawkind.com/_pdf/Mohawk_2024_Impact_Report.pdf",
+    "title": "2024 Impact Report ([mohawkind.com](https://mohawkind.com/sustainability/resources/))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://mohawkind.com/_pdf/Mohawk_2023_Impact_Report.pdf",
+    "title": "Surfaces with Purpose: 2023 Impact Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://mohawkind.com/_pdf/Mohawk_2022_ESG_Report.pdf",
+    "title": "Connections That Create Value: 2022 Environmental, Social and Governance Report ([mohawkind.com](https://mohawkind.com/_pdf/Mohawk_2022_ESG_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://mohawkind.com/_pdf/Mohawk_2021_ESG_Report.pdf",
+    "title": "2021 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://mohawkind.com/_pdf/Mohawk_2020_ESG_Report.pdf",
+    "title": "2020 Environmental, Social and Governance Report ([mohawkind.com](https://mohawkind.com/_pdf/Mohawk_2020_ESG_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://mohawkind.com/_pdf/Mohawk_2019_ESG_Report.pdf",
+    "title": "Believe in Better: 2019 Sustainability Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://manuals.plus/m/9b141bebfa7bfc807d07c6d29b6627d7711eeaec52f4c1dafe2d6a7cee02c8aa.pdf",
+    "title": "The Power of Our Handprint: 2018 Sustainability Report — third-party PDF mirror ([manuals.plus](https://manuals.plus/m/9b141bebfa7bfc807d07c6d29b6627d7711eeaec52f4c1dafe2d6a7cee02c8aa?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sustainabilityreports.com/mohawk-industries/2017/sustainability-report",
+    "title": "Believe in Better: 2017 Sustainability Report — third-party report page ([sustainabilityreports.com](https://www.sustainabilityreports.com/mohawk-industries/2017/sustainability-report))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sustainabilityreports.com/mohawk-industries/2016/sustainability-report",
+    "title": "2016 Sustainability Report — third-party report page ([sustainabilityreports.com](https://www.sustainabilityreports.com/mohawk-industries/2016/sustainability-report))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sustainabilityreports.com/mohawk-industries/2015/corporate-responsibility-sustainability-report",
+    "title": "2015 Corporate Responsibility & Sustainability Report — third-party report page ([sustainabilityreports.com](https://www.sustainabilityreports.com/mohawk-industries/2015/corporate-responsibility-sustainability-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59402,
+  "output_tokens": 2120,
+  "web_search_calls": 10
+ },
+ "seconds": 48.8,
+ "error": "",
+ "at": "2026-11-19T06:46:21+00:00"
+}

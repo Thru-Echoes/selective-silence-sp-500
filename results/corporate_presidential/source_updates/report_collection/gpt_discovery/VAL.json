@@ -1,0 +1,59 @@
+{
+ "company_id": "VAL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.valaris.com/safety-and-environment/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s23.q4cdn.com/956522167/files/doc_financials/2025/sr/2025_SustainabilityReport_FINAL.pdf",
+    "title": "2025 Sustainability Report — newest available ([s23.q4cdn.com](https://s23.q4cdn.com/956522167/files/doc_financials/2025/sr/2025_SustainabilityReport_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s23.q4cdn.com/956522167/files/doc_financials/2024/sr/2024_SustainabilityReport_FINAL.pdf",
+    "title": "2024 Sustainability Report ([s23.q4cdn.com](https://s23.q4cdn.com/956522167/files/doc_financials/2024/sr/2024_SustainabilityReport_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.valaris.com/files/doc_financials/2023/sr/2023_SustainabilityReport_v5.pdf",
+    "title": "2023 Sustainability Report ([valaris.com](https://www.valaris.com/files/doc_financials/2023/sr/2023_SustainabilityReport_v5.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s23.q4cdn.com/956522167/files/doc_financials/2022/sr/2022_SustainabilityReport_FINAL.pdf",
+    "title": "2022 Sustainability Report ([s23.q4cdn.com](https://s23.q4cdn.com/956522167/files/doc_financials/2022/sr/2022_SustainabilityReport_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s23.q4cdn.com/956522167/files/doc_financials/2021/sr/Valaris-Sustainability-Report_For-Year-End-2021.pdf",
+    "title": "2021 Sustainability Report ([s23.q4cdn.com](https://s23.q4cdn.com/956522167/files/doc_financials/2021/sr/Valaris-Sustainability-Report_For-Year-End-2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s23.q4cdn.com/956522167/files/doc_financials/2021/sr/2021-Sustainability-Report_FINAL_v2.pdf",
+    "title": "2021 Sustainability Report — covers 2020 ([s23.q4cdn.com](https://s23.q4cdn.com/956522167/files/doc_financials/2021/sr/2021-Sustainability-Report_FINAL_v2.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://s23.q4cdn.com/956522167/files/doc_downloads/sustainbility/2020_Sustainability_Report_FINAL.pdf",
+    "title": "Sustainability Report, March 2020 — includes 2019 data ([s23.q4cdn.com](https://s23.q4cdn.com/956522167/files/doc_downloads/sustainbility/2020_Sustainability_Report_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.valaris.com/files/doc_downloads/sustainbility/032219_Sustainability-Report.pdf",
+    "title": "Ensco Sustainability Report, March 2019 — includes 2018 data ([valaris.com](https://www.valaris.com/files/doc_downloads/sustainbility/032219_Sustainability-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54888,
+  "output_tokens": 1879,
+  "web_search_calls": 7
+ },
+ "seconds": 41.5,
+ "error": "",
+ "at": "2026-11-19T06:19:36+00:00"
+}

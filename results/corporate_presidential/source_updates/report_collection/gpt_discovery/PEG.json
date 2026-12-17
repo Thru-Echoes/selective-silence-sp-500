@@ -1,0 +1,44 @@
+{
+ "company_id": "PEG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.pseg.com/esg/pastreports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.pseg.com/-/media/pseg/corporate/corporate-citzenship/environmentalpolicyandinitiatives/sustainability/pseg_sustainability_report.ashx",
+    "title": "2026 Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://poweringprogress.pseg.com/wp-content/uploads/2023/11/2023-Sustainability-Report-Final.pdf",
+    "title": "2023 Sustainability Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://corporate.pseg.com/-/media/pseg/corporate/corporate-citzenship/environmentalpolicyandinitiatives/sustainability/pseg_2021_sustainability_report.ashx",
+    "title": "2021 Sustainability and Climate Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://corporate.pseg.com/-/media/pseg/corporate/corporate-citzenship/environmentalpolicyandinitiatives/sustainability/2019_pseg_sustainability_report.ashx",
+    "title": "2019 Sustainability Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://s24.q4cdn.com/601515617/files/doc_downloads/PSEG_Sustainability_Report_2018.pdf",
+    "title": "2018 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55110,
+  "output_tokens": 2097,
+  "web_search_calls": 7
+ },
+ "seconds": 47.7,
+ "error": "",
+ "at": "2026-11-19T06:24:49+00:00"
+}

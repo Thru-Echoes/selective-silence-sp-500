@@ -1,0 +1,25 @@
+{
+ "company_id": "EL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.elcompanies.com/en/news-and-media/media-resources/resources-and-reports?page=3",
+   "https://www.elcompanies.com/en/news-and-media/media-resources/resources-and-reports?page=4"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/universal/our-commitments/sustainability/elc-citizenship-sustainability-report-fy17.pdf",
+    "title": "Inspired by Beauty, Driven by Our Values: Our Progress on Citizenship and Sustainability in Fiscal 2017 ([media.elcompanies.com](https://media.elcompanies.com/files/e/estee-lauder-companies/universal/our-commitments/sustainability/elc-citizenship-sustainability-report-fy17.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54399,
+  "output_tokens": 1176,
+  "web_search_calls": 7
+ },
+ "seconds": 35.6,
+ "error": "",
+ "at": "2026-11-19T10:12:02+00:00"
+}

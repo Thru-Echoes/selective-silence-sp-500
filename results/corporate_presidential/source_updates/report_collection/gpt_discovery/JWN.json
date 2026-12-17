@@ -1,0 +1,74 @@
+{
+ "company_id": "JWN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.nordstrom.com/browse/impact/resources/reporting"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://n.nordstrommedia.com/it/a3f7e2b1-c4d5-4e6f-9a8b-7c0d1e2f3a4b.pdf",
+    "title": "2025 Impact Report ([n.nordstrommedia.com](https://n.nordstrommedia.com/it/a3f7e2b1-c4d5-4e6f-9a8b-7c0d1e2f3a4b.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://n.nordstrommedia.com/it/181bbc18-988a-4296-a9b2-2d8cfc69285c.pdf",
+    "title": "2024 Impact Report ([n.nordstrommedia.com](https://n.nordstrommedia.com/it/181bbc18-988a-4296-a9b2-2d8cfc69285c.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://n.nordstrommedia.com/it/048e775c-a106-4feb-8e1c-e907a61b4136.pdf",
+    "title": "2023 Impact Report ([nordstrom.com](https://www.nordstrom.com/browse/impact/resources/reporting?breadcrumb=Home/Our+Impact/Resources/Reporting))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://n.nordstrommedia.com/it/94074509-892c-4f20-88ee-7a117fc6a968.pdf",
+    "title": "2022 Impact Report ([nordstrom.com](https://www.nordstrom.com/browse/impact/resources/reporting?breadcrumb=Home/Our+Impact/Resources/Reporting))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://n.nordstrommedia.com/id/dbea4be5-0f12-48a1-847a-4a0efdeea59d.pdf",
+    "title": "2021 Impact Report ([n.nordstrommedia.com](https://n.nordstrommedia.com/id/dbea4be5-0f12-48a1-847a-4a0efdeea59d.pdf?campaign=0609diblp&cm_sp=merch-_-corporate_social_responsibility_19124_j012997-_-freelayout_0_p20_0&jid=j012997-19124&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://n.nordstrommedia.com/id/74ff64e5-5f6f-40b3-80de-dd8d8565f0ed.pdf",
+    "title": "2020 Corporate Social Responsibility Report: Sharing Our Progress ([n.nordstrommedia.com](https://n.nordstrommedia.com/id/74ff64e5-5f6f-40b3-80de-dd8d8565f0ed.pdf?cid=00000&cm_sp=merch-_-corporate_social_responsibility_13617_j011535-_-freelayout_corp_p04_info&jid=j011535-13617&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://n.nordstrommedia.com/id/6a1f698a-bc12-4895-b01e-14b9428d6ef0.pdf",
+    "title": "2019 Corporate Social Responsibility Report: Sharing Our Progress ([n.nordstrommedia.com](https://n.nordstrommedia.com/id/6a1f698a-bc12-4895-b01e-14b9428d6ef0.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://n.nordstrommedia.com/id/7b9be246-8985-4ee4-9b3b-cb167c902782.pdf",
+    "title": "2018 Corporate Social Responsibility Report: Sharing Our Progress ([n.nordstrommedia.com](https://n.nordstrommedia.com/id/7b9be246-8985-4ee4-9b3b-cb167c902782.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://n.nordstrommedia.com/id/3aafc307-219a-48ec-a41e-d900f0c54087.pdf",
+    "title": "2017 Corporate Social Responsibility Report: Sharing Our Progress ([n.nordstrommedia.com](https://n.nordstrommedia.com/id/3aafc307-219a-48ec-a41e-d900f0c54087.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://n.nordstrommedia.com/id/54a3634c-347f-4f91-bc74-2af2e1a301c4.pdf",
+    "title": "2016 Corporate Social Responsibility Report: Sharing Our Progress ([n.nordstrommedia.com](https://n.nordstrommedia.com/id/54a3634c-347f-4f91-bc74-2af2e1a301c4.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://n.nordstrommedia.com/id/1ea3143d-982c-46a7-81d1-57ed1881c976.pdf",
+    "title": "2015 Corporate Social Responsibility Report: Sharing Our Progress ([n.nordstrommedia.com](https://n.nordstrommedia.com/id/1ea3143d-982c-46a7-81d1-57ed1881c976.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 39974,
+  "output_tokens": 1980,
+  "web_search_calls": 6
+ },
+ "seconds": 39.9,
+ "error": "",
+ "at": "2026-11-19T07:23:01+00:00"
+}

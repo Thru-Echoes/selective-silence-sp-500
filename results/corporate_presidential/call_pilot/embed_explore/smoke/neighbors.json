@@ -1,0 +1,604 @@
+{
+  "candidates_by_dataset": {
+    "fool_transcripts": 260,
+    "reports": 524,
+    "sp500_call_turns": 2387,
+    "sp500_transcripts": 1672,
+    "white_house": 2103
+  },
+  "encoders": {
+    "e5_large_v2": {
+      "dimensions": 1024,
+      "key": "e5_large_v2",
+      "max_tokens": 512,
+      "model": "intfloat/e5-large-v2",
+      "note": "The AI-art case study's encoder (1,024 dimensions), with its 'query: ' prefix.",
+      "prefix": "query: ",
+      "provider": "local",
+      "revision": "f169b11e22de13617baa190a028a32f3493550b6",
+      "role": "candidate",
+      "seconds": 3.0
+    },
+    "openai_3_large": {
+      "dimensions": 3072,
+      "key": "openai_3_large",
+      "max_tokens": 8191,
+      "model": "text-embedding-3-large",
+      "note": "OpenAI's largest embedding model (3,072 dimensions); rejects, never cuts, longer inputs.",
+      "prefix": "",
+      "provider": "openai",
+      "revision": "api",
+      "role": "candidate",
+      "seconds": 1.3
+    },
+    "openai_3_small": {
+      "dimensions": 1536,
+      "key": "openai_3_small",
+      "max_tokens": 8191,
+      "model": "text-embedding-3-small",
+      "note": "OpenAI's smaller embedding model (1,536 dimensions), for comparison.",
+      "prefix": "",
+      "provider": "openai",
+      "revision": "api",
+      "role": "reference",
+      "seconds": 0.8
+    }
+  },
+  "k": 5,
+  "neighbor_overlap": {
+    "e5_large_v2|openai_3_large": 0.4527,
+    "e5_large_v2|openai_3_small": 0.4725,
+    "openai_3_large|openai_3_small": 0.6341
+  },
+  "neighbors": {
+    "e5_large_v2": {
+      "by_dataset": {
+        "fool_transcripts": {
+          "expected": {
+            "fool_transcripts": 0.1703,
+            "reports": 0.2019,
+            "sp500_call_turns": 0.224,
+            "sp500_transcripts": 0.2019,
+            "white_house": 0.2019
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "fool_transcripts": 0.325,
+            "reports": 0.025,
+            "sp500_call_turns": 0.35,
+            "sp500_transcripts": 0.275,
+            "white_house": 0.025
+          }
+        },
+        "reports": {
+          "expected": {
+            "fool_transcripts": 0.2,
+            "reports": 0.175,
+            "sp500_call_turns": 0.225,
+            "sp500_transcripts": 0.2,
+            "white_house": 0.2
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "fool_transcripts": 0.075,
+            "reports": 0.55,
+            "sp500_call_turns": 0.2,
+            "sp500_transcripts": 0.15,
+            "white_house": 0.025
+          }
+        },
+        "sp500_call_turns": {
+          "expected": {
+            "fool_transcripts": 0.1977,
+            "reports": 0.2006,
+            "sp500_call_turns": 0.2006,
+            "sp500_transcripts": 0.2006,
+            "white_house": 0.2006
+          },
+          "n": {
+            "passages": 9
+          },
+          "observed": {
+            "fool_transcripts": 0.3556,
+            "reports": 0.0444,
+            "sp500_call_turns": 0.2222,
+            "sp500_transcripts": 0.3556,
+            "white_house": 0.0222
+          }
+        },
+        "sp500_transcripts": {
+          "expected": {
+            "fool_transcripts": 0.2013,
+            "reports": 0.2013,
+            "sp500_call_turns": 0.2264,
+            "sp500_transcripts": 0.1697,
+            "white_house": 0.2013
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "fool_transcripts": 0.35,
+            "reports": 0.025,
+            "sp500_call_turns": 0.375,
+            "sp500_transcripts": 0.225,
+            "white_house": 0.025
+          }
+        },
+        "white_house": {
+          "expected": {
+            "fool_transcripts": 0.2,
+            "reports": 0.2,
+            "sp500_call_turns": 0.225,
+            "sp500_transcripts": 0.2,
+            "white_house": 0.175
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "fool_transcripts": 0.075,
+            "reports": 0.0,
+            "sp500_call_turns": 0.0,
+            "sp500_transcripts": 0.025,
+            "white_house": 0.9
+          }
+        }
+      },
+      "by_source": {
+        "call": {
+          "expected": {
+            "call": 0.5975,
+            "presidential": 0.2012,
+            "report": 0.2012
+          },
+          "n": {
+            "passages": 25
+          },
+          "observed": {
+            "call": 0.944,
+            "presidential": 0.024,
+            "report": 0.032
+          }
+        },
+        "presidential": {
+          "expected": {
+            "call": 0.625,
+            "presidential": 0.175,
+            "report": 0.2
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "call": 0.1,
+            "presidential": 0.9,
+            "report": 0.0
+          }
+        },
+        "report": {
+          "expected": {
+            "call": 0.625,
+            "presidential": 0.2,
+            "report": 0.175
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "call": 0.425,
+            "presidential": 0.025,
+            "report": 0.55
+          }
+        }
+      },
+      "calls_same_company": {
+        "baseline": 0.1793,
+        "excess": 0.3647,
+        "n": 25,
+        "observed": 0.544
+      },
+      "calls_same_company_other_dataset": 0.384,
+      "calls_same_source_and_term": {
+        "baseline": 0.1978,
+        "excess": 0.1382,
+        "n": 25,
+        "observed": 0.336
+      },
+      "presidential_same_term": {
+        "baseline": 0.025,
+        "excess": 0.1,
+        "n": 8,
+        "observed": 0.125
+      },
+      "turn_dataset_same_section": {
+        "baseline": 0.0501,
+        "excess": 0.0832,
+        "n": 9,
+        "observed": 0.1333
+      }
+    },
+    "openai_3_large": {
+      "by_dataset": {
+        "fool_transcripts": {
+          "expected": {
+            "fool_transcripts": 0.1703,
+            "reports": 0.2019,
+            "sp500_call_turns": 0.224,
+            "sp500_transcripts": 0.2019,
+            "white_house": 0.2019
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "fool_transcripts": 0.35,
+            "reports": 0.0,
+            "sp500_call_turns": 0.375,
+            "sp500_transcripts": 0.275,
+            "white_house": 0.0
+          }
+        },
+        "reports": {
+          "expected": {
+            "fool_transcripts": 0.2,
+            "reports": 0.175,
+            "sp500_call_turns": 0.225,
+            "sp500_transcripts": 0.2,
+            "white_house": 0.2
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "fool_transcripts": 0.075,
+            "reports": 0.675,
+            "sp500_call_turns": 0.125,
+            "sp500_transcripts": 0.125,
+            "white_house": 0.0
+          }
+        },
+        "sp500_call_turns": {
+          "expected": {
+            "fool_transcripts": 0.1977,
+            "reports": 0.2006,
+            "sp500_call_turns": 0.2006,
+            "sp500_transcripts": 0.2006,
+            "white_house": 0.2006
+          },
+          "n": {
+            "passages": 9
+          },
+          "observed": {
+            "fool_transcripts": 0.3556,
+            "reports": 0.0222,
+            "sp500_call_turns": 0.1778,
+            "sp500_transcripts": 0.4444,
+            "white_house": 0.0
+          }
+        },
+        "sp500_transcripts": {
+          "expected": {
+            "fool_transcripts": 0.2013,
+            "reports": 0.2013,
+            "sp500_call_turns": 0.2264,
+            "sp500_transcripts": 0.1697,
+            "white_house": 0.2013
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "fool_transcripts": 0.325,
+            "reports": 0.0,
+            "sp500_call_turns": 0.275,
+            "sp500_transcripts": 0.4,
+            "white_house": 0.0
+          }
+        },
+        "white_house": {
+          "expected": {
+            "fool_transcripts": 0.2,
+            "reports": 0.2,
+            "sp500_call_turns": 0.225,
+            "sp500_transcripts": 0.2,
+            "white_house": 0.175
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "fool_transcripts": 0.025,
+            "reports": 0.0,
+            "sp500_call_turns": 0.025,
+            "sp500_transcripts": 0.025,
+            "white_house": 0.925
+          }
+        }
+      },
+      "by_source": {
+        "call": {
+          "expected": {
+            "call": 0.5975,
+            "presidential": 0.2012,
+            "report": 0.2012
+          },
+          "n": {
+            "passages": 25
+          },
+          "observed": {
+            "call": 0.992,
+            "presidential": 0.0,
+            "report": 0.008
+          }
+        },
+        "presidential": {
+          "expected": {
+            "call": 0.625,
+            "presidential": 0.175,
+            "report": 0.2
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "call": 0.075,
+            "presidential": 0.925,
+            "report": 0.0
+          }
+        },
+        "report": {
+          "expected": {
+            "call": 0.625,
+            "presidential": 0.2,
+            "report": 0.175
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "call": 0.325,
+            "presidential": 0.0,
+            "report": 0.675
+          }
+        }
+      },
+      "calls_same_company": {
+        "baseline": 0.1793,
+        "excess": 0.4927,
+        "n": 25,
+        "observed": 0.672
+      },
+      "calls_same_company_other_dataset": 0.44,
+      "calls_same_source_and_term": {
+        "baseline": 0.1978,
+        "excess": 0.1862,
+        "n": 25,
+        "observed": 0.384
+      },
+      "presidential_same_term": {
+        "baseline": 0.025,
+        "excess": 0.175,
+        "n": 8,
+        "observed": 0.2
+      },
+      "turn_dataset_same_section": {
+        "baseline": 0.0501,
+        "excess": -0.0057,
+        "n": 9,
+        "observed": 0.0444
+      }
+    },
+    "openai_3_small": {
+      "by_dataset": {
+        "fool_transcripts": {
+          "expected": {
+            "fool_transcripts": 0.1703,
+            "reports": 0.2019,
+            "sp500_call_turns": 0.224,
+            "sp500_transcripts": 0.2019,
+            "white_house": 0.2019
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "fool_transcripts": 0.3,
+            "reports": 0.0,
+            "sp500_call_turns": 0.375,
+            "sp500_transcripts": 0.3,
+            "white_house": 0.025
+          }
+        },
+        "reports": {
+          "expected": {
+            "fool_transcripts": 0.2,
+            "reports": 0.175,
+            "sp500_call_turns": 0.225,
+            "sp500_transcripts": 0.2,
+            "white_house": 0.2
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "fool_transcripts": 0.075,
+            "reports": 0.675,
+            "sp500_call_turns": 0.1,
+            "sp500_transcripts": 0.15,
+            "white_house": 0.0
+          }
+        },
+        "sp500_call_turns": {
+          "expected": {
+            "fool_transcripts": 0.1977,
+            "reports": 0.2006,
+            "sp500_call_turns": 0.2006,
+            "sp500_transcripts": 0.2006,
+            "white_house": 0.2006
+          },
+          "n": {
+            "passages": 9
+          },
+          "observed": {
+            "fool_transcripts": 0.4,
+            "reports": 0.0222,
+            "sp500_call_turns": 0.2667,
+            "sp500_transcripts": 0.3111,
+            "white_house": 0.0
+          }
+        },
+        "sp500_transcripts": {
+          "expected": {
+            "fool_transcripts": 0.2013,
+            "reports": 0.2013,
+            "sp500_call_turns": 0.2264,
+            "sp500_transcripts": 0.1697,
+            "white_house": 0.2013
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "fool_transcripts": 0.3,
+            "reports": 0.0,
+            "sp500_call_turns": 0.425,
+            "sp500_transcripts": 0.225,
+            "white_house": 0.05
+          }
+        },
+        "white_house": {
+          "expected": {
+            "fool_transcripts": 0.2,
+            "reports": 0.2,
+            "sp500_call_turns": 0.225,
+            "sp500_transcripts": 0.2,
+            "white_house": 0.175
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "fool_transcripts": 0.025,
+            "reports": 0.0,
+            "sp500_call_turns": 0.025,
+            "sp500_transcripts": 0.025,
+            "white_house": 0.925
+          }
+        }
+      },
+      "by_source": {
+        "call": {
+          "expected": {
+            "call": 0.5975,
+            "presidential": 0.2012,
+            "report": 0.2012
+          },
+          "n": {
+            "passages": 25
+          },
+          "observed": {
+            "call": 0.968,
+            "presidential": 0.024,
+            "report": 0.008
+          }
+        },
+        "presidential": {
+          "expected": {
+            "call": 0.625,
+            "presidential": 0.175,
+            "report": 0.2
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "call": 0.075,
+            "presidential": 0.925,
+            "report": 0.0
+          }
+        },
+        "report": {
+          "expected": {
+            "call": 0.625,
+            "presidential": 0.2,
+            "report": 0.175
+          },
+          "n": {
+            "passages": 8
+          },
+          "observed": {
+            "call": 0.325,
+            "presidential": 0.0,
+            "report": 0.675
+          }
+        }
+      },
+      "calls_same_company": {
+        "baseline": 0.1793,
+        "excess": 0.4047,
+        "n": 25,
+        "observed": 0.584
+      },
+      "calls_same_company_other_dataset": 0.392,
+      "calls_same_source_and_term": {
+        "baseline": 0.1978,
+        "excess": 0.1942,
+        "n": 25,
+        "observed": 0.392
+      },
+      "presidential_same_term": {
+        "baseline": 0.025,
+        "excess": 0.1,
+        "n": 8,
+        "observed": 0.125
+      },
+      "turn_dataset_same_section": {
+        "baseline": 0.0501,
+        "excess": 0.0387,
+        "n": 9,
+        "observed": 0.0889
+      }
+    }
+  },
+  "note": "For each encoder, the 5 nearest neighbours of every sample passage by cosine, passages of the same document or call event excluded (a call copied in two datasets is one event). by_dataset and by_source: for passages of each label value, observed is the mean share of their neighbours with each label value, expected the share a neighbour drawn at random from other documents of the sample would have. Sample: about the same number of passages per dataset, at most 3 per document, in salted-hash order. Calls of the two datasets without a parser were split into speaker turns by a minimal exploratory splitter.",
+  "parse_check": {
+    "fool_transcripts": {
+      "calls": 42,
+      "calls_without_turns": 0,
+      "median_speech_share": 0.9200999999999999,
+      "median_turns": 60.0,
+      "passages": 260
+    },
+    "sp500_transcripts": {
+      "calls": 368,
+      "calls_without_turns": 0,
+      "median_speech_share": 0.9720500000000001,
+      "median_turns": 62.0,
+      "passages": 1672
+    }
+  },
+  "passages_by_dataset": {
+    "fool_transcripts": 8,
+    "reports": 8,
+    "sp500_call_turns": 9,
+    "sp500_transcripts": 8,
+    "white_house": 8
+  },
+  "quotas_used": {
+    "fool_transcripts|unknown": 8,
+    "reports|report": 8,
+    "sp500_call_turns|analyst_question": 3,
+    "sp500_call_turns|management_answer": 3,
+    "sp500_call_turns|management_prepared": 3,
+    "sp500_transcripts|unknown": 8,
+    "white_house|biden": 2,
+    "white_house|obama": 2,
+    "white_house|trump_1": 2,
+    "white_house|trump_2": 2
+  }
+}

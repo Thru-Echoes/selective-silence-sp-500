@@ -1,0 +1,59 @@
+{
+ "company_id": "AFL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.aflac.com/Sustainability/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s24.q4cdn.com/367535798/files/doc_downloads/2025/Aflac-Incorporated-2025-Business-and-Sustainability-Report.pdf",
+    "title": "2025 Business & Sustainability Report ([s24.q4cdn.com](https://s24.q4cdn.com/367535798/files/doc_downloads/2025/Aflac-Incorporated-2025-Business-and-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s24.q4cdn.com/367535798/files/doc_downloads/2025/03/Aflac-Incorporated-2024-Bus-Sust-Report-3-20-25.pdf",
+    "title": "2024 Business & Sustainability Report ([s24.q4cdn.com](https://s24.q4cdn.com/367535798/files/doc_downloads/2025/03/Aflac-Incorporated-2024-Bus-Sust-Report-3-20-25.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s24.q4cdn.com/367535798/files/doc_financials/2023/ar/2023-aflac-incorporated-business-and-sustainability-report-3-21.pdf",
+    "title": "2023 Business & Sustainability Report ([s24.q4cdn.com](https://s24.q4cdn.com/367535798/files/doc_financials/2023/ar/2023-aflac-incorporated-business-and-sustainability-report-3-21.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s24.q4cdn.com/367535798/files/doc_downloads/Aflac-Incorporated-2022-Business-and-Sustainability-Report-3-16-23.pdf",
+    "title": "2022 Business & Sustainability Report ([s24.q4cdn.com](https://s24.q4cdn.com/367535798/files/doc_downloads/Aflac-Incorporated-2022-Business-and-Sustainability-Report-3-16-23.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s24.q4cdn.com/367535798/files/doc_downloads/2022/03/2021-Aflac-Incorporated-Bus.-and-Sust.-Report-3-17-22.pdf",
+    "title": "2021 Business & Sustainability Report ([s24.q4cdn.com](https://s24.q4cdn.com/367535798/files/doc_downloads/2022/03/2021-Aflac-Incorporated-Bus.-and-Sust.-Report-3-17-22.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.aflac.com/docs/about-aflac/2018-csr-report/2018-csr-report.pdf",
+    "title": "2018 Corporate Social Responsibility Report: Purpose…with feathers ([aflac.com](https://www.aflac.com/docs/about-aflac/2018-csr-report/2018-csr-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.aflac.com/docs/about-aflac/2017-csr-report/2017-aflac-corporate-social-responsibility-report.pdf",
+    "title": "2017 Corporate Social Responsibility Report: More Than a Promise ([aflac.com](https://www.aflac.com/docs/about-aflac/2017-csr-report/2017-aflac-corporate-social-responsibility-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.aflac.com/docs/about-aflac/2016_csr_report.pdf",
+    "title": "2015 Corporate Social Responsibility Report: Leaving Our Duckprints ([aflac.com](https://www.aflac.com/docs/about-aflac/2016_csr_report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 65294,
+  "output_tokens": 2202,
+  "web_search_calls": 10
+ },
+ "seconds": 53.2,
+ "error": "",
+ "at": "2026-11-19T07:20:56+00:00"
+}

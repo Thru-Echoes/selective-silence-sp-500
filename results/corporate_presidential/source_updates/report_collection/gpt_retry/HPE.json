@@ -1,0 +1,64 @@
+{
+ "company_id": "HPE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.hpe.com/us/en/living-progress/report.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://h20195.www2.hpe.com/V2/GetPDF.aspx/c05155017",
+    "title": "HPE Living Progress Positions, Policies, and Programs ([community.hpe.com](https://community.hpe.com/t5/hpe-blog-japan/%E5%88%86%E7%A4%BE%E5%BE%8C%E5%88%9D%E3%81%AE%E7%92%B0%E5%A2%83-%E7%A4%BE%E4%BC%9A%E8%B2%A2%E7%8C%AE%E5%A0%B1%E5%91%8A%E6%9B%B8-living-progress-report/ba-p/6888102?profile.language=ja))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "http://h20195.www2.hpe.com/V2/GetDocument.aspx?docname=a00015938ENW",
+    "title": "Living Progress Report: 2016 Positions, Policies, and Programs ([d3.harvard.edu](https://d3.harvard.edu/platform-rctom/submission/hewlett-packard-enterprise-an-unexpected-leader-in-the-fight-against-climate-change/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://h20195.www2.hpe.com/v2/Getdocument.aspx?docname=a00048490enw",
+    "title": "Living Progress Report 2017 ([community.hpe.com](https://community.hpe.com/t5/advancing-life-work/it-efficiency-savings-without-sacrifice/ba-p/7028098?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://assets.ext.hpe.com/is/content/hpedam/documents/a00069000-9999/a00069386/a00069386enw.pdf",
+    "title": "Living Progress Report 2018 ([ti-defence.org](https://ti-defence.org/wp-content/uploads/sites/2/2021/02/04-100_Hewlett_Packard_Enterprise_FINAL_ASSESSMENT_20210122.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.hpe.com/us/en/pdfViewer.html?docId=a00097537&parentPage=/us/en/living-progress/report&resourceTitle=2019+Living+Progress+Report",
+    "title": "2019 Living Progress Report ([athensjournals.gr](https://www.athensjournals.gr/reviews/2020-4034-AJBE.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://assets.ext.hpe.com/is/content/hpedam/documents/a00113000-3999/a00113526/a00113526enw.pdf",
+    "title": "2020 Living Progress Report ([mindjournal.wseh.pl](https://mindjournal.wseh.pl/sites/default/files/article/ecological_imperative_of_modern_marketing_in_the_context_of_digital_society.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.hpe.com/psnow/downloadDoc/Living%20Progress%20Report%20%E2%80%93%20Fiscal%20year%202023-a00140803enw.pdf?contentDisposition=attachment&deepLink=&form=false&hf=regular&id=a00140803enw&isFutureVersion=true&isLinearized=false&originalObjectName=&prelaunchSection=&preview=false&print=&r=&section=&softrollSection=&ver=5",
+    "title": "Living Progress Report – Fiscal Year 2023 ([hpe.com](https://www.hpe.com/psnow/downloadDoc/Living%20Progress%20Report%20%E2%80%93%20Fiscal%20year%202023-a00140803enw.pdf?contentDisposition=attachment&deepLink=&form=false&hf=regular&id=a00140803enw&isFutureVersion=true&isLinearized=false&originalObjectName=&prelaunchSection=&preview=false&print=&r=&section=&softrollSection=&ver=5&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.hpe.com/psnow/downloadDoc/HPE%202024%20Living%20Progress%20Report-a00147418enw.pdf?contentDisposition=attachment&form=false&hf=regular&id=a00147418enw&isFutureVersion=true&isLinearized=false&preview=false&ver=4",
+    "title": "HPE 2024 Living Progress Report ([hpe.com](https://www.hpe.com/psnow/downloadDoc/HPE%202024%20Living%20Progress%20Report-a00147418enw.pdf?contentDisposition=attachment&form=false&hf=regular&id=a00147418enw&isFutureVersion=true&isLinearized=false&preview=false&ver=4&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.hpe.com/psnow/downloadDoc/2025%20Living%20Progress%20Report-a00159583enw.pdf?contentDisposition=attachment&deepLink=&form=false&hf=regular&id=a00159583enw&isFutureVersion=true&isLinearized=false&originalObjectName=&prelaunchSection=&preview=false&print=&r=&section=&softrollSection=&utm_campaign=&utm_content=&utm_medium=&utm_source=&utm_term=&ver=",
+    "title": "2025 Living Progress Report ([hpe.com](https://www.hpe.com/psnow/doc/a00159583enw?jumpid=in_pdfviewer-psnow))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 90754,
+  "output_tokens": 2796,
+  "web_search_calls": 11
+ },
+ "seconds": 78.6,
+ "error": "",
+ "at": "2026-11-19T16:56:17+00:00"
+}

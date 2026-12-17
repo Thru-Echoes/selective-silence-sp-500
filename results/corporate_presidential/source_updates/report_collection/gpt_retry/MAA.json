@@ -1,0 +1,19 @@
+{
+ "company_id": "MAA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.maac.com/about-us/sustainability/",
+   "https://ir.maac.com/overview/Sustainability/default.aspx"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 27822,
+  "output_tokens": 527,
+  "web_search_calls": 3
+ },
+ "seconds": 15.4,
+ "error": "",
+ "at": "2026-11-19T10:27:23+00:00"
+}

@@ -1,0 +1,59 @@
+{
+ "company_id": "RL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.ralphlauren.com/reports-and-policies"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://corporate.ralphlauren.com/on/demandware.static/-/Sites-RalphLauren_Corporate-Library/default/dweb5e61b2/documents/2026_reports_and_policies/2026-RL-GCSReport.pdf",
+    "title": "2026 Global Citizenship & Sustainability Report — newest available ([corporate.ralphlauren.com](https://corporate.ralphlauren.com/reports-and-policies))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.ralphlauren.com/on/demandware.static/-/Sites-RalphLauren_Corporate-Library/default/dweb5e61b2/documents/2025_reports_and_policies/RL-2025-GCSReport.pdf",
+    "title": "2025 Global Citizenship & Sustainability Report ([corporate.ralphlauren.com](https://corporate.ralphlauren.com/on/demandware.static/-/Sites-RalphLauren_Corporate-Library/default/dweb5e61b2/documents/2025_reports_and_policies/RL-2025-GCSReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://corporate.ralphlauren.com/on/demandware.static/-/Sites-RalphLauren_Corporate-Library/default/dw95dc0796/documents/2024_reports_and_policies/RL-2024-GCSReport.pdf",
+    "title": "2024 Global Citizenship & Sustainability Report ([corporate.ralphlauren.com](https://corporate.ralphlauren.com/reports-and-policies-20250924.html?q=2024))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://corporate.ralphlauren.com/on/demandware.static/-/Sites-RalphLauren_Corporate-Library/default/dw67845c51/documents/2023_reports_and_policies/RL-2023-GCSReport.pdf",
+    "title": "2023 Global Citizenship & Sustainability Report ([corporate.ralphlauren.com](https://corporate.ralphlauren.com/on/demandware.static/-/Sites-RalphLauren_Corporate-Library/default/dw67845c51/documents/2023_reports_and_policies/RL-2023-GCSReport.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://corporate.ralphlauren.com/on/demandware.static/-/Sites-RalphLauren_Corporate-Library/default/dwee986973/documents/2022-RL-GCSReport.pdf",
+    "title": "2022 Global Citizenship & Sustainability Report ([corporate.ralphlauren.com](https://corporate.ralphlauren.com/on/demandware.static/-/Sites-RalphLauren_Corporate-Library/default/dwee986973/documents/2022-RL-GCSReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://corporate.ralphlauren.com/on/demandware.static/-/Sites-RalphLauren_Corporate-Library/default/dwee986973/documents/2021_Global_Citizenship_%26_Sustainability_Report.pdf",
+    "title": "2021 Global Citizenship & Sustainability Report ([corporate.ralphlauren.com](https://corporate.ralphlauren.com/on/demandware.static/-/Sites-RalphLauren_Corporate-Library/default/dwee986973/documents/2021_Global_Citizenship_&_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://corporate.ralphlauren.com/on/demandware.static/-/Sites-RalphLauren_Corporate-Library/default/dw0f46e781/documents/2020_Global_Citizenship_Sustainability_Report_2.pdf",
+    "title": "2020 Global Citizenship & Sustainability Report ([corporate.ralphlauren.com](https://corporate.ralphlauren.com/on/demandware.static/-/Sites-RalphLauren_Corporate-Library/default/dw0f46e781/documents/2020_Global_Citizenship_Sustainability_Report_2.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://corporate.ralphlauren.com/on/demandware.static/-/Sites-RalphLauren_Corporate-Library/default/dw815a01df/documents/FY19%20Global%20Citizenship%20Sustainability%20Report.pdf",
+    "title": "2019 Global Citizenship & Sustainability Report ([corporate.ralphlauren.com](https://corporate.ralphlauren.com/on/demandware.static/-/Sites-RalphLauren_Corporate-Library/default/dw815a01df/documents/FY19%20Global%20Citizenship%20Sustainability%20Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57525,
+  "output_tokens": 2394,
+  "web_search_calls": 9
+ },
+ "seconds": 51.9,
+ "error": "",
+ "at": "2026-11-19T07:26:59+00:00"
+}

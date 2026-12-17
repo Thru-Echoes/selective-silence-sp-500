@@ -1,0 +1,44 @@
+{
+ "company_id": "EG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.everestglobal.com/us-en/sustainability/corporate-responsibility-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.everestglobal.com/us-en/-/media/files/sustainability/2025-corporate-responsibility-report.ashx",
+    "title": "2025 Corporate Responsibility Report ([everestglobal.com](https://www.everestglobal.com/gb-en/-/media/files/sustainability/2025-corporate-responsibility-report.ashx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.everestglobal.com/us-en/-/media/files/sustainability/2024-corporate-responsibility-report.ashx",
+    "title": "2024 Corporate Responsibility Report ([everestglobal.com](https://www.everestglobal.com/us-en/sustainability/corporate-responsibility-reports))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.everestglobal.com/us-en/-/media/files/sustainability/2023-corporate-responsibility-report.ashx",
+    "title": "2023 Corporate Responsibility Report ([everestglobal.com](https://www.everestglobal.com/us-en/-/media/files/sustainability/2023-corporate-responsibility-report.ashx))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.everestglobal.com/us-en/-/media/files/sustainability/2021-corporate-responsibility-report.ashx",
+    "title": "2021 Corporate Responsibility Report ([everestglobal.com](https://www.everestglobal.com/us-en/-/media/files/sustainability/2021-corporate-responsibility-report.ashx))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.everestglobal.com/us-en/-/media/files/sustainability/2019-corporate-responsibility-report.ashx",
+    "title": "2019 Corporate Responsibility Report ([everestglobal.com](https://www.everestglobal.com/us-en/-/media/files/sustainability/2019-corporate-responsibility-report.ashx))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 45543,
+  "output_tokens": 1561,
+  "web_search_calls": 7
+ },
+ "seconds": 36.3,
+ "error": "",
+ "at": "2026-11-19T06:11:48+00:00"
+}

@@ -1,0 +1,18 @@
+{
+ "company_id": "DRE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.dukerealty.com/corporate-responsibility/"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 41629,
+  "output_tokens": 1033,
+  "web_search_calls": 6
+ },
+ "seconds": 49.9,
+ "error": "",
+ "at": "2026-11-19T06:40:07+00:00"
+}

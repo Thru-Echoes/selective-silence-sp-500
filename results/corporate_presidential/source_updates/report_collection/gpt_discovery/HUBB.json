@@ -1,0 +1,49 @@
+{
+ "company_id": "HUBB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://sustainability.hubbell.com/reporting-center/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/30249/2026/RNS/30249_rns_2026-03-30_88c46a11-7976-459d-b8c8-234ecc8ecb8d.pdf",
+    "title": "2026 Sustainability Report — newest available; third-party PDF copy. ([cdn.financialreports.eu](https://cdn.financialreports.eu/financialreports/media/filings/30249/2026/RNS/30249_rns_2026-03-30_88c46a11-7976-459d-b8c8-234ecc8ecb8d.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell-2025-Sustainability-Report.pdf",
+    "title": "2025 Sustainability Report. ([hubbellcdn.com](https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell-2025-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell-2024-Sustainability-Report.pdf",
+    "title": "2024 Sustainability Report. ([hubbellcdn.com](https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell-2024-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell-ESG-Report-2023.pdf",
+    "title": "2023 Sustainability Report. ([hubbellcdn.com](https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell-ESG-Report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell%20ESG%20Report%202022.pdf",
+    "title": "2022 Sustainability Report. ([hubbellcdn.com](https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell%20ESG%20Report%202022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell%20ESG%20Report%202021%20Online_FIN%202.pdf",
+    "title": "2021 Sustainability Report — Hubbell’s inaugural report; no earlier main reports were found for 2015–2019. ([hubbellcdn.com](https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell%20ESG%20Report%202021%20Online_FIN%202.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46662,
+  "output_tokens": 1616,
+  "web_search_calls": 8
+ },
+ "seconds": 32.5,
+ "error": "",
+ "at": "2026-11-19T07:21:08+00:00"
+}

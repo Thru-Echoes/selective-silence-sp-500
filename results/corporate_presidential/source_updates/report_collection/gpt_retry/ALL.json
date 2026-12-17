@@ -1,0 +1,59 @@
+{
+ "company_id": "ALL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.allstatesustainability.com/reporting"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://delivery.contenthub.allstate.com/api/public/content/afc94a0755b141b9afc0bc27ce1c8bca?v=f58fbe52",
+    "title": "2015/2016 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://delivery.contenthub.allstate.com/api/public/content/afc94a0755b141b9afc0bc27ce1c8bca?v=f58fbe52",
+    "title": "2015/2016 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://delivery.contenthub.allstate.com/api/public/content/890f12894c6548f58ab2f8c410c6ab7a?v=685c19cf",
+    "title": "2019 Sustainability Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://delivery.contenthub.allstate.com/api/public/content/1645360c9a0b40509898e162ecf2c6c0?v=63d903db",
+    "title": "2020 Sustainability Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://delivery.contenthub.allstate.com/api/public/content/cb309eb1742c46b6b2ad2e6e02b948cf?v=06983da2",
+    "title": "2021 Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://delivery.contenthub.allstate.com/api/public/content/2eda6586d01b4b3bb0605047eacdc4e7?v=19494efc",
+    "title": "2022 Sustainability Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://delivery.contenthub.allstate.com/api/public/content/2023-sustainability-report?v=67b36ebf",
+    "title": "2023 Sustainability Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.allstatesustainability.com/2024SR",
+    "title": "2024 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 89808,
+  "output_tokens": 3363,
+  "web_search_calls": 21
+ },
+ "seconds": 95.2,
+ "error": "",
+ "at": "2026-11-19T16:47:23+00:00"
+}

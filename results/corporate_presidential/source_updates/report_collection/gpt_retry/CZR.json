@@ -1,0 +1,25 @@
+{
+ "company_id": "CZR",
+ "model": "gpt-6.2-sol",
+ "answer": {
+  "archive_pages": [
+   "https://www.caesars.com/corporate-social-responsibility/csr-reports",
+   "https://investor.caesars.com/esg-resource-hub"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://investor.caesars.com/static-files/bedb9db3-4ee3-403e-9839-0b9327091250",
+    "title": "2022 Corporate Social Responsibility Report: People | Planet | Play"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 141786,
+  "output_tokens": 4587,
+  "web_search_calls": 26
+ },
+ "seconds": 158.9,
+ "error": "",
+ "at": "2026-11-19T05:44:40+00:00"
+}

@@ -1,0 +1,49 @@
+{
+ "company_id": "KO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.coca-colacompany.com/policies-and-practices/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.coca-colacompany.com/content/dam/company/us/en/reports/pdf/coca-cola-business-and-sustainability-report-2018.pdf",
+    "title": "2018 Business & Sustainability Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://investors.coca-colacompany.com/_assets/_723f86a264b315034a1d93f8e240920c/cocacolacompany/db/880/10222/annual_report/coca-cola-business-and-sustainability-report-2019%2B%25281%2529.pdf",
+    "title": "2019 Business & Sustainability Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.coca-colacompany.com/content/dam/company/us/en/reports/coca-cola-business-environmental-social-governance-report-2021.pdf",
+    "title": "2021 Business & ESG Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.coca-colacompany.com/content/dam/corporate/us/en/reports/2023-environmental-update/2023-environmental-update.pdf",
+    "title": "2023 Environmental Update"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.coca-colacompany.com/content/dam/corporate/us/en/reports/2024-environmental-update/2024-environmental-update.pdf",
+    "title": "2024 Environmental Update"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.coca-colacompany.com/content/dam/corporate/us/en/reports/2025-environmental-update/2025-environmental-update.pdf",
+    "title": "2025 Environmental Update"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57232,
+  "output_tokens": 1554,
+  "web_search_calls": 7
+ },
+ "seconds": 45.1,
+ "error": "",
+ "at": "2026-11-19T10:09:39+00:00"
+}

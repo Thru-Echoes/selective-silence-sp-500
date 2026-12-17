@@ -1,0 +1,44 @@
+{
+ "company_id": "PLTR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.palantir.com/climate-pledge/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.palantir.com/assets/xrfr7uokpv1b/1IwUVV55V1IcofKdk52d3H/745730635b14900afcfc88783fd568e0/-FINAL-_2025_Carbon_Emissions_Report.pdf",
+    "title": "2025 Carbon Emissions Report ([palantir.com](https://www.palantir.com/assets/xrfr7uokpv1b/1IwUVV55V1IcofKdk52d3H/745730635b14900afcfc88783fd568e0/-FINAL-_2025_Carbon_Emissions_Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.palantir.com/assets/xrfr7uokpv1b/6KjYQUglOjyuUizeJRu1qB/80ce74d5f5c4910ec1d40c0baf5235b6/Palantir_2024_Carbon_Emissions_Report.pdf",
+    "title": "2024 Carbon Emissions Report ([palantir.com](https://www.palantir.com/assets/xrfr7uokpv1b/6KjYQUglOjyuUizeJRu1qB/80ce74d5f5c4910ec1d40c0baf5235b6/Palantir_2024_Carbon_Emissions_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.palantir.com/assets/xrfr7uokpv1b/6DpfIkl0r7IaAHJ97kadA9/58b30f26cdb627060a96070d788f5c34/-FINAL-_2023_Carbon_Emissions_Report.pdf",
+    "title": "2023 Carbon Emissions Report ([palantir.com](https://www.palantir.com/assets/xrfr7uokpv1b/6DpfIkl0r7IaAHJ97kadA9/58b30f26cdb627060a96070d788f5c34/-FINAL-_2023_Carbon_Emissions_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.palantir.com/assets/xrfr7uokpv1b/3ixc4SNiJKDBfW0SWDVPoC/358cbeeaa48a490e442df242af968608/2022_Carbon_Report_-_2023.05.22.pdf",
+    "title": "2022 Carbon Emissions Report ([palantir.com](https://www.palantir.com/assets/xrfr7uokpv1b/3ixc4SNiJKDBfW0SWDVPoC/358cbeeaa48a490e442df242af968608/2022_Carbon_Report_-_2023.05.22.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.palantir.com/assets/xrfr7uokpv1b/2RUjBXnWaACcOwXE4PGWM1/7779fd434bb798ffc728f4d023e60037/Palantir_2021_Carbon_Report.pdf",
+    "title": "2021 Carbon Report ([palantir.com](https://www.palantir.com/assets/xrfr7uokpv1b/2RUjBXnWaACcOwXE4PGWM1/7779fd434bb798ffc728f4d023e60037/Palantir_2021_Carbon_Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46730,
+  "output_tokens": 1271,
+  "web_search_calls": 7
+ },
+ "seconds": 28.3,
+ "error": "",
+ "at": "2026-11-19T06:27:00+00:00"
+}

@@ -1,0 +1,31 @@
+dataset,company_unit,call_date,verdict,issue
+sp500_transcripts,MGM,2014-10-30,issue,"analyst labels with a dash and firm were not recognized, so analyst questions sit inside operator turns and are left out; a one-word sentence before a label made one operator turn count as management"
+sp500_transcripts,PKG,2016-10-20,ok,
+sp500_transcripts,CPT,2019-02-01,ok,
+sp500_transcripts,SNPS,2015-08-19,ok,
+sp500_transcripts,ODFL,2016-02-05,ok,
+sp500_transcripts,EXR,2015-10-29,ok,
+sp500_transcripts,LYB,2014-07-25,issue,"analysts' firm names were taken as speaker labels, and some analysts' turns were labelled management"
+sp500_transcripts,PKG,2015-01-27,issue,one analyst who spoke without an operator introduction was labelled management
+sp500_transcripts,AXON,2016-05-04,minor,a one-word sentence joined to a speaker name ('Thanks. <name>'); roles correct
+sp500_transcripts,AXON,2018-08-07,ok,
+fool_transcripts,PKG,2026-04-23,minor,one speaker labelled 'Unknown Speaker' counted as management
+fool_transcripts,FDX,2025-06-25,issue,one analyst labelled management
+fool_transcripts,IEX,2026-02-04,ok,
+fool_transcripts,NUE,2025-08-04,issue,speakers named by first name only; several analysts labelled management
+fool_transcripts,IEX,2025-10-30,issue,one analyst labelled management
+fool_transcripts,CMI,2026-02-05,issue,one analyst labelled management
+fool_transcripts,ODFL,2025-07-30,ok,
+fool_transcripts,MGM,2026-04-29,minor,one participant's role unclear
+fool_transcripts,GD,2026-01-28,issue,"no operator turns, so no questions-and-answers section was found and every turn, analysts' questions included, was labelled management prepared remarks"
+fool_transcripts,FE,2026-04-29,ok,
+sp500_call_turns,APA,2024-02-22,ok,
+sp500_call_turns,LH,2009-04-23,ok,
+sp500_call_turns,PKG,2024-07-24,ok,
+sp500_call_turns,ROK,2010-01-27,ok,
+sp500_call_turns,AJG,2014-01-29,ok,
+sp500_call_turns,FAST,2021-01-20,ok,
+sp500_call_turns,ARE,2009-02-09,ok,
+sp500_call_turns,CCL,2024-09-30,ok,
+sp500_call_turns,FAST,2022-04-13,ok,
+sp500_call_turns,TMO,2017-10-25,ok,

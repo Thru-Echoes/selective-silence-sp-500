@@ -1,0 +1,60 @@
+{
+ "company_id": "TSLA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.tesla.com/impact",
+   "https://ir.tesla.com/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.tesla.com/ns_videos/2025-extended-version-tesla-impact-report.pdf",
+    "title": "2025 Impact Report — Extended Version (newest available) ([ir.tesla.com](https://ir.tesla.com/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.tesla.com/ns_videos/2024-extended-version-tesla-impact-report.pdf",
+    "title": "2024 Impact Report — Extended Version"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.tesla.com/ns_videos/2023-tesla-impact-report.pdf",
+    "title": "2023 Impact Report — Extended Version"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.tesla.com/ns_videos/2022-tesla-impact-report.pdf",
+    "title": "2022 Impact Report — Extended Version"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.tesla.com/ns_videos/2021-tesla-impact-report.pdf",
+    "title": "2021 Impact Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.tesla.com/ns_videos/2020-tesla-impact-report.pdf",
+    "title": "2020 Impact Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.tesla.com/ns_videos/2019-tesla-impact-report.pdf",
+    "title": "2019 Impact Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.tesla.com/ns_videos/2018-tesla-impact-report.pdf",
+    "title": "2018 Impact Report — Tesla’s first impact report; no main reports for 2015–2017 were found. ([tesla.com](https://www.tesla.com/ns_videos/2018-tesla-impact-report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 27004,
+  "output_tokens": 1444,
+  "web_search_calls": 4
+ },
+ "seconds": 26.2,
+ "error": "",
+ "at": "2026-11-19T07:27:04+00:00"
+}

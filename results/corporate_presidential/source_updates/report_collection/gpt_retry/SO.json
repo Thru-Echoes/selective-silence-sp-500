@@ -1,0 +1,54 @@
+{
+ "company_id": "SO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.southerncompany.com/solutions/sustainability/data-downloads-reports.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.southerncompany.com/content/dam/southerncompany/pdfs/about/governance/reports/2016_Corporate_Responsibility_Report_PDF3.pdf",
+    "title": "2016 Corporate Responsibility Report ([southerncompany.com](https://www.southerncompany.com/content/dam/southerncompany/pdfs/about/governance/reports/2016_Corporate_Responsibility_Report_PDF3.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.southerncompany.com/content/dam/southern-company/pdf/corpresponsibility/2018_Corporate_Responsibility_Report.pdf",
+    "title": "2018 Corporate Responsibility Report ([southerncompany.com](https://www.southerncompany.com/content/dam/southern-company/pdf/corpresponsibility/2018_Corporate_Responsibility_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.southerncompany.com/content/dam/southerncompany/pdfs/about/governance/reports/CDP-Climate-Disclosure.pdf",
+    "title": "2020 CDP Climate Disclosure ([southerncompany.com](https://www.southerncompany.com/content/dam/southerncompany/pdfs/about/governance/reports/CDP-Climate-Disclosure.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.southerncompany.com/content/dam/southerncompany/pdfs/about/governance/reports/Net-zero-report_PDF1.pdf",
+    "title": "Implementation and Action Toward Net Zero ([southerncompany.com](https://www.southerncompany.com/content/dam/southerncompany/pdfs/about/governance/reports/Net-zero-report_PDF1.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.southerncompany.com/content/dam/southerncompany/sustainability/pdfs/2022_cdpclimatechangedisclosure.pdf",
+    "title": "2022 CDP Climate Change Disclosure ([southerncompany.com](https://www.southerncompany.com/content/dam/southerncompany/sustainability/pdfs/2022_cdpclimatechangedisclosure.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.southerncompany.com/content/dam/southerncompany/sustainability/pdfs/2023-cdp-climate-change-disclosure.pdf",
+    "title": "2023 CDP Climate Change Disclosure ([financialfilings.com](https://financialfilings.com/filings/southern-co/environmental-social-information/2023/74202635/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.southerncompany.com/content/dam/southerncompany/sustainability/pdfs/2023-moving-to-equity-report.pdf",
+    "title": "2023 Moving to Equity Report ([southerncompany.com](https://www.southerncompany.com/content/dam/southerncompany/sustainability/pdfs/2023-moving-to-equity-report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 69771,
+  "output_tokens": 2319,
+  "web_search_calls": 8
+ },
+ "seconds": 58.6,
+ "error": "",
+ "at": "2026-11-19T10:17:57+00:00"
+}

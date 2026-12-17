@@ -1,0 +1,34 @@
+{
+ "company_id": "URBN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.urbn.com/impact"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://www.urbn.com/2026-URBN-Impact-Report.pdf",
+    "title": "2025–2026 Impact Report — covers September 1, 2025–August 31, 2026; newest available. ([financialfilings.com](https://financialfilings.com/filings/urban-outfitters-inc/environmental-social-information/2026/75620313/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.urbn.com/2024-URBN-Impact-Report.pdf",
+    "title": "2023–2024 Impact Report — covers September 1, 2023–August 30, 2024. ([urbn.com](https://www.urbn.com/2024-URBN-Impact-Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.urbn.com/2022-URBN-Impact-Report.pdf",
+    "title": "2021–2022 Impact Report — covers October 1, 2021–September 30, 2022. ([urbn.com](https://www.urbn.com/2022-URBN-Impact-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 25858,
+  "output_tokens": 1016,
+  "web_search_calls": 4
+ },
+ "seconds": 20.3,
+ "error": "",
+ "at": "2026-11-19T06:41:43+00:00"
+}

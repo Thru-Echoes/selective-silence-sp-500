@@ -1,0 +1,35 @@
+{
+ "company_id": "UA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.underarmour.com/en/Purpose/Sustainability/strategy.html",
+   "https://about.underarmour.com/en/Purpose/Sustainability/2023-sustainability-and-impact-report.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://about.underarmour.com/content/dam/ua/sustainability/FINAL_FY2023_SIR_09.08.23.pdf",
+    "title": "FY2023 Sustainability & Impact Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://about.underarmour.com/content/dam/ua/sustainability/sustainability-report/UA_2021SustainabilityImpactReport.pdf",
+    "title": "2021 Sustainability & Impact Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://dq06ugkuram52.cloudfront.net/files/5451681/20799486.pdf",
+    "title": "Sustainability at Under Armour"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 43723,
+  "output_tokens": 1355,
+  "web_search_calls": 5
+ },
+ "seconds": 32.0,
+ "error": "",
+ "at": "2026-11-19T07:25:33+00:00"
+}

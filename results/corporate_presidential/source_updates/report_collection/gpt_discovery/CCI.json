@@ -1,0 +1,59 @@
+{
+ "company_id": "CCI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.crowncastle.com/sustainability/resources/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.crowncastle.com/sustainability/resources/cc_2025-sustainabilityreport.pdf",
+    "title": "2025 Sustainability Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.crowncastle.com/sustainability/resources/2024-sustainability-report.pdf",
+    "title": "2024 Sustainability Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.crowncastle.com/sustainability/resources/2023-environmental-social-governance-report.pdf",
+    "title": "2023 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.crowncastle.com/sustainability/resources/2022-environmental-social-governance-report.pdf",
+    "title": "2022 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.crowncastle.com/sustainability/resources/2021-environmental-social-governance-report.pdf",
+    "title": "2021 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.crowncastle.com/investors/2020-environmental-social-and-governance-report.pdf",
+    "title": "2020 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.crowncastle.com/investors/2019-corporate-sustainability-report.pdf",
+    "title": "2019 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.crowncastle.com/investors/2018-corporate-sustainability-report.pdf",
+    "title": "2018 Corporate Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 28802,
+  "output_tokens": 1185,
+  "web_search_calls": 4
+ },
+ "seconds": 22.4,
+ "error": "",
+ "at": "2026-11-19T05:28:48+00:00"
+}

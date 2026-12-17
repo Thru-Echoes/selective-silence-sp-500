@@ -1,0 +1,44 @@
+{
+ "company_id": "OI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.o-i.com/sustainability/sustainability-report/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.o-i.com/wp-content/uploads/2019/04/2018csrreportupdate.pdf",
+    "title": "2018 Corporate Social Responsibility Update; performance metrics primarily through 2017 ([o-i.com](https://www.o-i.com/wp-content/uploads/2019/04/2018csrreportupdate.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.o-i.com/wp-content/uploads/2021/12/O-I_SustainabilityReport_2021.pdf",
+    "title": "2021 Sustainability Report; reports on 2020 performance ([re4industry.eu](https://re4industry.eu/wp-content/uploads/2023/05/RE4Industry_D3.1_EIIs-Sector-Status-in-Europe_Final_221216.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.o-i.com/wp-content/uploads/2023/06/2023-Sustainability-Report-Update-English.pdf",
+    "title": "2023 Sustainability Report Update; reports on 2022 performance ([o-i.com](https://www.o-i.com/wp-content/uploads/2023/06/2023-Sustainability-Report-Update-English.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.o-i.com/wp-content/uploads/2024/12/2024-Sustainability-Report-English.pdf",
+    "title": "2024 Sustainability Report Update; primarily reports on 2023 performance ([o-i.com](https://www.o-i.com/news/innovation-drives-o-i-sustainability-progress/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.o-i.com/sustainability/sustainability-report/sustainability-report-2026-english/",
+    "title": "2026 Sustainability Report; reports on 2025 performance ([o-i.com](https://www.o-i.com/sustainability/sustainability-report/sustainability-report-2026-english/))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 53253,
+  "output_tokens": 2016,
+  "web_search_calls": 6
+ },
+ "seconds": 38.5,
+ "error": "",
+ "at": "2026-11-19T10:39:01+00:00"
+}

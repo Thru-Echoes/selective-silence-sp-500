@@ -1,0 +1,9 @@
+id,first_reader,environmental,energy,stance,concept_first,concept_sol
+dcpd-DCPD-202500300|u35|s46,terra,True/True,False/False,neutral/non_environmental_framing,Water supply for firefighting and agriculture,Water deliveries defended on firefighting and farm supply grounds
+rep-e3121620b8|pg0|s0,terra,False/True,False/False,none/neutral,,Conformity with an ESG reporting template
+dcpd-DCPD-201800796|u0|s0,claude,True/True,False/False,non_environmental_framing/pro_environmental,wildfires blamed on forest management,Forest management to mitigate wildfire harm
+dcpd-DCPD-202400397|u0|s9,claude,True/True,False/True,pro_environmental/pro_environmental,climate groups credit the administration's environmental record,"Praise for the administration’s climate, conservation, and clean energy record"
+sp500_call_turns|CPAY|2021|4.0|t2|s7,claude,True/True,True/True,neutral/pro_environmental,payments firm building EV charging services for the energy transition,Expanding EV charging services as part of the energy transition
+fool_transcripts|4627|t12|s16,claude,True/False,True/True,neutral/neutral,biofuel policy driving oilseed crush demand,Biofuel policy effects on feedstock demand and crush margins
+rep-2eeb42336d|pg25|s55,claude,False/True,False/False,none/neutral,,Medical waste handling in home healthcare insurance
+rep-dc20fcae47|pg153|s345,claude,True/True,False/False,neutral/pro_environmental,ESG screening and investor engagement on environmental issues,Investor engagement to promote sustainable business practices

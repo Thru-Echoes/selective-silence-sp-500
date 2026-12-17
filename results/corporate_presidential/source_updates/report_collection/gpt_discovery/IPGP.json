@@ -1,0 +1,54 @@
+{
+ "company_id": "IPGP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ipgphotonics.com/company/social-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/31300/2026/RNS/31300_rns_2026-08-31_25c31f63-b0af-4270-85df-1fbb2d950393.pdf",
+    "title": "2026 Sustainability Report — newest available; PDF mirror ([cdn.financialreports.eu](https://cdn.financialreports.eu/financialreports/media/filings/31300/2026/RNS/31300_rns_2026-08-31_25c31f63-b0af-4270-85df-1fbb2d950393.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://cdn.ipgphotonics.com/a1c86f5e-bb22-4191-8003-b2cf0148a04f/IPG_Photonics_2025_CSR.pdf",
+    "title": "2025 Sustainability Report ([ipgphotonics.com](https://www.ipgphotonics.com/company/social-responsibility))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://cdn.ipgphotonics.com/940394f7-0408-4a49-a76d-b1760142aecd/IPG_Photonics_2024_CSR.pdf",
+    "title": "2024 Sustainability Report ([cdn.ipgphotonics.com](https://cdn.ipgphotonics.com/940394f7-0408-4a49-a76d-b1760142aecd/IPG_Photonics_2024_CSR.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://cdn.ipgphotonics.com/ecd090b0-93d4-43ba-9390-b01c01060f6b/IPG_CSR-Guide-2023_BR_EN_LTR.pdf",
+    "title": "2023 Sustainability Report ([cdn.ipgphotonics.com](https://cdn.ipgphotonics.com/ecd090b0-93d4-43ba-9390-b01c01060f6b/IPG_CSR-Guide-2023_BR_EN_LTR.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://cdn.ipgphotonics.com/c5ed164d-b337-46b6-83bb-b17601045587/IPG_CSR-Report-2022_EN_LTR.pdf",
+    "title": "2022 Sustainability Report ([ipgphotonics.com](https://www.ipgphotonics.com/company/social-responsibility))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.readkong.com/page/2021-ipg-photonics-sustainability-report-the-power-to-8551561",
+    "title": "2021 Sustainability Report — HTML mirror ([readkong.com](https://www.readkong.com/page/2021-ipg-photonics-sustainability-report-the-power-to-8551561))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.marketscreener.com/quote/stock/IPG-PHOTONICS-CORPORATION-40311217/news/IPG-Photonics-Corporate-Sustainability-Report-31940150/",
+    "title": "2020 Sustainability Report — HTML republication; also includes 2020 highlights ([marketscreener.com](https://www.marketscreener.com/quote/stock/IPG-PHOTONICS-CORPORATION-40311217/news/IPG-Photonics-Corporate-Sustainability-Report-31940150/?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 56348,
+  "output_tokens": 1937,
+  "web_search_calls": 9
+ },
+ "seconds": 47.5,
+ "error": "",
+ "at": "2026-11-19T07:30:20+00:00"
+}

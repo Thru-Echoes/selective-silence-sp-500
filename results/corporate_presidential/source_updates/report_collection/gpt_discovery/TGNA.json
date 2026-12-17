@@ -1,0 +1,30 @@
+{
+ "company_id": "TGNA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.tegna.com/social-responsibility/ — TEGNA’s former reports page; it returned 404 when checked. ([investors.tegna.com](https://investors.tegna.com/news-releases/news-release-details/tegna-inc-reports-fourth-quarter-and-full-year-2021-results?utm_source=openai))",
+   "TEGNA referred to a 2024 Impact Report, but I could not find a working report link or verify its reporting period. I also found no qualifying report links for the other missing years. ([tegna.com](https://www.tegna.com/tegna-named-one-of-the-most-community-minded-companies-in-the-u-s-by-the-civic-50-for-fifth-consecutive-year/?utm_source=openai))"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://aci-clients.com/tenga-ir-2023/",
+    "title": "2023 Impact Report — designer-hosted online version; no PDF link found. ([avilacreativeinc.com](https://www.avilacreativeinc.com/))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://idahodispatch.com/wp-content/uploads/2023/05/TEGNA-2021-ESG-REPORT_230526_200354.pdf",
+    "title": "2021 ESG Report — third-party PDF copy. ([idahodispatch.com](https://idahodispatch.com/wp-content/uploads/2023/05/TEGNA-2021-ESG-REPORT_230526_200354.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 67739,
+  "output_tokens": 1825,
+  "web_search_calls": 11
+ },
+ "seconds": 51.0,
+ "error": "",
+ "at": "2026-11-19T06:15:24+00:00"
+}

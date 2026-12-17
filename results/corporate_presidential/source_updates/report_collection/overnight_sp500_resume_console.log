@@ -1,0 +1,318 @@
+preflight: gpt-6.1-terra accepts both schemas
+preflight: ok
+overnight: every company already searched; no canary needed
+discover: 0 calls, 0 failed, 0.00 USD, 0s
+harvest: 0 pages
+fetch: 0 links in 0s; Counter({'ok': 8388, 'blocked_by_robots': 864, 'http_error': 465, 'not_pdf': 127, 'network_error': 6, 'too_large': 4})
+extract: 203 PDFs in 8s (0 unreadable)
+verify: 203 company-PDF pairs in 63s
+probe-missing: 2486 guesses for 287 companies, 129 found
+fetch: 129 links in 306s; Counter({'ok': 8517, 'blocked_by_robots': 864, 'http_error': 465, 'not_pdf': 127, 'network_error': 6, 'too_large': 4})
+extract: 8 PDFs in 2s (0 unreadable)
+verify: 8 company-PDF pairs in 7s
+retry: 190 companies with missing years
+MRO        0 candidates   61.3s 
+BDX       11 candidates   53.7s 
+AKAM       4 candidates   55.1s 
+CB         3 candidates   50.4s 
+PRGO       3 candidates   56.4s 
+GWW        2 candidates   52.8s 
+ORCL       3 candidates   46.4s 
+ATVI       1 candidates   29.4s 
+URBN       4 candidates   32.4s 
+SCHW       1 candidates   41.4s 
+CVS        5 candidates   45.5s 
+INTU       1 candidates   23.7s 
+VIAB       3 candidates   68.6s 
+AZO        8 candidates   35.3s 
+CAH        3 candidates   55.6s 
+PH         5 candidates   48.5s 
+MSI        3 candidates   36.9s 
+CERN       0 candidates   27.6s 
+ORLY       2 candidates   47.3s 
+BX         4 candidates   48.7s 
+TMO        3 candidates   32.4s 
+TDG        2 candidates   37.8s 
+SMCI       4 candidates   36.4s 
+DAY        6 candidates   32.5s 
+HAS        4 candidates   38.8s 
+MCO        3 candidates   56.6s 
+ELV        3 candidates   29.3s 
+ODFL       1 candidates   13.5s 
+TYL        3 candidates   47.0s 
+TSS       11 candidates   63.9s 
+YUM        2 candidates   29.4s 
+BRO        2 candidates   67.0s 
+SOLV       1 candidates   13.5s 
+MMM       10 candidates   50.2s 
+DISCK      2 candidates   29.2s 
+KMX        2 candidates   19.4s 
+ERIE       0 candidates   20.2s 
+WST       11 candidates   43.3s 
+GNRC       2 candidates   41.4s 
+PANW       6 candidates   34.8s 
+DNB        2 candidates   31.1s 
+MHK        2 candidates   48.8s 
+SPGI       8 candidates   59.1s 
+BA         3 candidates   18.7s 
+CDW        2 candidates   26.4s 
+SIVB       2 candidates   47.3s 
+NKE        3 candidates   17.2s 
+ALL        8 candidates   95.2s 
+INCY       0 candidates   27.0s 
+AMTM       1 candidates   19.2s 
+WDC        3 candidates   53.8s 
+PBCT       0 candidates   31.6s 
+SBUX      10 candidates   80.9s 
+CRL        4 candidates   30.1s 
+FBIN       2 candidates   73.2s 
+FTV        2 candidates   16.8s 
+ENDP       2 candidates   20.5s 
+GNW        3 candidates   79.4s 
+BSX        2 candidates   31.6s 
+LHX        1 candidates   53.5s 
+TER        6 candidates   61.0s 
+QEP        0 candidates   24.0s 
+AN         0 candidates   56.8s 
+GS         2 candidates   49.2s 
+ISRG       1 candidates   14.9s 
+CARR       8 candidates   32.7s 
+GLW        4 candidates   53.0s 
+DO         1 candidates   46.3s 
+AAP        2 candidates   58.1s 
+PNC        2 candidates   69.4s 
+JBHT       2 candidates   38.1s 
+PTC        4 candidates   34.2s 
+STI        1 candidates   21.2s 
+COO        3 candidates   19.4s 
+RSG        6 candidates   29.6s 
+HPQ       13 candidates   54.8s 
+ADS       13 candidates   61.7s 
+BALL      10 candidates   57.9s 
+UNM        4 candidates   37.1s 
+MRK        2 candidates   46.2s 
+AME        4 candidates   28.6s 
+ENPH       7 candidates   28.2s 
+FLIR       6 candidates   40.6s 
+MCD        3 candidates   41.3s 
+KEY       11 candidates   44.7s 
+DVA        1 candidates   63.4s 
+HII        7 candidates   91.2s 
+LDOS       4 candidates   73.1s 
+TIF       10 candidates   41.3s 
+IVZ        4 candidates   82.7s 
+MDT       10 candidates   24.5s 
+DAL        8 candidates   38.4s 
+FFIV       2 candidates   50.4s 
+WRK        7 candidates   44.9s 
+NCLH       1 candidates   59.6s 
+AFL        3 candidates   63.0s 
+MRNA       6 candidates   28.3s 
+HUBB       7 candidates   55.1s 
+IT         2 candidates   54.0s 
+BBBY       1 candidates   50.8s 
+SEE        3 candidates   51.5s 
+SYK        1 candidates   30.2s 
+PWR        2 candidates   53.0s 
+CDNS       4 candidates   43.0s 
+LM         0 candidates   45.6s 
+LEG        3 candidates   47.0s 
+WTW        7 candidates   47.5s 
+IDXX       3 candidates   34.7s 
+TXT        3 candidates   38.7s 
+CRWD       2 candidates   54.9s 
+XEC        2 candidates   35.3s 
+VFC        2 candidates   34.3s 
+L          2 candidates   43.3s 
+COR        4 candidates   38.7s 
+IR         7 candidates   38.9s 
+HPE       10 candidates   78.6s 
+APO        2 candidates   32.4s 
+WAT        6 candidates   23.4s 
+F          7 candidates   25.3s 
+AMP        6 candidates   81.4s 
+STE        2 candidates   49.6s 
+FAST       1 candidates   27.9s 
+TSCO       2 candidates   61.1s 
+COF        1 candidates   30.7s 
+BIO        7 candidates   27.1s 
+LII        1 candidates   55.9s 
+VRSN       0 candidates   22.4s 
+LEN        2 candidates   23.7s 
+WU         4 candidates   32.2s 
+JNJ        7 candidates   59.5s 
+POOL       3 candidates   19.3s 
+PAYX       2 candidates   59.3s 
+UA         5 candidates   55.2s 
+CINF       1 candidates   64.0s 
+DHR        3 candidates   48.6s 
+PBI        5 candidates   30.6s 
+JKHY       3 candidates   21.3s 
+RL         2 candidates   44.0s 
+USB        1 candidates   77.2s 
+NKTR       1 candidates   24.3s 
+OTIS       5 candidates   58.5s 
+SEDG       6 candidates   22.2s 
+TSLA       6 candidates   22.9s 
+WFC        3 candidates   68.3s 
+BAX        6 candidates   41.3s 
+JCI        3 candidates   44.1s 
+SWKS       2 candidates   36.1s 
+EBAY       2 candidates   21.6s 
+BEN        4 candidates   49.0s 
+BLDR       1 candidates   21.4s 
+APH        9 candidates   42.3s 
+DASH       4 candidates   30.9s 
+TRV       10 candidates   30.1s 
+WM         3 candidates   61.5s 
+AMD        3 candidates   44.7s 
+ZION       1 candidates   41.6s 
+UAL        2 candidates   69.8s 
+ADBE       6 candidates   42.6s 
+HIG        5 candidates   40.9s 
+WAB        7 candidates   71.3s 
+TDC        3 candidates   47.0s 
+ROST       1 candidates   20.3s 
+RJF        4 candidates   32.5s 
+AXON       2 candidates   31.5s 
+QCOM       5 candidates   62.8s 
+GM         7 candidates   63.7s 
+HON        3 candidates   80.0s 
+IPGP       5 candidates   53.3s 
+LVS       11 candidates   29.3s 
+CPRT       2 candidates   20.6s 
+GEN        3 candidates   53.6s 
+VLTO       1 candidates   14.5s 
+ADP        4 candidates   79.2s 
+M          3 candidates   54.7s 
+NSC        2 candidates   52.4s 
+GDDY       1 candidates   14.0s 
+PHM        2 candidates   31.4s 
+IBM        2 candidates  117.9s 
+BWA        7 candidates   63.6s 
+RTX        4 candidates  110.1s 
+LRCX       6 candidates   52.0s 
+AVY        4 candidates   28.3s 
+QRVO       3 candidates   57.7s 
+TRIP       0 candidates   26.1s 
+R          4 candidates   37.5s 
+ANET       1 candidates   39.2s 
+ATI        1 candidates   15.4s 
+ALLE       1 candidates   35.0s 
+AMAT      10 candidates   42.1s 
+MPWR       1 candidates   37.6s 
+retry: 190 calls, 0 failed, 11.21 USD, 1427s
+harvest: 35 pages
+fetch: 130 links in 403s; Counter({'ok': 8595, 'blocked_by_robots': 879, 'http_error': 489, 'not_pdf': 137, 'network_error': 9, 'too_large': 4})
+extract: 92 PDFs in 4s (0 unreadable)
+verify: 92 company-PDF pairs in 27s
+{
+ "companies": 630,
+ "companies_with_at_least": {
+  "1": 529,
+  "3": 443,
+  "6": 274,
+  "8": 151,
+  "10": 77
+ },
+ "company_years_covered": 3054,
+ "accepted_reports_in_range": 3354,
+ "by_reporting_year": {
+  "2015": 125,
+  "2016": 155,
+  "2017": 171,
+  "2018": 202,
+  "2019": 242,
+  "2020": 301,
+  "2021": 348,
+  "2022": 366,
+  "2023": 394,
+  "2024": 382,
+  "2025": 368
+ },
+ "by_method": {
+  "gpt_search": {
+   "pdf_links": 3932,
+   "fetched": 3083,
+   "accepted": 2841
+  },
+  "page_harvest": {
+   "pdf_links": 7198,
+   "fetched": 6511,
+   "accepted": 2131
+  },
+  "claude_search": {
+   "pdf_links": 54,
+   "fetched": 46,
+   "accepted": 39
+  },
+  "gpt_retry": {
+   "pdf_links": 1165,
+   "fetched": 496,
+   "accepted": 249
+  },
+  "year_probe": {
+   "pdf_links": 433,
+   "fetched": 431,
+   "accepted": 405
+  }
+ },
+ "company_years_by_method": {
+  "claude_search": 38,
+  "gpt_retry": 242,
+  "gpt_search": 2773,
+  "page_harvest": 1473,
+  "year_probe": 120
+ },
+ "company_years_only_this_method": {
+  "claude_search": 5,
+  "gpt_retry": 115,
+  "gpt_search": 1300,
+  "page_harvest": 90,
+  "year_probe": 49
+ },
+ "model_calls": {
+  "discover": {
+   "calls": 630,
+   "failed": 0,
+   "input_tokens": 33652826,
+   "output_tokens": 1194254,
+   "web_search_calls": 4680,
+   "seconds": 28607.4,
+   "token_cost_usd": 39.62
+  },
+  "retry": {
+   "calls": 569,
+   "failed": 11,
+   "input_tokens": 28752298,
+   "output_tokens": 865070,
+   "web_search_calls": 3999,
+   "seconds": 22978.4,
+   "token_cost_usd": 34.06
+  },
+  "verify": {
+   "calls": 7045,
+   "failed": 0,
+   "input_tokens": 19692845,
+   "output_tokens": 872943,
+   "web_search_calls": 0,
+   "seconds": 21886.3,
+   "token_cost_usd": 24.06
+  }
+ },
+ "estimated_token_cost_usd": 97.74,
+ "price_note": "token cost at listed prices per million tokens (gpt-6.1-terra 1 in / 5 out; gpt-6.1-sol and gpt-6.2-sol 2 in / 10 out, the latter assumed); web-search fees excluded",
+ "fetch_status": {
+  "http_error": 489,
+  "ok": 8595,
+  "not_pdf": 137,
+  "blocked_by_robots": 879,
+  "network_error": 9,
+  "too_large": 4
+ },
+ "fetch_via": {
+  "wayback": 342,
+  "live": 8253
+ }
+}
+overnight: done; 12.20 USD in tokens

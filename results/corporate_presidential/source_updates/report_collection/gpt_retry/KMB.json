@@ -1,0 +1,39 @@
+{
+ "company_id": "KMB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.kimberly-clark.com/en-us/impact/key-downloads"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.kimberly-clark.com/-/media/kimberly/pdf/key-download-pdf/K%20C2018GlobalSustainabilityReportNew.pdf?hash=A000A7A6CD7F3C5D1EE2ACC77FDBCB65&rev=be32c70acc194c598089e0a30c86572e",
+    "title": "2018 Sustainability Report ([kimberly-clark.com](https://www.kimberly-clark.com/-/media/kimberly/pdf/key-download-pdf/K%20C2018GlobalSustainabilityReportNew.pdf?hash=A000A7A6CD7F3C5D1EE2ACC77FDBCB65&rev=be32c70acc194c598089e0a30c86572e&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.kimberly-clark.com/-/media/kimberly/pdf/key-download-pdf/KC_2020%20sustainability%20report.pdf?hash=95D0193EAEEB3D0D778BFA74242A6F90&rev=48a4ebadb26c4341bcfdc90ed22b2aa1",
+    "title": "2020 Global Sustainability Report ([kimberly-clark.com](https://www.kimberly-clark.com/-/media/kimberly/pdf/key-download-pdf/KC_2020%20sustainability%20report.pdf?hash=95D0193EAEEB3D0D778BFA74242A6F90&rev=48a4ebadb26c4341bcfdc90ed22b2aa1&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.kimberly-clark.com/-/media/kimberly/pdf/key-download-pdf/kc-2021-sustainability-report.pdf",
+    "title": "2021 Global Sustainability Progress Report ([kimberly-clark.com](https://www.kimberly-clark.com/-/media/kimberly/pdf/key-download-pdf/kc-2021-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.kcprofessional.com/~/media/Global/Content%20Hub/Documents/202711085_pdf.pdf?hash=6AAFF733E0E9DDE8E603EC672F13011D&la=en",
+    "title": "2022 Global Sustainability Report: 150 Years of Better Care for a Better World ([kcprofessional.com](https://www.kcprofessional.com/~/media/Global/Content%20Hub/Documents/202711085_pdf.pdf?hash=6AAFF733E0E9DDE8E603EC672F13011D&la=en))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 81439,
+  "output_tokens": 2708,
+  "web_search_calls": 14
+ },
+ "seconds": 63.6,
+ "error": "",
+ "at": "2026-11-19T10:29:54+00:00"
+}

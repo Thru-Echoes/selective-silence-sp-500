@@ -1,0 +1,11 @@
+{
+ "mode": "batch",
+ "batch_id": "batch_6b0392a014488190b0d7bbf66b88cfd9",
+ "input_file_id": "file-D4vMxn6eobWeU5xfdeBUid",
+ "requests": 1162,
+ "passages": 46479,
+ "request_file_sha256": "1a59046a9f2f01e3d1809c6500bebef5a88e10448b811de2797a3ff1dfbf0837",
+ "codebook": "env-concepts-v3.1",
+ "code_commit": "80bfe6ba50a84e12ceac41ff49afff817ae25034",
+ "submitted_at_utc": "2026-11-23T01:10:56+00:00"
+}

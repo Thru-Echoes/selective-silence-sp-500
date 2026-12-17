@@ -1,0 +1,24 @@
+{
+ "company_id": "DNB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.dnb.com/en-us/about/ESG.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://www.dnb.com/content/dam/bisnode/international/2019_csr_report_final1.pdf",
+    "title": "2019 Corporate Social Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42633,
+  "output_tokens": 913,
+  "web_search_calls": 5
+ },
+ "seconds": 31.1,
+ "error": "",
+ "at": "2026-11-19T16:45:48+00:00"
+}

@@ -1,0 +1,44 @@
+{
+ "company_id": "BHF",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.brighthousefinancial.com/about-us/corporate-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.brighthousefinancial.com/about-us/corporate-responsibility",
+    "title": "2025 Corporate Sustainability Report — listed on the company page; direct PDF link not verified ([brighthousefinancial.com](https://www.brighthousefinancial.com/about-us/corporate-responsibility?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.brighthousefinancial.com/content/dam/brighthouse-financial/public/pdfs/other/2024_corporate-sustainability.pdf",
+    "title": "2024 Corporate Sustainability Report ([brighthousefinancial.com](https://www.brighthousefinancial.com/content/dam/brighthouse-financial/public/pdfs/other/2024_corporate-sustainability.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.brighthousefinancial.com/content/dam/brighthouse-financial/public/pdfs/other/brighthouse-financial-sustainability-report-2023.pdf",
+    "title": "2023 Corporate Sustainability Report ([brighthousefinancial.com](https://www.brighthousefinancial.com/content/dam/brighthouse-financial/public/pdfs/other/brighthouse-financial-sustainability-report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.brighthousefinancial.com/content/dam/brighthouse-financial/public/pdfs/other/brighthouse-financial-sustainability-report-2022.pdf",
+    "title": "2022 Corporate Sustainability Report ([brighthousefinancial.com](https://www.brighthousefinancial.com/content/dam/brighthouse-financial/public/pdfs/other/brighthouse-financial-sustainability-report-2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.brighthousefinancial.com/content/dam/brighthouse-financial/public/pdfs/other/brighthouse-financial-sustainability-report-2021.pdf",
+    "title": "2021 Corporate Sustainability Report — the company's inaugural report ([brighthousefinancial.com](https://www.brighthousefinancial.com/content/dam/brighthouse-financial/public/pdfs/other/brighthouse-financial-sustainability-report-2021.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46602,
+  "output_tokens": 1488,
+  "web_search_calls": 5
+ },
+ "seconds": 29.2,
+ "error": "",
+ "at": "2026-11-19T06:23:11+00:00"
+}

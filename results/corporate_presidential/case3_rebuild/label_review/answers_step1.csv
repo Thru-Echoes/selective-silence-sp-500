@@ -1,0 +1,13 @@
+card,cluster,own_label,reads_as
+G01,2,"Working with other countries on clean energy, carbon cuts, and climate threats to security",one subject
+G02,3,"The landforms, plants, wildlife, and human history of protected lands, including Tribal ties",one kind of document
+G03,11,"Flint’s lead crisis: water filters, new pipes, and federal help",one subject
+G04,5,"Presidential orders on the environment: who does what, when, and with whom",one kind of document
+G05,1,"Trump touts clean air and water, blasts green plans, car rules, and permit delays",one speaker
+G06,4,"Protecting and caring for public lands, national parks, and monuments",one subject
+G07,0,How climate laws fund clean energy and bring factory jobs to America,one subject
+G08,9,"Veterans sickened by toxic burn pits, and the law to help them",one subject
+G09,7,Replacing lead pipes for safe drinking water and restoring the Great Lakes,one subject
+G10,8,"A mix of climate disasters, disaster funding, and stories of living near industrial pollution",mixed
+G11,6,"The legal rules for managing national monuments, from public lands to underwater mountains",one kind of document
+G12,10,International fishing agreements and efforts to curb whaling and illegal wildlife trade,one subject

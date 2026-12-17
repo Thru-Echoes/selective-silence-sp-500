@@ -1,0 +1,39 @@
+{
+ "company_id": "TRGP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.targaresources.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.targaresources.com/static-files/20982111-38d5-4ce4-a982-d44e85aa0dc5",
+    "title": "2025 Annual Sustainability Report ([targaresources.com](https://www.targaresources.com/node/21341))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.targaresources.com/static-files/c7f9001a-da7e-44ff-b6bd-0f7b73a30a1c",
+    "title": "2024 Annual Sustainability Report ([targaresources.com](https://www.targaresources.com/static-files/c7f9001a-da7e-44ff-b6bd-0f7b73a30a1c))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.targaresources.com/static-files/f16d011c-8387-4f94-a4c5-212888a49db8",
+    "title": "2022 Annual Sustainability Report ([asyousow.squarespace.com](https://asyousow.squarespace.com/resolutions/2024/11/11-targa-resources-disclose-climate-transition-plan?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.targaresources.com/static-files/fc7c9303-bf39-45f9-82e1-00fa111057ef",
+    "title": "2021 Sustainability Report — historical link found, but download could not be verified ([corporatedisclosures.org](https://www.corporatedisclosures.org/content/news/targa-resources-releases-2021-sustainability-report.html))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 66385,
+  "output_tokens": 1961,
+  "web_search_calls": 10
+ },
+ "seconds": 46.7,
+ "error": "",
+ "at": "2026-11-19T06:18:14+00:00"
+}

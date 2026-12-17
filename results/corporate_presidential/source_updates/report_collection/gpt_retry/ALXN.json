@@ -1,0 +1,50 @@
+{
+ "company_id": "ALXN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.astrazeneca.com/sustainability/resources.html",
+   "https://www.astrazeneca.com/sustainability/resources/archive.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://csr.alexion.com/2019-alexion-csr-report.pdf",
+    "title": "Alexion Brighter Futures: 2019 Corporate Social Responsibility Report — historical company PDF link; currently inaccessible. ([fpm.org.uk](https://www.fpm.org.uk/wp-content/uploads/2022/09/WIP-Report-for-print-2.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.astrazeneca.com/content/dam/az/Sustainability/2022/pdf/Sustainability_Report_2021.pdf",
+    "title": "AstraZeneca Sustainability Report 2021 — parent-company report; includes Alexion data. ([astrazeneca.com](https://www.astrazeneca.com/content/dam/az/Sustainability/2022/pdf/Sustainability_Report_2021.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.astrazeneca.com/content/dam/az/Sustainability/2023/pdf/Sustainability_Report_2022.pdf",
+    "title": "AstraZeneca Sustainability Report 2022 — parent-company report. ([astrazeneca.com](https://www.astrazeneca.com/content/dam/az/Sustainability/2023/pdf/Sustainability_Report_2022.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.astrazeneca.com/content/dam/az/Sustainability/2024/pdf/Sustainability-Report-2023.pdf",
+    "title": "AstraZeneca Sustainability Report 2023 — parent-company report. ([astrazeneca.com](https://www.astrazeneca.com/content/dam/az/Sustainability/2024/pdf/Sustainability-Report-2023.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.astrazeneca.com/content/dam/az/Sustainability/2025/pdf/AZ-Sustainability-Impact-Publication_May2025Final.pdf",
+    "title": "AstraZeneca Sustainability Impact Publication — parent-company publication listed under 2024 reporting. ([astrazeneca.com](https://www.astrazeneca.com/sustainability/resources.html))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.astrazeneca.com/content/dam/az/Sustainability/2026/pdf/AZ-Sustainability-Impact-Publication-2026.pdf",
+    "title": "AstraZeneca Sustainability Impact Publication — parent-company publication listed under 2025 reporting. ([astrazeneca.com](https://www.astrazeneca.com/sustainability/resources.html))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51670,
+  "output_tokens": 1904,
+  "web_search_calls": 7
+ },
+ "seconds": 46.2,
+ "error": "",
+ "at": "2026-11-19T10:31:10+00:00"
+}

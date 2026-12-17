@@ -1,0 +1,1734 @@
+{
+ "schema_id": "source-combinations-record/1.0",
+ "step": "chapter2_case3_benchmark_full",
+ "citability": "exploratory",
+ "script": "scripts/run_chapter2_case3_benchmark.py",
+ "code_commit": "7f873831272df7c97d14ae98fd3aede785b792b5",
+ "code_dirty": false,
+ "inputs": [
+  {
+   "role": "vectors",
+   "path": "$REAP_DATA/case3_rebuild/speech_map/env_pres_unit_core_centred/x.npy",
+   "sha256": "f81581bd74637f28b54ce8fa3b9d2e3addbd4c3f3c43bc34ea64b6f3bcc8d4e5",
+   "n_rows": null
+  },
+  {
+   "role": "sample",
+   "path": "$REAP_DATA/case3_rebuild/speech_map/env_pres_unit_core_centred/sample.parquet",
+   "sha256": "f8ae006f35ef29f5af890c928378e5498699e8340442a3b604ab483a612ba28e",
+   "n_rows": null
+  },
+  {
+   "role": "selection",
+   "path": "results/corporate_presidential/case3_rebuild/speech_map/env_pres_unit_core_centred/selection.json",
+   "sha256": "e267928c0627a24080755837309cc257ad3efac5b5d3eb8d0602c6421ce11cce",
+   "n_rows": null
+  },
+  {
+   "role": "seed_manifest",
+   "path": "reap:c81e08406344cd99efe64ea1babcd77ba33ee82b:manuscript/seeds/seed_manifest.json",
+   "sha256": "88cefb0271b5a3c2ae6ac3df4fa3aa9bcf76d06b9a268ceea8526d869a462699",
+   "n_rows": null
+  },
+  {
+   "role": "reap_script",
+   "path": "reap:c81e08406344cd99efe64ea1babcd77ba33ee82b:scripts/run_paper_benchmark.py",
+   "sha256": "4b995edd05c2c5a093557cfef959532dfd2297133d0cf704bbb3e310b1256e44",
+   "n_rows": null
+  },
+  {
+   "role": "reap_script",
+   "path": "reap:c81e08406344cd99efe64ea1babcd77ba33ee82b:scripts/run_bertopic_only.py",
+   "sha256": "7cbdbba5cedc3c6ef31ef8c38615ed88cbee54719aa9eb30714ad9b8903a2abc",
+   "n_rows": null
+  },
+  {
+   "role": "reap_script",
+   "path": "reap:c81e08406344cd99efe64ea1babcd77ba33ee82b:scripts/run_projection_head_oos.py",
+   "sha256": "1eb65b7e0ecb9bbef17d88a067f26657779b6ef7b462a93bbd30a0324e0a515d",
+   "n_rows": null
+  }
+ ],
+ "outputs": [
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_A/bundle.json",
+   "sha256": "6089a3d16c7d27da61ae82d46137a8ac0631e9b1c1f67f9ea598d1f1bde63a77",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_A/cluster_persistence.json",
+   "sha256": "23f0965b075fc9fa9b7fb6e1141dc0e3df8f2c727b9887c0c8efcbe083f65642",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_A/consensus.json",
+   "sha256": "acae135ed437875e647b42acf37d5eeb4c3ac6467d31dd7aa5fb93698082c1e2",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_A/consensus_embedding.npy",
+   "sha256": "229aa88b12c8cc85641e67350501337a6253ed493d3ead25e2ab235a90cb8bf3",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_A/consensus_labels.npy",
+   "sha256": "d4627dbf441aa51d84e66b4006e9df58a2967dd75fdd84dd770a3e185936d682",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_A/per_seed.csv",
+   "sha256": "196b0b57a9e34962f37adde61eb8cbf4f4ffb04aa886481af54a06796a11be9b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_A/s2c.csv",
+   "sha256": "6e4869ff4c4918a338191ebcf23b2e6646ee4fab8acddd736b9a1d053fa0c6c6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_A/s2s_ami.csv",
+   "sha256": "c79a5d7fc1f866e7a491d474ea413eecb605bc65b1d227b781f3559db18a74e4",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_A/s2s_ari.csv",
+   "sha256": "1077b4008440a28f0ebd8752ecce8c25b8051f3e13d9e6dd5dc64110a671590e",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_A/s2s_nmi.csv",
+   "sha256": "f54f20e0b0b4508c455ac5fb37590497c5fbb0f4a821bd968169405f2cba003b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_A/seed_labels.npy",
+   "sha256": "adeb5f0c3c542183b86f08f8eae6a9a7b09477228b3b3bdec543ae3a39bcefd6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_A/topic_metrics.json",
+   "sha256": "b832107390be4b4f498ed44d00a1bd59c6a07ac4ef2fce22d26ea0783a373b44",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_B/bundle.json",
+   "sha256": "53d14dc96581d7d0554d36ad7d6407cdabcc915cc254944bdf78e95b76436cc4",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_B/cluster_persistence.json",
+   "sha256": "27c3a251e8f34b302ba62c06aeadd42564b2f457766147a44d94b7decb528eed",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_B/consensus.json",
+   "sha256": "d39313462f0199cebca2aa26cb0bacc51ae45d121b6a8e3aba3a35863cfa2d0e",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_B/consensus_embedding.npy",
+   "sha256": "f87cb654cfb64b137be1fd8f88c9d0e5d0c2355d881f73eba95be230847803e9",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_B/consensus_labels.npy",
+   "sha256": "24e1312d69bbee7dd9e7584c0632b925b92108e570b64e9b523f5cef41b662dd",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_B/per_seed.csv",
+   "sha256": "7ae9a535c33b6bf176f62ba5a6fb3a5214e55b42018054cff0f5ac6a30da3339",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_B/s2c.csv",
+   "sha256": "2e411b93f7d33b4fd34ad358d5855d8e475e822f5e28d3a45d62e2cb54b41cde",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_B/s2s_ami.csv",
+   "sha256": "24d05fa85bd4315609fd4af28f8576ce195183ce5c64390624ad032ea58bc1e2",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_B/s2s_ari.csv",
+   "sha256": "77d724af98e24267f04c63ad2ccdc368d61d4b574896709a0a650cc33d86b526",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_B/s2s_nmi.csv",
+   "sha256": "7942f84193e30ea3db9efc4d222cb1e9bd07a9e824bc9a7c58497ad6dd10321b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_B/seed_labels.npy",
+   "sha256": "449929039e08a987a764b5b60ab397d5ad84e8a775bc5e8304295782128d8ab6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_B/topic_metrics.json",
+   "sha256": "9f297fdc2878b707622779165e69faa239ebaba2a201af7bf69fd7fbd907fcf2",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_C/bundle.json",
+   "sha256": "ac24644ce98a6097861af63767a17aebe17eaa062ec13a62220afbba3298c162",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_C/cluster_persistence.json",
+   "sha256": "b152d8e13192327cae4d95957b5b6cb2c684869c70deead2d385b0eb6871fbc6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_C/consensus.json",
+   "sha256": "42abbe20df77ffd53f3d96df394707ff664b7d08276fb2111080a55eb7a6436e",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_C/consensus_embedding.npy",
+   "sha256": "425c1a65efeebc019c20b688150ebf202956c52228f479c8476e5adee57a4a84",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_C/consensus_labels.npy",
+   "sha256": "8c9e5add0bd6f07eed3f76607c7bbae4858edb224f1c689c07337a5917cda61a",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_C/per_seed.csv",
+   "sha256": "3b6687e84976acc4d77014efff5801ba0cfde6ac548a1f4973e548dd9c417a33",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_C/s2c.csv",
+   "sha256": "f152fdfcd33a112437d98888d22941556bb3f916f2e879af996d64611f790a79",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_C/s2s_ami.csv",
+   "sha256": "9d4137da811ab2aed920bc294cf642dc8b9efc1c516fcf78543c03572d046eae",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_C/s2s_ari.csv",
+   "sha256": "77b9984e9b57e2678bdf36c09143aabe0252dc0e6fba49e7e6dc30db32bc2530",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_C/s2s_nmi.csv",
+   "sha256": "f45a6546f445a7442ab75a4e3852d8853e05808c6fa69f8db1ccddc70372691d",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_C/seed_labels.npy",
+   "sha256": "c2b7309f3994417b121d59589ababccd3efd239fbfbf2227ceb625bb3737653a",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/bertopic/set_C/topic_metrics.json",
+   "sha256": "dbf3f455dbbc455eebb847176ee9774a1d6e262e0b79ec6308d3afbee6d03905",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_A/bundle.json",
+   "sha256": "108cfb6140fa0ff9fc0f476ac00e6838873d7b3b233fb0f7b55430c1b7c1935d",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_A/cluster_persistence.json",
+   "sha256": "6d5440eddc310884b0907e5b5c2928a5ae7fee78ebbd882f54da207ed663a551",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_A/consensus.json",
+   "sha256": "468fed6459897d7e35a90eec84b3a4e43ec466507b6da0186547cee6e6a42bac",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_A/consensus_embedding.npy",
+   "sha256": "88400448f7451b999495606e9c041a1239c0c2f18c9b4156e7f665188f61df64",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_A/consensus_labels.npy",
+   "sha256": "098c30e329667302ff18a9544c5247f7d07773146ec6c2f6a5b3f64f2b13c550",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_A/per_seed.csv",
+   "sha256": "4799c85bc729f0f4a37355b51ec4ab548aba252cdfb261ef02bd1208013e38a5",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_A/s2c.csv",
+   "sha256": "3037bfcf663d424c707991ffc125f7eaa9a6cfe2ee56d3abb58bffa36c00962d",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_A/s2s_ami.csv",
+   "sha256": "c79a5d7fc1f866e7a491d474ea413eecb605bc65b1d227b781f3559db18a74e4",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_A/s2s_ari.csv",
+   "sha256": "1077b4008440a28f0ebd8752ecce8c25b8051f3e13d9e6dd5dc64110a671590e",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_A/s2s_nmi.csv",
+   "sha256": "f54f20e0b0b4508c455ac5fb37590497c5fbb0f4a821bd968169405f2cba003b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_A/seed_labels.npy",
+   "sha256": "adeb5f0c3c542183b86f08f8eae6a9a7b09477228b3b3bdec543ae3a39bcefd6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_A/topic_metrics.json",
+   "sha256": "1f32d4190ab6e31d8da71f861e9821a3f09a26ef18dd4d0a0aad837d29eb5573",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_B/bundle.json",
+   "sha256": "55550344c8eb09bf4589e28f142033889fdb18ca32d7a2c9c08308da3331e892",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_B/cluster_persistence.json",
+   "sha256": "5f0a6a2f0b34b4bc519ddcff898d1ef3edc8d4535d120058cccc8a5e5f815f53",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_B/consensus.json",
+   "sha256": "58ef099952c43ad0283e6332392b5d61c311931fd23b8dfe10d34c327bdbc49c",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_B/consensus_embedding.npy",
+   "sha256": "295109a4224fc535d748913ff4f257c5b63d2f041514581c197e82488c015956",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_B/consensus_labels.npy",
+   "sha256": "581587b48da48a85f4f63c983b858f696bf60434b20276e6884276fdf19bf7c4",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_B/per_seed.csv",
+   "sha256": "a4b6860ffac1b49d4f74bfe7a4e387042bb7f6a83b1951d24f75dacfb2b090fe",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_B/s2c.csv",
+   "sha256": "fcc19d36ec6932cf723f989a7bd0d75adf014e002e54b6d7196dd6a0a89d2f11",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_B/s2s_ami.csv",
+   "sha256": "24d05fa85bd4315609fd4af28f8576ce195183ce5c64390624ad032ea58bc1e2",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_B/s2s_ari.csv",
+   "sha256": "77d724af98e24267f04c63ad2ccdc368d61d4b574896709a0a650cc33d86b526",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_B/s2s_nmi.csv",
+   "sha256": "7942f84193e30ea3db9efc4d222cb1e9bd07a9e824bc9a7c58497ad6dd10321b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_B/seed_labels.npy",
+   "sha256": "449929039e08a987a764b5b60ab397d5ad84e8a775bc5e8304295782128d8ab6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_B/topic_metrics.json",
+   "sha256": "af4088c91dae289ec4f92ffd1fde1345d3c9d59079bfbc2ff27745132d6e06d7",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_C/bundle.json",
+   "sha256": "329aea729b0600e91e7890edabc4d3d4785537bcb4cca6c3b8e5130ae2137b75",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_C/cluster_persistence.json",
+   "sha256": "6ea9b165d22864cf21072040240cb61d546e4b2b6516656564b903616710f0dd",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_C/consensus.json",
+   "sha256": "3c2ff66aa6ec9fd5570c4ed281faecd2ef107e3e9f73bb3429c0f7db2491a1d5",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_C/consensus_embedding.npy",
+   "sha256": "66a100ac22e1a55b216913fb1800ba05c5eadf19978c10b21044363e93fda96e",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_C/consensus_labels.npy",
+   "sha256": "52a90dce3c8ff873f1dd81450d93b4f9e56a3f93312e1a4841b9b7e3cb884041",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_C/per_seed.csv",
+   "sha256": "e4b005e96167670c7ea48057ec46787f53de36ad6525c49910652c7be010bfbd",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_C/s2c.csv",
+   "sha256": "8095eefac5cae20bcbb0a117512f2dfc9fbdd9ff4fa98f2ad8c949bc12563a3f",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_C/s2s_ami.csv",
+   "sha256": "9d4137da811ab2aed920bc294cf642dc8b9efc1c516fcf78543c03572d046eae",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_C/s2s_ari.csv",
+   "sha256": "77b9984e9b57e2678bdf36c09143aabe0252dc0e6fba49e7e6dc30db32bc2530",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_C/s2s_nmi.csv",
+   "sha256": "f45a6546f445a7442ab75a4e3852d8853e05808c6fa69f8db1ccddc70372691d",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_C/seed_labels.npy",
+   "sha256": "c2b7309f3994417b121d59589ababccd3efd239fbfbf2227ceb625bb3737653a",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/best_of_n/set_C/topic_metrics.json",
+   "sha256": "f186affd900fae8fee7837f1114cd2ca183976dfbfc1e6362174e67825320eb2",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/between_set_reliability.csv",
+   "sha256": "0cf6e6d9b37fa9bf7f4bab269d39214a4827b3576dd39c2e200ad04b9a18ba51",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/combined_set_A/all_methods.csv",
+   "sha256": "769e894b6abee9c7df8a1576b71f9839ee74b5c7a66f1778bc1ecf56280b1d99",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/combined_set_B/all_methods.csv",
+   "sha256": "2e9cac0f225eef5fad629064883c9ba454e530017aec370eec93ba77fc50af18",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/combined_set_C/all_methods.csv",
+   "sha256": "4a0524f351305e06d163a8d44f32a4f640d872996174b017ebaee3730e52666c",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_A/bundle.json",
+   "sha256": "901552da24b76387e0cb8bfe541ad5731aac65076fa30d34d9bfeeaac79a1f07",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_A/cluster_persistence.json",
+   "sha256": "ea4ad171c472281e445977a345eb126a26e4479227b662a90908d7901063b1b0",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_A/consensus.json",
+   "sha256": "fe0d711fcdb54645a9361fdbf18beb73b45c859fc74987780891e4a668fab7c5",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_A/consensus_embedding.npy",
+   "sha256": "9f592b1e0603eee56ab2631ed805560e989040e722ae7350516a3f758df62e0b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_A/consensus_labels.npy",
+   "sha256": "ce87a2a2cb065eea472899a6cbe6721c392930fa5334306be7f51c30d519c0a0",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_A/per_seed.csv",
+   "sha256": "2d50deddb9768ef63d67b8fc8da154b70ad122ac2dcfbd648141535b9d8104d5",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_A/s2c.csv",
+   "sha256": "4a613fa5b087c9fb50c19e48b88ee0d502408a5daec99c7b952c1545f20b2d04",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_A/s2s_ami.csv",
+   "sha256": "c79a5d7fc1f866e7a491d474ea413eecb605bc65b1d227b781f3559db18a74e4",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_A/s2s_ari.csv",
+   "sha256": "1077b4008440a28f0ebd8752ecce8c25b8051f3e13d9e6dd5dc64110a671590e",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_A/s2s_nmi.csv",
+   "sha256": "f54f20e0b0b4508c455ac5fb37590497c5fbb0f4a821bd968169405f2cba003b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_A/seed_labels.npy",
+   "sha256": "adeb5f0c3c542183b86f08f8eae6a9a7b09477228b3b3bdec543ae3a39bcefd6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_A/topic_metrics.json",
+   "sha256": "b755de1f4deabcf55477bccd3e9dbbadb188a390b1ab063df8308a816e00a753",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_B/bundle.json",
+   "sha256": "a45e49c53be14a3b6104d44aff92a3dbdf3fbb23601ce6c13a86daa00220799c",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_B/cluster_persistence.json",
+   "sha256": "36818d016e07fc0c8cc1e163849ebeb3c1888053f9651ea3a03cf00f3123ac8b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_B/consensus.json",
+   "sha256": "8d42ab90a8310d97234fdf3870fe41ec8eaf59faf2687aec0197b5e4feeb4b3b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_B/consensus_embedding.npy",
+   "sha256": "c59ae7e683604cf2cdc4663bb1595e7ba22dd629bc62d9318470bd08b8c5f071",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_B/consensus_labels.npy",
+   "sha256": "892f8ae801d6dc3d487a018c8f62b7ef859abd75ed64db6304193fcf38de93f3",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_B/per_seed.csv",
+   "sha256": "0c413cae6532ffb7849dd4e83fea62946165e8c8ebfd313533b18c40c1261f9b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_B/s2c.csv",
+   "sha256": "962cf2acf6e5bda61c91b8506ea66a79e2057b74b472b589dfffb0b0e0df001e",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_B/s2s_ami.csv",
+   "sha256": "24d05fa85bd4315609fd4af28f8576ce195183ce5c64390624ad032ea58bc1e2",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_B/s2s_ari.csv",
+   "sha256": "77d724af98e24267f04c63ad2ccdc368d61d4b574896709a0a650cc33d86b526",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_B/s2s_nmi.csv",
+   "sha256": "7942f84193e30ea3db9efc4d222cb1e9bd07a9e824bc9a7c58497ad6dd10321b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_B/seed_labels.npy",
+   "sha256": "449929039e08a987a764b5b60ab397d5ad84e8a775bc5e8304295782128d8ab6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_B/topic_metrics.json",
+   "sha256": "b043446788203d108ab247a7d598acc332013fdb0abfef7b1708bde954523fe9",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_C/bundle.json",
+   "sha256": "7449b7ff0f271fedaee4d2f98c7801fa84394f1181bc2c5a8410067ef24bb835",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_C/cluster_persistence.json",
+   "sha256": "499e238c49be99918ecbf525592c04e0b624615a60167bd9f5a4106dd557306e",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_C/consensus.json",
+   "sha256": "f65f864933f005f9561a62a4988eeed0bba94399e265144d52ee6f2e4aa2c2e9",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_C/consensus_embedding.npy",
+   "sha256": "d6e078cb8e821cb486de48bcadb425ac59c70c813fc166d45960e829237a686c",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_C/consensus_labels.npy",
+   "sha256": "413951546af30392beaaee5f9af987535b6bbd0f7db4dfd0e4b9586e46c7027a",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_C/per_seed.csv",
+   "sha256": "805902ad659a160eea3b1aea4f41b8233bfc8c9ee5f8b0f0863f38948cfabda5",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_C/s2c.csv",
+   "sha256": "2a126ab23a63e9bed711976a86f00528e5cb41948f1da15366a8aaf56b1dfbec",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_C/s2s_ami.csv",
+   "sha256": "9d4137da811ab2aed920bc294cf642dc8b9efc1c516fcf78543c03572d046eae",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_C/s2s_ari.csv",
+   "sha256": "77b9984e9b57e2678bdf36c09143aabe0252dc0e6fba49e7e6dc30db32bc2530",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_C/s2s_nmi.csv",
+   "sha256": "f45a6546f445a7442ab75a4e3852d8853e05808c6fa69f8db1ccddc70372691d",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_C/seed_labels.npy",
+   "sha256": "c2b7309f3994417b121d59589ababccd3efd239fbfbf2227ceb625bb3737653a",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/naive_average/set_C/topic_metrics.json",
+   "sha256": "18f69a8d689c37a8e2494ebb1c1eec9de4f43f0f1a866ba5c4f76e97bc75c61c",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/pairwise_tests.csv",
+   "sha256": "e841b590c9b9cad4b885198ab9277830e76a9b3941482617790dd67c714bb742",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_A/bundle.json",
+   "sha256": "d1638516c21da8a45da68985157f50e39525e240de8ad1dc68ccba35c35f8b65",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_A/cluster_persistence.json",
+   "sha256": "2d37b90177ab8dceecf5d9b533f539df6184610d7893e5c5525bb207d9ea81b5",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_A/consensus.json",
+   "sha256": "da6173449035bf1e621d30de693cc88c98bd2e2a822a51c3adccd2e71060355c",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_A/consensus_embedding.npy",
+   "sha256": "b3accf0ffe1ca5fa3210b592bc3ce52b39b698ff8c21bc00803fa3ab0b129242",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_A/consensus_labels.npy",
+   "sha256": "aba5f6a87e0f3bcebc149c2c915f3be7ca62b7842226b36479a6f0990127a153",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_A/per_seed.csv",
+   "sha256": "3eeb4cecf6d50e9105431ef92eb17b8624e55fb4a7879110bb6dbd15859966a4",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_A/s2c.csv",
+   "sha256": "b0a0a537906091feca87beecb80814d222afbd19589c6d9e83b775d547118962",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_A/s2s_ami.csv",
+   "sha256": "c79a5d7fc1f866e7a491d474ea413eecb605bc65b1d227b781f3559db18a74e4",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_A/s2s_ari.csv",
+   "sha256": "1077b4008440a28f0ebd8752ecce8c25b8051f3e13d9e6dd5dc64110a671590e",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_A/s2s_nmi.csv",
+   "sha256": "f54f20e0b0b4508c455ac5fb37590497c5fbb0f4a821bd968169405f2cba003b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_A/seed_labels.npy",
+   "sha256": "adeb5f0c3c542183b86f08f8eae6a9a7b09477228b3b3bdec543ae3a39bcefd6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_A/topic_metrics.json",
+   "sha256": "a8ef2bb5f16665abfd743ee2b98bf5b5e0a62f1705d0819d2aa8378389844807",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_B/bundle.json",
+   "sha256": "0563bd047cfe5fce4095844617f64f2f8e7db1433874c3ff6777c25d82d0f9e1",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_B/cluster_persistence.json",
+   "sha256": "5fa1b0da6bec65e67aa5b4fc17799b7334581310c4f94ee68aec530a81690240",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_B/consensus.json",
+   "sha256": "2fff8b14258b91f158936a55bb52f4a562447ec97f94007dcffed3389f0c7ae7",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_B/consensus_embedding.npy",
+   "sha256": "9d9b67938c3abef525a7b478f2308c4901588805b963873d86b9c4f036d8ec51",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_B/consensus_labels.npy",
+   "sha256": "8b27f8e43679dd81ef01e7250691457d3cf0deb8d27baea51766a35ea3f043ec",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_B/per_seed.csv",
+   "sha256": "66d38eb1d2da2d77897adf5e7d54b999a8ec305b4c2e583b5d845bfe364afe3d",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_B/s2c.csv",
+   "sha256": "d1e324d5ef28a10ba8b187c801193b720eac892e70a3164da3a5485e2a0c6c3d",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_B/s2s_ami.csv",
+   "sha256": "24d05fa85bd4315609fd4af28f8576ce195183ce5c64390624ad032ea58bc1e2",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_B/s2s_ari.csv",
+   "sha256": "77d724af98e24267f04c63ad2ccdc368d61d4b574896709a0a650cc33d86b526",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_B/s2s_nmi.csv",
+   "sha256": "7942f84193e30ea3db9efc4d222cb1e9bd07a9e824bc9a7c58497ad6dd10321b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_B/seed_labels.npy",
+   "sha256": "449929039e08a987a764b5b60ab397d5ad84e8a775bc5e8304295782128d8ab6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_B/topic_metrics.json",
+   "sha256": "16f95db13690169edf295fb1ad497c3b94f0f3d35af229e8d6aefa833340c321",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_C/bundle.json",
+   "sha256": "7f783d5ffee659cc48f1b494e3fcbcc2d120045d3acaa587edef24c7dab3b2b0",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_C/cluster_persistence.json",
+   "sha256": "85df4377b98543d3bb7f044cb490a99759d1a648e90e89dc4f1eda490e67a2c5",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_C/consensus.json",
+   "sha256": "40a7adf088ac21345132a1f8b3521bc6dc9a330ad9a5fa4db1406935ad1f4a5d",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_C/consensus_embedding.npy",
+   "sha256": "7c65bd6106a36693bbc70e9570fafc552811054c539febda653f7ed7f1a29775",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_C/consensus_labels.npy",
+   "sha256": "a03853a77d361765d24019355bebeb86aab91e7ea091400b9339408aa481fb38",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_C/per_seed.csv",
+   "sha256": "9890680070f7644f32ccc8b3c9cd3294da566850b3bb970284854e88e1ef1e51",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_C/s2c.csv",
+   "sha256": "ddf313351d8c1adad497ebeb20c285a4c9c6f458f6e01c694a2ad46f0032b6a7",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_C/s2s_ami.csv",
+   "sha256": "9d4137da811ab2aed920bc294cf642dc8b9efc1c516fcf78543c03572d046eae",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_C/s2s_ari.csv",
+   "sha256": "77b9984e9b57e2678bdf36c09143aabe0252dc0e6fba49e7e6dc30db32bc2530",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_C/s2s_nmi.csv",
+   "sha256": "f45a6546f445a7442ab75a4e3852d8853e05808c6fa69f8db1ccddc70372691d",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_C/seed_labels.npy",
+   "sha256": "c2b7309f3994417b121d59589ababccd3efd239fbfbf2227ceb625bb3737653a",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/parametric_umap/set_C/topic_metrics.json",
+   "sha256": "0a549bb38002bff5bced8f10531f886106b1b67b5a7a255245bd17fdbd88a990",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_A/bundle.json",
+   "sha256": "e28e8f12c3111381435949270a6f53cf04b158d4cc241cc559fb0bd98b1353ab",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_A/cluster_persistence.json",
+   "sha256": "5c4c9fdb8f93b3c32d01d35e9a3d07cc90fe22adf0f9c918216e33675dcb06fa",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_A/consensus.json",
+   "sha256": "d10d17cb4ef2e6b9f415ebcce8370a956294460484f47dac1e815d3e9cc0db12",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_A/consensus_embedding.npy",
+   "sha256": "d5f6d1680bcf76980a972c456bba0d09952c7d7fd660c4b7573ba50846e99589",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_A/consensus_labels.npy",
+   "sha256": "9a26925292f642284f29e5273a77a191dc8bb38ff4122d32853e33e7e026e156",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_A/per_seed.csv",
+   "sha256": "e482a164944b2017bcfeb1c0180e77d7432fb0419a899cdc4bdc88ce4a3fbefe",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_A/s2c.csv",
+   "sha256": "1517733d1cef8c31aec6240053d7e5ae59e5027edd51c43e4f66eb89a9276438",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_A/s2s_ami.csv",
+   "sha256": "c79a5d7fc1f866e7a491d474ea413eecb605bc65b1d227b781f3559db18a74e4",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_A/s2s_ari.csv",
+   "sha256": "1077b4008440a28f0ebd8752ecce8c25b8051f3e13d9e6dd5dc64110a671590e",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_A/s2s_nmi.csv",
+   "sha256": "f54f20e0b0b4508c455ac5fb37590497c5fbb0f4a821bd968169405f2cba003b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_A/seed_labels.npy",
+   "sha256": "adeb5f0c3c542183b86f08f8eae6a9a7b09477228b3b3bdec543ae3a39bcefd6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_A/topic_metrics.json",
+   "sha256": "41e4e8b18ea0f7729cb5840680f534185579f3f18c29173f617e3106cd30ba4d",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_B/bundle.json",
+   "sha256": "9995a04233f418fbae852529884a34a60dd48cbac52636762bfd3171c7ff4b92",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_B/cluster_persistence.json",
+   "sha256": "09d5ee20f400b09fee354ce0630ccc7988d11afac3ff1ed00cb08d82919f3e0b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_B/consensus.json",
+   "sha256": "479668dc9a6d3ba34aca112013a4d55be7dd258a23275aff5d5db76b76fae441",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_B/consensus_embedding.npy",
+   "sha256": "ce6dd073d3542742de045456fc71cc639c87cdd01b5bdfcb5853b8fe28723932",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_B/consensus_labels.npy",
+   "sha256": "78ea2ce64d7a53d1b208faf23e8e3682d56bb8e32d83bf83476834c279811d01",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_B/per_seed.csv",
+   "sha256": "b8553f4b661e6f34dea285950c304ebf7e165153c41fa2f4959987dfdcefd267",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_B/s2c.csv",
+   "sha256": "3eb37689de3c1edd8c29abc550f80c0208af185aa417fa3ca0946fe07df402e2",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_B/s2s_ami.csv",
+   "sha256": "24d05fa85bd4315609fd4af28f8576ce195183ce5c64390624ad032ea58bc1e2",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_B/s2s_ari.csv",
+   "sha256": "77d724af98e24267f04c63ad2ccdc368d61d4b574896709a0a650cc33d86b526",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_B/s2s_nmi.csv",
+   "sha256": "7942f84193e30ea3db9efc4d222cb1e9bd07a9e824bc9a7c58497ad6dd10321b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_B/seed_labels.npy",
+   "sha256": "449929039e08a987a764b5b60ab397d5ad84e8a775bc5e8304295782128d8ab6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_B/topic_metrics.json",
+   "sha256": "92bdb870a3360613eb65869e5f95480eace6a0c0f738b1fca9029f4ae6bb199a",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_C/bundle.json",
+   "sha256": "d9813f1df5de607086a918f8bb46f3e91332e086b25ebf60a366c969474eb6b5",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_C/cluster_persistence.json",
+   "sha256": "389d2b4e7d0328fed13820f1dae013af0bc4ab2c3fdbb5af888c2b391d902c04",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_C/consensus.json",
+   "sha256": "30274889c960da8640916647dddf46f1ab131be9507a26895aff4804d2756923",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_C/consensus_embedding.npy",
+   "sha256": "41d216232e02ef48e689c9623366727d8ebc2b4d131c04f3c78436242ba435e7",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_C/consensus_labels.npy",
+   "sha256": "207be296928592a4b0f5b13c44ce6afa05d740ad09c51b8456036d8bdc55e431",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_C/per_seed.csv",
+   "sha256": "107d6eda7ad0068f3bdb42a5adeba96fe7d79955c57c189eb727e16bf74563a9",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_C/s2c.csv",
+   "sha256": "d5cfc0dc2eef91400889b99086e2b1647db4ac0bf436ea5b5f88ced717f74694",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_C/s2s_ami.csv",
+   "sha256": "9d4137da811ab2aed920bc294cf642dc8b9efc1c516fcf78543c03572d046eae",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_C/s2s_ari.csv",
+   "sha256": "77b9984e9b57e2678bdf36c09143aabe0252dc0e6fba49e7e6dc30db32bc2530",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_C/s2s_nmi.csv",
+   "sha256": "f45a6546f445a7442ab75a4e3852d8853e05808c6fa69f8db1ccddc70372691d",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_C/seed_labels.npy",
+   "sha256": "c2b7309f3994417b121d59589ababccd3efd239fbfbf2227ceb625bb3737653a",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/procrustes/set_C/topic_metrics.json",
+   "sha256": "2b8a345deb4bf48d601b2049d3429e69fed62fab26f972cbcc117d0d3c3fef31",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_A/bundle.json",
+   "sha256": "ec087bb136fdd6d8686214ad6c9ebd922f8369e3ec0d9a4320715dc7e3e4e542",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_A/cluster_persistence.json",
+   "sha256": "746c45844bc7f9e4702d0c9cf2e8948192c88ee37f406417f4126e36516ac66a",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_A/consensus.json",
+   "sha256": "c2f4a4f870ab15129b8405eb82423d0a7ab1078e60313a9e93bec2745a3ee4c0",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_A/consensus_distance_matrix.npy",
+   "sha256": "9dfb55e174420f7419391ebad15c43848db6ce1eb482608ba2e803e6a71106d3",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_A/consensus_embedding.npy",
+   "sha256": "bbc08c383690ac0c86219e385f56f2ee9b073a97d7893983b61f70ac5ad4eb2c",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_A/consensus_labels.npy",
+   "sha256": "ef2e64ee14aee89a9c8fa0d476e34607d4dc5d4ffe5509e258cf868acc3ef748",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_A/per_seed.csv",
+   "sha256": "6f8d89cfa5b717a8fb142ef294f2acf1d3e75899b435e6f7150e4c6bf668bdf7",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_A/s2c.csv",
+   "sha256": "b15fb3b51b432a961dda342847327902bd1ad85ae862617182a844aeb47b457f",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_A/s2s_ami.csv",
+   "sha256": "c79a5d7fc1f866e7a491d474ea413eecb605bc65b1d227b781f3559db18a74e4",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_A/s2s_ari.csv",
+   "sha256": "1077b4008440a28f0ebd8752ecce8c25b8051f3e13d9e6dd5dc64110a671590e",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_A/s2s_nmi.csv",
+   "sha256": "f54f20e0b0b4508c455ac5fb37590497c5fbb0f4a821bd968169405f2cba003b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_A/seed_labels.npy",
+   "sha256": "adeb5f0c3c542183b86f08f8eae6a9a7b09477228b3b3bdec543ae3a39bcefd6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_A/topic_metrics.json",
+   "sha256": "8096d317eee2151262acd7d6382da6ffda2a80b114dd3ef22d2b5604814d2177",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_B/bundle.json",
+   "sha256": "e228c4f17418a8587d51646ad07178e3418f42ae98fad36386f297888edeee67",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_B/cluster_persistence.json",
+   "sha256": "b788d61e510f8f5c13a41bfedf5d4fe5160535f55292da63980a80c48c030a95",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_B/consensus.json",
+   "sha256": "b7d55b93271104e7e1e7c6e72e6fc1d56b51918b5f18910cab6597a6580f863c",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_B/consensus_distance_matrix.npy",
+   "sha256": "5ad302e971e644d2895cd5c80014541255e4bef79df6897c2725decbb5e9baa3",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_B/consensus_embedding.npy",
+   "sha256": "83d3b4d028fd89884e54b08735a44466c7a08e3a0c8a1a0c411d5423bf1366a3",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_B/consensus_labels.npy",
+   "sha256": "4c817d2061ec379e7b117d7b72f12257a33643cacec99f25323dfe7c19bf3def",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_B/per_seed.csv",
+   "sha256": "5d04969c3f9d3af09bf3d83cd87586a85350a4567538ec910b0589fdafb48dcf",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_B/s2c.csv",
+   "sha256": "31cdda4954d35972fd71b54423a6ab05ae26aaed6897dfd1aa0559e1a52201bc",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_B/s2s_ami.csv",
+   "sha256": "24d05fa85bd4315609fd4af28f8576ce195183ce5c64390624ad032ea58bc1e2",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_B/s2s_ari.csv",
+   "sha256": "77d724af98e24267f04c63ad2ccdc368d61d4b574896709a0a650cc33d86b526",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_B/s2s_nmi.csv",
+   "sha256": "7942f84193e30ea3db9efc4d222cb1e9bd07a9e824bc9a7c58497ad6dd10321b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_B/seed_labels.npy",
+   "sha256": "449929039e08a987a764b5b60ab397d5ad84e8a775bc5e8304295782128d8ab6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_B/topic_metrics.json",
+   "sha256": "40821c6af7667800b8861419aff9ee165353a8a50dde37202ebfa28fc9d10756",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_C/bundle.json",
+   "sha256": "c7bc8d702271674e5167abafa3eccecd901d865f8ddad291d047071cfdf4a203",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_C/cluster_persistence.json",
+   "sha256": "36ce57f8ed819072691cae1829f0914b325637e60d75c921c0247bcf3d2662a2",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_C/consensus.json",
+   "sha256": "d85f8a36cfe926423603bc4f7e683505051a5cd522c1fe534fbeb3abe9ed44a9",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_C/consensus_distance_matrix.npy",
+   "sha256": "b65af336bfad9d362389ce7dd48ea50cbdf0edc7fa884f3c9fd3afdb0c2109b7",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_C/consensus_embedding.npy",
+   "sha256": "046762a6b36694bc5d6887862581a1ea95285d15c0aee19954c91ba4f62b7ac7",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_C/consensus_labels.npy",
+   "sha256": "76f9e69a66e295ddd67dc10eee366e21114d5669c876fa87ef63f9589edfaf11",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_C/per_seed.csv",
+   "sha256": "1bd96892cc3467e4aba244bb7a52244a08a9e24e39cf18f877fe7853527ea869",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_C/s2c.csv",
+   "sha256": "db6ba3733631b29f4017fef8d73875f4f2105fabc2b7805a3c7ed5a135f39807",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_C/s2s_ami.csv",
+   "sha256": "9d4137da811ab2aed920bc294cf642dc8b9efc1c516fcf78543c03572d046eae",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_C/s2s_ari.csv",
+   "sha256": "77b9984e9b57e2678bdf36c09143aabe0252dc0e6fba49e7e6dc30db32bc2530",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_C/s2s_nmi.csv",
+   "sha256": "f45a6546f445a7442ab75a4e3852d8853e05808c6fa69f8db1ccddc70372691d",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_C/seed_labels.npy",
+   "sha256": "c2b7309f3994417b121d59589ababccd3efd239fbfbf2227ceb625bb3737653a",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/reap/set_C/topic_metrics.json",
+   "sha256": "aefa867774ef81f78afe84da7e50918df2fbd9e46e51720a74db06078d856cdd",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_A/bundle.json",
+   "sha256": "2faa7977585c160b0f193e183a8f9a6365dd822e96e54ee6f7594ee792fc3e09",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_A/consensus.json",
+   "sha256": "09c1bdfa92a007cfe237c971e7c4cb010b0b34913cf7d8dd5ae9aaae4413f243",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_A/per_seed.csv",
+   "sha256": "e7324dbde8cd9a9ecb3857e59dcd3d965a89104517ba21eb2393ee764e52d3f7",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_A/s2s_ami.csv",
+   "sha256": "c79a5d7fc1f866e7a491d474ea413eecb605bc65b1d227b781f3559db18a74e4",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_A/s2s_ari.csv",
+   "sha256": "1077b4008440a28f0ebd8752ecce8c25b8051f3e13d9e6dd5dc64110a671590e",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_A/s2s_nmi.csv",
+   "sha256": "f54f20e0b0b4508c455ac5fb37590497c5fbb0f4a821bd968169405f2cba003b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_A/seed_labels.npy",
+   "sha256": "adeb5f0c3c542183b86f08f8eae6a9a7b09477228b3b3bdec543ae3a39bcefd6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_B/bundle.json",
+   "sha256": "8630b103003efd18fb6bf02f22ce494951bb2232a1176a967f9d0dd1217c37c0",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_B/consensus.json",
+   "sha256": "944cb03d6efff6398837167b3bef4e09eb7a307e364c02bbb6a9f61e50158a46",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_B/per_seed.csv",
+   "sha256": "64de736b2091921f3afff8769608a32d37960e4f7b991efdac99a1a8f67bda4b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_B/s2s_ami.csv",
+   "sha256": "24d05fa85bd4315609fd4af28f8576ce195183ce5c64390624ad032ea58bc1e2",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_B/s2s_ari.csv",
+   "sha256": "77d724af98e24267f04c63ad2ccdc368d61d4b574896709a0a650cc33d86b526",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_B/s2s_nmi.csv",
+   "sha256": "7942f84193e30ea3db9efc4d222cb1e9bd07a9e824bc9a7c58497ad6dd10321b",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_B/seed_labels.npy",
+   "sha256": "449929039e08a987a764b5b60ab397d5ad84e8a775bc5e8304295782128d8ab6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_C/bundle.json",
+   "sha256": "4466ecc61ee739668e390097c9210c811d70fa6397770761f98a120cc19479d8",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_C/consensus.json",
+   "sha256": "4b748f8bfa413cc736199dd02b17ecc18d724ba707c03dec4b31d347aa9d00fb",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_C/per_seed.csv",
+   "sha256": "0ff22edbf191c186caa43f0d7fd10e289bd8694b79030ab85dc3bc69c612d015",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_C/s2s_ami.csv",
+   "sha256": "9d4137da811ab2aed920bc294cf642dc8b9efc1c516fcf78543c03572d046eae",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_C/s2s_ari.csv",
+   "sha256": "77b9984e9b57e2678bdf36c09143aabe0252dc0e6fba49e7e6dc30db32bc2530",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_C/s2s_nmi.csv",
+   "sha256": "f45a6546f445a7442ab75a4e3852d8853e05808c6fa69f8db1ccddc70372691d",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/single_seed/set_C/seed_labels.npy",
+   "sha256": "c2b7309f3994417b121d59589ababccd3efd239fbfbf2227ceb625bb3737653a",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/timing_set_A.json",
+   "sha256": "f101bb7323a6c9c2c805636770e6ece3da1348e4ffe0a46aac968890e09f17c4",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/timing_set_A_parametric_umap.json",
+   "sha256": "7b40507a8b5a601a10594929f0853e0d2e4cffabe91ed3de089f2491f7061ba6",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/timing_set_B.json",
+   "sha256": "c27dd6b9476ce1317ae35e6b106712ae1b20864d06cb89b21eea816e9d53ee29",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/timing_set_B_parametric_umap.json",
+   "sha256": "f8d751fcbc47fef5c6c2f119dcc3e769368800833040e9098f3fe26c79f2ba25",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/timing_set_C.json",
+   "sha256": "139427cedc4eabbe5e7d6f940316cf3921bd971122a56104f9f7d55437b0f6ab",
+   "n_rows": null
+  },
+  {
+   "role": "output",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/timing_set_C_parametric_umap.json",
+   "sha256": "3803c82140db40072b72d671057b5fde502706c433c0daa718c777253168b9c2",
+   "n_rows": null
+  }
+ ],
+ "seeds": {
+  "manifest": "REAP manuscript/seeds/seed_manifest.json",
+  "sets": {
+   "A": [
+    1884790947,
+    1206441759,
+    589233666,
+    949766833,
+    376381057,
+    1744035759,
+    269928035,
+    1759443864,
+    1868472089,
+    1452958465,
+    1698401433,
+    923594877,
+    874926060,
+    800993601,
+    406060346,
+    1611942755,
+    1920765303,
+    509457931,
+    1247518203,
+    1122313674,
+    260655260,
+    864930855,
+    1679695910,
+    682141862,
+    445714205,
+    668290747,
+    2013064847,
+    463123507,
+    1226639985,
+    94670597
+   ],
+   "B": [
+    576284297,
+    1090596917,
+    1358500413,
+    897067661,
+    1543694028,
+    1392060901,
+    665560566,
+    1850981829,
+    1307277270,
+    435419614,
+    191691902,
+    634813341,
+    20128628,
+    491250264,
+    595501913,
+    516973011,
+    2086367319,
+    369860607,
+    391210004,
+    1558382553,
+    1956764031,
+    1400835512,
+    768325487,
+    1938893942,
+    572446161,
+    1179927188,
+    918473387,
+    943451592,
+    1654545123,
+    1965023546
+   ],
+   "C": [
+    1358771201,
+    2099673713,
+    1524926174,
+    1402026785,
+    932349958,
+    387414390,
+    486819911,
+    452931745,
+    1704054369,
+    313092221,
+    2068378717,
+    236352693,
+    702198205,
+    1693555302,
+    236151329,
+    526414988,
+    2016582558,
+    1620829073,
+    1235395000,
+    801066801,
+    1509920334,
+    2144525803,
+    817135164,
+    915334790,
+    2013037902,
+    1380079893,
+    710159778,
+    40952229,
+    1624683955,
+    562047684
+   ]
+  }
+ },
+ "parameters": {
+  "n_components": 18.0,
+  "n_neighbors": 30.0,
+  "min_dist": 0.0,
+  "k_range": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "methods": [
+   "single_seed",
+   "best_of_n",
+   "naive_average",
+   "procrustes",
+   "reap",
+   "bertopic",
+   "parametric_umap"
+  ],
+  "input_metric": "cosine",
+  "silhouette_metric": "euclidean",
+  "status": "EXPLORATORY. Added on 25 November 2026, after the AI-art and Korean benchmark results had been read. Protocol unchanged.",
+  "dataset": "presidential_env_core",
+  "reap_commit": "c81e08406344cd99efe64ea1babcd77ba33ee82b",
+  "reap_branch": "fix/projection-batch-of-one"
+ },
+ "environment": {
+  "python": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "scikit-learn": "1.8.0",
+  "sentence-transformers": "5.4.0",
+  "torch": "2.11.0",
+  "openai": "2.31.0",
+  "pydantic": "2.12.5",
+  "umap-learn": "0.5.12",
+  "numba": "0.65.0",
+  "pynndescent": "0.6.0",
+  "scipy": "1.17.1",
+  "hdbscan": "0.8.42",
+  "bertopic": "0.17.4",
+  "tensorflow": "2.21.0",
+  "gensim": "4.4.0",
+  "blas": "accelerate unknown"
+ },
+ "created_at_utc": "2026-11-25T20:54:51+00:00",
+ "notes": [
+  "consensus_distance_matrix.npy files are ignored by git (size); they are hashed here.",
+  "Every method reads the reference's searched settings; the alternatives were not tuned separately."
+ ]
+}

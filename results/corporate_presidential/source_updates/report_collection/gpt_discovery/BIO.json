@@ -1,0 +1,49 @@
+{
+ "company_id": "BIO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.bio-rad.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/30786/2026/RNS/30786_rns_2026-07-14_47710696-196a-478f-9bad-64dc2dbddc06.pdf",
+    "title": "2025 Sustainability Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/30786/2026/RNS/30786_rns_2026-02-11_c03322c7-ebc4-4458-8101-3f97ec12b0c1.pdf",
+    "title": "2024 Sustainability Report: Advancing Together"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.bio-rad.com/sites/default/files/2024-12/2023_BioRad_SustainabilityReport.pdf",
+    "title": "2023 Bio-Rad Laboratories Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.bio-rad.com/sites/default/files/2023-07/2022-Bio-Rad-Sustainability-Report.pdf",
+    "title": "2022 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.bio-rad.com/sites/default/files/2022-06/Bio-Rad-CSR-2021.pdf",
+    "title": "2021 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.bio-rad.com/sites/default/files/2021-10/Bio-Rad-CSR-2020.pdf",
+    "title": "2020 Corporate Social Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 45574,
+  "output_tokens": 1346,
+  "web_search_calls": 5
+ },
+ "seconds": 30.7,
+ "error": "",
+ "at": "2026-11-19T07:24:34+00:00"
+}

@@ -1,0 +1,24 @@
+{
+ "company_id": "CPRI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.capriholdings.com/impact/esg-resources/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://s21.q4cdn.com/247539420/files/doc_financials/2020/esg/Capri-Corporate-Social-Responsibility-Report.pdf",
+    "title": "Corporate Social Responsibility Strategy ([capriholdings.com](https://www.capriholdings.com/impact/esg-resources/default.aspx))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 27378,
+  "output_tokens": 781,
+  "web_search_calls": 4
+ },
+ "seconds": 19.8,
+ "error": "",
+ "at": "2026-11-19T10:28:27+00:00"
+}

@@ -1,0 +1,75 @@
+{
+ "company_id": "TAP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.molsoncoors.com/sustainability-past-reports",
+   "https://www.molsoncoors.com/goals-and-reporting"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/30606/2026/SR/30606_sr_2026-10-29_b55d52ef-7ede-4106-9624-bd645240b440.pdf",
+    "title": "2026 Our Imprint Report — newest available; third-party PDF copy ([cdn.financialreports.eu](https://cdn.financialreports.eu/financialreports/media/filings/30606/2026/SR/30606_sr_2026-10-29_b55d52ef-7ede-4106-9624-bd645240b440.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.molsoncoors.com/sites/molsonco/files/MC%20FY24%20Our%20Imprint%20Report%20EN_20260210.pdf",
+    "title": "2025 Our Imprint Report ([molsoncoors.com](https://www.molsoncoors.com/sites/molsonco/files/MC%20FY24%20Our%20Imprint%20Report%20EN_20260210.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.molsoncoors.com/sites/molsonco/files/Our%20Imprint%20Report%202024%20%28FY2023%29%2020240922.pdf",
+    "title": "2024 Our Imprint Report ([molsoncoors.com](https://www.molsoncoors.com/sites/molsonco/files/Our%20Imprint%20Report%202024%20%28FY2023%29%2020240922.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.molsoncoors.com/sites/molsonco/files/Molson_Coors_Our_Imprint_Report_20230830_0.pdf",
+    "title": "2023 Our Imprint Report ([molsoncoors.com](https://www.molsoncoors.com/sites/molsonco/files/Molson_Coors_Our_Imprint_Report_20230830_0.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.molsoncoors.com/sites/molsonco/files/Molson_Coors_ESG_AW6_V7_0_0.pdf",
+    "title": "2022 Environmental, Social and Governance Report ([molsoncoors.com](https://www.molsoncoors.com/sites/molsonco/files/Molson_Coors_ESG_AW6_V7_0_0.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.molsoncoors.com/sites/molsonco/files/ESG-Report-2021-EN-3252022_0.pdf",
+    "title": "2021 Environmental, Social and Governance Report ([molsoncoors.com](https://www.molsoncoors.com/sites/molsonco/files/ESG-Report-2021-EN-3252022_0.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.molsoncoors.com/sites/molsonco/files/OurImprint-Report_2020_EN.pdf",
+    "title": "Our Imprint Report 2020 ([molsoncoors.com](https://www.molsoncoors.com/sites/molsonco/files/OurImprint-Report_2020_EN.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.molsoncoors.com/sites/molsonco/files/OBP-Report-EN.pdf",
+    "title": "Our Beer Print Report 2019 ([molsoncoors.com](https://www.molsoncoors.com/sites/molsonco/files/OBP-Report-EN.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.molsoncoors.com/sites/molsonco/files/2020-01/OBP-Report-EN-2018.pdf",
+    "title": "Our Beer Print Report 2018 ([molsoncoors.com](https://www.molsoncoors.com/sites/molsonco/files/2020-01/OBP-Report-EN-2018.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.molsoncoors.com/sites/molsonco/files/2020-01/55238_MolsonCoors_CRReport17_AW8_v1-ONLINE.pdf",
+    "title": "Our Beer Print Report 2017 ([molsoncoors.com](https://www.molsoncoors.com/sites/molsonco/files/2020-01/55238_MolsonCoors_CRReport17_AW8_v1-ONLINE.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.molsoncoors.com/sites/molsonco/files/2020-01/our-beer-print-report-2016.pdf",
+    "title": "2016 Corporate Responsibility Report ([molsoncoors.com](https://www.molsoncoors.com/sites/molsonco/files/2020-01/our-beer-print-report-2016.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 64727,
+  "output_tokens": 2354,
+  "web_search_calls": 9
+ },
+ "seconds": 54.1,
+ "error": "",
+ "at": "2026-11-19T06:36:09+00:00"
+}

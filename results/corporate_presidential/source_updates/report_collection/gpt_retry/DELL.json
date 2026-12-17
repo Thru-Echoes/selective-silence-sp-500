@@ -1,0 +1,39 @@
+{
+ "company_id": "DELL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.dell.com/en-us/learn/corporate-impact/lp/reports-and-resources"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://i.dell.com/sites/csdocuments/Corporate_corp-Comm_Documents/en/fy15-cr-report.pdf",
+    "title": "FY15 Corporate Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.dell.com/content/dam/delltechnologies/assets/corporate/pdf/progress-made-real-reports/Dell-FY18%20Legacy%20of%20Good%20Annual%20Update.pdf",
+    "title": "FY18 Legacy of Good Annual Update"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://corporate.delltechnologies.com/content/dam/delltechnologies/assets/corporate/pdf/progress-made-real-reports/dell-fy19-csr-report.pdf",
+    "title": "FY19 Corporate Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.dell.com/content/dam/delltechnologies/assets/corporate/pdf/progress-made-real-reports/delltechnologies-fy20-progress-made-real-report.pdf",
+    "title": "FY20 Progress Made Real Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46861,
+  "output_tokens": 1346,
+  "web_search_calls": 5
+ },
+ "seconds": 29.0,
+ "error": "",
+ "at": "2026-11-19T10:30:23+00:00"
+}

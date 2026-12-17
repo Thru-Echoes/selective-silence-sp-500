@@ -1,0 +1,32 @@
+{
+ "company_id": "AN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://s22.q4cdn.com/689426802/files/doc_financials/2024/AN25_ESG-Report_FINAL_9_23.pdf",
+    "title": "2024 Corporate Responsibility Report ([s22.q4cdn.com](https://s22.q4cdn.com/689426802/files/doc_financials/2024/AN25_ESG-Report_FINAL_9_23.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s22.q4cdn.com/689426802/files/doc_financials/2023/sr/an24-esg-report_client_final.pdf",
+    "title": "2023 Corporate Social Responsibility Report ([s22.q4cdn.com](https://s22.q4cdn.com/689426802/files/doc_financials/2023/sr/an24-esg-report_client_final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s22.q4cdn.com/689426802/files/doc_financials/2021/sr/AutoNation-Corporate-Social-Responsibility-Report_8.15.pdf",
+    "title": "2021 Corporate Social Responsibility Report ([s22.q4cdn.com](https://s22.q4cdn.com/689426802/files/doc_financials/2021/sr/AutoNation-Corporate-Social-Responsibility-Report_8.15.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 62801,
+  "output_tokens": 1620,
+  "web_search_calls": 10
+ },
+ "seconds": 45.8,
+ "error": "",
+ "at": "2026-11-19T06:47:44+00:00"
+}

@@ -1,0 +1,1661 @@
+{
+  "by_source": {
+    "call": {
+      "mean_capitalized_share": 0.048,
+      "mean_first_plural_share": 0.0386,
+      "mean_money_terms": 2.955,
+      "mean_number_share": 0.0226,
+      "n_parents": 389,
+      "n_passages": 2387,
+      "share_naming_own_company": 0.3297,
+      "share_repeat_1plus_other_docs": 0.38,
+      "share_repeat_3plus_other_docs": 0.2363,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.013,
+        "call_logistics": 0.0063,
+        "filler": 0.0,
+        "inaudible": 0.0243,
+        "opening_thanks": 0.1047,
+        "operator": 0.0075,
+        "safe_harbor": 0.0096,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0243,
+        "time_stamp": 0.0063,
+        "url": 0.0004
+      },
+      "share_with_question_mark": 0.1864,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 138.5,
+          "p5": 70.3,
+          "p50": 273.0,
+          "p75": 298.0,
+          "p95": 319.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 109.0,
+        "p5": 54.0,
+        "p50": 223.0,
+        "p75": 240.0,
+        "p95": 249.0
+      }
+    },
+    "presidential": {
+      "mean_capitalized_share": 0.0725,
+      "mean_first_plural_share": 0.0323,
+      "mean_money_terms": 0.735,
+      "mean_number_share": 0.007,
+      "n_parents": 597,
+      "n_passages": 2103,
+      "share_naming_own_company": 0.0,
+      "share_repeat_1plus_other_docs": 0.2649,
+      "share_repeat_3plus_other_docs": 0.0699,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0029,
+        "call_logistics": 0.0024,
+        "filler": 0.0033,
+        "inaudible": 0.0223,
+        "opening_thanks": 0.0228,
+        "operator": 0.0,
+        "safe_harbor": 0.001,
+        "speaker_label": 0.1041,
+        "stage_marker": 0.0038,
+        "time_stamp": 0.0166,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.3314,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 166.0,
+          "p5": 109.0,
+          "p50": 209.0,
+          "p75": 253.0,
+          "p95": 303.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 124.0,
+        "p5": 76.0,
+        "p50": 159.0,
+        "p75": 197.0,
+        "p95": 238.0
+      }
+    }
+  },
+  "by_source_and_stratum": {
+    "call|analyst_question": {
+      "mean_capitalized_share": 0.0344,
+      "mean_first_plural_share": 0.0085,
+      "mean_money_terms": 0.341,
+      "mean_number_share": 0.008,
+      "n_parents": 179,
+      "n_passages": 349,
+      "share_naming_own_company": 0.0917,
+      "share_repeat_1plus_other_docs": 0.0602,
+      "share_repeat_3plus_other_docs": 0.0,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0487,
+        "call_logistics": 0.0029,
+        "filler": 0.0,
+        "inaudible": 0.0143,
+        "opening_thanks": 0.1003,
+        "operator": 0.0057,
+        "safe_harbor": 0.0029,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0143,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.914,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 74.0,
+          "p5": 56.0,
+          "p50": 98.0,
+          "p75": 125.0,
+          "p95": 179.6,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 58.0,
+        "p5": 45.0,
+        "p50": 78.0,
+        "p75": 100.0,
+        "p95": 146.2
+      }
+    },
+    "call|management_answer": {
+      "mean_capitalized_share": 0.0357,
+      "mean_first_plural_share": 0.0461,
+      "mean_money_terms": 0.861,
+      "mean_number_share": 0.0102,
+      "n_parents": 284,
+      "n_passages": 789,
+      "share_naming_own_company": 0.1305,
+      "share_repeat_1plus_other_docs": 0.0532,
+      "share_repeat_3plus_other_docs": 0.0025,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0063,
+        "call_logistics": 0.0089,
+        "filler": 0.0,
+        "inaudible": 0.0266,
+        "opening_thanks": 0.038,
+        "operator": 0.0051,
+        "safe_harbor": 0.0013,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0266,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.1027,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 123.0,
+          "p5": 72.4,
+          "p50": 191.0,
+          "p75": 270.0,
+          "p95": 311.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 96.0,
+        "p5": 53.4,
+        "p50": 150.0,
+        "p75": 218.0,
+        "p95": 245.0
+      }
+    },
+    "call|management_prepared": {
+      "mean_capitalized_share": 0.0595,
+      "mean_first_plural_share": 0.0424,
+      "mean_money_terms": 5.008,
+      "mean_number_share": 0.0345,
+      "n_parents": 308,
+      "n_passages": 1249,
+      "share_naming_own_company": 0.522,
+      "share_repeat_1plus_other_docs": 0.6757,
+      "share_repeat_3plus_other_docs": 0.45,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0072,
+        "call_logistics": 0.0056,
+        "filler": 0.0,
+        "inaudible": 0.0256,
+        "opening_thanks": 0.1481,
+        "operator": 0.0096,
+        "safe_harbor": 0.0168,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0256,
+        "time_stamp": 0.012,
+        "url": 0.0008
+      },
+      "share_with_question_mark": 0.036,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 278.0,
+          "p5": 147.0,
+          "p50": 293.0,
+          "p75": 306.0,
+          "p95": 323.6,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 228.0,
+        "p5": 118.2,
+        "p50": 238.0,
+        "p75": 244.0,
+        "p95": 249.0
+      }
+    },
+    "presidential|biden": {
+      "mean_capitalized_share": 0.0762,
+      "mean_first_plural_share": 0.0297,
+      "mean_money_terms": 1.022,
+      "mean_number_share": 0.0092,
+      "n_parents": 288,
+      "n_passages": 1006,
+      "share_naming_own_company": 0.0,
+      "share_repeat_1plus_other_docs": 0.3171,
+      "share_repeat_3plus_other_docs": 0.0915,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.003,
+        "call_logistics": 0.003,
+        "filler": 0.002,
+        "inaudible": 0.0199,
+        "opening_thanks": 0.0189,
+        "operator": 0.0,
+        "safe_harbor": 0.002,
+        "speaker_label": 0.0586,
+        "stage_marker": 0.005,
+        "time_stamp": 0.0199,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.2863,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 155.0,
+          "p5": 109.2,
+          "p50": 189.0,
+          "p75": 227.0,
+          "p95": 280.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 113.0,
+        "p5": 76.0,
+        "p50": 142.0,
+        "p75": 169.0,
+        "p95": 210.8
+      }
+    },
+    "presidential|obama": {
+      "mean_capitalized_share": 0.058,
+      "mean_first_plural_share": 0.0373,
+      "mean_money_terms": 0.356,
+      "mean_number_share": 0.0046,
+      "n_parents": 190,
+      "n_passages": 694,
+      "share_naming_own_company": 0.0,
+      "share_repeat_1plus_other_docs": 0.2478,
+      "share_repeat_3plus_other_docs": 0.062,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0043,
+        "call_logistics": 0.0029,
+        "filler": 0.0014,
+        "inaudible": 0.0159,
+        "opening_thanks": 0.0245,
+        "operator": 0.0,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0994,
+        "stage_marker": 0.0014,
+        "time_stamp": 0.0115,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.2925,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 211.2,
+          "p5": 143.7,
+          "p50": 249.0,
+          "p75": 278.0,
+          "p95": 308.4,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 169.0,
+        "p5": 113.0,
+        "p50": 200.0,
+        "p75": 227.0,
+        "p95": 245.0
+      }
+    },
+    "presidential|trump_1": {
+      "mean_capitalized_share": 0.0905,
+      "mean_first_plural_share": 0.0302,
+      "mean_money_terms": 0.568,
+      "mean_number_share": 0.0054,
+      "n_parents": 69,
+      "n_passages": 199,
+      "share_naming_own_company": 0.0,
+      "share_repeat_1plus_other_docs": 0.1558,
+      "share_repeat_3plus_other_docs": 0.0352,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0,
+        "call_logistics": 0.0,
+        "filler": 0.0201,
+        "inaudible": 0.0402,
+        "opening_thanks": 0.0302,
+        "operator": 0.0,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.2764,
+        "stage_marker": 0.0101,
+        "time_stamp": 0.0151,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.4925,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 175.5,
+          "p5": 99.6,
+          "p50": 222.0,
+          "p75": 267.5,
+          "p95": 320.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 132.0,
+        "p5": 70.6,
+        "p50": 170.0,
+        "p75": 199.0,
+        "p95": 238.0
+      }
+    },
+    "presidential|trump_2": {
+      "mean_capitalized_share": 0.0854,
+      "mean_first_plural_share": 0.0306,
+      "mean_money_terms": 0.77,
+      "mean_number_share": 0.0059,
+      "n_parents": 50,
+      "n_passages": 204,
+      "share_naming_own_company": 0.0,
+      "share_repeat_1plus_other_docs": 0.1716,
+      "share_repeat_3plus_other_docs": 0.0245,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0392,
+        "opening_thanks": 0.0294,
+        "operator": 0.0,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.1765,
+        "stage_marker": 0.0,
+        "time_stamp": 0.0196,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.5294,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 126.8,
+          "p5": 87.0,
+          "p50": 173.0,
+          "p75": 215.8,
+          "p95": 273.7,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 88.8,
+        "p5": 56.1,
+        "p50": 125.0,
+        "p75": 156.2,
+        "p95": 204.9
+      }
+    }
+  },
+  "calls_by_company": {
+    "D": {
+      "mean_capitalized_share": 0.056,
+      "mean_first_plural_share": 0.0425,
+      "mean_money_terms": 3.092,
+      "mean_number_share": 0.0256,
+      "n_parents": 74,
+      "n_passages": 1148,
+      "share_naming_own_company": 0.3946,
+      "share_repeat_1plus_other_docs": 0.5139,
+      "share_repeat_3plus_other_docs": 0.3484,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0026,
+        "call_logistics": 0.0052,
+        "filler": 0.0,
+        "inaudible": 0.0192,
+        "opening_thanks": 0.1272,
+        "operator": 0.007,
+        "safe_harbor": 0.0166,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0192,
+        "time_stamp": 0.0087,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.1716,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 158.0,
+          "p5": 68.0,
+          "p50": 282.0,
+          "p75": 299.0,
+          "p95": 319.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 127.5,
+        "p5": 53.0,
+        "p50": 230.0,
+        "p75": 242.0,
+        "p95": 249.0
+      }
+    },
+    "DD": {
+      "mean_capitalized_share": 0.0367,
+      "mean_first_plural_share": 0.0466,
+      "mean_money_terms": 2.929,
+      "mean_number_share": 0.0187,
+      "n_parents": 24,
+      "n_passages": 126,
+      "share_naming_own_company": 0.1825,
+      "share_repeat_1plus_other_docs": 0.246,
+      "share_repeat_3plus_other_docs": 0.0476,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0397,
+        "opening_thanks": 0.1032,
+        "operator": 0.0,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0397,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.0556,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 137.5,
+          "p5": 74.5,
+          "p50": 242.5,
+          "p75": 293.8,
+          "p95": 314.8,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 106.5,
+        "p5": 55.8,
+        "p50": 192.5,
+        "p75": 233.8,
+        "p95": 246.8
+      }
+    },
+    "DE": {
+      "mean_capitalized_share": 0.0381,
+      "mean_first_plural_share": 0.0259,
+      "mean_money_terms": 4.281,
+      "mean_number_share": 0.0333,
+      "n_parents": 71,
+      "n_passages": 295,
+      "share_naming_own_company": 0.3695,
+      "share_repeat_1plus_other_docs": 0.5593,
+      "share_repeat_3plus_other_docs": 0.4407,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0102,
+        "call_logistics": 0.0034,
+        "filler": 0.0,
+        "inaudible": 0.0102,
+        "opening_thanks": 0.0542,
+        "operator": 0.0034,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0102,
+        "time_stamp": 0.0136,
+        "url": 0.0034
+      },
+      "share_with_question_mark": 0.1254,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 189.0,
+          "p5": 83.5,
+          "p50": 280.0,
+          "p75": 298.0,
+          "p95": 316.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 151.0,
+        "p5": 62.0,
+        "p50": 230.0,
+        "p75": 242.0,
+        "p95": 249.0
+      }
+    },
+    "ITW": {
+      "mean_capitalized_share": 0.0421,
+      "mean_first_plural_share": 0.027,
+      "mean_money_terms": 6.02,
+      "mean_number_share": 0.0317,
+      "n_parents": 64,
+      "n_passages": 205,
+      "share_naming_own_company": 0.0537,
+      "share_repeat_1plus_other_docs": 0.2683,
+      "share_repeat_3plus_other_docs": 0.0829,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0146,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0146,
+        "opening_thanks": 0.0585,
+        "operator": 0.0,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0146,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.1902,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 110.0,
+          "p5": 65.4,
+          "p50": 209.0,
+          "p75": 300.0,
+          "p95": 318.8,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 89.0,
+        "p5": 54.0,
+        "p50": 174.0,
+        "p75": 237.0,
+        "p95": 247.8
+      }
+    },
+    "PEP": {
+      "mean_capitalized_share": 0.0444,
+      "mean_first_plural_share": 0.0456,
+      "mean_money_terms": 0.968,
+      "mean_number_share": 0.0082,
+      "n_parents": 62,
+      "n_passages": 217,
+      "share_naming_own_company": 0.2258,
+      "share_repeat_1plus_other_docs": 0.0737,
+      "share_repeat_3plus_other_docs": 0.0092,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.023,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0138,
+        "opening_thanks": 0.0645,
+        "operator": 0.0092,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0138,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.2995,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 146.0,
+          "p5": 84.0,
+          "p50": 234.0,
+          "p75": 293.0,
+          "p95": 323.4,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 116.0,
+        "p5": 66.2,
+        "p50": 194.0,
+        "p75": 235.0,
+        "p95": 248.2
+      }
+    },
+    "SNPS": {
+      "mean_capitalized_share": 0.0442,
+      "mean_first_plural_share": 0.0373,
+      "mean_money_terms": 1.043,
+      "mean_number_share": 0.0104,
+      "n_parents": 17,
+      "n_passages": 23,
+      "share_naming_own_company": 0.2609,
+      "share_repeat_1plus_other_docs": 0.1304,
+      "share_repeat_3plus_other_docs": 0.0435,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0435,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0,
+        "opening_thanks": 0.087,
+        "operator": 0.0,
+        "safe_harbor": 0.087,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.1304,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 224.0,
+          "p5": 117.4,
+          "p50": 295.0,
+          "p75": 312.5,
+          "p95": 334.1,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 181.0,
+        "p5": 96.7,
+        "p50": 233.0,
+        "p75": 242.0,
+        "p95": 247.9
+      }
+    },
+    "TSLA": {
+      "mean_capitalized_share": 0.0392,
+      "mean_first_plural_share": 0.0332,
+      "mean_money_terms": 0.843,
+      "mean_number_share": 0.0094,
+      "n_parents": 21,
+      "n_passages": 299,
+      "share_naming_own_company": 0.3545,
+      "share_repeat_1plus_other_docs": 0.1137,
+      "share_repeat_3plus_other_docs": 0.0033,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0502,
+        "call_logistics": 0.0268,
+        "filler": 0.0,
+        "inaudible": 0.0602,
+        "opening_thanks": 0.1237,
+        "operator": 0.0033,
+        "safe_harbor": 0.0067,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0602,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.2876,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 114.0,
+          "p5": 67.8,
+          "p50": 182.0,
+          "p75": 287.0,
+          "p95": 316.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 89.5,
+        "p5": 50.0,
+        "p50": 139.0,
+        "p75": 229.5,
+        "p95": 247.0
+      }
+    },
+    "UBER": {
+      "mean_capitalized_share": 0.042,
+      "mean_first_plural_share": 0.0283,
+      "mean_money_terms": 1.3,
+      "mean_number_share": 0.0066,
+      "n_parents": 8,
+      "n_passages": 10,
+      "share_naming_own_company": 0.4,
+      "share_repeat_1plus_other_docs": 0.0,
+      "share_repeat_3plus_other_docs": 0.0,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.1,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0,
+        "opening_thanks": 0.2,
+        "operator": 0.0,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.4,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 157.2,
+          "p5": 107.8,
+          "p50": 252.0,
+          "p75": 301.8,
+          "p95": 312.5,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 122.5,
+        "p5": 84.2,
+        "p50": 197.5,
+        "p75": 237.2,
+        "p95": 244.0
+      }
+    },
+    "VTR": {
+      "mean_capitalized_share": 0.0553,
+      "mean_first_plural_share": 0.0522,
+      "mean_money_terms": 2.8,
+      "mean_number_share": 0.018,
+      "n_parents": 21,
+      "n_passages": 30,
+      "share_naming_own_company": 0.5667,
+      "share_repeat_1plus_other_docs": 0.2,
+      "share_repeat_3plus_other_docs": 0.0667,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0,
+        "opening_thanks": 0.2,
+        "operator": 0.2,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0,
+        "time_stamp": 0.0333,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.0667,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 200.2,
+          "p5": 126.2,
+          "p50": 283.0,
+          "p75": 302.8,
+          "p95": 322.5,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 161.2,
+        "p5": 104.0,
+        "p50": 219.0,
+        "p75": 244.0,
+        "p95": 248.6
+      }
+    },
+    "XRX": {
+      "mean_capitalized_share": 0.0376,
+      "mean_first_plural_share": 0.0542,
+      "mean_money_terms": 1.588,
+      "mean_number_share": 0.0135,
+      "n_parents": 27,
+      "n_passages": 34,
+      "share_naming_own_company": 0.2647,
+      "share_repeat_1plus_other_docs": 0.2059,
+      "share_repeat_3plus_other_docs": 0.1471,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.1176,
+        "opening_thanks": 0.0588,
+        "operator": 0.0,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.1176,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.1471,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 220.8,
+          "p5": 87.0,
+          "p50": 293.0,
+          "p75": 304.2,
+          "p95": 315.4,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 174.2,
+        "p5": 62.6,
+        "p50": 231.0,
+        "p75": 240.8,
+        "p95": 248.7
+      }
+    }
+  },
+  "calls_by_term_and_stratum": {
+    "before_window|analyst_question": {
+      "mean_capitalized_share": 0.0319,
+      "mean_first_plural_share": 0.0107,
+      "mean_money_terms": 0.473,
+      "mean_number_share": 0.0104,
+      "n_parents": 42,
+      "n_passages": 74,
+      "share_naming_own_company": 0.027,
+      "share_repeat_1plus_other_docs": 0.0,
+      "share_repeat_3plus_other_docs": 0.0,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0135,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0135,
+        "opening_thanks": 0.0811,
+        "operator": 0.0,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0135,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.9324,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 70.0,
+          "p5": 57.6,
+          "p50": 86.0,
+          "p75": 108.5,
+          "p95": 156.7,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 54.0,
+        "p5": 44.6,
+        "p50": 66.0,
+        "p75": 85.5,
+        "p95": 123.7
+      }
+    },
+    "before_window|management_answer": {
+      "mean_capitalized_share": 0.033,
+      "mean_first_plural_share": 0.0496,
+      "mean_money_terms": 1.074,
+      "mean_number_share": 0.0141,
+      "n_parents": 68,
+      "n_passages": 162,
+      "share_naming_own_company": 0.0926,
+      "share_repeat_1plus_other_docs": 0.0123,
+      "share_repeat_3plus_other_docs": 0.0,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0062,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0247,
+        "opening_thanks": 0.0123,
+        "operator": 0.0,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0247,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.0802,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 102.0,
+          "p5": 65.0,
+          "p50": 164.0,
+          "p75": 239.8,
+          "p95": 296.9,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 79.2,
+        "p5": 49.1,
+        "p50": 133.5,
+        "p75": 193.5,
+        "p95": 237.9
+      }
+    },
+    "before_window|management_prepared": {
+      "mean_capitalized_share": 0.0682,
+      "mean_first_plural_share": 0.0407,
+      "mean_money_terms": 5.738,
+      "mean_number_share": 0.0424,
+      "n_parents": 79,
+      "n_passages": 367,
+      "share_naming_own_company": 0.5995,
+      "share_repeat_1plus_other_docs": 0.6458,
+      "share_repeat_3plus_other_docs": 0.4169,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0218,
+        "opening_thanks": 0.1444,
+        "operator": 0.0054,
+        "safe_harbor": 0.0082,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0218,
+        "time_stamp": 0.0136,
+        "url": 0.0027
+      },
+      "share_with_question_mark": 0.0381,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 277.0,
+          "p5": 210.6,
+          "p50": 291.0,
+          "p75": 303.5,
+          "p95": 329.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 229.5,
+        "p5": 172.0,
+        "p50": 238.0,
+        "p75": 244.0,
+        "p95": 249.0
+      }
+    },
+    "biden|analyst_question": {
+      "mean_capitalized_share": 0.0342,
+      "mean_first_plural_share": 0.0082,
+      "mean_money_terms": 0.25,
+      "mean_number_share": 0.0066,
+      "n_parents": 59,
+      "n_passages": 132,
+      "share_naming_own_company": 0.0985,
+      "share_repeat_1plus_other_docs": 0.0909,
+      "share_repeat_3plus_other_docs": 0.0,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.053,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0076,
+        "opening_thanks": 0.0833,
+        "operator": 0.0076,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0076,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.9091,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 79.8,
+          "p5": 59.5,
+          "p50": 106.0,
+          "p75": 131.2,
+          "p95": 183.6,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 64.5,
+        "p5": 46.1,
+        "p50": 82.5,
+        "p75": 107.2,
+        "p95": 149.4
+      }
+    },
+    "biden|management_answer": {
+      "mean_capitalized_share": 0.0339,
+      "mean_first_plural_share": 0.0464,
+      "mean_money_terms": 0.882,
+      "mean_number_share": 0.0091,
+      "n_parents": 88,
+      "n_passages": 322,
+      "share_naming_own_company": 0.1739,
+      "share_repeat_1plus_other_docs": 0.0652,
+      "share_repeat_3plus_other_docs": 0.0031,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0093,
+        "call_logistics": 0.0217,
+        "filler": 0.0,
+        "inaudible": 0.0435,
+        "opening_thanks": 0.0497,
+        "operator": 0.0031,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0435,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.1304,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 128.2,
+          "p5": 73.0,
+          "p50": 197.5,
+          "p75": 277.0,
+          "p95": 315.9,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 101.0,
+        "p5": 53.0,
+        "p50": 154.0,
+        "p75": 223.0,
+        "p95": 245.0
+      }
+    },
+    "biden|management_prepared": {
+      "mean_capitalized_share": 0.0466,
+      "mean_first_plural_share": 0.0492,
+      "mean_money_terms": 3.637,
+      "mean_number_share": 0.0264,
+      "n_parents": 91,
+      "n_passages": 397,
+      "share_naming_own_company": 0.3904,
+      "share_repeat_1plus_other_docs": 0.6902,
+      "share_repeat_3plus_other_docs": 0.4055,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0126,
+        "call_logistics": 0.005,
+        "filler": 0.0,
+        "inaudible": 0.0403,
+        "opening_thanks": 0.131,
+        "operator": 0.0076,
+        "safe_harbor": 0.005,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0403,
+        "time_stamp": 0.0101,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.0428,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 275.0,
+          "p5": 118.4,
+          "p50": 294.0,
+          "p75": 306.0,
+          "p95": 324.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 222.0,
+        "p5": 93.8,
+        "p50": 236.0,
+        "p75": 244.0,
+        "p95": 249.2
+      }
+    },
+    "obama|analyst_question": {
+      "mean_capitalized_share": 0.0371,
+      "mean_first_plural_share": 0.0084,
+      "mean_money_terms": 0.452,
+      "mean_number_share": 0.0102,
+      "n_parents": 32,
+      "n_passages": 62,
+      "share_naming_own_company": 0.1129,
+      "share_repeat_1plus_other_docs": 0.0645,
+      "share_repeat_3plus_other_docs": 0.0,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0806,
+        "call_logistics": 0.0161,
+        "filler": 0.0,
+        "inaudible": 0.0161,
+        "opening_thanks": 0.0806,
+        "operator": 0.0,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0161,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.9355,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 65.5,
+          "p5": 55.0,
+          "p50": 89.5,
+          "p75": 113.8,
+          "p95": 169.8,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 52.2,
+        "p5": 46.0,
+        "p50": 70.5,
+        "p75": 88.8,
+        "p95": 140.8
+      }
+    },
+    "obama|management_answer": {
+      "mean_capitalized_share": 0.036,
+      "mean_first_plural_share": 0.0438,
+      "mean_money_terms": 0.624,
+      "mean_number_share": 0.0094,
+      "n_parents": 53,
+      "n_passages": 125,
+      "share_naming_own_company": 0.048,
+      "share_repeat_1plus_other_docs": 0.072,
+      "share_repeat_3plus_other_docs": 0.0,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.016,
+        "opening_thanks": 0.008,
+        "operator": 0.008,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.016,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.064,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 122.0,
+          "p5": 70.6,
+          "p50": 185.0,
+          "p75": 261.0,
+          "p95": 298.6,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 96.0,
+        "p5": 55.2,
+        "p50": 150.0,
+        "p75": 214.0,
+        "p95": 245.8
+      }
+    },
+    "obama|management_prepared": {
+      "mean_capitalized_share": 0.0742,
+      "mean_first_plural_share": 0.0305,
+      "mean_money_terms": 7.247,
+      "mean_number_share": 0.0432,
+      "n_parents": 53,
+      "n_passages": 158,
+      "share_naming_own_company": 0.6582,
+      "share_repeat_1plus_other_docs": 0.8481,
+      "share_repeat_3plus_other_docs": 0.7089,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0063,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0253,
+        "opening_thanks": 0.1582,
+        "operator": 0.0253,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0253,
+        "time_stamp": 0.019,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.019,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 286.0,
+          "p5": 235.6,
+          "p50": 295.0,
+          "p75": 305.0,
+          "p95": 322.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 231.0,
+        "p5": 196.8,
+        "p50": 240.0,
+        "p75": 246.0,
+        "p95": 249.0
+      }
+    },
+    "trump_1|analyst_question": {
+      "mean_capitalized_share": 0.0344,
+      "mean_first_plural_share": 0.007,
+      "mean_money_terms": 0.306,
+      "mean_number_share": 0.0068,
+      "n_parents": 39,
+      "n_passages": 72,
+      "share_naming_own_company": 0.1111,
+      "share_repeat_1plus_other_docs": 0.0694,
+      "share_repeat_3plus_other_docs": 0.0,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0417,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0278,
+        "opening_thanks": 0.1389,
+        "operator": 0.0,
+        "safe_harbor": 0.0139,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0278,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.8889,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 77.8,
+          "p5": 59.5,
+          "p50": 102.0,
+          "p75": 136.0,
+          "p95": 188.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 60.0,
+        "p5": 45.0,
+        "p50": 80.5,
+        "p75": 109.2,
+        "p95": 143.2
+      }
+    },
+    "trump_1|management_answer": {
+      "mean_capitalized_share": 0.0421,
+      "mean_first_plural_share": 0.0431,
+      "mean_money_terms": 0.872,
+      "mean_number_share": 0.0097,
+      "n_parents": 61,
+      "n_passages": 149,
+      "share_naming_own_company": 0.1544,
+      "share_repeat_1plus_other_docs": 0.047,
+      "share_repeat_3plus_other_docs": 0.0067,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0067,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0,
+        "opening_thanks": 0.0738,
+        "operator": 0.0067,
+        "safe_harbor": 0.0067,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.1141,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 133.0,
+          "p5": 80.4,
+          "p50": 201.0,
+          "p75": 290.0,
+          "p95": 313.6,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 105.0,
+        "p5": 59.4,
+        "p50": 157.0,
+        "p75": 229.0,
+        "p95": 248.0
+      }
+    },
+    "trump_1|management_prepared": {
+      "mean_capitalized_share": 0.0578,
+      "mean_first_plural_share": 0.0419,
+      "mean_money_terms": 4.833,
+      "mean_number_share": 0.0317,
+      "n_parents": 76,
+      "n_passages": 287,
+      "share_naming_own_company": 0.5401,
+      "share_repeat_1plus_other_docs": 0.6063,
+      "share_repeat_3plus_other_docs": 0.4355,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0035,
+        "call_logistics": 0.0105,
+        "filler": 0.0,
+        "inaudible": 0.0139,
+        "opening_thanks": 0.1638,
+        "operator": 0.0105,
+        "safe_harbor": 0.0453,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0139,
+        "time_stamp": 0.007,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.0279,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 280.0,
+          "p5": 149.1,
+          "p50": 293.0,
+          "p75": 305.0,
+          "p95": 321.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 228.0,
+        "p5": 121.6,
+        "p50": 239.0,
+        "p75": 244.0,
+        "p95": 250.0
+      }
+    },
+    "trump_2|analyst_question": {
+      "mean_capitalized_share": 0.0387,
+      "mean_first_plural_share": 0.0075,
+      "mean_money_terms": 0.111,
+      "mean_number_share": 0.0021,
+      "n_parents": 7,
+      "n_passages": 9,
+      "share_naming_own_company": 0.2222,
+      "share_repeat_1plus_other_docs": 0.0,
+      "share_repeat_3plus_other_docs": 0.0,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.1111,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0,
+        "opening_thanks": 0.3333,
+        "operator": 0.1111,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.8889,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 93.0,
+          "p5": 57.4,
+          "p50": 124.0,
+          "p75": 136.0,
+          "p95": 179.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 78.0,
+        "p5": 46.2,
+        "p50": 99.0,
+        "p75": 104.0,
+        "p95": 140.4
+      }
+    },
+    "trump_2|management_answer": {
+      "mean_capitalized_share": 0.0377,
+      "mean_first_plural_share": 0.0477,
+      "mean_money_terms": 0.419,
+      "mean_number_share": 0.0062,
+      "n_parents": 14,
+      "n_passages": 31,
+      "share_naming_own_company": 0.0968,
+      "share_repeat_1plus_other_docs": 0.0968,
+      "share_repeat_3plus_other_docs": 0.0,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0,
+        "call_logistics": 0.0,
+        "filler": 0.0,
+        "inaudible": 0.0323,
+        "opening_thanks": 0.0,
+        "operator": 0.0323,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0323,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.0323,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 164.5,
+          "p5": 102.0,
+          "p50": 220.0,
+          "p75": 258.5,
+          "p95": 305.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 129.0,
+        "p5": 78.0,
+        "p50": 175.0,
+        "p75": 201.0,
+        "p95": 243.5
+      }
+    },
+    "trump_2|management_prepared": {
+      "mean_capitalized_share": 0.0625,
+      "mean_first_plural_share": 0.0401,
+      "mean_money_terms": 4.325,
+      "mean_number_share": 0.0285,
+      "n_parents": 9,
+      "n_passages": 40,
+      "share_naming_own_company": 0.45,
+      "share_repeat_1plus_other_docs": 0.625,
+      "share_repeat_3plus_other_docs": 0.275,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.05,
+        "call_logistics": 0.05,
+        "filler": 0.0,
+        "inaudible": 0.0,
+        "opening_thanks": 0.2,
+        "operator": 0.0,
+        "safe_harbor": 0.075,
+        "speaker_label": 0.0,
+        "stage_marker": 0.0,
+        "time_stamp": 0.025,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.075,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 279.8,
+          "p5": 148.6,
+          "p50": 298.0,
+          "p75": 311.5,
+          "p95": 329.1,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 230.5,
+        "p5": 118.6,
+        "p50": 238.0,
+        "p75": 247.0,
+        "p95": 250.0
+      }
+    }
+  },
+  "chunking_rule": {
+    "heading_max_words": 8,
+    "max_paragraphs": 3,
+    "max_words": 250,
+    "min_words": 40,
+    "rule_id": "cp-chunk-v1"
+  },
+  "note": "All candidate passages: 2103 presidential passages of 597 explore-side spoken documents, and 2387 call passages of 389 turn-level calls of 10 companies that passed the code checks. Counts are shares of passages unless named otherwise; 'repeat' shares count passages that share an 8-word run with at least 1 or at least 3 other documents of the same source. Tokens are counted for the local encoder setups; text-embedding-3-large accepts 8,191 tokens and rejects, not cuts, longer inputs, and it accepted every passage.",
+  "patterns": {
+    "analyst_pleasantry": "thanks? (?:you )?for taking my questions?|congrat(?:ulation)?s|nice quarter|great quarter|my (?:first|follow[- ]up) question",
+    "call_logistics": "next question|question[- ]and[- ]answer session|press star|star[- ]one|line is open|this call is being recorded|webcast|replay",
+    "filler": "\\b(?:um+|uh+|er|ah)\\b",
+    "inaudible": "inaudible|indiscernible|unintelligible|crosstalk",
+    "opening_thanks": "^\\W*(?:thank you|thanks|good (?:morning|afternoon|evening))\\b",
+    "operator": "\\boperator\\b",
+    "safe_harbor": "forward[- ]looking statements?|safe harbor|non-gaap|risk factors|actual results (?:may|could) differ",
+    "speaker_label": "(?:^|\\n)\\s*(?:THE PRESIDENT|Q|AUDIENCE MEMBER|PARTICIPANT|MR\\. [A-Z]+|MS\\. [A-Z]+)\\s*[:.]",
+    "stage_marker": "\\((?:applause|laughter|cheers|booing|inaudible|crosstalk)[^)]*\\)|\\[(?:applause|laughter|cheers|inaudible|indiscernible|crosstalk|unintelligible)[^\\]]*\\]",
+    "time_stamp": "\\b\\d{1,2}:\\d{2}\\s*[AP]\\.?\\s?M\\.?|\\bEND\\b\\s+\\d",
+    "url": "https?://|www\\."
+  },
+  "presidential_by_doc_type": {
+    "interviews": {
+      "mean_capitalized_share": 0.0549,
+      "mean_first_plural_share": 0.0302,
+      "mean_money_terms": 0.518,
+      "mean_number_share": 0.0057,
+      "n_parents": 51,
+      "n_passages": 141,
+      "share_naming_own_company": 0.0,
+      "share_repeat_1plus_other_docs": 0.1489,
+      "share_repeat_3plus_other_docs": 0.0213,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0071,
+        "call_logistics": 0.0142,
+        "filler": 0.0355,
+        "inaudible": 0.0213,
+        "opening_thanks": 0.0,
+        "operator": 0.0,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.3333,
+        "stage_marker": 0.0355,
+        "time_stamp": 0.0,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.5674,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 178.0,
+          "p5": 127.0,
+          "p50": 235.0,
+          "p75": 269.0,
+          "p95": 306.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 136.0,
+        "p5": 91.0,
+        "p50": 181.0,
+        "p75": 213.0,
+        "p95": 238.0
+      }
+    },
+    "news_conferences": {
+      "mean_capitalized_share": 0.0775,
+      "mean_first_plural_share": 0.0349,
+      "mean_money_terms": 0.379,
+      "mean_number_share": 0.0046,
+      "n_parents": 134,
+      "n_passages": 583,
+      "share_naming_own_company": 0.0,
+      "share_repeat_1plus_other_docs": 0.2007,
+      "share_repeat_3plus_other_docs": 0.0497,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0017,
+        "call_logistics": 0.0051,
+        "filler": 0.0,
+        "inaudible": 0.0257,
+        "opening_thanks": 0.0292,
+        "operator": 0.0,
+        "safe_harbor": 0.0,
+        "speaker_label": 0.1063,
+        "stage_marker": 0.0,
+        "time_stamp": 0.012,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.271,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 192.5,
+          "p5": 134.2,
+          "p50": 231.0,
+          "p75": 264.5,
+          "p95": 304.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 148.5,
+        "p5": 105.1,
+        "p50": 181.0,
+        "p75": 215.5,
+        "p95": 242.9
+      }
+    },
+    "spoken_remarks": {
+      "mean_capitalized_share": 0.0721,
+      "mean_first_plural_share": 0.0315,
+      "mean_money_terms": 0.907,
+      "mean_number_share": 0.0082,
+      "n_parents": 412,
+      "n_passages": 1379,
+      "share_naming_own_company": 0.0,
+      "share_repeat_1plus_other_docs": 0.3038,
+      "share_repeat_3plus_other_docs": 0.0834,
+      "share_under_40_words": 0.0,
+      "share_with_pattern": {
+        "analyst_pleasantry": 0.0029,
+        "call_logistics": 0.0,
+        "filler": 0.0015,
+        "inaudible": 0.021,
+        "opening_thanks": 0.0225,
+        "operator": 0.0,
+        "safe_harbor": 0.0015,
+        "speaker_label": 0.0798,
+        "stage_marker": 0.0022,
+        "time_stamp": 0.0203,
+        "url": 0.0
+      },
+      "share_with_question_mark": 0.3328,
+      "tokens": {
+        "e5_large_v2": {
+          "max_length": 512,
+          "p25": 156.0,
+          "p5": 104.0,
+          "p50": 197.0,
+          "p75": 242.5,
+          "p95": 300.0,
+          "share_truncated": 0.0
+        }
+      },
+      "words": {
+        "p25": 114.0,
+        "p5": 71.9,
+        "p50": 148.0,
+        "p75": 184.5,
+        "p95": 233.0
+      }
+    }
+  }
+}

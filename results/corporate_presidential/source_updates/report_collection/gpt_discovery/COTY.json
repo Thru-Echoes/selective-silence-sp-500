@@ -1,0 +1,64 @@
+{
+ "company_id": "COTY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.coty.com/sustainability/esg-reporting-hub"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://assets.contentstack.io/v3/assets/blted39bd312054daca/blt1198a452dabf2119/6ad772b42e8109583d1bf9e4/Coty-FY26-SustainabilityReport-10.pdf",
+    "title": "FY26 Sustainability Report — newest available ([shapetomorrow.co.uk](https://shapetomorrow.co.uk/news/coty-rethinks-its-global-freight-mix/))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://assets.contentstack.io/v3/assets/blted39bd312054daca/blt3269745eaf0dd603/69033481529fa01bd65b7d53/Coty-FY25-SustainabilityReport-Final.pdf",
+    "title": "FY25 Sustainability Report ([coty.com](https://www.coty.com/sustainability/esg-reporting-hub))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://assets.contentstack.io/v3/assets/blted39bd312054daca/blt55d35350c27f60f0/Coty-Sustainability-Report-FY24.pdf",
+    "title": "FY24 Sustainability Report ([assets.contentstack.io](https://assets.contentstack.io/v3/assets/blted39bd312054daca/blt55d35350c27f60f0/Coty-Sustainability-Report-FY24.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://assets.contentstack.io/v3/assets/blted39bd312054daca/blta29f9d42e29eaf98/65659e16ca38f05110d302e2/Coty_2023_Sustainability_Report.pdf",
+    "title": "FY23 Sustainability Report ([assets.contentstack.io](https://assets.contentstack.io/v3/assets/blted39bd312054daca/blta29f9d42e29eaf98/65659e16ca38f05110d302e2/Coty_2023_Sustainability_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://assets.contentstack.io/v3/assets/blted39bd312054daca/blt3750dde78a818f79/637374c32f1aba10d25a6552/COTY-SustainabilityReport_FY22-Final.pdf",
+    "title": "FY22 Sustainability Report ([assets.contentstack.io](https://assets.contentstack.io/v3/assets/blted39bd312054daca/blt3750dde78a818f79/637374c32f1aba10d25a6552/COTY-SustainabilityReport_FY22-Final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.coty.com/sites/default/files/coty_sustainability_report_2021.pdf",
+    "title": "Beauty That Lasts Sustainability Report 2021 ([assets.contentstack.io](https://assets.contentstack.io/v3/assets/blted39bd312054daca/bltc780e8345e65c4dd/62a9bbc6e75cbf5ab6769eb2/coty_sustainability_report_2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.coty.com/sites/default/files/coty_sustainability_report_fy20.pdf",
+    "title": "Beauty That Lasts Sustainability Report 2020 ([coty.com](https://www.coty.com/sites/default/files/coty_sustainability_report_fy20.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://assets.contentstack.io/v3/assets/blted39bd312054daca/bltaef347a205ca7f07/6347d7f98edd6411a37ceb18/UNGC_Communication_on_Progress_FY19.pdf",
+    "title": "United Nations Global Compact Communication on Progress FY19 ([assets.contentstack.io](https://assets.contentstack.io/v3/assets/blted39bd312054daca/bltaef347a205ca7f07/6347d7f98edd6411a37ceb18/UNGC_Communication_on_Progress_FY19.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://assets.contentstack.io/v3/assets/blted39bd312054daca/bltea2268d2602278a8/63490f0d885d1d218e485f7d/UNGC_Communication_on_Progress_FY2018.pdf",
+    "title": "United Nations Global Compact Communication on Progress FY2018 ([assets.contentstack.io](https://assets.contentstack.io/v3/assets/blted39bd312054daca/bltea2268d2602278a8/63490f0d885d1d218e485f7d/UNGC_Communication_on_Progress_FY2018.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 62491,
+  "output_tokens": 2234,
+  "web_search_calls": 8
+ },
+ "seconds": 51.3,
+ "error": "",
+ "at": "2026-11-19T06:19:38+00:00"
+}

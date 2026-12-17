@@ -1,0 +1,49 @@
+{
+ "company_id": "NDSN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.nordson.com/en/about-us/corporate-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://nc-p-001.sitecorecontenthub.cloud/api/public/content/782875877de2430f89f68605cd5acc8d?v=5ebac871",
+    "title": "2026 Corporate Responsibility Report, updated November 2026 ([nc-p-001.sitecorecontenthub.cloud](https://nc-p-001.sitecorecontenthub.cloud/api/public/content/782875877de2430f89f68605cd5acc8d?v=5ebac871))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://nc-p-001.sitecorecontenthub.cloud/api/public/content/6bb1bd0828e64cffa6353a2f211d331f?v=0ce471f3",
+    "title": "2025 Corporate Responsibility Update ([nc-p-001.sitecorecontenthub.cloud](https://nc-p-001.sitecorecontenthub.cloud/api/public/content/6bb1bd0828e64cffa6353a2f211d331f?v=0ce471f3))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://nc-p-001.sitecorecontenthub.cloud/api/public/content/97f7820e93494d058bcfee4ae484529e?v=173294a4",
+    "title": "2024 Environmental, Social and Governance Update ([nc-p-001.sitecorecontenthub.cloud](https://nc-p-001.sitecorecontenthub.cloud/api/public/content/97f7820e93494d058bcfee4ae484529e?v=173294a4))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://nc-p-001.sitecorecontenthub.cloud/api/public/content/9aa6f381ab924e8eb7893334ff1136d1?v=3b0e4466",
+    "title": "2023 Environmental, Social and Governance Report ([nc-p-001.sitecorecontenthub.cloud](https://nc-p-001.sitecorecontenthub.cloud/api/public/content/9aa6f381ab924e8eb7893334ff1136d1?v=3b0e4466))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://nc-p-001.sitecorecontenthub.cloud/api/public/content/2b1078c97b184c4d9ff11dff53b4d889?v=39df3699",
+    "title": "2022 Climate Targets and ESG Update ([nc-p-001.sitecorecontenthub.cloud](https://nc-p-001.sitecorecontenthub.cloud/api/public/content/2b1078c97b184c4d9ff11dff53b4d889?v=39df3699))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://nc-p-001.sitecorecontenthub.cloud/api/public/content/0b4bfc20c6934b9da852c6e38976f06f?v=a5630444",
+    "title": "2021 Environmental, Social and Governance Report ([nc-p-001.sitecorecontenthub.cloud](https://nc-p-001.sitecorecontenthub.cloud/api/public/content/0b4bfc20c6934b9da852c6e38976f06f?v=a5630444))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 41861,
+  "output_tokens": 1468,
+  "web_search_calls": 5
+ },
+ "seconds": 30.3,
+ "error": "",
+ "at": "2026-11-19T06:24:50+00:00"
+}

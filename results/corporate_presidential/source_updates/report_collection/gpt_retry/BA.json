@@ -1,0 +1,29 @@
+{
+ "company_id": "BA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.boeing.com/innovation/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2018_environment_report.pdf",
+    "title": "2018 Environment Report ([boeing.com](https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2018_environment_report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2020-environment-report.pdf",
+    "title": "Global Environment Report 2020 ([boeing.com](https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2020-environment-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 25972,
+  "output_tokens": 629,
+  "web_search_calls": 3
+ },
+ "seconds": 18.7,
+ "error": "",
+ "at": "2026-11-19T16:45:51+00:00"
+}

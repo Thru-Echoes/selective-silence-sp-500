@@ -1,0 +1,44 @@
+{
+ "company_id": "VNT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.vontier.com/responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.vontier.com/sites/default/files/2026-08/Vontier%202026%20Sustainability%20Report-Final-V2.pdf",
+    "title": "2026 Sustainability Report — newest available ([vontier.com](https://www.vontier.com/node/160))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.vontier.com/sites/default/files/2025-09/2025%20Sustainability%20Report%202025.pdf",
+    "title": "2025 Sustainability Report ([vontier.com](https://www.vontier.com/sites/default/files/2025-09/2025%20Sustainability%20Report%202025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.vontier.com/sites/default/files/2024-06/FINAL%20Vontier%20Sustainability%20Report%202024.pdf",
+    "title": "2024 Sustainability Report ([vontier.com](https://www.vontier.com/node/37))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.vontier.com/sites/default/files/2024-06/Vontier%20Sustainability%20Report%202023-Final_Updated%5B30%5D_0.pdf",
+    "title": "2023 Sustainability Report ([vontier.com](https://www.vontier.com/sites/default/files/2024-06/Vontier%20Sustainability%20Report%202023-Final_Updated%5B30%5D_0.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.vontier.com/sites/default/files/2023-12/Vontier_2022_ESG_Report_0.pdf",
+    "title": "2022 ESG Report — also covers October–December 2020 ([vontier.com](https://www.vontier.com/sites/default/files/2023-12/Vontier_2022_ESG_Report_0.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38224,
+  "output_tokens": 1188,
+  "web_search_calls": 5
+ },
+ "seconds": 26.0,
+ "error": "",
+ "at": "2026-11-19T06:07:48+00:00"
+}

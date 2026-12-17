@@ -1,0 +1,59 @@
+{
+ "company_id": "STI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.truist.com/corporate-responsibility-and-sustainability-at-truist"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://ir.truist.com/image/Truist2025CorporateResponsibilityReport.pdf",
+    "title": "Truist 2025 Corporate Responsibility Report — newest available; linked from Truist’s reports page, though the PDF could not be retrieved for verification. ([ir.truist.com](https://ir.truist.com/corporate-responsibility-and-sustainability-at-truist))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://filecache.investorroom.com/mr5ir_truist/1037/Truist2024CorporateResponsibilityAndSustainability.pdf",
+    "title": "Truist 2024 Corporate Responsibility & Sustainability Report. ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_truist/1037/Truist2024CorporateResponsibilityAndSustainability.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.truist.com/content/dam/truist-bank/us/en/documents/disclosures/non-lob/truist-2023-corporate-responsibility.pdf",
+    "title": "Truist 2023 Corporate Responsibility & Sustainability Report. ([truist.com](https://www.truist.com/content/dam/truist-bank/us/en/documents/disclosures/non-lob/truist-2023-corporate-responsibility.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.truist.com/content/dam/truist/us/en/documents/truist-corporate-social-responsibility-report.pdf",
+    "title": "Truist 2022 Corporate Responsibility Report. ([truist.com](https://www.truist.com/content/dam/truist/us/en/documents/truist-corporate-social-responsibility-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://filecache.investorroom.com/mr5ir_truist/601/Truist%202021%20ESG%20and%20CSR%20Report.pdf",
+    "title": "Truist 2021 ESG and CSR Report. ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_truist/601/Truist%202021%20ESG%20and%20CSR%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://filecache.investorroom.com/mr5ir_truist/474/Truist%202020%20CSR%20and%20ESG%20Report%2009022021.pdf",
+    "title": "Truist 2020 CSR and ESG Report. ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_truist/474/Truist%202020%20CSR%20and%20ESG%20Report%2009022021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://filecache.investorroom.com/mr5ir_truist/320/Truist_CSR_Report-03Sep2020.pdf",
+    "title": "Truist 2019 Corporate Social Responsibility Report — also includes 2020 updates. Truist was formed by the December 2019 merger of SunTrust and BB&T. ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_truist/320/Truist_CSR_Report-03Sep2020.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.suntrust.com/content/dam/suntrust/us/en/about-us/2018/media/suntrust-corporate-responsibility-annual-report.pdf",
+    "title": "SunTrust Banks, Inc. Corporate Responsibility Report 2018 — described as its first report. No qualifying reports for 2015–2017 were found. ([suntrust.com](https://www.suntrust.com/content/dam/suntrust/us/en/about-us/2018/media/suntrust-corporate-responsibility-annual-report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 44290,
+  "output_tokens": 1808,
+  "web_search_calls": 5
+ },
+ "seconds": 36.8,
+ "error": "",
+ "at": "2026-11-19T07:18:54+00:00"
+}

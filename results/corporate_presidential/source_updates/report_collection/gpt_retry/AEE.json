@@ -1,0 +1,35 @@
+{
+ "company_id": "AEE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.amereninvestors.com/corporate-governance/Sustainability-Reporting/default.aspx",
+   "https://www.ameren.com/sustainability/policy"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.ameren.com/-/media/Corporate-Site/Files/sustainability/CSR-2015.pdf",
+    "title": "2015 Corporate Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.ameren.com/-/media/corporate-site/files/sustainability/buildingacleanerenergyfuture.pdf",
+    "title": "Building a Cleaner Energy Future: Climate Risk Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s21.q4cdn.com/448935352/files/doc_downloads/esg/2021/05/Ameren_2021_Sustainability_Report.pdf",
+    "title": "Leading the Way to a Sustainable Energy Future: 2021 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55726,
+  "output_tokens": 1580,
+  "web_search_calls": 9
+ },
+ "seconds": 40.0,
+ "error": "",
+ "at": "2026-11-19T10:09:50+00:00"
+}

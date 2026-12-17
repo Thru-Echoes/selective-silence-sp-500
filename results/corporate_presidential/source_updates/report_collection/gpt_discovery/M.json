@@ -1,0 +1,69 @@
+{
+ "company_id": "M",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://macysinc.com/purpose/sustainability/esg-resources-reports/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s202.q4cdn.com/285121676/files/doc_downloads/2026/06/FINAL-M-2025-Corporate-Responsibility-Report.pdf",
+    "title": "2025 Corporate Responsibility Report — newest available ([s202.q4cdn.com](https://s202.q4cdn.com/285121676/files/doc_downloads/2026/06/FINAL-M-2025-Corporate-Responsibility-Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s202.q4cdn.com/285121676/files/doc_downloads/esg-reports/2025/FINAL-M-2024-Corporate-Responsibility-Report-6-12-25.pdf",
+    "title": "2024 Corporate Responsibility Report ([s202.q4cdn.com](https://s202.q4cdn.com/285121676/files/doc_downloads/esg-reports/2025/FINAL-M-2024-Corporate-Responsibility-Report-6-12-25.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.macysinc.com/files/doc_downloads/2024/FINAL-M-2023-Corporate-Responsibility-Report.pdf",
+    "title": "2023 Corporate Responsibility Report ([macysinc.com](https://www.macysinc.com/files/doc_downloads/2024/FINAL-M-2023-Corporate-Responsibility-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s202.q4cdn.com/285121676/files/doc_downloads/purpose/Sustainability/macy-s-inc-sustainability-report-2022_final.pdf",
+    "title": "2022 Sustainability Report ([s202.q4cdn.com](https://s202.q4cdn.com/285121676/files/doc_downloads/purpose/Sustainability/macy-s-inc-sustainability-report-2022_final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s202.q4cdn.com/285121676/files/doc_downloads/esg-reports/cdp/CDP_Climate_Change_Report_2022.pdf",
+    "title": "CDP Climate Change 2022 — covers February 2021–January 2022 ([s202.q4cdn.com](https://s202.q4cdn.com/285121676/files/doc_downloads/esg-reports/cdp/CDP_Climate_Change_Report_2022.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s202.q4cdn.com/285121676/files/doc_downloads/esg-reports/Macy_s_Inc_Sustainability_Report_2020.pdf",
+    "title": "2020 Sustainability Report ([s202.q4cdn.com](https://s202.q4cdn.com/285121676/files/doc_downloads/esg-reports/Macy_s_Inc_Sustainability_Report_2020.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://s202.q4cdn.com/285121676/files/doc_downloads/esg-reports/cdp/CDP_Climate_Change_Report_2020.pdf",
+    "title": "CDP Climate Change 2020 — covers February 2019–January 2020 ([s202.q4cdn.com](https://s202.q4cdn.com/285121676/files/doc_downloads/esg-reports/cdp/CDP_Climate_Change_Report_2020.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/5456489/20808078.pdf",
+    "title": "2018 Sustainability Report — third-party PDF copy ([wikirate-production-storage.fra1.cdn.digitaloceanspaces.com](https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/5456489/20808078.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sustainabilityreports.com/macys/2017/report-on-social-responsibility",
+    "title": "Report on Social Responsibility — third-party download page; year as listed by archive ([sustainabilityreports.com](https://www.sustainabilityreports.com/macys/2017/report-on-social-responsibility))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sustainabilityreports.com/macys/2016/report-on-social-responsibility",
+    "title": "Report on Social Responsibility — third-party download page; year as listed by archive ([sustainabilityreports.com](https://www.sustainabilityreports.com/macys/2016/report-on-social-responsibility))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 81232,
+  "output_tokens": 2594,
+  "web_search_calls": 11
+ },
+ "seconds": 59.0,
+ "error": "",
+ "at": "2026-11-19T07:31:19+00:00"
+}

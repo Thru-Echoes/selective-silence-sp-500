@@ -1,0 +1,49 @@
+{
+ "company_id": "BX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.blackstone.com/our-impact/building-sustainable-businesses/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.blackstone.com/blackstone-2025-sustainability-report/",
+    "title": "2025 Sustainability Report — newest available ([blackstone.com](https://www.blackstone.com/blackstone-2025-sustainability-report/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.blackstone.com/blackstone-2024-sustainability-report/",
+    "title": "2024 Sustainability Report ([blackstone.com](https://www.blackstone.com/blackstone-2024-sustainability-report/))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2023/12/Blackstone-ESG-Report-2023.pdf",
+    "title": "Building Sustainable Businesses — December 2023 ESG update; includes information from multiple years ([blackstone.com](https://www.blackstone.com/wp-content/uploads/sites/2/2023/12/Blackstone-ESG-Report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2023/11/2022_TCFD_Report_Blackstone.pdf?v=1718227059",
+    "title": "2022 Climate-related Financial Disclosures Report ([blackstone.com](https://www.blackstone.com/wp-content/uploads/sites/2/2023/11/2022_TCFD_Report_Blackstone.pdf?v=1718227059&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s23.q4cdn.com/714267708/files/doc_downloads/gov_docs/2022/2021-ESG-Update_An-Integrated-Approach-to-ESG.pdf",
+    "title": "An Integrated Approach to ESG — November 2021 update; not a fixed calendar-year report ([s23.q4cdn.com](https://s23.q4cdn.com/714267708/files/doc_downloads/gov_docs/2022/2021-ESG-Update_An-Integrated-Approach-to-ESG.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.readkong.com/page/an-integrated-approach-to-esg-responsible-investors-6883382",
+    "title": "An Integrated Approach to ESG — September 2020; third-party HTML copy, not a fixed calendar-year report. No qualifying reports were located for 2015–2019; the company page above links the latest report rather than a complete archive. ([readkong.com](https://www.readkong.com/page/an-integrated-approach-to-esg-responsible-investors-6883382))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 56978,
+  "output_tokens": 2245,
+  "web_search_calls": 8
+ },
+ "seconds": 50.7,
+ "error": "",
+ "at": "2026-11-19T06:43:42+00:00"
+}

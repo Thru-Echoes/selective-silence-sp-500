@@ -1,0 +1,34 @@
+{
+ "passage_table": "$REAP_DATA/case3_rebuild/table/passages.parquet",
+ "calls": {
+  "documents_with_a_passage": 19350,
+  "first_year": 2013,
+  "last_year": 2026,
+  "documents_in_last_year": 718,
+  "first_date": "2013-01-22",
+  "last_date": "2026-05-11"
+ },
+ "pres_speech": {
+  "documents_with_a_passage": 3892,
+  "first_year": 2013,
+  "last_year": 2026,
+  "documents_in_last_year": 223,
+  "first_date": "2013-01-20",
+  "last_date": "2026-10-14"
+ },
+ "pres_written": {
+  "documents_with_a_passage": 4279,
+  "first_year": 2013,
+  "last_year": 2026,
+  "documents_in_last_year": 241,
+  "first_date": "2013-01-22",
+  "last_date": "2026-10-11"
+ },
+ "reports": {
+  "documents_with_a_passage": 2258,
+  "first_year": 2015,
+  "last_year": 2025,
+  "documents_in_last_year": 276,
+  "term_published_equals_the_term_of_the_file_date": true
+ }
+}

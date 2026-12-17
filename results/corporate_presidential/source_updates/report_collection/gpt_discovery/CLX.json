@@ -1,0 +1,80 @@
+{
+ "company_id": "CLX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.thecloroxcompany.com/financial-reporting/annual-reports/default.aspx",
+   "https://www.thecloroxcompany.com/responsibility/sustainability-data-hub/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://investors.thecloroxcompany.com/financial-reporting/annual-reports/default.aspx",
+    "title": "FY26 Integrated Annual Report — newest available, released October 7, 2026. This is the company’s report hub; I could not verify a direct link to the full PDF. ([thecloroxcompany.com](https://www.thecloroxcompany.com/blog/introducing-our-fy26-integrated-annual-report/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://s204.q4cdn.com/178752512/files/doc_financials/2025/ar/The-Clorox-Company-2025-Integrated-Annual-Report.pdf",
+    "title": "FY25 Integrated Annual Report ([s204.q4cdn.com](https://s204.q4cdn.com/178752512/files/doc_financials/2025/ar/The-Clorox-Company-2025-Integrated-Annual-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s204.q4cdn.com/178752512/files/doc_financials/2024/ar/Clorox-FY24-Integrated-Annual-Report.pdf",
+    "title": "2024 Integrated Annual Report ([s204.q4cdn.com](https://s204.q4cdn.com/178752512/files/doc_financials/2024/ar/Clorox-FY24-Integrated-Annual-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s204.q4cdn.com/178752512/files/doc_financials/2023/ar/CLX-FY23-Annual-Report_full-report.pdf",
+    "title": "2023 Integrated Annual Report ([s204.q4cdn.com](https://s204.q4cdn.com/178752512/files/doc_financials/2023/ar/CLX-FY23-Annual-Report_full-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s204.q4cdn.com/178752512/files/doc_financials/2022/ar/CLX-2022-Integrated-Full-Report.pdf",
+    "title": "2022 Integrated Annual Report ([s204.q4cdn.com](https://s204.q4cdn.com/178752512/files/doc_financials/2022/ar/CLX-2022-Integrated-Full-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s204.q4cdn.com/178752512/files/doc_financials/2021/ar/Clorox-2021-Integrated-Report_Full-Report-update.pdf",
+    "title": "2021 Integrated Annual Report ([s204.q4cdn.com](https://s204.q4cdn.com/178752512/files/doc_financials/2021/ar/Clorox-2021-Integrated-Report_Full-Report-update.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_CLX_2020.pdf",
+    "title": "2020 Integrated Annual Report — third-party archive copy ([annualreports.com](https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_CLX_2020.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://s204.q4cdn.com/178752512/files/doc_financials/2019/ar/CLX-2019-IR-Final-9-30-19.pdf",
+    "title": "2019 Integrated Annual Report ([s204.q4cdn.com](https://s204.q4cdn.com/178752512/files/doc_financials/2019/ar/CLX-2019-IR-Final-9-30-19.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_CLX_2018.pdf",
+    "title": "2018 Integrated Annual Report — third-party archive copy ([annualreports.com](https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_CLX_2018.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_CLX_2017.pdf",
+    "title": "2017 Integrated Annual Report — third-party archive copy ([annualreports.com](https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_CLX_2017.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_CLX_2016.pdf",
+    "title": "2016 Integrated Annual Report — third-party archive copy ([annualreports.com](https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_CLX_2016.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_CLX_2015.pdf",
+    "title": "2015 Integrated Annual Report — third-party archive copy ([annualreports.com](https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_CLX_2015.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 89828,
+  "output_tokens": 3574,
+  "web_search_calls": 18
+ },
+ "seconds": 80.3,
+ "error": "",
+ "at": "2026-11-19T06:37:36+00:00"
+}

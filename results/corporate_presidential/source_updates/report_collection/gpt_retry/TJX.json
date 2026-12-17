@@ -1,0 +1,49 @@
+{
+ "company_id": "TJX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.tjx.com/corporate-responsibility/reporting-disclosures"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2015-global-corporate-responsibility-report.pdf?sfvrsn=1d315dc0_1",
+    "title": "2015 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2021-global-corporate-responsibility-report.pdf?sfvrsn=353c0aee_1",
+    "title": "2021 Global Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2022-global-corporate-responsibility-report.pdf?sfvrsn=c99dc79c_1",
+    "title": "2022 Global Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2023-global-corporate-responsibility-report.pdf?sfvrsn=1fc7308_3",
+    "title": "2023 Global Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2024-global-corporate-responsibility-report.pdf?sfvrsn=54a00e39_3",
+    "title": "2024 Global Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2025-global-corporate-responsibility-report.pdf?sfvrsn=fb161861_2",
+    "title": "2025 Global Corporate Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 19563,
+  "output_tokens": 844,
+  "web_search_calls": 3
+ },
+ "seconds": 15.7,
+ "error": "",
+ "at": "2026-11-19T10:20:52+00:00"
+}

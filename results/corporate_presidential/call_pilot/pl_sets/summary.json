@@ -1,0 +1,34 @@
+{
+  "author_reference": 60,
+  "call_candidates": 2387,
+  "call_candidates_by_stratum": {
+    "analyst_question": 349,
+    "management_answer": 789,
+    "management_prepared": 1249
+  },
+  "calls_failed_name": 2,
+  "calls_passed_checks": 512,
+  "calls_read": 515,
+  "presidential_candidates_by_term": {
+    "biden": 961,
+    "obama": 657,
+    "trump_1": 164,
+    "trump_2": 170
+  },
+  "sets": {
+    "generation|call|analyst_question": 40,
+    "generation|call|management_answer": 40,
+    "generation|call|management_prepared": 40,
+    "generation|presidential|biden": 30,
+    "generation|presidential|obama": 30,
+    "generation|presidential|trump_1": 30,
+    "generation|presidential|trump_2": 30,
+    "labelling|call|analyst_question": 32,
+    "labelling|call|management_answer": 34,
+    "labelling|call|management_prepared": 34,
+    "labelling|presidential|biden": 25,
+    "labelling|presidential|obama": 25,
+    "labelling|presidential|trump_1": 25,
+    "labelling|presidential|trump_2": 25
+  }
+}

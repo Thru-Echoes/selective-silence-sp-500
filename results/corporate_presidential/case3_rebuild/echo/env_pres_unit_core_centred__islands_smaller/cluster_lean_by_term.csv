@@ -1,0 +1,91 @@
+set,source,term,mean,lo95,hi95,passages,documents
+company_environmental,calls_answers,biden,-0.05277,-0.09907,-0.00191,207,74
+company_environmental,calls_answers,obama,0.1996,0.08212,0.32484,71,34
+company_environmental,calls_answers,trump_1,0.1015,0.02088,0.18011,112,43
+company_environmental,calls_answers,trump_2,0.0704,-0.00472,0.14601,81,43
+company_environmental,calls_prepared,biden,-0.10518,-0.12647,-0.08187,328,126
+company_environmental,calls_prepared,obama,0.03597,-0.05327,0.14458,75,41
+company_environmental,calls_prepared,trump_1,-0.00427,-0.05902,0.05682,185,71
+company_environmental,calls_prepared,trump_2,-0.02625,-0.08244,0.03283,150,68
+company_environmental,calls_questions,biden,-0.03093,-0.10401,0.04751,64,38
+company_environmental,calls_questions,obama,0.18664,0.00029,0.3573,18,15
+company_environmental,calls_questions,trump_1,0.10712,-0.00568,0.20736,55,31
+company_environmental,calls_questions,trump_2,0.20438,0.04522,0.40578,19,15
+company_environmental,company speech (prepared remarks and answers),biden,-0.0851,-0.10968,-0.06092,535,141
+company_environmental,company speech (prepared remarks and answers),obama,0.11172,0.02753,0.20606,146,58
+company_environmental,company speech (prepared remarks and answers),trump_1,0.0369,-0.01673,0.08869,297,84
+company_environmental,company speech (prepared remarks and answers),trump_2,0.00964,-0.04375,0.05811,231,80
+company_environmental,company speech (prepared remarks and answers) | energy and utilities,biden,-0.13057,-0.15844,-0.09679,190,27
+company_environmental,company speech (prepared remarks and answers) | energy and utilities,obama,0.01904,-0.05184,0.10919,77,18
+company_environmental,company speech (prepared remarks and answers) | energy and utilities,trump_1,0.03825,-0.05046,0.13468,131,21
+company_environmental,company speech (prepared remarks and answers) | energy and utilities,trump_2,-0.06705,-0.11878,-0.01562,85,24
+company_environmental,company speech (prepared remarks and answers) | other sectors,biden,-0.05925,-0.08858,-0.02762,345,114
+company_environmental,company speech (prepared remarks and answers) | other sectors,obama,0.23455,0.10816,0.35141,69,40
+company_environmental,company speech (prepared remarks and answers) | other sectors,trump_1,0.03571,-0.02585,0.09748,166,63
+company_environmental,company speech (prepared remarks and answers) | other sectors,trump_2,0.04709,-0.02276,0.11353,146,56
+company_environmental,reports,biden,-0.00776,-0.02111,0.00632,3778,342
+company_environmental,reports,obama,0.06947,0.04438,0.09356,1017,118
+company_environmental,reports,trump_1,0.02213,0.00564,0.03837,2294,270
+company_environmental,reports,trump_2,0.00646,-0.00732,0.0208,2764,265
+company_environmental,reports | energy and utilities,biden,-0.01115,-0.04133,0.01625,615,37
+company_environmental,reports | energy and utilities,obama,0.10869,0.07082,0.15041,137,14
+company_environmental,reports | energy and utilities,trump_1,0.03026,-0.00914,0.0664,433,32
+company_environmental,reports | energy and utilities,trump_2,-0.00015,-0.0413,0.04005,351,26
+company_environmental,reports | other sectors,biden,-0.00707,-0.02229,0.00773,3163,305
+company_environmental,reports | other sectors,obama,0.06333,0.0355,0.0896,880,104
+company_environmental,reports | other sectors,trump_1,0.02061,0.00035,0.03895,1861,238
+company_environmental,reports | other sectors,trump_2,0.0074,-0.00886,0.02329,2413,239
+company_environmental,"reports, dated by publication",,0.03811,-0.06183,0.16936,30,8
+company_environmental,"reports, dated by publication",before_window,0.00226,0.00226,0.00226,1,1
+company_environmental,"reports, dated by publication",biden,-0.00727,-0.02152,0.00818,3854,360
+company_environmental,"reports, dated by publication",obama,0.06491,0.03115,0.09487,462,59
+company_environmental,"reports, dated by publication",trump_1,0.03409,0.01614,0.05323,1890,221
+company_environmental,"reports, dated by publication",trump_2,0.0087,-0.00504,0.02212,3616,346
+company_off_subject,calls_answers,biden,-0.12557,-0.17995,0.16999,10,8
+company_off_subject,calls_answers,obama,0.21308,-0.0976,0.48518,11,9
+company_off_subject,calls_answers,trump_1,0.38312,0.09478,0.66828,8,8
+company_off_subject,calls_answers,trump_2,0.34538,-0.17787,0.48491,9,9
+company_off_subject,calls_prepared,biden,-0.05452,-0.15416,0.1156,16,15
+company_off_subject,calls_prepared,obama,0.22249,-0.15239,0.54956,12,12
+company_off_subject,calls_prepared,trump_1,-0.02898,-0.18274,0.207,17,16
+company_off_subject,calls_prepared,trump_2,0.16263,-0.14225,0.4296,19,19
+company_off_subject,calls_questions,biden,0.62625,-0.06572,0.70699,5,5
+company_off_subject,calls_questions,obama,0.04443,-0.12029,0.29238,11,11
+company_off_subject,calls_questions,trump_1,0.17104,-0.17504,0.57222,6,6
+company_off_subject,calls_questions,trump_2,0.22609,-0.14698,0.49818,5,5
+company_off_subject,company speech (prepared remarks and answers),biden,-0.06836,-0.14816,0.07078,26,23
+company_off_subject,company speech (prepared remarks and answers),obama,0.2176,-0.02579,0.42635,23,20
+company_off_subject,company speech (prepared remarks and answers),trump_1,0.10138,-0.09459,0.33351,25,24
+company_off_subject,company speech (prepared remarks and answers),trump_2,0.20179,-0.04091,0.41008,28,25
+company_off_subject,company speech (prepared remarks and answers) | energy and utilities,biden,-0.16481,-0.21301,-0.09278,7,6
+company_off_subject,company speech (prepared remarks and answers) | energy and utilities,obama,0.45074,-0.16661,0.52185,5,5
+company_off_subject,company speech (prepared remarks and answers) | energy and utilities,trump_1,0.1278,0.01649,0.38368,4,4
+company_off_subject,company speech (prepared remarks and answers) | energy and utilities,trump_2,-0.0584,-0.21572,0.17045,8,6
+company_off_subject,company speech (prepared remarks and answers) | other sectors,biden,-0.06351,-0.15417,0.06334,19,17
+company_off_subject,company speech (prepared remarks and answers) | other sectors,obama,0.17573,-0.06124,0.40925,18,15
+company_off_subject,company speech (prepared remarks and answers) | other sectors,trump_1,0.10065,-0.12489,0.35293,21,20
+company_off_subject,company speech (prepared remarks and answers) | other sectors,trump_2,0.21494,-0.06452,0.43095,20,19
+company_off_subject,reports,biden,-0.04125,-0.22151,0.24261,9,9
+company_off_subject,reports,obama,-0.06199,-0.17892,0.232,8,6
+company_off_subject,reports,trump_1,-0.07315,-0.16194,0.07975,11,10
+company_off_subject,reports,trump_2,-0.0266,-0.16843,0.21144,10,9
+company_off_subject,reports | energy and utilities,biden,-0.22355,-0.22355,-0.22355,1,1
+company_off_subject,reports | energy and utilities,obama,-0.13241,-0.19974,0.00226,3,2
+company_off_subject,reports | energy and utilities,trump_1,-0.21244,-0.21244,-0.21244,1,1
+company_off_subject,reports | energy and utilities,trump_2,-0.19974,-0.22355,-0.17593,2,2
+company_off_subject,reports | other sectors,biden,-0.03283,-0.22175,0.26093,8,8
+company_off_subject,reports | other sectors,obama,-0.04878,-0.19535,0.39048,5,4
+company_off_subject,reports | other sectors,trump_1,-0.07143,-0.15911,0.08337,10,9
+company_off_subject,reports | other sectors,trump_2,-0.00187,-0.17246,0.29814,8,7
+company_off_subject,"reports, dated by publication",biden,-0.11338,-0.1991,0.07197,13,12
+company_off_subject,"reports, dated by publication",obama,0.02758,-0.18965,0.46456,5,4
+company_off_subject,"reports, dated by publication",trump_1,-0.11586,-0.19035,-0.02542,7,6
+company_off_subject,"reports, dated by publication",trump_2,0.06861,-0.19368,0.38382,13,12
+presidential_validation,pres_speech,biden,-0.15937,-0.17546,-0.14156,321,213
+presidential_validation,pres_speech,obama,-0.12987,-0.15832,-0.10234,224,150
+presidential_validation,pres_speech,trump_1,0.36663,0.27389,0.4488,55,38
+presidential_validation,pres_speech,trump_2,0.51072,0.43473,0.57594,51,39
+presidential_validation,pres_written,biden,-0.11394,-0.14931,-0.078,84,59
+presidential_validation,pres_written,obama,-0.05114,-0.12819,0.01665,39,25
+presidential_validation,pres_written,trump_1,0.07905,-0.0035,0.18728,23,14
+presidential_validation,pres_written,trump_2,0.14993,-0.00365,0.31358,19,13

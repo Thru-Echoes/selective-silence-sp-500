@@ -1,0 +1,24 @@
+{
+ "company_id": "NBL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.nblenergy.com/sustainability/2017/report-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://www.nblenergy.com/2019-sustainability-report",
+    "title": "2019 Sustainability Report — original company link; current access could not be verified. ([businesswire.com](https://www.businesswire.com/news/home/20200701005474/en/Noble-Energy-Releases-Its-2019-Sustainability-Report-Increases-Transparency-and-Incorporates-the-Sustainability-Accounting-Standards-Board-Standards))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59392,
+  "output_tokens": 1632,
+  "web_search_calls": 7
+ },
+ "seconds": 41.3,
+ "error": "",
+ "at": "2026-11-19T10:02:07+00:00"
+}

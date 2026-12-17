@@ -1,0 +1,24 @@
+{
+ "company_id": "PSX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.phillips66.com/sustainability/esg-library/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://s22.q4cdn.com/128149789/files/doc_financials/annual_report/2017/Sustainability-Report-2017.pdf",
+    "title": "2017 Sustainability Report — primarily 2016 performance data ([s22.q4cdn.com](https://s22.q4cdn.com/128149789/files/doc_financials/annual_report/2017/Sustainability-Report-2017.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 74331,
+  "output_tokens": 2389,
+  "web_search_calls": 13
+ },
+ "seconds": 64.7,
+ "error": "",
+ "at": "2026-11-19T10:17:16+00:00"
+}

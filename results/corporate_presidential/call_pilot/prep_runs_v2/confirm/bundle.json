@@ -1,0 +1,123 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "PREP",
+  "run_id": "corporate_presidential/call_pilot/prep_runs_v2/confirm",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "dd237c1ebf51c0cf3a7be574a630057dcaa54e71",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "prep_review_record",
+      "path": "results/corporate_presidential/call_pilot/prep_review_v2/bundle.json",
+      "sha256": "5de4b3679d356a68d7811b562cf44c8c799adf42ccbbb4114ca040b21d704940",
+      "n_rows": null
+    },
+    {
+      "role": "reap_data:runs/noise",
+      "path": "reap_data:runs/noise",
+      "sha256": "22864882c7f7dd2660563394ceee4d03ee52b090046ba2fe444d645b78596248",
+      "n_rows": null
+    },
+    {
+      "role": "reap_data:runs/geometry",
+      "path": "reap_data:runs/geometry",
+      "sha256": "7759bd0996aa6d69881b854beda3a249628586b7143b02341b99c4e353b27f10",
+      "n_rows": null
+    },
+    {
+      "role": "reap_data:runs/validity",
+      "path": "reap_data:runs/validity",
+      "sha256": "97c8a3e0834549698e83352cb872526d43f2c7e8f181d4db9bae1b7b9cb75f08",
+      "n_rows": null
+    },
+    {
+      "role": "reap_data:runs/encoder",
+      "path": "reap_data:runs/encoder",
+      "sha256": "a855c1b09e8211e0adfbc69e0c87b5fa4d32d19fc9c456c98453bd6f5df10cc8",
+      "n_rows": null
+    },
+    {
+      "role": "reap_data:runs/adversarial_over_cleaning",
+      "path": "reap_data:runs/adversarial_over_cleaning",
+      "sha256": "e2c407a745b7884b7f587e683e43f037950b6a1d853e7686b379409d280c01e4",
+      "n_rows": null
+    },
+    {
+      "role": "reap_data:runs/adversarial_under_cleaning",
+      "path": "reap_data:runs/adversarial_under_cleaning",
+      "sha256": "d862b3876af4c2f05cb5fd0487ebdd90643ca6aa540976e7ecac8ad96a983caa",
+      "n_rows": null
+    },
+    {
+      "role": "reap_data:runs/adversarial_encoder_and_tests",
+      "path": "reap_data:runs/adversarial_encoder_and_tests",
+      "sha256": "35a9f03b37028d3489d5b8d4d097c4a8d6ea9a95c0dece3de4a06fc0534392ae",
+      "n_rows": null
+    },
+    {
+      "role": "converged",
+      "path": "out:2026-11-19-preprocessing-decisions.md",
+      "sha256": "98fedf06b15e33b8f81727a449111c14cbf4da47c8884c73743acfb01e3ed522",
+      "n_rows": null
+    }
+  ],
+  "outputs": [
+    {
+      "role": "manifest",
+      "path": "results/corporate_presidential/call_pilot/prep_runs_v2/confirm/manifest.json",
+      "sha256": "afdc24ec57c2686df179e326497c06e660f5d31b367ec06e2c60c3d4499bc4f7",
+      "n_rows": null
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/prep_runs_v2/confirm/README.md",
+      "sha256": "4ba96401306cfc1ff86a06e2fe7bb480704bdfb48cfa181d3fa954a78da97aa0",
+      "n_rows": null
+    }
+  ],
+  "config": {
+    "stage": "confirm",
+    "jobs": [
+      "confirm"
+    ],
+    "token_cap": 1000000
+  },
+  "seeds": [],
+  "models": [
+    {
+      "provider": "openai",
+      "requested_model": "gpt-6.2-sol",
+      "reported_models": [
+        "gpt-6.2-sol"
+      ],
+      "settings": {
+        "reasoning_effort": "high",
+        "max_completion_tokens": "64000",
+        "response_format": "strict json_schema"
+      },
+      "n_calls": 1,
+      "prompt_tokens": 148262,
+      "completion_tokens": 7454,
+      "reasoning_tokens": 490
+    }
+  ],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T06:09:31.329478Z",
+  "finished_at": "2026-11-20T06:11:42.726009Z"
+}

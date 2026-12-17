@@ -1,0 +1,29 @@
+{
+ "company_id": "WFC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.wellsfargo.com/about/responsibility-and-impact/reporting-and-resources/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www08.wellsfargomedia.com/assets/pdf/about/corporate-responsibility/environmental-social-governance-report.pdf",
+    "title": "Environmental, Social, and Governance Report 2022 ([www08.wellsfargomedia.com](https://www08.wellsfargomedia.com/assets/pdf/about/corporate-responsibility/environmental-social-governance-report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.wellsfargo.com/assets/pdf/about/corporate/2022-sustainability-and-governance-report.pdf",
+    "title": "Sustainability & Governance Report ([wellsfargo.com](https://www.wellsfargo.com/assets/pdf/about/corporate/2022-sustainability-and-governance-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 64130,
+  "output_tokens": 1982,
+  "web_search_calls": 9
+ },
+ "seconds": 68.3,
+ "error": "",
+ "at": "2026-11-19T16:58:45+00:00"
+}

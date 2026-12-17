@@ -1,0 +1,50 @@
+{
+ "company_id": "GE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.geaerospace.com/sustainability/reporting",
+   "https://www.ge.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.geaerospace.com/sites/default/files/2026-sustainability-report.pdf",
+    "title": "GE Aerospace 2026 Sustainability Report ([geaerospace.com](https://www.geaerospace.com/sites/default/files/2026-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.geaerospace.com/sites/default/files/2025-sustainability-report.pdf",
+    "title": "GE Aerospace 2025 Sustainability Report ([geaerospace.com](https://www.geaerospace.com/sites/default/files/2025-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.geaerospace.com/sites/default/files/2024-sustainability-report.pdf",
+    "title": "GE Aerospace 2024 Sustainability Report ([geaerospace.com](https://www.geaerospace.com/sites/default/files/2024-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.ge.com/sites/default/files/ge2022_sustainability_report.pdf",
+    "title": "GE 2022 Sustainability Report ([ge.com](https://www.ge.com/sustainability?id=3786))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.ge.com/sites/default/files/ge2021_sustainability_report.pdf",
+    "title": "GE 2021 Sustainability Report ([ge.com](https://www.ge.com/sites/default/files/ge2021_sustainability_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.ge.com/sites/default/files/ge2020_sustainability_report.pdf",
+    "title": "GE 2020 Sustainability Report ([ge.com](https://www.ge.com/sites/default/files/ge2020_sustainability_report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42225,
+  "output_tokens": 1357,
+  "web_search_calls": 5
+ },
+ "seconds": 34.0,
+ "error": "",
+ "at": "2026-11-19T06:09:37+00:00"
+}

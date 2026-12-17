@@ -1,0 +1,61 @@
+{
+ "company_id": "WMT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.walmart.com/purpose/esgreport",
+   "https://stock.walmart.com/financial-information/annual-reports",
+   "FY2021–FY2024 are omitted: Walmart's archive lists summaries or highlights for those years, and its FY2022 reporting describes issue briefs rather than a single full report. ([corporate.walmart.com](https://corporate.walmart.com/purpose/esgreport))"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://corporate.walmart.com/content/dam/corporate/documents/esgreport/2026/FY2026-Walmart-ESG-Report.pdf",
+    "title": "FY2026 Walmart ESG Report — newest available; published July 29, 2026 ([corporate.walmart.com](https://corporate.walmart.com/news/2026/07/29/walmart-publishes-fy2026-esg-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.walmart.com/content/dam/corporate/documents/esgreport/2025/FY2025-Walmart-ESG-Report.pdf",
+    "title": "Walmart Inc. FY2025 ESG Report ([corporate.walmart.com](https://corporate.walmart.com/content/dam/corporate/documents/esgreport/2025/FY2025-Walmart-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://corporate.walmart.com/content/dam/corporate/documents/purpose/environmental-social-and-governance-report-archive/2020-environmental-social-and-governance-report.pdf?cid=esgreport",
+    "title": "2020 Environmental, Social & Governance Report ([corporate.walmart.com](https://corporate.walmart.com/news/2020/08/26/walmarts-2020-esg-efforts-making-important-progress-toward-positive-societal-environmental-change?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://corporate.walmart.com/content/dam/corporate/documents/newsroom/2020/03/06/opening-doors-for-women-opening-doors-for-innovation-highlighting-women-owned-businesses/walmart-2019-esg-report.pdf",
+    "title": "2019 Environmental, Social & Governance Report ([corporate.walmart.com](https://corporate.walmart.com/content/dam/corporate/documents/newsroom/2020/03/06/opening-doors-for-women-opening-doors-for-innovation-highlighting-women-owned-businesses/walmart-2019-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://stock.walmart.com/_assets/_8c8425b76a1d46bbbbc16466da2a6b9c/walmart/db/951/9697/file/WAL-071_2018_GRR_Full_Book%5B1%5D.pdf",
+    "title": "2018 Global Responsibility Report ([stock.walmart.com](https://stock.walmart.com/_assets/_8c8425b76a1d46bbbbc16466da2a6b9c/walmart/db/951/9697/file/WAL-071_2018_GRR_Full_Book%5B1%5D.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://stock.walmart.com/_assets/_8c8425b76a1d46bbbbc16466da2a6b9c/walmart/db/951/9691/file/WMT_2017-GRR-Report.pdf",
+    "title": "2017 Global Responsibility Report ([stock.walmart.com](https://stock.walmart.com/financial-information/annual-reports))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://stock.walmart.com/_assets/_8c8425b76a1d46bbbbc16466da2a6b9c/walmart/db/951/9687/file/WMT_2016GRR.pdf",
+    "title": "2016 Global Responsibility Report ([stock.walmart.com](https://stock.walmart.com/_assets/_8c8425b76a1d46bbbbc16466da2a6b9c/walmart/db/951/9687/file/WMT_2016GRR.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://stock.walmart.com/_assets/_8c8425b76a1d46bbbbc16466da2a6b9c/walmart/db/951/9681/file/2015-global-responsibility-report.pdf",
+    "title": "2015 Global Responsibility Report ([stock.walmart.com](https://stock.walmart.com/financial-information/annual-reports))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51395,
+  "output_tokens": 2430,
+  "web_search_calls": 6
+ },
+ "seconds": 48.5,
+ "error": "",
+ "at": "2026-11-19T06:05:42+00:00"
+}

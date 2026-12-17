@@ -1,0 +1,266 @@
+{
+  "diagnostics": {
+    "e5_large_v2": {
+      "all": {
+        "same_source": {
+          "baseline": 0.5009,
+          "excess": 0.4912,
+          "n": 4490,
+          "observed": 0.9922
+        }
+      },
+      "call": {
+        "keyword_family": {
+          "baseline": 0.2576,
+          "excess": 0.3777,
+          "n": 2387,
+          "observed": 0.6353
+        },
+        "same_company": {
+          "baseline": 0.1472,
+          "excess": 0.7174,
+          "n": 2387,
+          "observed": 0.8646
+        },
+        "same_section": {
+          "baseline": 0.2142,
+          "excess": 0.6389,
+          "n": 2387,
+          "observed": 0.8531
+        },
+        "same_source": {
+          "baseline": 0.5303,
+          "excess": 0.4609,
+          "n": 2387,
+          "observed": 0.9912
+        },
+        "same_source_and_term": {
+          "baseline": 0.1348,
+          "excess": 0.3856,
+          "n": 2387,
+          "observed": 0.5205
+        }
+      },
+      "call:analyst_question": {
+        "same_company": {
+          "baseline": 0.1485,
+          "excess": 0.6073,
+          "n": 349,
+          "observed": 0.7559
+        },
+        "same_source": {
+          "baseline": 0.5302,
+          "excess": 0.4643,
+          "n": 349,
+          "observed": 0.9946
+        }
+      },
+      "call:management_answer": {
+        "same_company": {
+          "baseline": 0.1159,
+          "excess": 0.6574,
+          "n": 789,
+          "observed": 0.7733
+        },
+        "same_source": {
+          "baseline": 0.5304,
+          "excess": 0.4492,
+          "n": 789,
+          "observed": 0.9796
+        }
+      },
+      "call:management_prepared": {
+        "same_company": {
+          "baseline": 0.1665,
+          "excess": 0.7861,
+          "n": 1249,
+          "observed": 0.9526
+        },
+        "same_source": {
+          "baseline": 0.5303,
+          "excess": 0.4673,
+          "n": 1249,
+          "observed": 0.9975
+        }
+      },
+      "presidential": {
+        "keyword_family": {
+          "baseline": 0.2975,
+          "excess": 0.3551,
+          "n": 2103,
+          "observed": 0.6525
+        },
+        "same_doc_type": {
+          "baseline": 0.2384,
+          "excess": 0.4365,
+          "n": 2103,
+          "observed": 0.6748
+        },
+        "same_source": {
+          "baseline": 0.4676,
+          "excess": 0.5257,
+          "n": 2103,
+          "observed": 0.9933
+        },
+        "same_source_and_term": {
+          "baseline": 0.1656,
+          "excess": 0.5175,
+          "n": 2103,
+          "observed": 0.6831
+        }
+      }
+    },
+    "openai_3_large": {
+      "all": {
+        "same_source": {
+          "baseline": 0.5009,
+          "excess": 0.4968,
+          "n": 4490,
+          "observed": 0.9978
+        }
+      },
+      "call": {
+        "keyword_family": {
+          "baseline": 0.2576,
+          "excess": 0.4013,
+          "n": 2387,
+          "observed": 0.6589
+        },
+        "same_company": {
+          "baseline": 0.1472,
+          "excess": 0.7868,
+          "n": 2387,
+          "observed": 0.934
+        },
+        "same_section": {
+          "baseline": 0.2142,
+          "excess": 0.5471,
+          "n": 2387,
+          "observed": 0.7613
+        },
+        "same_source": {
+          "baseline": 0.5303,
+          "excess": 0.4679,
+          "n": 2387,
+          "observed": 0.9982
+        },
+        "same_source_and_term": {
+          "baseline": 0.1348,
+          "excess": 0.3921,
+          "n": 2387,
+          "observed": 0.5269
+        }
+      },
+      "call:analyst_question": {
+        "same_company": {
+          "baseline": 0.1485,
+          "excess": 0.7345,
+          "n": 349,
+          "observed": 0.8831
+        },
+        "same_source": {
+          "baseline": 0.5302,
+          "excess": 0.4672,
+          "n": 349,
+          "observed": 0.9974
+        }
+      },
+      "call:management_answer": {
+        "same_company": {
+          "baseline": 0.1159,
+          "excess": 0.7683,
+          "n": 789,
+          "observed": 0.8842
+        },
+        "same_source": {
+          "baseline": 0.5304,
+          "excess": 0.4664,
+          "n": 789,
+          "observed": 0.9968
+        }
+      },
+      "call:management_prepared": {
+        "same_company": {
+          "baseline": 0.1665,
+          "excess": 0.8132,
+          "n": 1249,
+          "observed": 0.9797
+        },
+        "same_source": {
+          "baseline": 0.5303,
+          "excess": 0.4691,
+          "n": 1249,
+          "observed": 0.9994
+        }
+      },
+      "presidential": {
+        "keyword_family": {
+          "baseline": 0.2975,
+          "excess": 0.3759,
+          "n": 2103,
+          "observed": 0.6734
+        },
+        "same_doc_type": {
+          "baseline": 0.2384,
+          "excess": 0.4602,
+          "n": 2103,
+          "observed": 0.6986
+        },
+        "same_source": {
+          "baseline": 0.4676,
+          "excess": 0.5297,
+          "n": 2103,
+          "observed": 0.9972
+        },
+        "same_source_and_term": {
+          "baseline": 0.1656,
+          "excess": 0.6,
+          "n": 2103,
+          "observed": 0.7655
+        }
+      }
+    }
+  },
+  "encoders": {
+    "e5_large_v2": {
+      "dimensions": 1024,
+      "embedded_in_this_run": false,
+      "key": "e5_large_v2",
+      "max_tokens": 512,
+      "model": "intfloat/e5-large-v2",
+      "note": "The AI-art case study's encoder (1,024 dimensions), with its 'query: ' prefix.",
+      "prefix": "query: ",
+      "provider": "local",
+      "revision": "f169b11e22de13617baa190a028a32f3493550b6",
+      "role": "candidate",
+      "run": {
+        "device": "mps",
+        "dtype": "float32",
+        "longest_input_tokens": 380,
+        "seconds": 414.4
+      }
+    },
+    "openai_3_large": {
+      "dimensions": 3072,
+      "embedded_in_this_run": false,
+      "key": "openai_3_large",
+      "max_tokens": 8191,
+      "model": "text-embedding-3-large",
+      "note": "OpenAI's largest embedding model (3,072 dimensions); rejects, never cuts, longer inputs.",
+      "prefix": "",
+      "provider": "openai",
+      "revision": "api",
+      "role": "candidate",
+      "run": {
+        "prompt_tokens": 937621,
+        "seconds": 39.0
+      }
+    }
+  },
+  "k": 10,
+  "neighbor_overlap": {
+    "e5_large_v2|openai_3_large": 0.3037
+  },
+  "note": "4490 candidate passages (2103 presidential, 2387 call). For each encoder setup, the 10 nearest neighbours of every passage by cosine, passages of the same document or call excluded. observed: mean share of neighbours with the passage's value; baseline: share expected from passages of other documents drawn at random; excess: the difference. keyword_family: neighbours sharing at least one keyword family, a lexical proxy, not a topic label. neighbor_overlap: mean Jaccard overlap of two setups' neighbour sets.",
+  "texts_sha256": "f3195cf2e4599d43ddc9956350bde9cf8d6a37a760f652e8e5d0b966eb8cf599"
+}

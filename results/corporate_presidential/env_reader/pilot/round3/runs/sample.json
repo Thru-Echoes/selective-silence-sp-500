@@ -1,0 +1,23 @@
+{
+ "seed_position": 58,
+ "seed_set": "rr-analysis-v2",
+ "passages": 162,
+ "lists": [
+  "claude_backwards_inline",
+  "claude_knowledge_inline",
+  "gpt_backwards_gpt-6.2-sol_high_20261122T230602",
+  "gpt_knowledge_gpt-6.2-sol_high_20261122T230618"
+ ],
+ "terms": 1386,
+ "per_cell": {
+  "matched": 2,
+  "unmatched": 0
+ },
+ "excluded_rounds": [
+  1,
+  2
+ ],
+ "excluded_passages": 729,
+ "code_commit": "35cc6a816a359dc2f2be7c220d0b8edee13d1f66",
+ "finished_at_utc": "2026-11-23T00:16:31+00:00"
+}

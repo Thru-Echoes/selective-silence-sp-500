@@ -1,0 +1,55 @@
+{
+ "company_id": "FRT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.federalrealty.com/sustainability/",
+   "https://www.federalrealty.com/about/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.federalrealty.com/sustainability-report-2025",
+    "title": "2025 Sustainability Report — newest available ([federalrealty.com](https://www.federalrealty.com/sustainability/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.federalrealty.com/sustainability-report-2024",
+    "title": "2024 Sustainability Report ([federalrealty.com](https://www.federalrealty.com/sustainability-report-2024?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.federalrealty.com/wp-content/uploads/2024/05/Federal-Realty-2023-Sustainability-Report.pdf?x89406=",
+    "title": "2023 Sustainability Report ([federalrealty.com](https://www.federalrealty.com/sustainability/))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.federalrealty.com/esg-report-2022",
+    "title": "2022 Environmental, Social, and Governance Report — online viewer ([issuu.com](https://issuu.com/federalrealty/docs/federal_realty_2022_esg_report?fr=sZDNiOTYwNTM0Njk))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://issuu.com/federalrealty/docs/2021_esg_report?fr=sZTQ5NjUwNTIzOTQ",
+    "title": "2021 Environmental, Social and Governance Report — online viewer ([ir.federalrealty.com](https://ir.federalrealty.com/news-releases/news-release-details/federal-realty-releases-2021-environmental-social-and-governance?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://issuu.com/federalrealty/docs/2020_corporate_responsibility_brochure?fr=sMmM4YjM3MzM3NTI",
+    "title": "2020 Corporate Responsibility Report — online viewer ([ir.federalrealty.com](https://ir.federalrealty.com/news-releases/news-release-details/federal-realty-investment-trusts-2020-corporate-responsibility?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.federalrealty.com/wp-content/uploads/2020/04/Federal-2019-Corporate-Responsibility-Report.pdf?x81170=",
+    "title": "2019 Corporate Responsibility Report — inaugural report ([federalrealty.com](https://www.federalrealty.com/wp-content/uploads/2020/04/Federal-2019-Corporate-Responsibility-Report.pdf?x81170=))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51154,
+  "output_tokens": 1838,
+  "web_search_calls": 8
+ },
+ "seconds": 38.4,
+ "error": "",
+ "at": "2026-11-19T06:23:31+00:00"
+}

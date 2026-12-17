@@ -1,0 +1,39 @@
+{
+ "company_id": "OTIS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.otis.com/our-company/responsibility-and-purpose"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.otis.com/documents/d/otis-2/esg-report-2021-ada",
+    "title": "2021 ESG Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.otis.com/documents/d/otis-2/otis-esg-report-2022",
+    "title": "2022 ESG Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.otis.com/documents/d/otis-2/otis-esg-report-2023",
+    "title": "2023 ESG Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.otis.com/documents/d/company/connect-and-thrive",
+    "title": "2025 Connect & Thrive Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 72013,
+  "output_tokens": 1801,
+  "web_search_calls": 11
+ },
+ "seconds": 58.5,
+ "error": "",
+ "at": "2026-11-19T16:58:25+00:00"
+}

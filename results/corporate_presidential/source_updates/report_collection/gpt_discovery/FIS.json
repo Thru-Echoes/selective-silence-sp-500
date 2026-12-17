@@ -1,0 +1,54 @@
+{
+ "company_id": "FIS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.fisglobal.com/global-sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2025-Global-Sustainability-Report.pdf",
+    "title": "2025 Global Sustainability Report ([fisglobal.com](https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2025-Global-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2024-global-sustainability-report.pdf",
+    "title": "2024 Global Sustainability Report ([fisglobal.com](https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2024-global-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/fis-2023esgreport-final.pdf",
+    "title": "2023 Global Sustainability Report ([fisglobal.com](https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/fis-2023esgreport-final.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2022-global-sustainability-report.pdf",
+    "title": "2022 Global Sustainability Report ([fisglobal.com](https://www.fisglobal.com/global-sustainability))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2021-fis-global-sustainability-report.pdf",
+    "title": "2021 Global Sustainability Report ([fisglobal.com](https://www.fisglobal.com/global-sustainability))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2020-fis-global-sustainability-report.pdf",
+    "title": "2020 Global Sustainability Report ([fisglobal.com](https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2020-fis-global-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2019-fis-global-sustainability-report.pdf",
+    "title": "2019 Global Sustainability Report ([fisglobal.com](https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2019-fis-global-sustainability-report.pdf?hash=a1c946a7f82db64aa543c60473e88399&sc_lang=en&utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33047,
+  "output_tokens": 1157,
+  "web_search_calls": 4
+ },
+ "seconds": 21.5,
+ "error": "",
+ "at": "2026-11-19T06:11:13+00:00"
+}

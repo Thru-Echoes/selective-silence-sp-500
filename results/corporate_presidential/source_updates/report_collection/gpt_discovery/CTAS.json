@@ -1,0 +1,54 @@
+{
+ "company_id": "CTAS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cintas.com/community-impact/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://www.cintas.com/docs/default-source/impact/fy26-community-impact-report.pdf?sfvrsn=39294a31_3",
+    "title": "Fiscal 2026 Cintas Community Impact Report — newest available; philanthropy-focused ([cintas.com](https://www.cintas.com/community-impact/news/2026/03/24/from-fundraising-to-first-response--how-cintas--commitment-to-heart-health-saved-a-life/))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.cintas.com/docs/default-source/impact/fy25-community-impact-report.pdf",
+    "title": "Fiscal 2025 Cintas Community Impact Report — philanthropy-focused ([cintas.com](https://www.cintas.com/docs/default-source/impact/fy25-community-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://docs.publicnow.com/viewDoc?filename=44063%5CEXT%5C94D6267F25116B31868728D030723BDB6962B1F2_ADF38C7AA693ABE71C9B9954323CD309522D14B0.PDF",
+    "title": "2024 Cintas Sustainability Report ([docs.publicnow.com](https://docs.publicnow.com/viewDoc?filename=44063%5CEXT%5C94D6267F25116B31868728D030723BDB6962B1F2_ADF38C7AA693ABE71C9B9954323CD309522D14B0.PDF&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://cintas.widen.net/view/pdf/nvi2tgy9ad/Cintas_2023_Sustainability_Report_011824.pdf?u=zfbcz7",
+    "title": "2023 Cintas Sustainability Report — company-linked PDF; automated access could not be verified ([cintas.com](https://www.cintas.com/about/newsroom/details/news/2024/01/24/cintas-corporation-provides-annual-update-on-key-safety-and-sustainability-business-initiatives/))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.cintas.com/pdf/Cintas_2022_ESGReport.pdf",
+    "title": "Cintas 2022 ESG Report ([cintas.com](https://www.cintas.com/pdf/Cintas_2022_ESGReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.cintas.com/pdf/Cintas_2021_ESGReport.pdf",
+    "title": "Cintas 2021 ESG Report ([cintas.com](https://www.cintas.com/pdf/Cintas_2021_ESGReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.cintas.com/docs/default-source/esg/2020-esg-report.pdf",
+    "title": "Cintas 2020 ESG Report ([cintas.com](https://www.cintas.com/docs/default-source/esg/2020-esg-report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50309,
+  "output_tokens": 1707,
+  "web_search_calls": 6
+ },
+ "seconds": 34.7,
+ "error": "",
+ "at": "2026-11-19T06:20:55+00:00"
+}

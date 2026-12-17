@@ -1,0 +1,60 @@
+{
+ "company_id": "BKR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.bakerhughes.com/company/reports-and-policies?page=6",
+   "https://www.bakerhughes.com/company/reports-and-policies?page=7"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://dam.bakerhughes.com/asset/f8a2afdb-8926-4aeb-9245-2597a7d95f2e/Sustainability-Report-2025-CSR.pdf",
+    "title": "2025 Corporate Sustainability Report ([dam.bakerhughes.com](https://dam.bakerhughes.com/asset/f8a2afdb-8926-4aeb-9245-2597a7d95f2e/Sustainability-Report-2025-CSR.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://dam.bakerhughes.com/m/3f62a36f0ed06459/original/Sustainability-Report-2024.pdf",
+    "title": "2024 Corporate Sustainability Report ([dam.bakerhughes.com](https://dam.bakerhughes.com/m/3f62a36f0ed06459/original/Sustainability-Report-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://dam.bakerhughes.com/m/642d3eeb585f4405/original/Sustainability-Report-2023.pdf",
+    "title": "2023 Corporate Sustainability Report ([dam.bakerhughes.com](https://dam.bakerhughes.com/m/642d3eeb585f4405/original/Sustainability-Report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://dam.bakerhughes.com/m/2e79d599222a619e/original/Corporate-Sustainability-Report-2022.pdf",
+    "title": "Corporate Sustainability Report 2022 ([dam.bakerhughes.com](https://dam.bakerhughes.com/m/2e79d599222a619e/original/Corporate-Sustainability-Report-2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://dam.bakerhughes.com/m/62a18e88ae7eef08/original/Baker-Hughes-CSR-Report-2021.pdf",
+    "title": "2021 Corporate Responsibility Report ([dam.bakerhughes.com](https://dam.bakerhughes.com/m/62a18e88ae7eef08/original/Baker-Hughes-CSR-Report-2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.bakerhughes.com/sites/bakerhughes/files/2021-06/baker-hughes-corporate-responsiblity-report-2020.pdf",
+    "title": "2020 Report on Corporate Responsibility ([bakerhughes.com](https://www.bakerhughes.com/sites/bakerhughes/files/2021-06/baker-hughes-corporate-responsiblity-report-2020.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.bakerhughes.com/sites/bakerhughes/files/2020-08/Baker%20Hughes%202019%20Corporate%20Responsibility%20Report.pdf",
+    "title": "2019 Report on Corporate Responsibility ([bakerhughes.com](https://www.bakerhughes.com/sites/bakerhughes/files/2020-08/Baker%20Hughes%202019%20Corporate%20Responsibility%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.bakerhughes.com/sites/bakerhughes/files/2020-08/BHGE%202018%20Corporate%20Responsibility%20Report.pdf",
+    "title": "2018 Corporate Responsibility Report ([bakerhughes.com](https://www.bakerhughes.com/sites/bakerhughes/files/2020-08/BHGE%202018%20Corporate%20Responsibility%20Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46782,
+  "output_tokens": 1602,
+  "web_search_calls": 6
+ },
+ "seconds": 31.7,
+ "error": "",
+ "at": "2026-11-19T06:33:10+00:00"
+}

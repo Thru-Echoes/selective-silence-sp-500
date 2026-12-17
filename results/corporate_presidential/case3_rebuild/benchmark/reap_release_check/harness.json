@@ -1,0 +1,68 @@
+{
+ "schema_version": "1.0",
+ "benchmark": {
+  "labels_identical": true,
+  "ari_with_committed": 1.0,
+  "k": 23,
+  "max_abs_coordinate_difference": 0.0,
+  "seconds": 54.9
+ },
+ "default_head": {
+  "inputs_match": true,
+  "max_abs_difference": {
+   "mse": 0.0,
+   "trustworthiness": 0.0,
+   "silhouette": 0.0,
+   "ari": 0.0,
+   "distance_correlation": 0.0
+  },
+  "seconds": 16.3,
+  "fold_means_now": {
+   "mse": 0.8547157406806946,
+   "trustworthiness": 0.7733813553395342,
+   "silhouette": 0.0006781858392059803,
+   "ari": 0.2596874095978611,
+   "distance_correlation": 0.8188927610048662
+  },
+  "fold_means_stored": {
+   "mse": 0.8547157406806946,
+   "trustworthiness": 0.7733813553395342,
+   "silhouette": 0.0006781858392059803,
+   "ari": 0.2596874095978611,
+   "distance_correlation": 0.8188927610048662
+  },
+  "stored_record": "reap:results/projection_head/korean_forest/set_A/oos_metrics.json",
+  "stored_commit": "cbdfdf784459428a3daf028fb8831c5ef0f87bfe"
+ },
+ "verdict": "reproduces",
+ "files_compared": {
+  "results/korean_forest/reap/set_A/consensus_labels.npy": "66aad4d4fa991fd489503d4e342cd3e8174bf1201d4388e510e4e96d91a29426",
+  "results/korean_forest/reap/set_A/consensus_embedding.npy": "6eaeb17dc6e8af5c6c90c73b331f005e11f1c2f384e994848b0a597b0ed7c513"
+ },
+ "reap_commit": "ebef80d422e0641ef204ff6c6c3385ed2be1e756",
+ "reap_branch": "main",
+ "research_commit": "c95f703b1cc3ff147b3fbc1c98096e85d5043304",
+ "reap_release": "v0.2.0",
+ "environment": {
+  "python": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "scikit-learn": "1.8.0",
+  "sentence-transformers": "5.4.0",
+  "torch": "2.11.0",
+  "openai": "2.31.0",
+  "pydantic": "2.12.5",
+  "umap-learn": "0.5.12",
+  "numba": "0.65.0",
+  "pynndescent": "0.6.0",
+  "scipy": "1.17.1",
+  "hdbscan": "0.8.42",
+  "bertopic": "0.17.4",
+  "tensorflow": "2.21.0",
+  "gensim": "4.4.0",
+  "blas": "accelerate unknown"
+ },
+ "created_at_utc": "2026-11-26T01:16:30+00:00",
+ "script": "scripts/check_case3_reap_release.py"
+}

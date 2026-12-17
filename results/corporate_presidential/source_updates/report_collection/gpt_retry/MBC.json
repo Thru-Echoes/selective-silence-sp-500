@@ -1,0 +1,24 @@
+{
+ "company_id": "MBC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://masterbrand.com/about-us/csr/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://s201.q4cdn.com/943623151/files/doc_downloads/2023/06/2023_MasterBrand_ESG_Report_32.pdf",
+    "title": "2022 ESG Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 37933,
+  "output_tokens": 567,
+  "web_search_calls": 4
+ },
+ "seconds": 16.0,
+ "error": "",
+ "at": "2026-11-19T10:35:33+00:00"
+}

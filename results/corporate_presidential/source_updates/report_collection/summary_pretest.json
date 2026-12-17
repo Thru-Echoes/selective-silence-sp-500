@@ -1,0 +1,98 @@
+{
+  "companies": 6,
+  "companies_with_at_least": {
+    "1": 5,
+    "3": 4,
+    "6": 4,
+    "8": 0,
+    "10": 0
+  },
+  "company_years_covered": 27,
+  "accepted_reports_in_range": 33,
+  "by_reporting_year": {
+    "2015": 0,
+    "2016": 2,
+    "2017": 0,
+    "2018": 3,
+    "2019": 4,
+    "2020": 4,
+    "2021": 3,
+    "2022": 3,
+    "2023": 3,
+    "2024": 3,
+    "2025": 2
+  },
+  "by_method": {
+    "gpt_search": {
+      "pdf_links": 35,
+      "fetched": 30,
+      "accepted": 26
+    },
+    "page_harvest": {
+      "pdf_links": 47,
+      "fetched": 47,
+      "accepted": 25
+    },
+    "gpt_retry": {
+      "pdf_links": 12,
+      "fetched": 6,
+      "accepted": 1
+    },
+    "year_probe": {
+      "pdf_links": 3,
+      "fetched": 3,
+      "accepted": 0
+    }
+  },
+  "company_years_by_method": {
+    "gpt_retry": 1,
+    "gpt_search": 24,
+    "page_harvest": 20
+  },
+  "company_years_only_this_method": {
+    "gpt_retry": 1,
+    "gpt_search": 6,
+    "page_harvest": 2
+  },
+  "model_calls": {
+    "discover": {
+      "calls": 6,
+      "failed": 0,
+      "input_tokens": 350151,
+      "output_tokens": 10975,
+      "web_search_calls": 46,
+      "seconds": 251.2,
+      "token_cost_usd": 0.41
+    },
+    "retry": {
+      "calls": 6,
+      "failed": 0,
+      "input_tokens": 456516,
+      "output_tokens": 16589,
+      "web_search_calls": 66,
+      "seconds": 389.1,
+      "token_cost_usd": 1.08
+    },
+    "verify": {
+      "calls": 49,
+      "failed": 0,
+      "input_tokens": 139071,
+      "output_tokens": 6223,
+      "web_search_calls": 0,
+      "seconds": 146.0,
+      "token_cost_usd": 0.17
+    }
+  },
+  "estimated_token_cost_usd": 1.65,
+  "price_note": "token cost at listed prices per million tokens (gpt-6.1-terra 1 in / 5 out; gpt-6.1-sol and gpt-6.2-sol 2 in / 10 out, the latter assumed); web-search fees excluded",
+  "fetch_status": {
+    "ok": 61,
+    "blocked_by_robots": 4,
+    "not_pdf": 2,
+    "http_error": 3
+  },
+  "fetch_via": {
+    "live": 57,
+    "wayback": 4
+  }
+}

@@ -1,0 +1,34 @@
+{
+ "company_id": "WM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://sustainability.wm.com/sustainability-disclosures/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.wm.com/sustainability/pdfs/2016SustainabilityReport_WM.pdf",
+    "title": "2016 Sustainability Report: Leading Change — generally reports 2015 data. ([wm.com](https://www.wm.com/sustainability/pdfs/2016SustainabilityReport_WM.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.wm.com/sustainability/pdfs/2016SustainabilityReport_WM.pdf",
+    "title": "2016 Sustainability Report: Leading Change — named for 2016, but generally reports 2015 data. ([wm.com](https://www.wm.com/sustainability/pdfs/2016SustainabilityReport_WM.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.wm.com/sustainability/pdfs/WasteManagement_SustainabilityReport_2018.pdf",
+    "title": "2018 Sustainability Report: Driving Change — generally reports 2017 data. ([wm.com](https://www.wm.com/sustainability/pdfs/WasteManagement_SustainabilityReport_2018.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 60487,
+  "output_tokens": 2411,
+  "web_search_calls": 9
+ },
+ "seconds": 61.5,
+ "error": "",
+ "at": "2026-11-19T17:00:09+00:00"
+}

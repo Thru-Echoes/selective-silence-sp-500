@@ -1,0 +1,30 @@
+{
+ "company_id": "AVY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.averydennison.com/en/home/company/reports.html",
+   "https://esg.averydennison.com/en/home/reports-and-downloads.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://label.averydennison.com/content/dam/avery_dennison/corporate/global/english/documents/sustainability/AveryDennison_SustainabilityReport_2017_f.pdf",
+    "title": "Avery Dennison 2014–2016 Sustainability Report ([label.averydennison.com](https://label.averydennison.com/content/dam/avery_dennison/corporate/global/english/documents/sustainability/AveryDennison_SustainabilityReport_2017_f.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/AD_2021_IntegratedSustainability_Annual-Reports_2022_ProxyStatement.pdf",
+    "title": "2021 Integrated Sustainability and Annual Reports; 2022 Proxy Statement ([averydennison.com](https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/AD_2021_IntegratedSustainability_Annual-Reports_2022_ProxyStatement.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 34357,
+  "output_tokens": 1069,
+  "web_search_calls": 4
+ },
+ "seconds": 28.3,
+ "error": "",
+ "at": "2026-11-19T17:03:23+00:00"
+}

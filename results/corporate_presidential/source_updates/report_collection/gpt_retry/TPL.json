@@ -1,0 +1,22 @@
+{
+ "company_id": "TPL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.texaspacific.com/esg/about-tpl",
+    "title": "2025 Sustainability Website Disclosures ([texaspacific.com](https://www.texaspacific.com/esg/about-tpl?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30343,
+  "output_tokens": 792,
+  "web_search_calls": 4
+ },
+ "seconds": 18.7,
+ "error": "",
+ "at": "2026-11-19T10:33:48+00:00"
+}

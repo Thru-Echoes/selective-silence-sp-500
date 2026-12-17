@@ -1,0 +1,74 @@
+{
+ "company_id": "XRAY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.dentsplysirona.com/en-us/why-ds/esg-disclosure.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.dentsplysirona.com/content/dam/master/corporate/merchandise/documents/CORP-document-2025-sustainability-report.pdf",
+    "title": "Sustainability Report 2025 — newest available ([dentsplysirona.com](https://www.dentsplysirona.com/en-us/why-ds/esg-disclosure.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.dentsplysirona.com/content/dam/master/corporate/merchandise/documents/CORP-document-2024-sustainability-report.pdf",
+    "title": "Sustainability Report 2024 ([dentsplysirona.com](https://www.dentsplysirona.com/content/dam/master/corporate/merchandise/documents/CORP-document-2024-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.dentsplysirona.com/content/dam/master/corporate/communications/corporate-social-responsibility/CORP-document-2023-sustainability-report-EN.pdf.coredownload.pdf",
+    "title": "Sustainability Report 2023 ([dentsplysirona.com](https://www.dentsplysirona.com/content/dam/master/corporate/communications/corporate-social-responsibility/CORP-document-2023-sustainability-report-EN.pdf.coredownload.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.dentsplysirona.com/content/dam/master/corporate/merchandise/documents/CORP-document-2022-sustainability-report-EN.pdf.coredownload.pdf",
+    "title": "Sustainability Report 2022 ([dentsplysirona.com](https://www.dentsplysirona.com/content/dam/master/corporate/merchandise/documents/CORP-document-2022-sustainability-report-EN.pdf.coredownload.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.dentsplysirona.com/content/dam/master/corporate/merchandise/documents/CORP-document-2021-sustainability-report-EN.pdf.coredownload.pdf",
+    "title": "Sustainability Report 2021 ([dentsplysirona.com](https://www.dentsplysirona.com/content/dam/master/corporate/merchandise/documents/CORP-document-2021-sustainability-report-EN.pdf.coredownload.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.dentsplysirona.com/content/dam/master/corporate/communications/corporate-social-responsibility/CORP-Report-Sustainability-2020.pdf.coredownload.pdf",
+    "title": "Sustainability Report 2020 ([dentsplysirona.com](https://www.dentsplysirona.com/en-us/why-ds/esg-disclosure.html))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.dentsplysirona.com/content/dam/master/corporate/communications/corporate-social-responsibility/CORP-document-CSR-report-2019-EN.pdf.coredownload.pdf",
+    "title": "Corporate Social Responsibility Report 2019 ([dentsplysirona.com](https://www.dentsplysirona.com/content/dam/master/corporate/communications/corporate-social-responsibility/CORP-document-CSR-report-2019-EN.pdf.coredownload.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.dentsplysirona.com/content/dam/master/corporate/communications/corporate-social-responsibility/CORP-document-CSR-report-2018-EN.pdf.coredownload.pdf",
+    "title": "Corporate Social Responsibility Platform: 2018 Report ([dentsplysirona.com](https://www.dentsplysirona.com/content/dam/master/corporate/communications/corporate-social-responsibility/CORP-document-CSR-report-2018-EN.pdf.coredownload.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.dentsplysirona.com/content/dam/master/corporate/communications/corporate-social-responsibility/CORP-document-CSR-report-2017-EN.pdf.coredownload.pdf",
+    "title": "2017 Annual Report & Corporate Social Responsibility Platform ([dentsplysirona.com](https://www.dentsplysirona.com/content/dam/master/corporate/communications/corporate-social-responsibility/CORP-document-CSR-report-2017-EN.pdf.coredownload.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.dentsplysirona.com/content/dam/master/corporate/communications/corporate-social-responsibility/CORP-document-CSR-report-2016-EN.pdf",
+    "title": "Corporate Social Responsibility Platform: 2016 Report ([dentsplysirona.com](https://www.dentsplysirona.com/content/dam/master/corporate/communications/corporate-social-responsibility/CORP-document-CSR-report-2016-EN.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.dentsply.com/content/dam/dentsply/web/corporate/en/ComplianceEthics/CSR_2015_Final.pdf",
+    "title": "CSR Platform: DENTSPLY International 2015 Report ([dentsply.com](https://www.dentsply.com/content/dam/dentsply/web/corporate/en/ComplianceEthics/CSR_2015_Final.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46296,
+  "output_tokens": 2153,
+  "web_search_calls": 6
+ },
+ "seconds": 43.1,
+ "error": "",
+ "at": "2026-11-19T06:04:23+00:00"
+}

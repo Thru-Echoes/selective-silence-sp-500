@@ -1,0 +1,64 @@
+{
+ "company_id": "NLSN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.nielsen.com/about-us/responsibility-and-sustainability/report/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://microsites.nielsen.com/globalresponsibilityreport/wp-content/uploads/sites/12/2020/04/Nielsen-Global-Responsibility-Report-published-May-2016.pdf",
+    "title": "Nielsen Global Responsibility Report, published 2016"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://beta.nielsen.com/wp-content/uploads/sites/2/2023/01/Nielsen-Global-Responsibility-Report-published-June-2018.pdf",
+    "title": "Nielsen Global Responsibility Report, covering 2016–2017"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://beta.nielsen.com/wp-content/uploads/sites/2/2023/01/Nielsen-Global-Responsibility-Report-published-June-2018.pdf",
+    "title": "Nielsen Global Responsibility Report, covering 2016–2017"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.nielsen.com/wp-content/uploads/sites/2/2023/01/Nielsen-global-responsibility-report-2020.pdf",
+    "title": "Nielsen Global Responsibility Report, covering 2018–2019"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.nielsen.com/wp-content/uploads/sites/2/2023/01/Nielsen-global-responsibility-report-2020.pdf",
+    "title": "Nielsen Global Responsibility Report, covering 2018–2019"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://beta.nielsen.com/wp-content/uploads/sites/2/2023/07/2022-environmental-social-and-governance-esg-report.pdf",
+    "title": "2022 Environmental, Social and Governance Report, inclusive of 2021 data"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://beta.nielsen.com/wp-content/uploads/sites/2/2022/09/2023-environmental-social-governance-esg-report.pdf",
+    "title": "2023 Environmental, Social and Governance Report, inclusive of 2022 data"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.nielsen.com/wp-content/uploads/sites/2/2025/08/2025-responsibility-and-sustainability-update.pdf",
+    "title": "2025 Responsibility & Sustainability Report, inclusive of 2024 data"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.nielsen.com/wp-content/uploads/sites/2/2026/08/2026-Responsibility-and-Sustainability-Report.pdf",
+    "title": "2026 Responsibility & Sustainability Report, inclusive of 2025 data"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 76041,
+  "output_tokens": 2948,
+  "web_search_calls": 11
+ },
+ "seconds": 65.3,
+ "error": "",
+ "at": "2026-11-19T10:18:04+00:00"
+}

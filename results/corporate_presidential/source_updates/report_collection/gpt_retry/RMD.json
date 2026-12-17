@@ -1,0 +1,22 @@
+{
+ "company_id": "RMD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://media.resmed.com/20220215203706/resmed-bids-esg-report.pdf",
+    "title": "Sustainability Report — fiscal years 2017–2019, published June 2020 ([media.resmed.com](https://media.resmed.com/20220215203706/resmed-bids-esg-report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 71872,
+  "output_tokens": 2321,
+  "web_search_calls": 9
+ },
+ "seconds": 57.3,
+ "error": "",
+ "at": "2026-11-19T10:27:44+00:00"
+}

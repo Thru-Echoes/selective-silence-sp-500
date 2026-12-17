@@ -1,0 +1,29 @@
+{
+ "company_id": "UNP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.up.com/investors/sustainability/sustainability-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.up.com/content/dam/upcom/migration/uprr/corprel/documents/up-pdf-nativedocs/pdf-up-2022-bar.pdf",
+    "title": "2022 Building America Report ([up.com](https://www.up.com/content/dam/upcom/migration/uprr/corprel/documents/up-pdf-nativedocs/pdf-up-2022-bar.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://v0g.prod-e.web.apps.uprr.com/content/dam/upcom/migration/uprr/corprel/documents/up-pdf-nativedocs/pdf-up-2023-build-america-rpt.pdf",
+    "title": "2023 Building America Report ([v0g.prod-e.web.apps.uprr.com](https://v0g.prod-e.web.apps.uprr.com/content/dam/upcom/migration/uprr/corprel/documents/up-pdf-nativedocs/pdf-up-2023-build-america-rpt.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 78764,
+  "output_tokens": 2811,
+  "web_search_calls": 16
+ },
+ "seconds": 71.7,
+ "error": "",
+ "at": "2026-11-19T10:29:38+00:00"
+}

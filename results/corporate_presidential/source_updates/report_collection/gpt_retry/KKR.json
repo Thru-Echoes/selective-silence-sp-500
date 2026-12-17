@@ -1,0 +1,29 @@
+{
+ "company_id": "KKR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.kkr.com/approach/sustainability/resource-center"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.kkr.com/content/dam/kkr/sustainability/pdf/2016-esg-and-citizenship-update.pdf",
+    "title": "Global Challenges. Global Solutions.: 2016 ESG and Citizenship Update"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.kkr.com/content/dam/kkr/sustainability/pdf/climate-action-report-tcfd-november-2021.pdf",
+    "title": "KKR Climate Action Report Aligned with the Recommendations of the TCFD"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54837,
+  "output_tokens": 1556,
+  "web_search_calls": 7
+ },
+ "seconds": 37.9,
+ "error": "",
+ "at": "2026-11-19T10:25:50+00:00"
+}

@@ -1,0 +1,74 @@
+{
+ "company_id": "HLT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://travelwithpurpose.hilton.com/our-reporting/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://ir.hilton.com/_assets/_1b8c7eb4404e1b898e80b7925c80837e/hilton/db/3586/34507/file/2025-Travel-with-Purpose-Report.pdf",
+    "title": "2025 Travel with Purpose Report — newest available ([ir.hilton.com](https://ir.hilton.com/governance/governance-documents))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://travelwithpurpose.hilton.com/wp-content/uploads/sites/4/2025/06/2024-TwP-Report.pdf",
+    "title": "2024 Travel with Purpose Report ([travelwithpurpose.hilton.com](https://travelwithpurpose.hilton.com/wp-content/uploads/sites/4/2025/06/2024-TwP-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://travelwithpurpose.hilton.com/wp-content/uploads/sites/4/2024/05/2023-Travel-with-Purpose-Report-ADA-final.pdf",
+    "title": "2023 Travel with Purpose Report ([travelwithpurpose.hilton.com](https://travelwithpurpose.hilton.com/wp-content/uploads/sites/4/2024/05/2023-Travel-with-Purpose-Report-ADA-final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://travelwithpurpose.hilton.com/wp-content/uploads/sites/4/2023/04/Hilton-2022-Environmental-Social-and-Governance-Report.pdf",
+    "title": "2022 Environmental, Social and Governance Report ([travelwithpurpose.hilton.com](https://travelwithpurpose.hilton.com/wp-content/uploads/sites/4/2023/04/Hilton-2022-Environmental-Social-and-Governance-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://esg.hilton.com/wp-content/uploads/sites/3/2022/06/2021-ESG-Report.pdf",
+    "title": "2021 Environmental, Social and Governance Report ([esg.hilton.com](https://esg.hilton.com/wp-content/uploads/sites/3/2022/06/2021-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://cr.hilton.com/wp-content/uploads/2021/04/Hilton-2020-ESG-Report.pdf",
+    "title": "2020 Environmental, Social and Governance Report ([cr.hilton.com](https://cr.hilton.com/wp-content/uploads/2021/04/Hilton-2020-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://cr.hilton.com/wp-content/uploads/2020/04/Hilton-2019-CR-Report.pdf",
+    "title": "2019 Corporate Responsibility Report ([esg.hilton.com](https://esg.hilton.com/wp-content/uploads/sites/3/2021/02/hilton-2020-cdp-climate-change-questionnaire.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://cr.hilton.com/wp-content/uploads/2019/05/Hilton-Corporate-Responsibility-2018.pdf",
+    "title": "2018 Corporate Responsibility Report ([cr.hilton.com](https://cr.hilton.com/wp-content/uploads/2019/05/Hilton-Corporate-Responsibility-2018.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://esg.hilton.com/wp-content/uploads/sites/3/2018/05/Hilton-Corporate-Responsibility-2017-1-1.pdf",
+    "title": "2017 Corporate Responsibility Report ([esg.hilton.com](https://esg.hilton.com/wp-content/uploads/sites/3/2018/05/Hilton-Corporate-Responsibility-2017-1-1.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://cr.hilton.com/wp-content/uploads/2018/03/Hilton-Corporate-Responsibility-2016-1.pdf",
+    "title": "2016 Corporate Responsibility Report — states metrics cover January 2015 to October 2016, though its stated reporting period differs ([cr.hilton.com](https://cr.hilton.com/wp-content/uploads/2018/03/Hilton-Corporate-Responsibility-2016-1.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://doczz.net/doc/7652921/travel-with-purpose",
+    "title": "2015 Corporate Responsibility Report — third-party HTML copy; covers January 2014 to October 2015 ([doczz.net](https://doczz.net/doc/7652921/travel-with-purpose))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 65666,
+  "output_tokens": 2729,
+  "web_search_calls": 8
+ },
+ "seconds": 56.4,
+ "error": "",
+ "at": "2026-11-19T06:40:14+00:00"
+}

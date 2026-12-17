@@ -1,0 +1,16 @@
+{
+  "record_format": "source-census-record/1.0",
+  "status": "EXPLORATORY",
+  "script": "scripts/pilot_report_discovery.py",
+  "code": {
+    "commit": "afd8a6d51e5f5c3c69aab89508068ca676d0a678"
+  },
+  "created_at": "2026-11-19T03:54:48+00:00",
+  "settings": {
+    "n": 20,
+    "seed": 20261160,
+    "delay_seconds": 2.0,
+    "years_tried": "2014-2024"
+  },
+  "note": "Years with an archived PDF in the same folder or under the same file name; candidates, not verified reports."
+}

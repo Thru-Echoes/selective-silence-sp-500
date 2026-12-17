@@ -1,0 +1,49 @@
+{
+ "company_id": "VRTX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.vrtx.com/responsibility/reports-position-statements-and-programs/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.vrtx.com/sites/default/files/2025_Vertex_Corporate_Responsibility_Report.pdf",
+    "title": "2025 Corporate Responsibility Report ([vrtx.com](https://www.vrtx.com/sites/default/files/2025_Vertex_Corporate_Responsibility_Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.vrtx.com/sites/global/files/2024_Vertex_Corporate_Responsibility_Report.pdf",
+    "title": "2024 Corporate Responsibility Report ([vrtx.com](https://www.vrtx.com/sites/global/files/2024_Vertex_Corporate_Responsibility_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.vrtx.com/sites/en-us/files/2023_Vertex_Corporate_Responsibility_Report.pdf",
+    "title": "2023 Corporate Responsibility Report ([vrtx.com](https://www.vrtx.com/sites/en-us/files/2023_Vertex_Corporate_Responsibility_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.vrtx.com/sites/en-au/files/2022_Vertex_Corporate_Responsibility_Report.pdf",
+    "title": "2022 Corporate Responsibility Report ([vrtx.com](https://www.vrtx.com/sites/en-au/files/2022_Vertex_Corporate_Responsibility_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.sustainabilityreports.com/vertex-pharmaceuticals/2021/corporate-responsibility-report",
+    "title": "2021 Corporate Responsibility Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/vertex-pharmaceuticals/2021/corporate-responsibility-report))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.readkong.com/page/2020-corporate-responsibility-report-vertex-1887840",
+    "title": "2020 Corporate Responsibility Report — third-party HTML copy ([readkong.com](https://www.readkong.com/page/2020-corporate-responsibility-report-vertex-1887840))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 67509,
+  "output_tokens": 2240,
+  "web_search_calls": 10
+ },
+ "seconds": 54.9,
+ "error": "",
+ "at": "2026-11-19T06:09:58+00:00"
+}

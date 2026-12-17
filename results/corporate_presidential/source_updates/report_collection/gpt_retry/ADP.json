@@ -1,0 +1,34 @@
+{
+ "company_id": "ADP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.adp.com/csr/our-csr-report/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://www.adp.com/-/media/USA-2015/About%20ADP/Corporate%20Social%20Responsibility/ADP%20Corporate%20Social%20Responsibility%20Report_February%202018.ashx?hash=009E37F1033D5E6EE17D67AFB5458436A06BED39&la=en",
+    "title": "Corporate Social Responsibility Report, issued February 2018"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://web.archive.org/web/20220415131513/https://sustainability.adp.com/pdf/ADP-2021-Corporate-Responsibility-Report.pdf",
+    "title": "Creating a Sustainable Future: Global Corporate Social Responsibility Report, issued March 2022"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://investors.adp.com/files/doc_downloads/2024/05/23/adp-2023-corporate-responsibility-report.pdf",
+    "title": "The Power of People: Global Corporate Social Responsibility Report, issued May 2024"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 77505,
+  "output_tokens": 2587,
+  "web_search_calls": 13
+ },
+ "seconds": 79.2,
+ "error": "",
+ "at": "2026-11-19T17:02:55+00:00"
+}

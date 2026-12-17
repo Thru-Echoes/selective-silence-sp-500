@@ -1,0 +1,54 @@
+{
+ "company_id": "TROW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.troweprice.com/en/us/about-us/esg/corporate-sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/sustainability-report.pdf",
+    "title": "2025 Sustainability Report — newest available ([troweprice.com](https://www.troweprice.com/en/us/press/2026/press-release--t--rowe-price-releases-2025-sustainability-report))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/2024-sustainability-report.pdf",
+    "title": "2024 Sustainability Report ([troweprice.com](https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/2024-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/2023-sustainability-report.pdf",
+    "title": "2023 Sustainability Report ([troweprice.com](https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/2023-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/2022-esg-corporate-annual-report.pdf",
+    "title": "2022 ESG Corporate Annual Report ([troweprice.com](https://www.troweprice.com/content/dam/trowecorp/Pdfs/esg/2022-esg-corporate-annual-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/10575/2022/RNS/10575_rns_2022-09-21_1610174a-773f-4c0f-84bf-d258b3401e5b.pdf",
+    "title": "2021 ESG Corporate Annual Report — third-party PDF copy ([financialfilings.com](https://financialfilings.com/filings/trowe-price-associates-inc/environmental-social-information/2022/74271485/))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.troweprice.com/content/dam/trowecorp/Pdfs/TRowe_SR2020_06-30-2113.pdf",
+    "title": "2020 Sustainability Report: A Resolve to Reach Higher ([troweprice.com](https://www.troweprice.com/content/dam/trowecorp/Pdfs/TRowe_SR2020_06-30-2113.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.troweprice.com/content/dam/trowecorp/Pdfs/TRP_2016%20CSR%20Report.pdf",
+    "title": "2016 Corporate Social Responsibility Report — company-hosted copy contains draft placeholders ([troweprice.com](https://www.troweprice.com/content/dam/trowecorp/Pdfs/TRP_2016%20CSR%20Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 104759,
+  "output_tokens": 3089,
+  "web_search_calls": 17
+ },
+ "seconds": 79.8,
+ "error": "",
+ "at": "2026-11-19T06:06:14+00:00"
+}

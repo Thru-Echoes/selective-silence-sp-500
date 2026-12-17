@@ -1,0 +1,44 @@
+{
+ "company_id": "TER",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.teradyne.com/company/corporate-responsibility/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.teradyne.com/wp-content/uploads/2026/11/Teradyne-2026-CRR-Report.pdf",
+    "title": "2026 Corporate Responsibility Report — newest available; covers FY 2025. ([teradyne.com](https://www.teradyne.com/company/corporate-responsibility/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.teradyne.com/wp-content/uploads/2025/09/Teradyne-CSR-Report-2025.pdf",
+    "title": "2025 Corporate Social Responsibility Report — primarily 2024 data. ([finnhub.io](https://finnhub.io/api/news?id=62f3bbf543c676416c904698fb1672abb7f917621c1f3b59124afc8280378dab&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.teradyne.com/wp-content/uploads/2024/10/Teradyne-CSR-Report-2024.pdf",
+    "title": "2024 Corporate Social Responsibility Report — includes 2023 metrics. ([universal-robots.com](https://www.universal-robots.com/media/1832816/global-compliance-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.teradyne.com/wp-content/uploads/2023/12/Teradyne-CSR-Report-2023.pdf",
+    "title": "2023 Corporate Social Responsibility Report — primarily 2022 data. ([internext.espm.br](https://internext.espm.br/internext/article/view/820?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.teradyne.com/wp-content/uploads/2022/12/Teradyne-2022-CSR-Report.pdf",
+    "title": "2022 Corporate Social Responsibility Report — primarily 2021 data. ([teradyne.com](https://www.teradyne.com/2023/05/22/teradynes-sustainability-journey-mitigating-emissions-reducing-waste-and-driving-positive-change-part-1/))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 71489,
+  "output_tokens": 2157,
+  "web_search_calls": 8
+ },
+ "seconds": 53.3,
+ "error": "",
+ "at": "2026-11-19T06:47:52+00:00"
+}

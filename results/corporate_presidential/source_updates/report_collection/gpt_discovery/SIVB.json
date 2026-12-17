@@ -1,0 +1,44 @@
+{
+ "company_id": "SIVB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.svb.com/about-us/living-our-values"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.sustainabilityreports.com/svb-financial-group/2021/environmental-social-and-governance-report",
+    "title": "Environmental, Social and Governance Report 2022 — covers 2021; newest report found. Third-party download page; the original company PDF now redirects. ([ir.svb.com](https://ir.svb.com/news-and-research/news/news-details/2022/SVB-Releases-2022-Environmental-Social-and-Governance-ESG-Report/default.aspx))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.svb.com/globalassets/library/uploadedfiles/svb-corporate-responsibility-report-2021.pdf",
+    "title": "Corporate Responsibility Report 2021 — covers fiscal 2020, with some 2021 updates. Legacy company PDF may redirect. ([svb.com](https://www.svb.com/globalassets/library/uploadedfiles/svb-corporate-responsibility-report-2021.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.sustainabilityreports.com/svb-financial-group/2019/corporate-responsibility-report",
+    "title": "Corporate Responsibility Report 2019 — a mixed-period snapshot including 2018 results and 2019 updates. Third-party download page. ([sustainabilityreports.com](https://www.sustainabilityreports.com/svb-financial-group/2019/corporate-responsibility-report))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.svb.com/globalassets/library/uploadedfiles/content/svb-corporate-responsibility-report-2018.pdf",
+    "title": "Corporate Responsibility Report 2018 — a mixed-period snapshot including 2017 results and 2018 updates. ([svb.com](https://www.svb.com/globalassets/library/uploadedfiles/content/svb-corporate-responsibility-report-2018.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sustainabilityreports.com/svb-financial-group/2016/corporate-responsibility-report",
+    "title": "Corporate Responsibility Report 2016 — third-party download page. ([sustainabilityreports.com](https://www.sustainabilityreports.com/svb-financial-group/2016/corporate-responsibility-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50995,
+  "output_tokens": 2177,
+  "web_search_calls": 6
+ },
+ "seconds": 43.3,
+ "error": "",
+ "at": "2026-11-19T06:46:16+00:00"
+}

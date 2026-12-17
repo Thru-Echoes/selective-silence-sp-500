@@ -1,0 +1,44 @@
+{
+ "company_id": "PARA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://cms-corp.paramount.com/about/sustainability/reporting-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://cms-corp.paramount.com/files/documents/Paramount_ESG_Report_2023-2024.pdf",
+    "title": "Paramount 2023–2024 ESG Report — newest report found; primarily covers 2023. ([cms-corp.paramount.com](https://cms-corp.paramount.com/about/sustainability/reporting-archive))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.paramount.com/sites/g/files/dxjhpe356/files/2023-12/Paramount_ESG_Report_2023.pdf",
+    "title": "Paramount 2022–2023 ESG Report — primarily covers 2022. ([paramount.com](https://www.paramount.com/sites/g/files/dxjhpe356/files/2023-12/Paramount_ESG_Report_2023.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.paramount.com/files/documents/Paramount_ESG-report-2021-2022.pdf",
+    "title": "Paramount 2021–2022 ESG Report — primarily covers 2021. ([paramount.com](https://www.paramount.com/files/documents/Paramount_ESG-report-2021-2022.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.paramount.com/sites/g/files/dxjhpe356/files/2024-01/ViacomCBS-Social-Impact-Review.pdf",
+    "title": "ViacomCBS 2020 Social Impact Review: 2020 in Focus. ([paramount.com](https://www.paramount.com/sites/g/files/dxjhpe356/files/2024-01/ViacomCBS-Social-Impact-Review.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.paramount.com/sites/g/files/dxjhpe356/files/2023-12/Paramount_ESG_Report_2019-2020.pdf",
+    "title": "ViacomCBS ESG Report 2019–2020 — primarily covers 2019. ([viacomcbs.com](https://www.viacomcbs.com/files/documents/ViacomCBS_ESG_Report_2019_2020-1.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54950,
+  "output_tokens": 1606,
+  "web_search_calls": 6
+ },
+ "seconds": 37.2,
+ "error": "",
+ "at": "2026-11-19T05:55:59+00:00"
+}

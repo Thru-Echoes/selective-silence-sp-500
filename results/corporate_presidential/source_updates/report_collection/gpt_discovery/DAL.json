@@ -1,0 +1,75 @@
+{
+ "company_id": "DAL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.delta.com/global/en/about-delta/diversity",
+   "https://es.delta.com/content/www/en_US/about-delta/corporate-responsibility/responsibility.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://esghub.delta.com/content/dam/esg/2025/pdf/Delta-Difference-2025-Report.pdf",
+    "title": "2025 Delta Difference Report ([esghub.delta.com](https://esghub.delta.com/content/dam/esg/2025/pdf/Delta-Difference-2025-Report.pdf?_sp=9d904c2c-5c59-456f-abb6-795bdcc86dee&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://esghub.delta.com/content/dam/esg/2024/pdf/Delta-Difference-2024-Report.pdf",
+    "title": "2024 Delta Difference Report ([delta.com](https://www.delta.com/global/en/about-delta/diversity))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://esghub.delta.com/content/dam/esg/2023/pdf/Delta-2023-ESG-Report.pdf",
+    "title": "2023 ESG Report ([esghub.delta.com](https://esghub.delta.com/content/dam/esg/2023/pdf/Delta-2023-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://news.delta.com/sites/default/files/2023-04/delta_esgreport2022_0.pdf",
+    "title": "2022 ESG Report ([news.delta.com](https://news.delta.com/sites/default/files/2023-04/delta_esgreport2022_0.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://content.delta.com/content/dam/delta-www/about-delta/corporate-responsibility/2021-esg-report.pdf",
+    "title": "2021 ESG Report ([content.delta.com](https://content.delta.com/content/dam/delta-www/about-delta/corporate-responsibility/2021-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.delta.com/content/dam/delta-www/about-delta/corporate-responsibility/2020-esg-report.pdf",
+    "title": "2020 ESG Report ([doi.org](https://doi.org/10.1038/s41467-025-62970-w?urlappend=%3Futm_source%3Dresearchgate.net%26utm_medium%3Darticle&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.delta.com/content/dam/delta-www/pdfs/crr-2019.pdf",
+    "title": "2019 Corporate Responsibility Report ([delta.com](https://www.delta.com/content/dam/delta-www/pdfs/crr-2019.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.corporatereport.com/delta/2018/crr/Delta_2018_CRR.pdf",
+    "title": "2018 Corporate Responsibility Report ([corporatereport.com](https://www.corporatereport.com/delta/2018/crr/))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.corporatereport.com/delta/2017/crr/Delta_2017_CRR.pdf",
+    "title": "2017 Corporate Responsibility Report ([corporatereport.com](https://www.corporatereport.com/delta/2017/crr/Delta_2017_CRR.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.corporatereport.com/delta/2016/csr/Delta_2016_CSR.pdf",
+    "title": "2016 Corporate Responsibility Report ([corporatereport.com](https://www.corporatereport.com/delta/2016/csr/Delta_2016_CSR.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://content.delta.com/content/dam/delta-www/about-delta/corporate-responsibility/2015DeltaAirLines_CorporateResponsibilityReport.pdf",
+    "title": "2015 Corporate Responsibility Report ([content.delta.com](https://content.delta.com/content/dam/delta-www/about-delta/corporate-responsibility/2015DeltaAirLines_CorporateResponsibilityReport.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50083,
+  "output_tokens": 1656,
+  "web_search_calls": 6
+ },
+ "seconds": 31.3,
+ "error": "",
+ "at": "2026-11-19T07:20:34+00:00"
+}

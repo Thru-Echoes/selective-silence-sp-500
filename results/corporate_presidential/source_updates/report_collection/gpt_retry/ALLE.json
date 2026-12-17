@@ -1,0 +1,22 @@
+{
+ "company_id": "ALLE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://www.allegion.com/content/dam/allegion-corp/migration/esg/Allegion%20Sustainability%20Update%20-%20August%202024.pdf",
+    "title": "Sustainability Update (published August 2024)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42581,
+  "output_tokens": 1172,
+  "web_search_calls": 5
+ },
+ "seconds": 35.0,
+ "error": "",
+ "at": "2026-11-19T17:04:16+00:00"
+}

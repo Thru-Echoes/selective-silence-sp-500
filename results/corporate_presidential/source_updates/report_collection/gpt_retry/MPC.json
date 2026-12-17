@@ -1,0 +1,34 @@
+{
+ "company_id": "MPC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.marathonpetroleum.com/Sustainability/Reports-and-Policies/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.marathonpetroleum.com/content/documents/Citizenship/2018/Sustainability_Report_10_21.pdf",
+    "title": "2018 Sustainability Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.marathonpetroleum.com/content/documents/Responsibility/Sustainability_Report/2021_MPC_Sustainability_Report.pdf",
+    "title": "2021 Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.marathonpetroleum.com/content/documents/Responsibility/Sustainability_Report/2022_SustainabilityReport.pdf",
+    "title": "2022 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 44065,
+  "output_tokens": 1923,
+  "web_search_calls": 7
+ },
+ "seconds": 37.9,
+ "error": "",
+ "at": "2026-11-19T10:03:00+00:00"
+}

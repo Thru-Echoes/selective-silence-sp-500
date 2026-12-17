@@ -1,0 +1,74 @@
+{
+ "company_id": "HD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.homedepot.com/page/resources-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.homedepot.com/document/7724",
+    "title": "FY25 Living Our Values Report ([corporate.homedepot.com](https://corporate.homedepot.com/document/7724))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://corporate.homedepot.com/document/6886",
+    "title": "FY24 Living Our Values Report ([corporate.homedepot.com](https://corporate.homedepot.com/page/resources-reports))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://corporate.homedepot.com/sites/default/files/2024-09/2024_Home_Depot_ESG_Report_8.15.24.2_vF.2.pdf",
+    "title": "2024 ESG Report ([corporate.homedepot.com](https://corporate.homedepot.com/sites/default/files/2024-09/2024_Home_Depot_ESG_Report_8.15.24.2_vF.2.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://corporate.homedepot.com/sites/default/files/2024-01/2023%20Home%20Depot%20ESG%20Report_vF.6.pdf",
+    "title": "2023 ESG Report ([corporate.homedepot.com](https://corporate.homedepot.com/sites/default/files/2024-01/2023%20Home%20Depot%20ESG%20Report_vF.6.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://corporate.homedepot.com/sites/default/files/2022-08/2022_ESG_Report_FINAL.pdf",
+    "title": "2022 ESG Report ([corporate.homedepot.com](https://corporate.homedepot.com/sites/default/files/2022-08/2022_ESG_Report_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/documents/ESG%20Page/THD_2021ESGReport.pdf",
+    "title": "2021 ESG Report ([financialfilings.com](https://financialfilings.com/filings/home-depot-inc/environmental-social-information/2021/74196646/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://corporate.homedepot.com/sites/default/files/2020_Responsibility%20Report_FINAL_v7.pdf",
+    "title": "2020 Responsibility Report ([ir.homedepot.com](https://ir.homedepot.com/news-releases/2020/07-23-2020-113056950?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://corporate.homedepot.com/document/45",
+    "title": "2019 Responsibility Report ([corporate.homedepot.com](https://corporate.homedepot.com/news/company/home-depots-2019-responsibility-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://corporate.homedepot.com/sites/default/files/_D7ARCHIVE-pdfs/2018_ResponsibilityReport_FINAL_LRS.PDF",
+    "title": "2018 Responsibility Report ([corporate.homedepot.com](https://corporate.homedepot.com/sites/default/files/_D7ARCHIVE-pdfs/2018_ResponsibilityReport_FINAL_LRS.PDF))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/reports-and-presentations/THD_2017%20Responsibility%20Report_Final.pdf",
+    "title": "2017 Responsibility Report ([ir.homedepot.com](https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/reports-and-presentations/THD_2017%20Responsibility%20Report_Final.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://corporate.homedepot.com/sites/default/files/image_gallery/_D7ARCHIVES-PDFs/THD_0040_2016%20Responsibility%20Report_Online.pdf",
+    "title": "2016 Responsibility Report ([corporate.homedepot.com](https://corporate.homedepot.com/sites/default/files/image_gallery/_D7ARCHIVES-PDFs/THD_0040_2016%20Responsibility%20Report_Online.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 35128,
+  "output_tokens": 1807,
+  "web_search_calls": 6
+ },
+ "seconds": 36.1,
+ "error": "",
+ "at": "2026-11-19T06:03:46+00:00"
+}

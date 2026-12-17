@@ -1,0 +1,39 @@
+{
+ "company_id": "TXN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ti.com/en-us/about-ti/corporate-citizenship"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.ti.com/corp/docs/csr/downloads/CCR-2015Report-PRINT.pdf",
+    "title": "2015 Corporate Citizenship Report ([ti.com](https://www.ti.com/corp/docs/csr/downloads/CCR-2015Report-PRINT.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.ti.com/lit/pdf/gero011",
+    "title": "2021 Corporate Citizenship Report (German) ([ti.com](https://www.ti.com/lit/pdf/gero011))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.ti.com.cn/cn/lit/ml/zhco024b/zhco024b.pdf?ts=1703476398921",
+    "title": "2022 Corporate Citizenship Report (Simplified Chinese) ([ti.com.cn](https://www.ti.com.cn/cn/lit/ml/zhco024b/zhco024b.pdf?ts=1703476398921))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.ti.com/lit/pdf/szzo135",
+    "title": "2024 Corporate Citizenship Report ([ti.com](https://www.ti.com/lit/pdf/szzo135))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 72562,
+  "output_tokens": 2431,
+  "web_search_calls": 13
+ },
+ "seconds": 67.9,
+ "error": "",
+ "at": "2026-11-19T10:17:20+00:00"
+}

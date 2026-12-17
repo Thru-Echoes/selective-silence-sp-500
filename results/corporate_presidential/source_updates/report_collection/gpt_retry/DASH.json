@@ -1,0 +1,30 @@
+{
+ "company_id": "DASH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.doordash.com/en-us/impact/measuring-our-impact",
+   "https://ir.doordash.com/governance/ESG-Resources/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://assets.ctfassets.net/trvmqu12jq2l/cNjxZm82wUqY3CY6jtDuH/cff05dae388b2f11ff50267b289ca2c2/2019-Economic-Impact-Report.pdf",
+    "title": "The Impact of DoorDash on Economic Activity and Restaurant Resilience"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://downloads.ctfassets.net/trvmqu12jq2l/6bOAI7WpAzdopxJJiTsfZT/698b01c813c6bd3c18e74399eebfbe24/DoorDash_2023_Community_Impact_Report.pdf",
+    "title": "DoorDash 2023 Community Impact Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 36450,
+  "output_tokens": 1073,
+  "web_search_calls": 5
+ },
+ "seconds": 30.9,
+ "error": "",
+ "at": "2026-11-19T16:59:16+00:00"
+}

@@ -1,0 +1,9 @@
+venue,term,passages,central_human,central_claude,passing_human,passing_claude,label_human,label_claude,climate_human,climate_claude
+calls,biden,39,0.205,0.359,0.615,0.41,0.231,0.205,0.256,0.256
+calls,obama,39,0.154,0.231,0.641,0.538,0.026,0.0,0.051,0.026
+calls,trump_1,39,0.231,0.385,0.615,0.41,0.256,0.205,0.128,0.103
+calls,trump_2,39,0.179,0.282,0.641,0.513,0.179,0.179,0.128,0.154
+reports,biden,13,0.385,0.385,0.308,0.385,0.538,0.462,0.231,0.231
+reports,obama,13,0.692,0.692,0.077,0.077,0.692,0.615,0.308,0.231
+reports,trump_1,13,0.846,0.846,0.154,0.154,0.615,0.462,0.462,0.385
+reports,trump_2,13,0.692,0.692,0.154,0.231,0.769,0.692,0.462,0.462

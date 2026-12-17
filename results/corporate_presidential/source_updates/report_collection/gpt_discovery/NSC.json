@@ -1,0 +1,49 @@
+{
+ "company_id": "NSC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.norfolksouthern.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://norfolksouthern.com/content/dam/nscorp/images/forging-a-better-tomorrow-report/Norfolk_Southern_Forging_A_Better_Tomorrow_Report_2026.pdf",
+    "title": "2026 Forging a Better Tomorrow Report — newest available; covers 2025 and the first half of 2026 ([norfolksouthern.com](https://norfolksouthern.com/content/dam/nscorp/images/forging-a-better-tomorrow-report/Norfolk_Southern_Forging_A_Better_Tomorrow_Report_2026.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.norfolksouthern.com/en/commitments/who-we-are/forging-a-better-tomorrow/2025report",
+    "title": "2025 Forging a Better Tomorrow Report — online report; covers 2024 through early 2025 ([norfolksouthern.com](https://www.norfolksouthern.com/en/newsroom/story-yard/norfolk-southern-releases-2025-forging-a-better-tomorrow-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.norfolksouthern.com/content/dam/nscorp/2024-ghg-ehg-files/Report%202024%20Forging%20a%20Better%20Tomorrow.pdf",
+    "title": "2024 Forging a Better Tomorrow Report ([norfolksouthern.com](https://www.norfolksouthern.com/content/dam/nscorp/2024-ghg-ehg-files/Report%202024%20Forging%20a%20Better%20Tomorrow.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.norfolksouthern.com/content/dam/nscorp/pdf/environmental-reports/2023%20NS%20ESG%20Forging-a-Better-Tomorrow-Report.pdf",
+    "title": "2023 Forging a Better Tomorrow Report ([norfolksouthern.com](https://www.norfolksouthern.com/content/dam/nscorp/pdf/environmental-reports/2023%20NS%20ESG%20Forging-a-Better-Tomorrow-Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.norfolksouthern.com/content/dam/nscorp/pdf/esg-forms/2022-Norfolk-Southern-Environmental-Social-Governance-Report%20FINAL.pdf",
+    "title": "2022 Environmental, Social, and Governance Report ([norfolksouthern.com](https://www.norfolksouthern.com/content/dam/nscorp/pdf/esg-forms/2022-Norfolk-Southern-Environmental-Social-Governance-Report%20FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.norfolksouthern.com/content/dam/nscorp/pdf/esg-forms/2021-Norfolk-Southern-Environmental-Social-Governance-Report.pdf",
+    "title": "2021 Environmental, Social, and Governance Report ([norfolksouthern.com](https://www.norfolksouthern.com/content/dam/nscorp/pdf/esg-forms/2021-Norfolk-Southern-Environmental-Social-Governance-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 77548,
+  "output_tokens": 2346,
+  "web_search_calls": 10
+ },
+ "seconds": 53.6,
+ "error": "",
+ "at": "2026-11-19T07:31:15+00:00"
+}

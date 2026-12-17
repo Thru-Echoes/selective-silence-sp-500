@@ -1,0 +1,64 @@
+{
+ "company_id": "AMP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ameriprise.com/about/responsible-business/data-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.ameriprise.com/binaries/content/assets/ampcom/pdf/ameriprise_cdp_climate_change.pdf",
+    "title": "CDP 2026 Climate Change Response — newest available ([ameriprise.com](https://www.ameriprise.com/binaries/content/assets/ampcom/pdf/ameriprise_cdp_climate_change.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/30029/2025/RNS/30029_rns_2025-11-18_dcdd7195-4812-4d26-9d6f-927a3836fdde.pdf",
+    "title": "CDP 2025 Climate Change Response — third-party PDF ([cdn.financialreports.eu](https://cdn.financialreports.eu/financialreports/media/filings/30029/2025/RNS/30029_rns_2025-11-18_dcdd7195-4812-4d26-9d6f-927a3836fdde.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://docs.publicnow.com/viewDoc?filename=41662%5CEXT%5C74F0B5450ED2A0B19F60E261AD331D931F679EDC_1D9E6E1AE30DF04CE17F765B43A54F9567D0D1FF.PDF",
+    "title": "Responsible Business Report, Spring 2024 — third-party PDF ([docs.publicnow.com](https://docs.publicnow.com/viewDoc?filename=41662%5CEXT%5C74F0B5450ED2A0B19F60E261AD331D931F679EDC_1D9E6E1AE30DF04CE17F765B43A54F9567D0D1FF.PDF))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.sustainabilityreports.com/ameriprise-financial/2022/responsible-business-report",
+    "title": "Responsible Business Report, Spring 2023 — third-party report page; direct PDF not found ([sustainabilityreports.com](https://www.sustainabilityreports.com/ameriprise-financial/2022/responsible-business-report))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://afi-www.ameriprise.com/binaries/content/assets/ampcom/2022-responsible-business-report.pdf",
+    "title": "Responsible Business Report, Spring 2022 ([afi-www.ameriprise.com](https://afi-www.ameriprise.com/binaries/content/assets/ampcom/2022-responsible-business-report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://afi-www.ameriprise.com/binaries/content/assets/ampcom/2021-responsible-business-report-ameriprise.pdf",
+    "title": "Responsible Business Report, Spring 2021 ([afi-www.ameriprise.com](https://afi-www.ameriprise.com/binaries/content/assets/ampcom/2021-responsible-business-report-ameriprise.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.ameriprise.com/binaries/content/assets/ampcom/2020-amp-cdp-submission.pdf",
+    "title": "Climate Change 2020 CDP submission ([ameriprise.com](https://www.ameriprise.com/binaries/content/assets/ampcom/2020-amp-cdp-submission.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://afi-www.ameriprise.com/binaries/content/assets/ampcom/ucm/p-067086.pdf",
+    "title": "Responsible Business Report, Spring 2019 ([afi-www.ameriprise.com](https://afi-www.ameriprise.com/binaries/content/assets/ampcom/ucm/p-067086.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sustainabilityreports.com/ameriprise-financial/2017/responsible-business-report",
+    "title": "Responsible Business Report, November 2017 — covers 2016 with some 2017 data; third-party report page; direct PDF not found ([sustainabilityreports.com](https://www.sustainabilityreports.com/ameriprise-financial/2017/responsible-business-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 103021,
+  "output_tokens": 3420,
+  "web_search_calls": 18
+ },
+ "seconds": 96.5,
+ "error": "",
+ "at": "2026-11-19T07:25:40+00:00"
+}

@@ -1,0 +1,19 @@
+{
+ "company_id": "PWR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.quantaservices.com/corporate-governance/sustainability",
+   "https://sustainability.quantaservices.com/metrics-reports/"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 75129,
+  "output_tokens": 1729,
+  "web_search_calls": 10
+ },
+ "seconds": 53.0,
+ "error": "",
+ "at": "2026-11-19T16:54:03+00:00"
+}

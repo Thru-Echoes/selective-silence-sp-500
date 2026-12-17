@@ -1,0 +1,18 @@
+{
+ "company_id": "HRL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.hormelfoods.com/global-impact/global-impact-reporting/"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 64859,
+  "output_tokens": 1771,
+  "web_search_calls": 10
+ },
+ "seconds": 42.5,
+ "error": "",
+ "at": "2026-11-19T10:28:50+00:00"
+}

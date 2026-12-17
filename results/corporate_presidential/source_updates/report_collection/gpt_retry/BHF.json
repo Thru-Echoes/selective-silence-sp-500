@@ -1,0 +1,24 @@
+{
+ "company_id": "BHF",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.brighthousefinancial.com/about-us/corporate-responsibility/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://www.brighthousefinancial.com/about-us/corporate-responsibility/2020-report/",
+    "title": "Corporate Responsibility 2020 Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 27954,
+  "output_tokens": 796,
+  "web_search_calls": 3
+ },
+ "seconds": 18.6,
+ "error": "",
+ "at": "2026-11-19T10:26:12+00:00"
+}

@@ -1,0 +1,54 @@
+{
+ "company_id": "ISRG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.intuitive.com/en-us/about-us/company/cir"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.intuitive.com/en-us/-/media/ISI/Intuitive/Pdf/2025-Intuitive-Corporate-Impact-Report.pdf",
+    "title": "2025 Corporate Impact Report ([intuitive.com](https://www.intuitive.com/en-us/-/media/ISI/Intuitive/Pdf/2025-Intuitive-Corporate-Impact-Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.intuitive.com/en-us/-/media/ISI/Intuitive/Pdf/2024-Intuitive-ESG-Report-Revised.pdf",
+    "title": "2024 Environmental, Social, and Governance Report ([intuitive.com](https://www.intuitive.com/en-us/-/media/ISI/Intuitive/Pdf/2024-Intuitive-ESG-Report-Revised.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.intuitive.com/en-us/-/media/ISI/Intuitive/Pdf/2023-Intuitive-ESG-Report.pdf",
+    "title": "2023 Intuitive ESG Report ([intuitive.com](https://www.intuitive.com/en-us/about-us/company/cir))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.intuitive.com/en-us/-/media/ISI/Intuitive/Pdf/2022-intuitive-esg-report.pdf",
+    "title": "2022 Intuitive ESG Report ([intuitive.com](https://www.intuitive.com/en-us/about-us/company/cir))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.intuitive.com/en-us/-/media/ISI/Intuitive/Pdf/2021-intuitive-sustainability-report.pdf",
+    "title": "2021 Intuitive Sustainability Report ([intuitive.com](https://www.intuitive.com/en-us/-/media/ISI/Intuitive/Pdf/2021-intuitive-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.intuitive.com/en-us/-/media/ISI/Intuitive/Pdf/2020-intuitive-sustainability-report.pdf",
+    "title": "2020 Intuitive Sustainability Report ([intuitive.com](https://www.intuitive.com/en-us/-/media/ISI/Intuitive/Pdf/2020-intuitive-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.intuitive.com/en-us/-/media/ISI/Intuitive/Pdf/2019-intuitive-sustainability-report.pdf",
+    "title": "2019 Intuitive Sustainability Report ([intuitive.com](https://www.intuitive.com/en-us/-/media/ISI/Intuitive/Pdf/2019-intuitive-sustainability-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33769,
+  "output_tokens": 1230,
+  "web_search_calls": 4
+ },
+ "seconds": 23.9,
+ "error": "",
+ "at": "2026-11-19T06:47:23+00:00"
+}

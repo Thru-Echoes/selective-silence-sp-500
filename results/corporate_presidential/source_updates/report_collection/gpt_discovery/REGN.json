@@ -1,0 +1,59 @@
+{
+ "company_id": "REGN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.regeneron.com/financials/annual-reports-and-proxy-statements/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.regeneron.com/downloads/2025RR.pdf",
+    "title": "2025 Responsibility Report ([regeneron.com](https://www.regeneron.com/downloads/2025RR.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.regeneron.com/downloads/2024RR.pdf",
+    "title": "2024 Responsibility Report ([regeneron.com](https://www.regeneron.com/downloads/2024RR.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://investor.regeneron.com/static-files/72f526f3-62f9-4b30-ace7-2257ab1c0587",
+    "title": "2023 Responsibility Report ([investor.regeneron.com](https://investor.regeneron.com/financials/annual-reports-and-proxy-statements/))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://investor.regeneron.com/pdf/2022RR",
+    "title": "2022 Responsibility Report ([investor.regeneron.com](https://investor.regeneron.com/pdf/2022RR))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://investor.regeneron.com/2021RR",
+    "title": "2021 Responsibility Report ([investor.regeneron.com](https://investor.regeneron.com/2021RR))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://investor.regeneron.com/static-files/7d12ba37-65af-4207-b220-66377ea7df1b",
+    "title": "2018 Responsibility Report ([investor.regeneron.com](https://investor.regeneron.com/static-files/7d12ba37-65af-4207-b220-66377ea7df1b))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://investor.regeneron.com/static-files/1c7d824c-1fc5-42a0-ac06-e84c80f28257",
+    "title": "2016 Environmental Sustainability Report ([investor.regeneron.com](https://investor.regeneron.com/static-files/1c7d824c-1fc5-42a0-ac06-e84c80f28257))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.regeneron.com/downloads/2015-environmental-sustainability-report.pdf",
+    "title": "2015 Environmental Sustainability Report ([regeneron.com](https://www.regeneron.com/downloads/2015-environmental-sustainability-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 74292,
+  "output_tokens": 2570,
+  "web_search_calls": 13
+ },
+ "seconds": 63.4,
+ "error": "",
+ "at": "2026-11-19T06:19:19+00:00"
+}

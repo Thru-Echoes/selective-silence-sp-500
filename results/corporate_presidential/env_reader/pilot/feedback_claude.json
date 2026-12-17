@@ -1,0 +1,21 @@
+[
+ {
+  "missing": [
+   "natural disasters and extreme weather with no stated climate link (hurricane response, storm recovery) have no place: 'environmental' covers human impact only",
+   "environmental technology product lines named without a statement (water treatment equipment, heat pumps, 'new energy' units): need a rule",
+   "'new energy' or low-carbon business segments of oil and gas service firms sit between energy and climate transition",
+   "agricultural inputs (pesticides, biologicals, GMO acceptance) only partly covered by waste_toxics_cleanup and land_nature"
+  ],
+  "remove_or_merge": [
+   "efficiency was never needed on its own; energy efficiency appeared only together with climate. Consider folding it into climate or energy",
+   "non_environmental_framing versus neutral is hard to separate for ordinary energy business; consider coding framing only when a policy position is argued"
+  ],
+  "unclear": [
+   "stance of streamlining environmental review framed as 'removing unnecessary burdens' (c057): non_environmental_framing or anti_environmental?",
+   "stance of an administration claiming a strong environmental record while rolling back rules (c064): pro_environmental taken at face value?",
+   "report navigation headers, index lines and section titles carrying environmental words (c229, c232, c241): need an explicit boilerplate rule",
+   "non-English report text (c227): code or exclude?",
+   "passages that are on subject only through the context (c040, c121, c151): context use should be recorded separately from the code"
+  ]
+ }
+]

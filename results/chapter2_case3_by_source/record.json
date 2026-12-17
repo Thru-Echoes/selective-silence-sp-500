@@ -1,0 +1,474 @@
+{
+ "schema_id": "source-combinations-record/1.0",
+ "step": "chapter2_case3_by_source",
+ "citability": "final for Chapter 2; see results/corporate_presidential/case3_rebuild/benchmark/STATUS.md",
+ "script": "scripts/get_chapter2_case3_by_source.py",
+ "code_commit": "496f9c14c504b9d4e6510bc745eab615f113d974",
+ "code_dirty": false,
+ "inputs": [
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/case3_rebuild/placement/env_pres_unit_core_centred/placed.csv.gz",
+   "sha256": "762b10ec40263a1ef7c2742874a06bf1222258c8aa5cf8919600e54cf21706d2",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/env_coding/floor/sample_ids.csv",
+   "sha256": "735a679f118ced0aa04bf35b64dfa70e45f0c951a2ed8879106b00bd866c2d03",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/env_coding/floor/codes.csv",
+   "sha256": "41b30aae814cac5efaee7e7e2208f0a36c2afb920331f65d662d2dd238654bfa",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+   "sha256": "824078e755477a5fbf5834435fd98ef7e3985680239e41ad50dd81c991eb3dbb",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/env_coding/floor/estimates/by_part_year.csv",
+   "sha256": "0761210ba70283041e7336cdcb4ae2eee0242d705ca2ee7c9b46631c8bcbb25c",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/case3_rebuild/table/report_dates.csv",
+   "sha256": "0ffa969eab33fcb37a694406c5a804721802b38a107a9136e19235428928a3f7",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/source_updates/report_collection/verifications.jsonl",
+   "sha256": "2de3a4da45a4bcfd401ad4c845ca19ac05f122e0488e832a7080567acb77f02b",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/case3_rebuild/extension/company_set.csv",
+   "sha256": "a64cbaf79d1b54687c631101af102bde2de9d360f9d0601c535cabf2c942e2bd",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/env_coding/floor/documents.csv",
+   "sha256": "3f5a232269bfd95aaddfa0ab7093564a8fcc9f66043637dbb6f3ec1132e2b8bb",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/case3_rebuild/label_review/chapter_labels.json",
+   "sha256": "32daa84b1f9a8073c21db3b27f4698e6967c2d6e58c4f463155166706ce418e2",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/chapter2_comparison/where_words_sit_case3.csv",
+   "sha256": "d665ed67f1732036cc012dffb98f0dbdd70388f6a6e8651d842af3b052a22f06",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/chapter2_comparison/case3_placements_by_seed_set.csv.gz",
+   "sha256": "678dd727242f4ce7146e6d9f91ffca3f279cc56f229f347b83bb4ad272d2dd1f",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/chapter2_comparison/case3_matched_shares_fixed_12.csv",
+   "sha256": "7fae30d1ff7eaba0f761890b2d72d4207cefc9c14f1479aa7ae8c342d2d35905",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "seeds/analysis_seed_manifest_v2.json",
+   "sha256": "a5f454a85d53610cfa15823619b0734b6bd8ce0461b4144ca84ea0d74f31932c",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/case3_rebuild/speech_map/env_pres_unit_core_centred/sample.csv",
+   "sha256": "5455540f4ebfb77c4219e3d11f22d38ef744115d3982263f54966e3a8f9c9bb6",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/case3_rebuild/speech_map/env_pres_unit_core_centred/clusters_by_rule.csv",
+   "sha256": "6491975771139bab22ce86556d56f52a5a04f096bc09f260cc7e4b48d30a2407",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_A/consensus_embedding.npy",
+   "sha256": "bbc08c383690ac0c86219e385f56f2ee9b073a97d7893983b61f70ac5ad4eb2c",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_B/consensus_embedding.npy",
+   "sha256": "83d3b4d028fd89884e54b08735a44466c7a08e3a0c8a1a0c411d5423bf1366a3",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/case3_rebuild/benchmark/seed_agreement/presidential_env_core/reap/set_C/consensus_embedding.npy",
+   "sha256": "046762a6b36694bc5d6887862581a1ea95285d15c0aee19954c91ba4f62b7ac7",
+   "n_rows": null
+  },
+  {
+   "role": "local passage table",
+   "path": "$REAP_DATA/case3_rebuild/table/passages.parquet",
+   "sha256": "c18e5625ccc76226e8bd4f505d42c7918e15085579209c76b890b8aeb307c0d1",
+   "n_rows": null
+  },
+  {
+   "role": "local reference vectors",
+   "path": "$REAP_DATA/case3_rebuild/speech_map/env_pres_unit_core_centred/x.npy",
+   "sha256": "f81581bd74637f28b54ce8fa3b9d2e3addbd4c3f3c43bc34ea64b6f3bcc8d4e5",
+   "n_rows": null
+  },
+  {
+   "role": "local reference sample",
+   "path": "$REAP_DATA/case3_rebuild/speech_map/env_pres_unit_core_centred/sample.parquet",
+   "sha256": "f8ae006f35ef29f5af890c928378e5498699e8340442a3b604ab483a612ba28e",
+   "n_rows": null
+  },
+  {
+   "role": "local averages by kind of text",
+   "path": "$REAP_DATA/case3_rebuild/speech_map/env_pres_unit_core_centred/group_means.npz",
+   "sha256": "ffd6c960c0c5684169ab3b747ac50d6d11dd35b5440d0021c587c189d962044a",
+   "n_rows": null
+  },
+  {
+   "role": "local placement passages",
+   "path": "$REAP_DATA/case3_rebuild/placement/env_pres_unit_core_centred/passages.parquet",
+   "sha256": "342d468b610345419ba257f40b2105d483604b932601fa9e7e4cc57eadde05f6",
+   "n_rows": null
+  },
+  {
+   "role": "local text vectors",
+   "path": "$REAP_DATA/case3_rebuild/speech_map/_vectors/e5_large_v2.npz",
+   "sha256": "12c7df4bb33b7c98ba3ffc0de98521cfa49cf53c6ea09183f15cef07fdf89fd8",
+   "n_rows": null
+  },
+  {
+   "role": "local text vectors by text",
+   "path": "$REAP_DATA/case3_rebuild/speech_map/_vectors/e5_large_v2__by_text.npz",
+   "sha256": "5d29e3ea25c63b7b4461340b96e87d986b70e19c710d87b15464957d3a3a97e2",
+   "n_rows": null
+  },
+  {
+   "role": "local text hashes",
+   "path": "$REAP_DATA/case3_rebuild/speech_map/_vectors/e5_large_v2__hashes.json",
+   "sha256": "4e5ba4a2afe3ccec33d514cd770b2ea5aec09f34b6f9ae3f47ae8bc4b0742a24",
+   "n_rows": null
+  }
+ ],
+ "outputs": [
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/NUMBERS.md",
+   "sha256": "9e995d39dcc5b032ef76e807486abe2253504971e4455be6fea963d3c95e770e",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/cluster_share_changes_between_terms.csv",
+   "sha256": "2c5a271b29e7cd7e142ffa85990ccf8f2ec8d4643e5ef8140813b4d2718616cd",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/cluster_share_changes_between_terms_weighted.csv",
+   "sha256": "f0737d6e630ab1cc2a38ec33e8b35d6f75e0d5a0de10fce92fc39200547290da",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/cluster_share_changes_common_companies.csv",
+   "sha256": "e41906349298572dec5e66e45c0147d6a817a868439f634e8bcc8b5e10c3c968",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/cluster_share_difference_between_sector_groups.csv",
+   "sha256": "5218f9aa0d72c1c1dc316fde1f473c9373c8c551b7247ac458a2bd7e11f8af4c",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/cluster_shares_by_call_part_and_term.csv",
+   "sha256": "3322405d51fe77a2995acbce110353ca9d7d4fad565eb11590387dcc920af7b9",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/cluster_shares_by_sector_group.csv",
+   "sha256": "842c240a386727d0c627e45b96cf73c7cbf58253b55066524426104817cdfaf5",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/cluster_shares_by_sector_group_and_term.csv",
+   "sha256": "7254ddc421b3b5e07ac1c6e096dd5c5f3f7d245bd3e97218a39b2b396721c8a2",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/cluster_shares_by_source.csv",
+   "sha256": "f5597d4ad8a2642c177bf992ba82157b0b194d35884113266374f5f67dce2292",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/cluster_shares_by_source_weighted.csv",
+   "sha256": "085257f27269b123c9f63ddcb9edbbbfe69756b6d08477ebe7b1351eb74fd16c",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/cluster_shares_by_source_without_screening.csv",
+   "sha256": "25449261ff6eae7d1cbc33b2776337af67c1a43a41fe2b985b844384be6b6e07",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/cluster_shares_by_term.csv",
+   "sha256": "840abfaa6a12dcad390fdb136bbfdb58718b413ed2e23ba121568c449a01139e",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/cluster_shares_by_term_weighted.csv",
+   "sha256": "5ca08a2ade6b742a12290f529e6f4bdf40ade03619407c214a314000397932c3",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/cluster_shares_by_term_without_screening.csv",
+   "sha256": "6bf8aba1030a800c1d9b7f93c83e2c053f9ff6e07f59bfe6d70057b0b88470e9",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/cluster_shares_of_reports_by_term_of_file_date.csv",
+   "sha256": "3ee0efec660ff1bc39f067015f06a5f2f00ebb8b46234a0620a711c507ec2fb7",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/coverage.json",
+   "sha256": "b8465a527258d638056c4a27121143e90275658855b75a12a9583473bede558f",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/eligible_passages_voted.csv.gz",
+   "sha256": "b7f3ec3a76d623c80fdfa4cdabd887362e1503175a765099568bee840493d7f1",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_term.csv",
+   "sha256": "34d23a562ef70645214a08df17f88609352e997f50b1fe322f7710fbf854c5ea",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_term_without_screening.csv",
+   "sha256": "61fdd8be3095b9394eac8042c9790600fb4efe1c081dadd754e90056360c87be",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_year.csv",
+   "sha256": "1cd16501539e2b799cca25014fe31c78af9910ac5186bb21bc0e4819fc6bb680",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/environmental_share_by_cluster_sector_group_and_term.csv",
+   "sha256": "751e83fa3414b55edd36d31b53e45eb151a93b6af62b875f76bbbb8a334fae96",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/environmental_share_by_sector_group_and_term.csv",
+   "sha256": "6324bccdeb13dbf1aae14e9f9d6250e6fe322169410d12cb7caebb9bbcb02a46",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/projected_passages_by_year.csv",
+   "sha256": "b859c31003c68641b14185b5e49208ce6014fb73e2611d5b4fb0ae724e7d889c",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/readings_by_check.csv",
+   "sha256": "4e7b67d6c93e86e144a4431b495ccc6eb6289e8faacb954016470559536a5cc8",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/reference_units_by_text_type.csv",
+   "sha256": "90ea76b6e04949696b20bdc7c56cd65ae2c791b759bf2acb3720d528845de2e9",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/refit_shares_by_source.csv",
+   "sha256": "25d954c1ae75885fbfffadda8b26bf129de71e577cb11ec08fe1d6c834c35d91",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/refit_summary_by_source.csv",
+   "sha256": "3a93746e1ab902867e47ffb7328f226050f6454aa4a60d83b93f513fdceb1b85",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/report_dates_by_gap.csv",
+   "sha256": "6fe0c9e6c05b6abf25c07f6c94af2ded719e753cf150b78a8e8e6b679289c6b3",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/report_dates_summary.json",
+   "sha256": "d94572bf2f9271372bf2387e865f4f6469774419b83af7f9c18e1cdad8702665",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/report_file_terms.csv",
+   "sha256": "da22818651f11377370645814e4974880405827bfe9c5d07f231e08e1d8e1381",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/report_terms_by_rule.csv",
+   "sha256": "b6593d023485fb1b367cbb563b91555137b9a83486eaf3ca5ea5ff9b1f28dd55",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/reports_environmental_share_by_term_rule.csv",
+   "sha256": "262359fb036d250ca436a03356f605540346c176e08d6947b083a75166cbddcb",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/sector_groups.csv",
+   "sha256": "8efbb8e37f942f7eafb62fdb96241da1a64f3a187801f289954d531bd838896a",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_case3_by_source/total_variation_between_sources.csv",
+   "sha256": "78d693164900223514f26d54d682f0e104afec3bcdc55f66a055cb7e67210f75",
+   "n_rows": null
+  }
+ ],
+ "seeds": {
+  "manifest": "seeds/analysis_seed_manifest_v2.json",
+  "positions": {
+   "pooled": 73,
+   "calls": 77,
+   "reports": 78,
+   "calls_large": 79,
+   "reports_large": 80,
+   "calls|high_exposure": 81,
+   "calls|other": 82,
+   "reports|high_exposure": 83,
+   "reports|other": 84,
+   "report_row_file_date": 85,
+   "report_row_file_date_window": 86,
+   "sector_environmental_share": 87,
+   "calls_prepared": 88,
+   "calls_answers": 89,
+   "calls_questions": 90,
+   "reports_by_file_date": 91,
+   "presidential_documents": 92,
+   "sector_share_of_all_passages": 93,
+   "calls_common_companies": 94,
+   "reports_common_companies": 95,
+   "calls_without_screening": 96,
+   "reports_without_screening": 97,
+   "report_row_year_covered_dated": 98
+  },
+  "values": {
+   "pooled": 1700944031,
+   "calls": 86733951,
+   "reports": 1839015315,
+   "calls_large": 308683844,
+   "reports_large": 453636143,
+   "calls|high_exposure": 1718703662,
+   "calls|other": 1572706147,
+   "reports|high_exposure": 1324355207,
+   "reports|other": 326023429,
+   "report_row_file_date": 1944096806,
+   "report_row_file_date_window": 306564901,
+   "sector_environmental_share": 1001468663,
+   "calls_prepared": 1640022785,
+   "calls_answers": 828972070,
+   "calls_questions": 2062217827,
+   "reports_by_file_date": 1498811773,
+   "presidential_documents": 1754691368,
+   "sector_share_of_all_passages": 960255867,
+   "calls_common_companies": 1594197741,
+   "reports_common_companies": 46583159,
+   "calls_without_screening": 184295876,
+   "reports_without_screening": 1902225094,
+   "report_row_year_covered_dated": 736291522
+  },
+  "committed_estimate_seed": 7
+ },
+ "parameters": {
+  "resamples_of_companies": 2000,
+  "resamples_of_companies_in_the_larger_draw": 100000,
+  "comparisons_read_together": 24,
+  "interval_level": 0.95,
+  "document_bootstrap_resamples": 1000,
+  "high_exposure_sectors": [
+   "Basic Materials",
+   "Energy",
+   "Industrials",
+   "Utilities"
+  ],
+  "file_date_window_years_after_year_covered": [
+   0,
+   2
+  ],
+  "inaugurations": {
+   "2016": "2017-01-20",
+   "2020": "2021-01-20",
+   "2024": "2025-01-20"
+  }
+ },
+ "environment": {
+  "python": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "scikit-learn": "1.8.0",
+  "sentence-transformers": "5.4.0",
+  "torch": "2.11.0",
+  "openai": "2.31.0",
+  "pydantic": "2.12.5"
+ },
+ "created_at_utc": "2026-12-07T19:02:35+00:00",
+ "notes": [
+  "Tabulation of saved outputs: no map was fitted, no passage coded, no data collected.",
+  "Shares in the main tables count sampled passages without weights, as the pooled cluster table did; files ending in _weighted hold the same shares weighted by inverse inclusion probability.",
+  "The environmental share split by cluster uses seed 7, the seed of the committed estimates, so that its total row keeps the committed interval.",
+  "coverage.json was read from the local passage table ($REAP_DATA/case3_rebuild/table/passages.parquet), which holds text and is not committed.",
+  "eligible_passages_voted.csv.gz holds the vote of the nearest reference units for every eligible company passage, computed from the saved local vectors of the map and of the placement (the step stops if a vector would have to be computed); the passages the screening step projected reproduce their saved clusters, and the winning cluster's share of the vote equals the share the placement saved for every eligible passage, projected or not.",
+  "Status of the case's numbers: results/corporate_presidential/case3_rebuild/benchmark/STATUS.md."
+ ]
+}

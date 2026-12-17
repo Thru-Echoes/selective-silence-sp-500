@@ -1,0 +1,75 @@
+{
+ "company_id": "CAT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.caterpillar.com/en/investors/reports/reports-archive.html",
+   "https://www.caterpillar.com/en/company/sustainability/sustainability-report.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://s7d2.scene7.com/is/content/Caterpillar/C10875019",
+    "title": "2015 Sustainability Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20180502-32029-35458",
+    "title": "2016 Sustainability Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190503-4766c-94410",
+    "title": "2017 Sustainability Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20200428-eb3d1-6062c",
+    "title": "2018 Sustainability Progress Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20210503-8e7a3-65a7e",
+    "title": "2019 Sustainability Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220502-9e738-ed93d",
+    "title": "2020 Sustainability Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20220511-3628c-87ee2",
+    "title": "2021 Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20230428-315ef-024e2",
+    "title": "2022 Sustainability Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20240507-5186c-27bc7",
+    "title": "2023 Sustainability Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20250513-61066-63df1",
+    "title": "2024 Sustainability Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://s7d2.scene7.com/is/content/Caterpillar/CM20260508-cac43-ec231",
+    "title": "2025 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30230,
+  "output_tokens": 1359,
+  "web_search_calls": 4
+ },
+ "seconds": 24.1,
+ "error": "",
+ "at": "2026-11-19T10:37:21+00:00"
+}

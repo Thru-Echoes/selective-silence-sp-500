@@ -1,0 +1,45 @@
+{
+ "company_id": "GT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.goodyear.com/us/en/commitments/reports-and-policies.html",
+   "https://corporate.goodyear.com/en-US/responsibility/corporate-responsibility-reports.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://corporate.goodyear.com/documents/responsibility/2015_cr_website_full_text.pdf",
+    "title": "2015 Corporate Responsibility Report, full text — original URL; access not verified ([sdewes.org](https://www.sdewes.org/jsdewes/pid7.0260?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://corporate.goodyear.com/documents/responsibility/2016-gri-index-and-full-text.pdf",
+    "title": "2016 Corporate Responsibility Report, GRI index and full text — original URL; access not verified ([mightyearth.org](https://www.mightyearth.org/wp-content/uploads/2018/04/2018_April_25_Goodyear_Investigation_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://corporate.goodyear.com/documents/responsibility/2017-corporate-responsibility-report.pdf",
+    "title": "2017 Corporate Responsibility Report — original URL; access not verified ([news.goodyear.com](https://news.goodyear.com/goodyear-highlights-continuous-improvement-in-annual-corporate-responsibility-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://corporate.goodyear.com/documents/responsibility/2018-corporate-responsibility-report.pdf",
+    "title": "2018 Corporate Responsibility Report — original URL; access not verified ([anskaffelser.no](https://www.anskaffelser.no/sites/default/files/2021-05/verdikjedeanalyse_buss.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://corporate.goodyear.com/documents/responsibility/2019-corporate-responsibility-report.pdf",
+    "title": "2019 Corporate Responsibility Report — original URL; access not verified ([news.goodyear.com](https://news.goodyear.com/goodyear_increases_t?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55630,
+  "output_tokens": 2220,
+  "web_search_calls": 6
+ },
+ "seconds": 44.0,
+ "error": "",
+ "at": "2026-11-19T10:38:05+00:00"
+}

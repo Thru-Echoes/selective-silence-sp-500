@@ -1,0 +1,113 @@
+{
+ "schema_version": "1.0",
+ "name": "speech_centred",
+ "note": "terms that set each cluster apart (class-based tf-idf on the map-forming passages)",
+ "words": {
+  "0": [
+   "energy",
+   "plan",
+   "customers",
+   "state",
+   "generation",
+   "clean",
+   "rate",
+   "carbon",
+   "transmission",
+   "gas",
+   "growth",
+   "power"
+  ],
+  "1": [
+   "growth",
+   "business",
+   "energy",
+   "strong",
+   "customers",
+   "sustainability",
+   "solutions",
+   "sales",
+   "gas",
+   "emissions",
+   "revenue",
+   "market"
+  ],
+  "2": [
+   "climate",
+   "energy",
+   "jobs",
+   "world",
+   "america",
+   "change",
+   "climate change",
+   "country",
+   "clean",
+   "work",
+   "countries",
+   "american"
+  ],
+  "3": [
+   "oil",
+   "energy",
+   "american",
+   "prices",
+   "gas",
+   "russia",
+   "country",
+   "inflation",
+   "doing",
+   "world",
+   "money",
+   "climate"
+  ],
+  "4": [
+   "power",
+   "market",
+   "demand",
+   "growth",
+   "customers",
+   "products",
+   "battery",
+   "energy",
+   "business",
+   "product",
+   "china",
+   "lithium"
+  ],
+  "5": [
+   "fuel",
+   "oil",
+   "prices",
+   "million",
+   "business",
+   "price",
+   "gas",
+   "cost",
+   "second",
+   "higher",
+   "costs",
+   "expect"
+  ],
+  "6": [
+   "projects",
+   "gas",
+   "energy",
+   "carbon",
+   "business",
+   "growth",
+   "power",
+   "expect",
+   "market",
+   "million",
+   "project",
+   "capture"
+  ]
+ },
+ "clusters_with_presidential_and_company_speech": [
+  3
+ ],
+ "mixed_rule": "a cluster where presidential speech is between 10% and 90% of the passages",
+ "share_of_presidential_passages_in_those_clusters": 0.385,
+ "layout_seed_position": 39,
+ "built_at_utc": "2026-11-22T00:52:46+00:00",
+ "code_commit": "414d5dfd24de95868da0436cb4159d164aad402b"
+}

@@ -1,0 +1,133 @@
+{
+ "schema_version": "1.0",
+ "status": "EXPLORATORY. Added on 25 November 2026, after the AI-art and Korean benchmark results had been read. Protocol unchanged.",
+ "seeds_per_draw": 10,
+ "chapter_cut_reproduced": true,
+ "rule_k": {
+  "draw1": {
+   "kmeans_seed_42": 11,
+   "kmeans_seed_position_39": 12
+  },
+  "draw2": {
+   "kmeans_seed_42": 12,
+   "kmeans_seed_position_39": 12
+  }
+ },
+ "between_draws": {
+  "rule_k": {
+   "ari": 0.9788896554987683,
+   "ami": 0.9709341930354152,
+   "k": [
+    11,
+    12
+   ]
+  },
+  "fixed_12": {
+   "ari": 0.9034242925419804,
+   "ami": 0.927025485068647,
+   "k": [
+    12,
+    12
+   ]
+  }
+ },
+ "metadata_ami": {
+  "rule_k": {
+   "draw1": {
+    "kind_of_document": {
+     "ami": 0.3018,
+     "chance_95": 0.0013,
+     "passages": 2174
+    },
+    "term": {
+     "ami": 0.1847,
+     "chance_95": 0.0019,
+     "passages": 2174
+    },
+    "subject": {
+     "ami": 0.1999,
+     "chance_95": 0.0015,
+     "passages": 2174
+    }
+   },
+   "draw2": {
+    "kind_of_document": {
+     "ami": 0.2981,
+     "chance_95": 0.0015,
+     "passages": 2174
+    },
+    "term": {
+     "ami": 0.1946,
+     "chance_95": 0.0019,
+     "passages": 2174
+    },
+    "subject": {
+     "ami": 0.1998,
+     "chance_95": 0.0014,
+     "passages": 2174
+    }
+   }
+  },
+  "fixed_12": {
+   "draw1": {
+    "kind_of_document": {
+     "ami": 0.325,
+     "chance_95": 0.0012,
+     "passages": 2174
+    },
+    "term": {
+     "ami": 0.1875,
+     "chance_95": 0.0017,
+     "passages": 2174
+    },
+    "subject": {
+     "ami": 0.2056,
+     "chance_95": 0.0013,
+     "passages": 2174
+    }
+   },
+   "draw2": {
+    "kind_of_document": {
+     "ami": 0.2981,
+     "chance_95": 0.0015,
+     "passages": 2174
+    },
+    "term": {
+     "ami": 0.1946,
+     "chance_95": 0.0019,
+     "passages": 2174
+    },
+    "subject": {
+     "ami": 0.1998,
+     "chance_95": 0.0014,
+     "passages": 2174
+    }
+   }
+  }
+ },
+ "ari_with_chapter_clusters": {
+  "rule_k": {
+   "draw1": 0.9979202161837786,
+   "draw2": 0.9809363527195536
+  },
+  "fixed_12": {
+   "draw1": 0.9185705556346146,
+   "draw2": 0.9809363527195536
+  }
+ },
+ "inputs": [
+  {
+   "role": "map",
+   "path": "$REAP_DATA/case3_rebuild/speech_map/env_pres_unit_core_centred/maps_draw1/nc18_nn30_md0.0.npz",
+   "sha256": "1c9d5935bc44a68deea780d72d228aa616b7618254ab9d364f181d8e86adbbd8",
+   "n_rows": null
+  },
+  {
+   "role": "map",
+   "path": "$REAP_DATA/case3_rebuild/speech_map/env_pres_unit_core_centred/maps_draw2/nc18_nn30_md0.0.npz",
+   "sha256": "78a7cb6a029f5f89d8838b8e8ed7e154c8f2e6c51819c958e6a442a26c506ccf",
+   "n_rows": null
+  }
+ ],
+ "note": "ten seeds per draw; not comparable in seed count with the sets of 30. K by the rule with k-means seed 42, as REAP's benchmark driver; the chapter's 12 clusters used the k-means seed at position 39 of the research seed manifest."
+}

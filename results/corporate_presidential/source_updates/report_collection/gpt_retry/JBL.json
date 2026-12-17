@@ -1,0 +1,25 @@
+{
+ "company_id": "JBL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://jabil.com/about-us/sustainability.html",
+   "https://careers.jabil.com/sustainability.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://www.jabil.com/dam/jcr%3Aaf1b474f-1338-44b9-bbc5-08c715b58268/Jabil%20FY21%20Sustainability%20Report_Updated.pdf",
+    "title": "2021 Sustainability Report — covers fiscal years 2020 and 2021. ([jabil.com](https://www.jabil.com/dam/jcr%3Aaf1b474f-1338-44b9-bbc5-08c715b58268/Jabil%20FY21%20Sustainability%20Report_Updated.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50321,
+  "output_tokens": 1363,
+  "web_search_calls": 8
+ },
+ "seconds": 33.7,
+ "error": "",
+ "at": "2026-11-19T10:37:49+00:00"
+}

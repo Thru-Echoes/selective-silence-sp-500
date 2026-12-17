@@ -1,0 +1,1966 @@
+preflight: gpt-6.1-terra accepts both schemas
+preflight: ok
+KSU        5 candidates   42.8s 
+LIN        9 candidates   24.4s 
+HRB        6 candidates   27.8s 
+TSN        4 candidates   48.8s 
+NE         4 candidates   32.2s 
+C         12 candidates   60.0s 
+AMGN      12 candidates   54.7s 
+LUV       13 candidates   47.6s 
+EQIX       8 candidates   55.3s 
+CMS       10 candidates   42.6s 
+discover: 10 calls, 0 failed, 0.63 USD, 80s
+harvest: 17 pages
+fetch: 155 links in 98s; Counter({'ok': 1017, 'blocked_by_robots': 151, 'not_pdf': 58, 'http_error': 28})
+extract: 103 PDFs in 7s (0 unreadable)
+verify: 103 company-PDF pairs in 28s
+probe-missing: 105 guesses for 7 companies, 0 found
+fetch: 0 links in 0s; Counter({'ok': 1017, 'blocked_by_robots': 151, 'not_pdf': 58, 'http_error': 28})
+extract: 0 PDFs in 0s (0 unreadable)
+verify: 0 company-PDF pairs in 0s
+retry: 9 companies with missing years
+KSU        4 candidates   63.9s 
+LIN        2 candidates   32.2s 
+HRB        3 candidates   23.4s 
+TSN        2 candidates   45.5s 
+NE         2 candidates   32.4s 
+C          2 candidates   30.9s 
+AMGN       8 candidates   41.7s 
+EQIX       5 candidates   38.0s 
+CMS        4 candidates   38.7s 
+retry: 9 calls, 0 failed, 0.56 USD, 64s
+harvest: 1 pages
+fetch: 6 links in 10s; Counter({'ok': 1022, 'blocked_by_robots': 152, 'not_pdf': 58, 'http_error': 28})
+MuPDF error: format error: object is not a stream
+
+MuPDF error: format error: object is not a stream
+
+MuPDF error: syntax error: no XObject subtype specified
+
+MuPDF error: syntax error: no XObject subtype specified
+
+extract: 5 PDFs in 0s (0 unreadable)
+verify: 5 company-PDF pairs in 4s
+{
+ "companies": 10,
+ "companies_with_at_least": {
+  "1": 8,
+  "3": 8,
+  "6": 4,
+  "8": 3,
+  "10": 1
+ },
+ "company_years_covered": 50,
+ "accepted_reports_in_range": 55,
+ "by_reporting_year": {
+  "2015": 2,
+  "2016": 3,
+  "2017": 5,
+  "2018": 3,
+  "2019": 3,
+  "2020": 5,
+  "2021": 5,
+  "2022": 6,
+  "2023": 7,
+  "2024": 5,
+  "2025": 6
+ },
+ "by_method": {
+  "gpt_search": {
+   "pdf_links": 66,
+   "fetched": 56,
+   "accepted": 45
+  },
+  "page_harvest": {
+   "pdf_links": 115,
+   "fetched": 73,
+   "accepted": 32
+  },
+  "gpt_retry": {
+   "pdf_links": 19,
+   "fetched": 14,
+   "accepted": 2
+  }
+ },
+ "company_years_by_method": {
+  "gpt_retry": 2,
+  "gpt_search": 44,
+  "page_harvest": 26
+ },
+ "company_years_only_this_method": {
+  "gpt_retry": 2,
+  "gpt_search": 22,
+  "page_harvest": 4
+ },
+ "model_calls": {
+  "discover": {
+   "calls": 10,
+   "failed": 0,
+   "input_tokens": 535073,
+   "output_tokens": 19760,
+   "web_search_calls": 70,
+   "seconds": 436.2,
+   "token_cost_usd": 0.63
+  },
+  "retry": {
+   "calls": 9,
+   "failed": 0,
+   "input_tokens": 484482,
+   "output_tokens": 15305,
+   "web_search_calls": 66,
+   "seconds": 346.7,
+   "token_cost_usd": 0.56
+  },
+  "verify": {
+   "calls": 100,
+   "failed": 0,
+   "input_tokens": 293636,
+   "output_tokens": 13062,
+   "web_search_calls": 0,
+   "seconds": 279.8,
+   "token_cost_usd": 0.36
+  }
+ },
+ "estimated_token_cost_usd": 1.55,
+ "price_note": "token cost at listed prices per million tokens (gpt-6.1-terra 1 in / 5 out; gpt-6.1-sol and gpt-6.2-sol 2 in / 10 out, the latter assumed); web-search fees excluded",
+ "fetch_status": {
+  "ok": 108,
+  "blocked_by_robots": 53
+ },
+ "fetch_via": {
+  "live": 103,
+  "wayback": 5
+ }
+}
+canary: 8 of 10 companies with a report, 0/119 calls failed
+NBL        0 candidates   34.6s 
+AA         5 candidates   49.8s 
+EA         9 candidates   34.9s 
+WYNN       9 candidates   36.1s 
+CPB       10 candidates   40.7s 
+SLB        8 candidates   55.8s 
+MET       11 candidates   58.6s 
+UNH       11 candidates   45.1s 
+ITW       12 candidates   23.3s 
+TEL       12 candidates   34.8s 
+PPL       11 candidates   40.3s 
+PARA       6 candidates   37.2s 
+WBD        5 candidates   22.4s 
+IP        11 candidates   44.5s 
+MDLZ      12 candidates   63.8s 
+TFC       11 candidates   39.9s 
+THC        5 candidates   35.9s 
+PCAR       6 candidates   56.7s 
+PSA        8 candidates   35.9s 
+CRM        9 candidates   49.1s 
+CEG        6 candidates   24.9s 
+DFS        5 candidates   47.6s 
+LYB       10 candidates   44.5s 
+META       8 candidates   45.1s 
+MAR       11 candidates   42.7s 
+MKC        6 candidates   89.9s 
+EQT       13 candidates   34.2s 
+LNC        9 candidates   44.8s 
+LH         7 candidates   33.3s 
+LMT        7 candidates   48.5s 
+UDR        9 candidates   34.1s 
+SNPS       6 candidates   39.7s 
+AES       11 candidates   32.9s 
+K          9 candidates   62.6s 
+STLD       5 candidates   44.0s 
+LYV        3 candidates   47.7s 
+GME        0 candidates   27.5s 
+CHD        6 candidates   59.0s 
+WMB        9 candidates   31.4s 
+AXP        9 candidates   67.7s 
+EMR        9 candidates   51.0s 
+EQR       11 candidates   60.5s 
+INTC      12 candidates   35.9s 
+EIX       12 candidates   27.8s 
+SRCL       5 candidates   42.9s 
+APD        5 candidates   74.8s 
+GOOGL     13 candidates   34.7s 
+SYY        9 candidates   38.2s 
+MUR        9 candidates   28.6s 
+CME       11 candidates   47.8s 
+HCA        9 candidates   56.6s 
+ROK       11 candidates   43.7s 
+ARE       10 candidates   24.5s 
+FICO       0 candidates   20.2s 
+XLNX       6 candidates   32.0s 
+CE         4 candidates   73.5s 
+MTCH       5 candidates   52.6s 
+AMCR      13 candidates   45.7s 
+LW         8 candidates   45.8s 
+CVX        8 candidates   48.0s 
+STT       11 candidates   80.4s 
+PFE        7 candidates   56.3s 
+FLS        8 candidates   72.8s 
+CSGP       6 candidates   28.2s 
+TRMB       6 candidates   51.8s 
+ATO        3 candidates   35.0s 
+PLL        2 candidates   30.0s 
+SHW        7 candidates   56.8s 
+TKO        0 candidates   16.0s 
+HD        12 candidates   36.1s 
+KO        11 candidates   44.1s 
+RRC        5 candidates   44.2s 
+NDAQ      10 candidates   47.8s 
+XRAY      12 candidates   43.1s 
+MAC        9 candidates   42.1s 
+AAPL      12 candidates   37.9s 
+AEE        9 candidates   51.9s 
+FL         4 candidates   44.6s 
+PPG        5 candidates   52.1s 
+FOXA       8 candidates   47.3s 
+PENN       8 candidates   30.3s 
+WMT       10 candidates   48.5s 
+FTI       11 candidates   37.4s 
+TROW       8 candidates   79.8s 
+ZBH       12 candidates   25.1s 
+J          7 candidates   38.7s 
+EXR        4 candidates   48.4s 
+ADI        7 candidates   63.2s 
+LNT        2 candidates   51.0s 
+BF.B      12 candidates   53.4s 
+MAT        5 candidates   32.5s 
+EL        12 candidates   58.0s 
+NBR        7 candidates   35.3s 
+BK        12 candidates   29.8s 
+TFX        9 candidates   46.5s 
+XYL       13 candidates   29.9s 
+HST        9 candidates   38.1s 
+BR         8 candidates   21.0s 
+EXC        3 candidates   61.9s 
+CF        12 candidates   21.6s 
+CMCSA      6 candidates   70.1s 
+HOG        6 candidates   59.7s 
+KVUE       4 candidates   24.9s 
+HP         7 candidates   18.3s 
+CBOE       9 candidates   39.1s 
+RVTY       7 candidates   54.6s 
+IEX        5 candidates   44.0s 
+SPG        7 candidates   78.6s 
+VNT        6 candidates   26.0s 
+XEL       11 candidates   70.8s 
+POM        7 candidates   80.0s 
+VMC        8 candidates   52.4s 
+NWSA      10 candidates   38.4s 
+GPC        9 candidates   50.3s 
+EOG       11 candidates   24.9s 
+JPM       12 candidates   27.6s 
+VRTX       6 candidates   54.9s 
+GE         8 candidates   34.0s 
+SLG       12 candidates   46.3s 
+ADSK      13 candidates   29.6s 
+SRE       11 candidates   41.4s 
+CMA        8 candidates   80.1s 
+FCX       12 candidates   29.0s 
+TMUS       7 candidates   50.0s 
+ETSY       5 candidates   38.2s 
+KR        11 candidates   38.8s 
+MTB        4 candidates   47.2s 
+DXCM       6 candidates   42.8s 
+GD         5 candidates   43.1s 
+VNO       10 candidates   55.2s 
+FIS        8 candidates   21.5s 
+WCG        0 candidates   20.4s 
+DOW       12 candidates   33.8s 
+ABNB       5 candidates   39.8s 
+CL        12 candidates   29.5s 
+OXY       11 candidates   45.0s 
+EG         6 candidates   36.3s 
+ALGN       5 candidates   21.7s 
+AAL       13 candidates   39.9s 
+CPT        6 candidates   62.7s 
+TXN        5 candidates   60.7s 
+VST       10 candidates   28.4s 
+NEM       12 candidates   45.8s 
+GOOG      13 candidates   52.0s 
+ULTA       7 candidates   31.0s 
+MO        11 candidates   43.4s 
+PSX        2 candidates   56.3s 
+AON        8 candidates   32.6s 
+VTRS       7 candidates   21.6s 
+EFX        8 candidates   38.4s 
+CBRE      12 candidates   27.6s 
+UBER       9 candidates   80.8s 
+SO         9 candidates   77.4s 
+NLSN       7 candidates   67.7s 
+NFLX       8 candidates   26.0s 
+WSM        8 candidates   62.9s 
+TGT       12 candidates   29.1s 
+PRU        9 candidates   77.7s 
+HOLX       8 candidates   26.4s 
+DOV       10 candidates   39.0s 
+AIV        5 candidates   32.3s 
+FSLR      11 candidates   49.7s 
+DUK        4 candidates   63.9s 
+MMC        8 candidates   46.9s 
+MOS       12 candidates   48.3s 
+TGNA       3 candidates   51.0s 
+PKG       10 candidates   22.4s 
+GIS       10 candidates   90.4s 
+APA       12 candidates   40.4s 
+ACGL       9 candidates   32.8s 
+ABT       13 candidates   45.3s 
+CHRW       3 candidates   45.8s 
+KIM        8 candidates   49.2s 
+ZBRA       2 candidates   28.1s 
+NEE        6 candidates   35.5s 
+PXD        8 candidates   54.6s 
+LUMN       7 candidates   52.6s 
+BKNG       9 candidates   23.5s 
+ADM       11 candidates   28.7s 
+FANG       5 candidates   56.2s 
+FDS        3 candidates   57.0s 
+GILD      12 candidates   27.3s 
+AOS        7 candidates   25.5s 
+WY         7 candidates   65.5s 
+PAYC       6 candidates   21.0s 
+EVRG       9 candidates   52.5s 
+DD         8 candidates   38.2s 
+NWS       11 candidates   43.6s 
+TJX       13 candidates   32.5s 
+KHC        8 candidates   52.1s 
+TRGP       5 candidates   46.7s 
+AJG        8 candidates   46.8s 
+REGN       9 candidates   63.4s 
+ETN        4 candidates   50.7s 
+O          7 candidates   22.3s 
+CTSH       8 candidates   40.2s 
+PNW        7 candidates   39.1s 
+ANSS       2 candidates   44.6s 
+MLM       11 candidates   31.0s 
+VZ        13 candidates   38.9s 
+DECK      12 candidates   48.2s 
+COTY      10 candidates   51.3s 
+VAL        9 candidates   41.5s 
+FITB       7 candidates   57.8s 
+ABBV       9 candidates   50.3s 
+TT        12 candidates   25.4s 
+ESS        9 candidates   39.6s 
+MCHP      13 candidates   28.3s 
+PCG        7 candidates   74.0s 
+MNK        4 candidates   39.4s 
+CTVA       8 candidates   24.4s 
+TTWO       6 candidates   57.1s 
+BBWI       5 candidates   27.6s 
+PEP       12 candidates   35.9s 
+CNX       11 candidates   53.4s 
+PGR        7 candidates   37.4s 
+BMY        9 candidates   38.6s 
+CTAS       8 candidates   34.7s 
+DOC       12 candidates   27.3s 
+WDAY       6 candidates   53.4s 
+CNP        9 candidates   62.7s 
+ETFC       0 candidates   27.9s 
+NUE        9 candidates   62.4s 
+CHTR       1 candidates   50.3s 
+KSS        6 candidates   60.2s 
+NWL        7 candidates   59.6s 
+KKR       11 candidates   49.5s 
+TECH       6 candidates   45.7s 
+HWM       12 candidates   55.6s 
+IRM       11 candidates   49.1s 
+TDY        4 candidates   18.1s 
+DTE       10 candidates   61.0s 
+ALTR       0 candidates   19.7s 
+FMC       12 candidates   23.0s 
+SIG       12 candidates   41.5s 
+DVN        4 candidates   79.7s 
+BHF        5 candidates   29.2s 
+A          9 candidates   63.6s 
+SNA        1 candidates   15.5s 
+FRT        7 candidates   38.4s 
+FTNT       6 candidates   18.4s 
+PEG        6 candidates   47.7s 
+PDCO       4 candidates   39.2s 
+EXPE       7 candidates   42.4s 
+HSY       12 candidates   27.1s 
+NOV        9 candidates   25.5s 
+PYPL      10 candidates   38.4s 
+RMD        6 candidates   63.4s 
+NDSN       7 candidates   30.3s 
+MAA        9 candidates   30.0s 
+NTAP       7 candidates   38.5s 
+ES         3 candidates  111.9s 
+JNPR      10 candidates   41.9s 
+DPZ        6 candidates   41.1s 
+DLTR       7 candidates   56.0s 
+RIG        8 candidates   29.1s 
+ICE        5 candidates   61.1s 
+FLR       12 candidates   60.3s 
+VTR       12 candidates   39.4s 
+PLTR       6 candidates   28.3s 
+WEC       12 candidates   28.3s 
+SE         6 candidates   28.2s 
+CPRI       7 candidates   28.9s 
+EXE        9 candidates   43.6s 
+WRB        7 candidates   59.9s 
+ILMN       8 candidates   23.5s 
+UNP        7 candidates   65.2s 
+INVH       4 candidates   35.9s 
+AVGO       9 candidates   43.4s 
+ETR        9 candidates   55.3s 
+CXO        1 candidates   26.8s 
+LKQ        7 candidates   24.5s 
+KMB       12 candidates   59.4s 
+OKE       13 candidates   37.6s 
+MSCI       9 candidates   60.5s 
+ZTS        9 candidates   23.8s 
+MAS        9 candidates   72.5s 
+DELL      11 candidates   49.2s 
+D          6 candidates   73.5s 
+CMG       10 candidates   46.1s 
+PM        13 candidates   42.0s 
+CTRA       5 candidates   43.5s 
+BAC        5 candidates   68.7s 
+PODD       7 candidates   44.1s 
+ADT        7 candidates   17.3s 
+PLD       13 candidates   73.4s 
+MSFT      12 candidates   69.9s 
+ALXN       2 candidates   31.3s 
+PVH       13 candidates   26.6s 
+DG         8 candidates   43.4s 
+XOM        8 candidates   58.6s 
+PFG        4 candidates   54.8s 
+OGN        4 candidates   30.4s 
+URI       12 candidates   30.0s 
+AVB       12 candidates   35.3s 
+CPAY       3 candidates   33.6s 
+AWK        8 candidates   32.6s 
+TWTR       2 candidates   19.2s 
+LULU       6 candidates   38.6s 
+KDP       12 candidates   29.7s 
+COP       13 candidates   24.4s 
+MA        11 candidates   60.1s 
+EW        12 candidates   31.4s 
+DE         8 candidates   77.1s 
+WELL      12 candidates   33.5s 
+NOW        7 candidates   46.9s 
+FE         7 candidates   42.0s 
+INFO       3 candidates   37.2s 
+DRI        4 candidates   22.6s 
+BG        13 candidates   38.4s 
+BKR       10 candidates   31.7s 
+AIG       11 candidates   55.8s 
+MOH        2 candidates   44.5s 
+AYI        9 candidates   39.2s 
+ROP        7 candidates   23.4s 
+ABMD       0 candidates   29.6s 
+DHI        5 candidates   20.0s 
+COST       9 candidates  114.3s 
+TPL        1 candidates   19.7s 
+CFG       10 candidates   35.8s 
+HSIC      10 candidates   62.9s 
+GPN        9 candidates   40.9s 
+DLR        9 candidates   37.4s 
+DXC        5 candidates   63.8s 
+WYND      10 candidates   60.9s 
+TPR       12 candidates   43.6s 
+TAP       13 candidates   54.1s 
+AIZ        7 candidates   34.2s 
+CNC        7 candidates   44.0s 
+XRX       13 candidates   58.6s 
+VICI       7 candidates   28.3s 
+KEYS      11 candidates   39.0s 
+FOSL       5 candidates   25.2s 
+CLX       13 candidates   80.3s 
+BLK        6 candidates   70.6s 
+LLY       12 candidates   63.2s 
+UPS        5 candidates   69.2s 
+NXPI      10 candidates   29.2s 
+HFC       11 candidates   47.1s 
+MBC        3 candidates   27.6s 
+SYF       11 candidates   37.8s 
+CI        11 candidates   42.4s 
+RHI        5 candidates   64.3s 
+SBAC       8 candidates   18.1s 
+KLAC       9 candidates   39.0s 
+FI         8 candidates   29.7s 
+SW        13 candidates   28.6s 
+MNST       3 candidates   46.9s 
+NAVI       4 candidates   28.7s 
+HUM        9 candidates   50.5s 
+ALK       11 candidates   44.3s 
+EPAM       2 candidates   32.6s 
+HBI        2 candidates   31.4s 
+ROL        9 candidates   26.7s 
+PG        11 candidates   39.8s 
+V         12 candidates   30.0s 
+CAT       13 candidates   28.0s 
+CSCO      12 candidates   29.8s 
+DRE        1 candidates   49.9s 
+HLT       12 candidates   56.4s 
+AMG        0 candidates   26.6s 
+GEHC       6 candidates   20.3s 
+SWK        6 candidates   31.8s 
+JBL        9 candidates   44.5s 
+CTLT       4 candidates   36.2s 
+GT         8 candidates   40.0s 
+GL         8 candidates   31.9s 
+UHS        5 candidates   33.6s 
+GEV        4 candidates   20.5s 
+GRMN       9 candidates   38.9s 
+OI         6 candidates   41.9s 
+MKTX       9 candidates   29.4s 
+BDX       11 candidates   55.2s 
+FDX       12 candidates   38.0s 
+AKAM      10 candidates   37.5s 
+MXIM       1 candidates   35.6s 
+AMZN       9 candidates   37.9s 
+CB         9 candidates   42.8s 
+PRGO       7 candidates   33.0s 
+GWW        8 candidates   61.6s 
+ORCL       8 candidates   34.7s 
+ATVI       4 candidates   20.3s 
+URBN       4 candidates   20.3s 
+SCHW       3 candidates   31.0s 
+CVS       10 candidates   73.7s 
+CMI       12 candidates   32.4s 
+INTU      10 candidates   25.2s 
+VIAB       6 candidates   47.5s 
+AZO        7 candidates   31.4s 
+MS        13 candidates   25.9s 
+CAH        9 candidates   66.0s 
+PH         8 candidates   57.5s 
+CERN       0 candidates   38.4s 
+ORLY       3 candidates   33.6s 
+BX         7 candidates   50.7s 
+TMO       12 candidates   36.3s 
+TDG        3 candidates   32.3s 
+SMCI       4 candidates   20.0s 
+DAY        6 candidates   30.1s 
+HAS        8 candidates   34.2s 
+MCO        7 candidates   66.7s 
+ELV        8 candidates   28.1s 
+ODFL       4 candidates   36.1s 
+TYL        8 candidates   39.1s 
+TSS        3 candidates   25.4s 
+YUM       10 candidates   50.3s 
+BRO        5 candidates   54.9s 
+SOLV       3 candidates   12.9s 
+NVDA      13 candidates   36.7s 
+DISCK      4 candidates   31.6s 
+KMX        7 candidates   35.1s 
+ERIE       0 candidates   11.6s 
+WST       11 candidates   28.4s 
+GNRC       5 candidates   33.7s 
+PANW       7 candidates   45.0s 
+DNB        8 candidates   33.6s 
+MHK        9 candidates   48.8s 
+SPGI      11 candidates   54.5s 
+DGX       12 candidates   35.3s 
+BA        12 candidates   36.3s 
+CDW        8 candidates   31.7s 
+SIVB       3 candidates   43.3s 
+NKE       12 candidates   45.3s 
+INCY       6 candidates   34.9s 
+AMTM       4 candidates   17.3s 
+WDC        8 candidates   30.4s 
+PBCT       0 candidates   31.4s 
+CRL        5 candidates   21.6s 
+FBIN       4 candidates   41.9s 
+FTV       11 candidates   34.3s 
+ENDP       7 candidates   37.5s 
+WHR       13 candidates   23.1s 
+GNW        4 candidates   68.0s 
+BSX       11 candidates   39.7s 
+LHX        6 candidates   42.5s 
+TER        6 candidates   53.3s 
+QEP        0 candidates   12.1s 
+AN         3 candidates   45.8s 
+GS        10 candidates   33.9s 
+ISRG       8 candidates   23.9s 
+CARR       8 candidates   26.2s 
+GLW        9 candidates   23.2s 
+DO         0 candidates 1844.4s 
+AAP        3 candidates   42.6s 
+PNC        7 candidates   69.6s 
+BIIB      12 candidates   30.0s 
+JBHT       5 candidates   20.8s 
+PTC        4 candidates   37.5s 
+STI        9 candidates   36.8s 
+COO        8 candidates   30.7s 
+RSG       12 candidates   36.2s 
+HPQ       13 candidates   45.3s 
+ADS       12 candidates   30.9s 
+BALL       9 candidates   45.5s 
+UNM        9 candidates   45.5s 
+MRK        7 candidates   45.9s 
+AME        5 candidates   22.0s 
+ENPH       7 candidates   29.5s 
+FLIR       7 candidates   42.6s 
+MCD       11 candidates   37.7s 
+KEY       11 candidates   47.4s 
+DVA        6 candidates   37.1s 
+HII        7 candidates   60.4s 
+LDOS       6 candidates   52.9s 
+TIF       12 candidates   32.5s 
+LOW       13 candidates   39.2s 
+IVZ        8 candidates   57.9s 
+MDT       13 candidates   40.1s 
+DAL       13 candidates   31.3s 
+FFIV       5 candidates   44.9s 
+WRK       11 candidates   53.4s 
+AFL        9 candidates   53.2s 
+MRNA       6 candidates   29.2s 
+HUBB       7 candidates   32.5s 
+IT         2 candidates   51.2s 
+BBBY       5 candidates   46.7s 
+SEE       10 candidates   55.7s 
+HBAN      11 candidates   33.6s 
+SYK        8 candidates   30.1s 
+PWR        8 candidates   31.1s 
+CDNS       6 candidates   40.4s 
+LM         1 candidates   29.8s 
+LEG        1 candidates   68.7s 
+WTW        7 candidates   27.9s 
+IDXX       8 candidates   34.9s 
+TXT       10 candidates   30.0s 
+CRWD       2 candidates   25.5s 
+XEC        4 candidates   37.0s 
+VFC       10 candidates   33.0s 
+L          2 candidates   42.1s 
+COR        7 candidates   45.4s 
+IR        13 candidates   42.0s 
+HPE       11 candidates  104.6s 
+JWN       12 candidates   39.9s 
+APO        7 candidates   32.9s 
+WAT       11 candidates   58.2s 
+F         14 candidates   38.6s 
+AMP        8 candidates   96.5s 
+STE        4 candidates   37.8s 
+FAST       7 candidates   42.2s 
+ACN       12 candidates   36.8s 
+TSCO       8 candidates   43.1s 
+COF        9 candidates   50.4s 
+BIO        7 candidates   30.7s 
+LII        6 candidates   44.7s 
+VRSN       0 candidates   21.1s 
+LEN        3 candidates   25.3s 
+WU         7 candidates   38.3s 
+JNJ       10 candidates   82.0s 
+POOL       6 candidates   18.2s 
+PAYX       6 candidates   64.8s 
+UA         5 candidates   32.0s 
+CINF       4 candidates   70.0s 
+DHR        8 candidates   61.8s 
+PBI       12 candidates   34.9s 
+JKHY       8 candidates   36.6s 
+RL         9 candidates   51.9s 
+USB        9 candidates   58.7s 
+NKTR       1 candidates   15.3s 
+OTIS       6 candidates   30.8s 
+SEDG       9 candidates   28.1s 
+TSLA      10 candidates   26.2s 
+WFC        7 candidates   54.4s 
+BAX       12 candidates   56.5s 
+JCI       11 candidates   75.8s 
+SWKS      10 candidates   51.9s 
+EBAY      10 candidates   48.1s 
+BEN        6 candidates   42.2s 
+BLDR       6 candidates   21.2s 
+APH        9 candidates   28.9s 
+DASH       8 candidates   39.0s 
+TRV       10 candidates   25.6s 
+WM        10 candidates   47.5s 
+AMD        9 candidates   45.7s 
+ZION       4 candidates   30.1s 
+UAL        5 candidates   44.4s 
+ADBE      12 candidates   42.1s 
+BBY       13 candidates   45.5s 
+HIG        4 candidates   56.8s 
+WAB        6 candidates   39.6s 
+TDC       11 candidates   46.3s 
+ROST       7 candidates   27.6s 
+RJF        4 candidates   28.7s 
+AXON       5 candidates   26.9s 
+QCOM       9 candidates   80.5s 
+GM        12 candidates   49.1s 
+HON        8 candidates   49.9s 
+IPGP       8 candidates   47.5s 
+LVS       12 candidates   24.3s 
+CPRT       5 candidates   30.0s 
+GEN       13 candidates   66.9s 
+MGM       13 candidates   57.0s 
+VLTO       6 candidates   28.3s 
+ADP        5 candidates   50.0s 
+M          9 candidates   59.0s 
+NSC        7 candidates   53.6s 
+GDDY       7 candidates   33.0s 
+PHM        8 candidates   52.3s 
+NOC       12 candidates   37.6s 
+IBM        6 candidates   86.8s 
+BWA        9 candidates   45.8s 
+RTX        6 candidates   56.9s 
+LRCX      12 candidates   40.6s 
+AVY       13 candidates   60.2s 
+VRSK      10 candidates   51.1s 
+QRVO       5 candidates   45.5s 
+TRIP       0 candidates   30.9s 
+R          9 candidates   36.0s 
+ANET       5 candidates   46.9s 
+ATI       10 candidates   29.7s 
+ON        12 candidates   33.8s 
+ALLE       3 candidates   26.9s 
+AMAT      11 candidates   44.6s 
+MPWR       5 candidates   24.3s 
+discover: 574 calls, 0 failed, 35.96 USD, 5935s
+harvest: 1031 pages
+fetch: 7873 links in 5087s; Counter({'ok': 7870, 'blocked_by_robots': 778, 'http_error': 371, 'not_pdf': 108, 'too_large': 4, 'network_error': 2})
+MuPDF error: syntax error: unknown colorspace: HERSHEY Munsell Maroon 16
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 877 Silver 4
+
+MuPDF error: syntax error: unknown colorspace: HERSHEY Munsell Maroon 4
+
+MuPDF error: syntax error: unknown colorspace: HERSHEY Munsell Maroon 16
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 662 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2755 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2935 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 661 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2755 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2935 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 661 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2755 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2935 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 661 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2755 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2935 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 661 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2755 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 661 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 662 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2755 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2935 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 661 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2755 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2935 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 661 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2755 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2935 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 661 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2755 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2935 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 661 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 2755 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 661 C
+
+MuPDF error: syntax error: unknown colorspace: PANTONE 504 C 2
+
+MuPDF error: syntax error: unknown colorspace: HERSHEY Munsell Maroon 13
+
+MuPDF error: syntax error: unknown colorspace: HERSHEY Munsell Maroon 13
+
+MuPDF error: syntax error: unknown colorspace: HERSHEY Munsell Maroon 13
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: format error: cmsOpenProfileFromMem failed
+
+MuPDF error: syntax error: could not parse color space (2954 0 R)
+
+MuPDF error: syntax error: could not parse color space (2954 0 R)
+
+MuPDF error: syntax error: could not parse color space (2954 0 R)
+
+MuPDF error: syntax error: could not parse color space (2954 0 R)
+
+MuPDF error: syntax error: could not parse color space (2954 0 R)
+
+MuPDF error: syntax error: could not parse color space (2954 0 R)
+
+MuPDF error: syntax error: could not parse color space (2954 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (161 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: cannot find object in xref (7 0 R)
+
+MuPDF error: format error: non-page object in page tree
+
+MuPDF error: syntax error: no XObject subtype specified
+
+extract: 6614 PDFs in 227s (1 unreadable)
+MuPDF error: format error: non-page object in page tree
+
+MuPDF error: syntax error: no XObject subtype specified
+
+verify: 6665 company-PDF pairs in 1604s
+probe-missing: 6394 guesses for 461 companies, 301 found
+fetch: 301 links in 606s; Counter({'ok': 8169, 'blocked_by_robots': 778, 'http_error': 373, 'not_pdf': 108, 'too_large': 4, 'network_error': 2})
+extract: 61 PDFs in 3s (0 unreadable)
+verify: 61 company-PDF pairs in 32s
+retry: 531 companies with missing years
+T          6 candidates   39.5s 
+NBL        2 candidates   41.3s 
+AA         1 candidates   57.2s 
+EA         1 candidates   13.6s 
+WYNN       2 candidates   35.3s 
+CPB        3 candidates   13.6s 
+SLB        8 candidates   75.1s 
+MET        4 candidates   65.7s 
+UNH        6 candidates   43.7s 
+TEL        4 candidates   21.9s 
+PPL        5 candidates   33.7s 
+PARA       3 candidates   34.3s 
+WBD        2 candidates   36.7s 
+IP        12 candidates   46.0s 
+MDLZ       9 candidates   44.6s 
+MPC        4 candidates   37.9s 
+TFC        2 candidates   31.8s 
+THC        2 candidates   29.2s 
+PCAR       3 candidates   67.9s 
+PSA        2 candidates   22.3s 
+CRM        8 candidates   50.9s 
+CEG        1 candidates   18.8s 
+DFS        2 candidates   37.1s 
+LYB        2 candidates   18.1s 
+META       2 candidates   27.0s 
+MKC        7 candidates   63.9s 
+EQT        6 candidates   41.6s 
+LNC        3 candidates   54.8s 
+LH         4 candidates   43.6s 
+LMT        5 candidates   71.2s 
+UDR        1 candidates    7.4s 
+SNPS       2 candidates   44.2s 
+AES        2 candidates   16.7s 
+K          4 candidates   49.7s 
+STLD       5 candidates   34.8s 
+LYV        3 candidates   32.0s 
+GME        0 candidates   22.4s 
+CHD        5 candidates   61.5s 
+WMB        3 candidates   24.1s 
+AXP        4 candidates   62.3s 
+EMR        3 candidates   40.9s 
+EQR        3 candidates   21.8s 
+INTC      12 candidates   26.0s 
+EIX       12 candidates   22.5s 
+SRCL       3 candidates   49.8s 
+APD        7 candidates   84.1s 
+GOOGL     10 candidates   34.2s 
+SYY        1 candidates   48.2s 
+MUR        1 candidates    9.9s 
+CME        7 candidates   26.7s 
+HCA        0 candidates   38.0s 
+ARE        1 candidates   24.4s 
+FICO       0 candidates   28.8s 
+XLNX       5 candidates   33.1s 
+CE         4 candidates   79.1s 
+MTCH       1 candidates   63.6s 
+LW         5 candidates   18.2s 
+CVX        9 candidates   44.9s 
+STT        3 candidates   31.1s 
+PFE        8 candidates   82.3s 
+FLS        4 candidates   73.2s 
+CSGP       3 candidates   12.5s 
+TRMB       4 candidates   42.9s 
+ATO        3 candidates   42.4s 
+PLL        9 candidates   65.1s 
+SHW        3 candidates   46.2s 
+TKO        0 candidates   15.7s 
+HD         4 candidates   23.7s 
+KO         7 candidates   45.1s 
+RRC        2 candidates   58.4s 
+NDAQ       4 candidates   28.3s 
+MAC        1 candidates   55.9s 
+AEE        5 candidates   40.0s 
+FL         3 candidates   78.3s 
+PPG        1 candidates   47.6s 
+FOXA       0 candidates   24.9s 
+PENN       1 candidates   10.6s 
+WMT        3 candidates   43.7s 
+FTI       10 candidates   58.6s 
+TROW       5 candidates   78.5s 
+J          4 candidates   48.3s 
+EXR        3 candidates   51.7s 
+ADI        5 candidates   47.1s 
+LNT        4 candidates   71.2s 
+BF.B       3 candidates   16.6s 
+ECL        3 candidates   33.0s 
+OMC        3 candidates   70.0s 
+MAT        1 candidates   24.6s 
+EL         3 candidates   35.6s 
+NBR        2 candidates   42.2s 
+TFX        1 candidates   29.1s 
+HST        2 candidates   24.4s 
+BR         2 candidates   32.0s 
+EXC        4 candidates   60.7s 
+HES        9 candidates   45.2s 
+CF        12 candidates   26.2s 
+CMCSA      4 candidates   66.5s 
+HOG        3 candidates   39.7s 
+KVUE       4 candidates   17.7s 
+HP         1 candidates   19.7s 
+CBOE       2 candidates   40.6s 
+RVTY       3 candidates   51.8s 
+IEX        3 candidates   32.3s 
+SPG        5 candidates   42.5s 
+VNT        1 candidates   14.7s 
+POM        4 candidates   48.8s 
+VMC        1 candidates   31.5s 
+NWSA       5 candidates   39.4s 
+GPC        4 candidates   22.5s 
+STZ        3 candidates   41.1s 
+EOG        2 candidates   21.2s 
+VRTX       5 candidates   49.3s 
+GE         1 candidates   29.7s 
+SRE       10 candidates   59.0s 
+CMA        2 candidates   58.8s 
+TMUS       3 candidates   25.7s 
+ETSY       4 candidates   22.6s 
+MTB        5 candidates   48.3s 
+DXCM       1 candidates   37.7s 
+GD         7 candidates   36.9s 
+VNO        6 candidates   37.4s 
+FIS        8 candidates   37.3s 
+WCG        0 candidates   22.1s 
+DOW        6 candidates   20.5s 
+ABNB       4 candidates   49.0s 
+CL         9 candidates   22.0s 
+OXY        2 candidates   36.7s 
+EG         6 candidates   21.2s 
+ALGN       5 candidates   23.4s 
+CPT        1 candidates   46.5s 
+TXN        5 candidates   67.9s 
+VST        1 candidates   12.4s 
+GOOG      11 candidates   49.9s 
+ULTA       1 candidates   14.4s 
+MO         5 candidates   20.5s 
+PSX        2 candidates   64.7s 
+AON        8 candidates   33.9s 
+VTRS       3 candidates   44.2s 
+EFX        2 candidates   32.7s 
+UBER       1 candidates   50.4s 
+SO         8 candidates   58.6s 
+NLSN       8 candidates   65.3s 
+NFLX       1 candidates   12.5s 
+WSM       10 candidates   58.0s 
+TGT        3 candidates   18.3s 
+HAL        3 candidates   20.8s 
+PRU        4 candidates   78.6s 
+HOLX       1 candidates    9.7s 
+DOV        1 candidates   34.8s 
+AIV        2 candidates   26.5s 
+FSLR       2 candidates   23.9s 
+DUK        6 candidates   58.0s 
+MMC        4 candidates   48.1s 
+MOS        6 candidates   28.7s 
+TGNA       3 candidates   63.3s 
+PKG        1 candidates   11.0s 
+GIS        6 candidates   47.8s 
+APA        3 candidates   14.8s 
+ACGL       1 candidates   22.4s 
+CHRW       5 candidates   46.0s 
+KIM        7 candidates   59.8s 
+ZBRA       5 candidates   39.3s 
+NEE        3 candidates   43.6s 
+PXD        8 candidates   58.9s 
+LUMN       6 candidates   49.5s 
+BKNG       1 candidates   19.3s 
+FANG       2 candidates   47.6s 
+FDS        2 candidates   64.5s 
+AOS        1 candidates   25.6s 
+WY        11 candidates   76.1s 
+PAYC       1 candidates   36.2s 
+EVRG       2 candidates   44.6s 
+WBA        5 candidates   65.7s 
+DD         3 candidates   65.2s 
+NWS        4 candidates   41.0s 
+TJX        7 candidates   15.7s 
+KHC        4 candidates   26.5s 
+TRGP       6 candidates   64.1s 
+AJG        3 candidates   29.0s 
+REGN       7 candidates   37.2s 
+ETN        4 candidates   43.9s 
+O          1 candidates    7.5s 
+CTSH       4 candidates   57.8s 
+PNW        3 candidates   36.6s 
+ANSS       2 candidates   42.5s 
+VZ         3 candidates   21.6s 
+DECK       8 candidates   38.4s 
+COTY       3 candidates   25.5s 
+VAL        2 candidates   32.6s 
+FITB       2 candidates   49.1s 
+ABBV       4 candidates   47.9s 
+TT         4 candidates   18.0s 
+ESS        1 candidates   13.8s 
+MCHP      13 candidates   32.1s 
+PCG        1 candidates   57.5s 
+MNK        1 candidates   51.5s 
+CTVA       2 candidates    9.4s 
+TTWO       3 candidates   56.2s 
+BBWI       3 candidates   33.7s 
+PEP        6 candidates   41.8s 
+CNX        2 candidates   18.3s 
+PGR        0 candidates   55.0s 
+BMY        3 candidates   39.2s 
+CTAS       2 candidates   36.4s 
+WDAY       6 candidates   38.2s 
+CNP        9 candidates   56.3s 
+ETFC       0 candidates   14.9s 
+NUE        6 candidates   67.8s 
+CHTR       2 candidates   53.8s 
+KSS        3 candidates   46.1s 
+NWL        5 candidates   41.2s 
+KMI        1 candidates   13.3s 
+KKR        3 candidates   37.9s 
+TECH       5 candidates   41.8s 
+HWM        3 candidates   33.2s 
+TDY        3 candidates   14.2s 
+DTE        3 candidates   47.4s 
+ALTR       0 candidates   19.1s 
+SIG        2 candidates   14.0s 
+CAG        7 candidates   22.3s 
+DVN        2 candidates   54.3s 
+BHF        2 candidates   18.6s 
+A          3 candidates   52.5s 
+SNA        1 candidates   30.0s 
+FRT        7 candidates   36.6s 
+FTNT       6 candidates   18.1s 
+PEG        5 candidates   52.1s 
+PDCO       1 candidates   28.5s 
+EXPE       1 candidates   25.4s 
+NOV        1 candidates   22.2s 
+PYPL       2 candidates   21.7s 
+RMD        1 candidates   57.3s 
+NDSN       7 candidates   35.1s 
+MAA        2 candidates   15.4s 
+NTAP       1 candidates   20.3s 
+ES         4 candidates   55.8s 
+JNPR       7 candidates   24.6s 
+DPZ        2 candidates   18.9s 
+DLTR       3 candidates   35.4s 
+RIG        3 candidates   15.1s 
+ICE        2 candidates   47.6s 
+VTR        7 candidates   30.4s 
+PLTR       1 candidates   18.5s 
+SE         2 candidates   13.9s 
+CPRI       2 candidates   19.8s 
+HRL        1 candidates   42.5s 
+EXE        9 candidates   46.8s 
+WRB        1 candidates   33.0s 
+ILMN       2 candidates   18.5s 
+UNP        3 candidates   71.7s 
+INVH       2 candidates   20.8s 
+AVGO       1 candidates   47.0s 
+ETR        4 candidates   32.3s 
+CXO        0 candidates   22.5s 
+LKQ        1 candidates   20.5s 
+KMB        5 candidates   63.6s 
+MSCI       7 candidates   50.3s 
+ZTS        6 candidates   31.0s 
+MAS        7 candidates   23.5s 
+DELL       5 candidates   29.0s 
+D          5 candidates   47.3s 
+CMG        9 candidates   30.5s 
+CTRA       2 candidates   44.6s 
+BAC        5 candidates   73.3s 
+PODD       2 candidates   41.5s 
+ADT        4 candidates   23.5s 
+ALXN       8 candidates   46.2s 
+DG         4 candidates   44.4s 
+XOM        4 candidates   51.6s 
+PFG        3 candidates   80.0s 
+OGN        2 candidates   39.8s 
+CPAY       3 candidates   27.3s 
+AWK        5 candidates   19.1s 
+TWTR       1 candidates   60.8s 
+LULU       2 candidates   20.9s 
+MA         7 candidates   28.4s 
+DE         4 candidates   54.3s 
+NOW        7 candidates   38.6s 
+FE         2 candidates   53.2s 
+INFO       5 candidates   36.9s 
+DRI        1 candidates   28.5s 
+BG        13 candidates   50.7s 
+BKR        2 candidates   39.3s 
+MOH        2 candidates   51.8s 
+AYI        4 candidates   20.0s 
+ROP        7 candidates   26.4s 
+ABMD       0 candidates   27.7s 
+DHI        1 candidates   11.1s 
+COST       7 candidates   63.2s 
+TPL        1 candidates   18.7s 
+CFG        3 candidates   21.8s 
+GPN        2 candidates   16.2s 
+DLR       10 candidates   33.9s 
+DXC        2 candidates   52.1s 
+WYND       5 candidates   59.5s 
+TPR        5 candidates   35.0s 
+TAP        4 candidates   20.2s 
+AIZ        7 candidates   65.5s 
+CNC        3 candidates   16.7s 
+VICI       4 candidates   17.8s 
+KEYS       4 candidates   40.0s 
+FOSL       5 candidates   33.0s 
+CLX        3 candidates   68.1s 
+BLK        2 candidates   55.2s 
+LLY        2 candidates   49.0s 
+UPS        3 candidates   57.3s 
+AMT        3 candidates   48.8s 
+NXPI      10 candidates   32.1s 
+MBC        2 candidates   16.0s 
+SYF        1 candidates   16.9s 
+RHI        4 candidates   68.3s 
+SBAC       1 candidates   14.9s 
+KLAC       5 candidates   33.8s 
+FI         2 candidates   16.4s 
+MNST       1 candidates   53.2s 
+NAVI       3 candidates   29.4s 
+HUM        7 candidates   29.9s 
+ALK        7 candidates   51.5s 
+EPAM       2 candidates   32.6s 
+HBI        4 candidates   49.5s 
+ROL        2 candidates   17.6s 
+PG         2 candidates   53.7s 
+MCK        6 candidates   54.2s 
+CAT       13 candidates   24.1s 
+CSCO       6 candidates   18.7s 
+DRE        1 candidates   33.5s 
+HLT        4 candidates   18.2s 
+AMG        0 candidates   18.5s 
+GEHC       4 candidates   24.9s 
+SWK        5 candidates   28.7s 
+JBL        3 candidates   33.7s 
+CTLT       1 candidates   39.6s 
+GT         7 candidates   44.0s 
+GL         2 candidates   31.6s 
+UHS        5 candidates   42.7s 
+GEV        1 candidates   32.1s 
+GRMN       1 candidates   18.8s 
+MRO        0 candidates   60.5s RateLimitError: Error code: 429 - {'error': {'message': 'You
+OI         6 candidates   38.5s 
+MKTX       3 candidates   17.3s 
+BDX        0 candidates   60.4s RateLimitError: Error code: 429 - {'error': {'message': 'You
+AKAM       0 candidates   65.1s RateLimitError: Error code: 429 - {'error': {'message': 'You
+MXIM       1 candidates   37.8s 
+AMZN       2 candidates   19.2s 
+CB         0 candidates   51.1s RateLimitError: Error code: 429 - {'error': {'message': 'You
+PRGO       0 candidates   44.1s RateLimitError: Error code: 429 - {'error': {'message': 'You
+GWW        0 candidates   40.1s RateLimitError: Error code: 429 - {'error': {'message': 'You
+ORCL       0 candidates    9.9s RateLimitError: Error code: 429 - {'error': {'message': 'You
+ATVI       0 candidates    9.9s RateLimitError: Error code: 429 - {'error': {'message': 'You
+URBN       0 candidates    9.1s RateLimitError: Error code: 429 - {'error': {'message': 'You
+SCHW       0 candidates   10.0s RateLimitError: Error code: 429 - {'error': {'message': 'You
+CVS        0 candidates    9.0s RateLimitError: Error code: 429 - {'error': {'message': 'You
+retry: stopped after 352 calls: 8 model calls failed in a row
+overnight: step retry-gpt ended with 3; stopping

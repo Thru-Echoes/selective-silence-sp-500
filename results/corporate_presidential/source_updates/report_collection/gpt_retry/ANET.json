@@ -1,0 +1,22 @@
+{
+ "company_id": "ANET",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://www.arista.com/assets/data/pdf/Arista_CRR_Report_2019.pdf",
+    "title": "2019 Corporate Responsibility Report ([arista.com](https://www.arista.com/assets/data/pdf/Arista_CRR_Report_2019.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 52134,
+  "output_tokens": 1447,
+  "web_search_calls": 8
+ },
+ "seconds": 39.2,
+ "error": "",
+ "at": "2026-11-19T17:04:02+00:00"
+}

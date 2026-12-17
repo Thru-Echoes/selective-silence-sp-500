@@ -1,0 +1,45 @@
+set,source,measure,trump_minus_other,lo95,hi95,passages
+company_environmental,calls_answers,lean,0.01595,0.00539,0.02698,606
+company_environmental,calls_answers,cluster_lean,0.07427,-0.0174,0.1638,471
+company_environmental,calls_prepared,lean,0.00813,0.00221,0.01391,896
+company_environmental,calls_prepared,cluster_lean,0.08388,0.03331,0.13672,738
+company_environmental,calls_questions,lean,0.01251,0.00168,0.02377,211
+company_environmental,calls_questions,cluster_lean,0.12805,-0.00266,0.2563,156
+company_environmental,company speech (prepared remarks and answers),lean,0.0114,0.00458,0.01803,1502
+company_environmental,company speech (prepared remarks and answers),cluster_lean,0.07884,0.03343,0.12712,1209
+company_environmental,company speech (prepared remarks and answers) | energy and utilities,lean,0.01238,0.00358,0.02159,530
+company_environmental,company speech (prepared remarks and answers) | energy and utilities,cluster_lean,0.08349,0.00428,0.15926,483
+company_environmental,company speech (prepared remarks and answers) | other sectors,lean,0.01125,0.00318,0.02004,972
+company_environmental,company speech (prepared remarks and answers) | other sectors,cluster_lean,0.07909,0.01138,0.13783,726
+company_environmental,reports,lean,0.00242,-0.00012,0.00479,13134
+company_environmental,reports,cluster_lean,0.01834,0.00184,0.03559,9853
+company_environmental,reports | energy and utilities,lean,0.00368,-0.00132,0.00838,1927
+company_environmental,reports | energy and utilities,cluster_lean,0.02443,-0.01105,0.06111,1536
+company_environmental,reports | other sectors,lean,0.00219,-0.00061,0.0047,11207
+company_environmental,reports | other sectors,cluster_lean,0.01757,-0.00155,0.037,8317
+company_environmental,"reports, dated by publication",lean,0.00355,0.00088,0.00611,13134
+company_environmental,"reports, dated by publication",cluster_lean,0.0233,0.00634,0.04018,9853
+company_off_subject,calls_answers,lean,-0.00303,-0.01082,0.00509,400
+company_off_subject,calls_answers,cluster_lean,-0.09006,-0.37847,0.33145,38
+company_off_subject,calls_prepared,lean,0.0006,-0.00615,0.00715,400
+company_off_subject,calls_prepared,cluster_lean,0.0199,-0.1942,0.25366,64
+company_off_subject,calls_questions,lean,0.00326,-0.00301,0.00928,400
+company_off_subject,calls_questions,cluster_lean,-0.11226,-0.43616,0.29094,27
+company_off_subject,company speech (prepared remarks and answers),lean,-0.00105,-0.00602,0.0037,800
+company_off_subject,company speech (prepared remarks and answers),cluster_lean,-0.02525,-0.20612,0.16091,102
+company_off_subject,company speech (prepared remarks and answers) | energy and utilities,lean,-0.01688,-0.0353,0.00574,62
+company_off_subject,company speech (prepared remarks and answers) | energy and utilities,cluster_lean,-0.32731,-0.57305,0.25917,24
+company_off_subject,company speech (prepared remarks and answers) | other sectors,lean,-0.0005,-0.00545,0.00447,738
+company_off_subject,company speech (prepared remarks and answers) | other sectors,cluster_lean,0.01025,-0.15512,0.20069,78
+company_off_subject,reports,lean,-0.00258,-0.011,0.00595,400
+company_off_subject,reports,cluster_lean,-0.11923,-0.42864,0.12455,38
+company_off_subject,reports | energy and utilities,lean,-0.00701,-0.035,0.01618,33
+company_off_subject,reports | energy and utilities,cluster_lean,-0.02626,-0.05213,0.00679,7
+company_off_subject,reports | other sectors,lean,-0.00238,-0.01098,0.00666,367
+company_off_subject,reports | other sectors,cluster_lean,-0.12903,-0.47545,0.12932,31
+company_off_subject,"reports, dated by publication",lean,-0.00468,-0.01339,0.00381,400
+company_off_subject,"reports, dated by publication",cluster_lean,-0.28323,-0.56893,0.00788,38
+presidential_validation,pres_speech,lean,0.14745,0.13653,0.15897,948
+presidential_validation,pres_speech,cluster_lean,0.59302,0.53306,0.64984,651
+presidential_validation,pres_written,lean,0.09202,0.07025,0.11253,209
+presidential_validation,pres_written,cluster_lean,0.17297,0.09212,0.2741,165

@@ -1,0 +1,49 @@
+{
+ "company_id": "WRB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.berkley.com/overview/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/30178/2026/RNS/30178_rns_2026-07-27_a338b41f-0c1a-4b12-8bc7-6b7126823379.pdf",
+    "title": "2026 Sustainability Report (newest available; third-party PDF) ([financialfilings.com](https://financialfilings.com/filings/berkley-w-r-corp/environmental-social-information/2026/74209474/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://berkley.com/sites/g/files/xkzibx106/files/2025-06/WRB%202025%20Sustainability%20Report.pdf",
+    "title": "2025 Sustainability Report ([berkley.com](https://berkley.com/sites/g/files/xkzibx106/files/2025-06/WRB%202025%20Sustainability%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://berkley.com/sites/g/files/xkzibx106/files/2024-07/WRB%202024%20Sustainability%20Report.pdf",
+    "title": "2024 Sustainability Report ([berkley.com](https://berkley.com/sites/g/files/xkzibx106/files/2024-07/WRB%202024%20Sustainability%20Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.berkley.com/sites/g/files/xkzibx106/files/2023-08/Berkley_ESG_Report%202023.pdf",
+    "title": "2023 Sustainability Report ([berkley.com](https://www.berkley.com/sites/g/files/xkzibx106/files/2023-08/Berkley_ESG_Report%202023.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://berkley.com/sites/g/files/xkzibx106/files/2022-12/WRBerkley_ESG%20Report_12.21.2022%20FINAL.pdf",
+    "title": "2022 Sustainability Report ([berkley.com](https://berkley.com/sites/g/files/xkzibx106/files/2022-12/WRBerkley_ESG%20Report_12.21.2022%20FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s29.q4cdn.com/304856890/files/Sustainability/WR-Berkley-Sustainability-Report-2021-Data-of-2020-FINAL.pdf",
+    "title": "2021 Sustainability Report (2020 data) ([s29.q4cdn.com](https://s29.q4cdn.com/304856890/files/Sustainability/WR-Berkley-Sustainability-Report-2021-Data-of-2020-FINAL.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 85577,
+  "output_tokens": 2577,
+  "web_search_calls": 11
+ },
+ "seconds": 59.9,
+ "error": "",
+ "at": "2026-11-19T06:28:00+00:00"
+}

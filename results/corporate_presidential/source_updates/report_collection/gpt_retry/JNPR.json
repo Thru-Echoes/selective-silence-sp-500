@@ -1,0 +1,45 @@
+{
+ "company_id": "JNPR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.juniper.net/us/en/company/corporate-responsibility.html",
+   "https://www.hpe.com/us/en/living-progress/report.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://s1.q4cdn.com/608738804/files/doc_downloads/3000071-004-EN%5B2%5D.pdf",
+    "title": "Corporate Citizenship and Sustainability Report, 2015–2016"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://s1.q4cdn.com/608738804/files/doc_downloads/2019/JuniperNetworks_CCS-Report-2017-18-71019.pdf",
+    "title": "Corporate Citizenship and Sustainability Report, 2017–2018"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.juniper.net/content/dam/www/assets/factsheet/us/en/juniper-corporate-citizenship-and-sustainability-report.pdf",
+    "title": "Corporate Citizenship and Sustainability Report, 2019"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.juniper.net/assets/uk/en/local/pdf/fact-sheets-backgrounder/3000071-en.pdf",
+    "title": "Corporate Social Responsibility Report, 2024"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.juniper.net/content/dam/www/assets/factsheet/us/en/2025/corporate-social-responsibility-report-2025.pdf",
+    "title": "Corporate Social Responsibility Report, 2025"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38311,
+  "output_tokens": 1205,
+  "web_search_calls": 4
+ },
+ "seconds": 24.6,
+ "error": "",
+ "at": "2026-11-19T10:27:39+00:00"
+}

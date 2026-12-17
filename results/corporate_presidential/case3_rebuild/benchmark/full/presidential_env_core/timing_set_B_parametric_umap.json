@@ -1,0 +1,8 @@
+{
+ "seconds": 285.3,
+ "peak_memory_mb": 1066.9,
+ "methods": [
+  "parametric_umap"
+ ],
+ "seeds": 30
+}

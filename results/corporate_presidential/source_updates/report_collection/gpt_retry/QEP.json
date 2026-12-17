@@ -1,0 +1,16 @@
+{
+ "company_id": "QEP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 33512,
+  "output_tokens": 738,
+  "web_search_calls": 4
+ },
+ "seconds": 24.0,
+ "error": "",
+ "at": "2026-11-19T16:48:24+00:00"
+}

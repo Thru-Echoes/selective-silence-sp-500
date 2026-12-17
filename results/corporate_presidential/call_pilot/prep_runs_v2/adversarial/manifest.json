@@ -1,0 +1,42 @@
+{
+  "entries": [
+    {
+      "attempts": 1,
+      "file": "reap_data:call_pilot/prep_review_v2/runs/adversarial_over_cleaning/review.json",
+      "finish_reasons": [
+        "stop"
+      ],
+      "job": "adversarial_over_cleaning",
+      "model": "gpt-6.2-sol",
+      "sha256": "e2c407a745b7884b7f587e683e43f037950b6a1d853e7686b379409d280c01e4",
+      "status": "done",
+      "tokens": 133185
+    },
+    {
+      "attempts": 1,
+      "file": "reap_data:call_pilot/prep_review_v2/runs/adversarial_under_cleaning/review.json",
+      "finish_reasons": [
+        "stop"
+      ],
+      "job": "adversarial_under_cleaning",
+      "model": "gpt-6.2-sol",
+      "sha256": "d862b3876af4c2f05cb5fd0487ebdd90643ca6aa540976e7ecac8ad96a983caa",
+      "status": "done",
+      "tokens": 132361
+    },
+    {
+      "attempts": 1,
+      "file": "reap_data:call_pilot/prep_review_v2/runs/adversarial_encoder_and_tests/review.json",
+      "finish_reasons": [
+        "stop"
+      ],
+      "job": "adversarial_encoder_and_tests",
+      "model": "gpt-6.2-sol",
+      "sha256": "35a9f03b37028d3489d5b8d4d097c4a8d6ea9a95c0dece3de4a06fc0534392ae",
+      "status": "done",
+      "tokens": 132368
+    }
+  ],
+  "stage": "adversarial",
+  "tokens_spent": 397914
+}

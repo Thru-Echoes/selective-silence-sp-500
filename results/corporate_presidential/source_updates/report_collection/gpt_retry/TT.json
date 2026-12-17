@@ -1,0 +1,34 @@
+{
+ "company_id": "TT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.tranetechnologies.com/en/index/sustainability/sustainability-reports.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2015_Sustainability_Report.pdf",
+    "title": "2015 Sustainability Supplement ([tranetechnologies.com](https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2015_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2016_Sustainability_Report.pdf",
+    "title": "2016 Sustainability Supplement ([tranetechnologies.com](https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2016_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2017_Sustainability_Report.pdf",
+    "title": "2017 Sustainability Supplement ([tranetechnologies.com](https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2017_Sustainability_Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 34162,
+  "output_tokens": 799,
+  "web_search_calls": 4
+ },
+ "seconds": 18.0,
+ "error": "",
+ "at": "2026-11-19T10:22:40+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "companies_eligible": 468,
+  "companies_sampled": 20,
+  "seed": 20261160,
+  "with_at_least": {
+    "1": 17,
+    "3": 4,
+    "5": 1,
+    "8": 1,
+    "10": 1
+  },
+  "median_years_found": 1
+}

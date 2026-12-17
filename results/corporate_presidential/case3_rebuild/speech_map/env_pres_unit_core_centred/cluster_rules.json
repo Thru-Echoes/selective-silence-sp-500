@@ -1,0 +1,120 @@
+{
+ "schema_version": "1.0",
+ "maps": {
+  "env_pres_unit_core_centred": {
+   "setting": {
+    "n_components": 18,
+    "n_neighbors": 30,
+    "min_dist": 0.0,
+    "best_k": 11,
+    "rule": "best mean score over both seed draws among the settings scored in both"
+   },
+   "rule_now": {
+    "clusters": 12,
+    "mixed_clusters": 3,
+    "presidential_passages_in_mixed": 0.2954,
+    "call_passages_in_mixed": 0.1678,
+    "passages_in_one_kind_clusters": 0.7466,
+    "seed_agreement": 0.6553,
+    "unassigned": 0.0
+   },
+   "two_level": {
+    "clusters": 21,
+    "mixed_clusters": 3,
+    "presidential_passages_in_mixed": 0.0507,
+    "call_passages_in_mixed": 0.1566,
+    "passages_in_one_kind_clusters": 0.9144,
+    "seed_agreement": 0.4891,
+    "seed_agreement_first_level_fixed": 0.9165,
+    "unassigned": 0.0,
+    "first_level_clusters": 11,
+    "splits": {
+     "0": {
+      "passages": 351,
+      "sub_clusters": 3,
+      "silhouette": 0.5697
+     },
+     "1": {
+      "passages": 364,
+      "sub_clusters": 5,
+      "silhouette": 0.5814
+     },
+     "2": {
+      "passages": 497,
+      "sub_clusters": 1,
+      "silhouette": null
+     },
+     "3": {
+      "passages": 123,
+      "sub_clusters": 1,
+      "silhouette": null
+     },
+     "4": {
+      "passages": 173,
+      "sub_clusters": 2,
+      "silhouette": 0.6033
+     },
+     "5": {
+      "passages": 304,
+      "sub_clusters": 3,
+      "silhouette": 0.6263
+     },
+     "6": {
+      "passages": 107,
+      "sub_clusters": 2,
+      "silhouette": 0.6579
+     },
+     "7": {
+      "passages": 82,
+      "sub_clusters": 1,
+      "silhouette": null
+     },
+     "8": {
+      "passages": 120,
+      "sub_clusters": 1,
+      "silhouette": null
+     },
+     "9": {
+      "passages": 27,
+      "sub_clusters": 1,
+      "silhouette": null
+     },
+     "10": {
+      "passages": 26,
+      "sub_clusters": 1,
+      "silhouette": null
+     }
+    }
+   },
+   "islands": {
+    "clusters": 16,
+    "mixed_clusters": 2,
+    "presidential_passages_in_mixed": 0.1149,
+    "call_passages_in_mixed": 0.3205,
+    "passages_in_one_kind_clusters": 0.8163,
+    "seed_agreement": 0.6041,
+    "unassigned": 0.0736,
+    "smallest_island": 43
+   },
+   "islands_smaller": {
+    "clusters": 35,
+    "mixed_clusters": 5,
+    "presidential_passages_in_mixed": 0.1966,
+    "call_passages_in_mixed": 0.1807,
+    "passages_in_one_kind_clusters": 0.8087,
+    "seed_agreement": 0.6987,
+    "unassigned": 0.0649,
+    "smallest_island": 21
+   }
+  }
+ },
+ "kmeans_seed_position": 39,
+ "rules": {
+  "rule_now": "speech_map.get_k_choice",
+  "two_level": "speech_map.get_two_level",
+  "islands": "speech_map.get_islands with the smallest island at 2% of the map",
+  "islands_smaller": "the same with the smallest island at 1%"
+ },
+ "built_at_utc": "2026-11-24T19:01:01+00:00",
+ "code_commit": "9450c23b3db8adb18d2f4e039aec01030d4e47b1"
+}

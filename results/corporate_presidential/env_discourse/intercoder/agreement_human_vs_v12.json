@@ -1,0 +1,56 @@
+{
+  "codes_compared": "results/corporate_presidential/env_discourse/inline/codes_v12.csv",
+  "sample": "results/corporate_presidential/env_discourse/intercoder/sample_ids.csv",
+  "by_field": {
+    "env_role": {
+      "passages": 208,
+      "agreement": 0.832,
+      "kappa": 0.739
+    },
+    "specificity": {
+      "passages": 208,
+      "agreement": 0.885,
+      "kappa": 0.852
+    },
+    "verifiability": {
+      "passages": 208,
+      "agreement": 0.99,
+      "kappa": 0.959
+    },
+    "agency": {
+      "passages": 208,
+      "agreement": 0.803,
+      "kappa": 0.707
+    },
+    "climate_vocabulary": {
+      "passages": 208,
+      "agreement": 0.87,
+      "kappa": 0.704
+    },
+    "label": {
+      "passages": 208,
+      "agreement": 0.952,
+      "kappa": 0.887
+    },
+    "policy_reference": {
+      "passages": 208,
+      "agreement": 0.962,
+      "kappa": 0.918
+    },
+    "tone": {
+      "passages": 208,
+      "agreement": 0.885,
+      "kappa": 0.763
+    },
+    "claim_cues": {
+      "passages": 208,
+      "agreement": 0.971,
+      "kappa": 0.851
+    },
+    "recast_as_efficiency": {
+      "passages": 208,
+      "agreement": 0.966,
+      "kappa": 0.703
+    }
+  }
+}

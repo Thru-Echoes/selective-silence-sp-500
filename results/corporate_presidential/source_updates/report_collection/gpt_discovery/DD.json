@@ -1,0 +1,54 @@
+{
+ "company_id": "DD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.dupont.com/about/sustainability/resources-downloads.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/2026Sustainability/DuPont_2026SustainabilityReport.pdf",
+    "title": "2026 Sustainability Report — newest available ([dupont.com](https://www.dupont.com/news/dupont-publishes-2026-sustainability-report.html?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/2025Sustainability/DuPont_2025SustainabilityReport.pdf",
+    "title": "2025 Sustainability Report ([dupont.com](https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/2025Sustainability/DuPont_2025SustainabilityReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/2024Sustainability/DuPont_2024SustainabilityReport.pdf",
+    "title": "2024 Sustainability Report ([dupont.com](https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/2024Sustainability/DuPont_2024SustainabilityReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/2023Sustainability/DuPont_2023SustainabilityReport.pdf",
+    "title": "2023 Sustainability Report ([dupont.com](https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/2023Sustainability/DuPont_2023SustainabilityReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/2022Sustainability/DuPont_2022SustainabilityReport.pdf",
+    "title": "2022 Sustainability Report ([dupont.com](https://www.dupont.com/about/sustainability/resources-downloads.html))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/Dupont%202021%20GRI%20Index.pdf",
+    "title": "2021 Sustainability Report — GRI report component, prepared with the online report ([dupont.com](https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/Dupont%202021%20GRI%20Index.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/Dupont%202020%20GRI%20Index_FinalF.pdf",
+    "title": "2020 Sustainability Report — inaugural GRI report component, prepared with the online report. No DuPont de Nemours reports for 2015–2018 were found. ([dupont.com](https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/Dupont%202020%20GRI%20Index_FinalF.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 37245,
+  "output_tokens": 1743,
+  "web_search_calls": 6
+ },
+ "seconds": 38.2,
+ "error": "",
+ "at": "2026-11-19T06:17:37+00:00"
+}

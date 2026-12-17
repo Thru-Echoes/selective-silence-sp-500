@@ -1,0 +1,18 @@
+{
+ "company_id": "CEG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.constellationenergy.com/impact/sustainability/sustainability-report.html"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 26061,
+  "output_tokens": 738,
+  "web_search_calls": 3
+ },
+ "seconds": 18.8,
+ "error": "",
+ "at": "2026-11-19T10:03:26+00:00"
+}

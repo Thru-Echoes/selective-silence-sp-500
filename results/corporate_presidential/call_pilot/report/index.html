@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Call pilot exploration</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#6b6a65;--line:#dedbd2;--card:#fff;--accent:#2f5d50;--up:#2c6e3f;--down:#a33a2a}
+@media (prefers-color-scheme: dark){:root{--bg:#171716;--fg:#ecebe6;--muted:#a3a19a;--line:#33322f;--card:#201f1d;--accent:#8cc2b0;--up:#7fc495;--down:#f0907f}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1100px;margin:0 auto;padding:16px}ul.heads{font-size:16px;line-height:1.6}ul.heads li{margin:4px 0}h1{font-size:22px}h2{margin-top:32px;border-bottom:1px solid var(--line);padding-bottom:4px}
+table{border-collapse:collapse;width:100%;margin:8px 0 16px;background:var(--card);font-size:13.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}th{background:var(--bg)}
+figure{margin:16px 0}img{max-width:100%;border:1px solid var(--line);background:#fff}figcaption{color:var(--muted);font-size:13px}
+.note{color:var(--muted)}li.up b{color:var(--up)}li.down b{color:var(--down)}
+</style></head><body><main>
+<h1>Call pilot: exploratory results</h1>
+<p class="note">EXPLORATORY, not citable. Built by <code>scripts/run_call_pilot.py report</code> from committed result files; no passage text.</p>
+<h2>Headlines (exploration, about 580 passages, three encoders)</h2><ul class="heads"><li><b>Sources separate:</b> 93% to 97% of a presidential passage&#x27;s nearest neighbours are presidential (chance 21%), with every encoder.</li><li><b>Companies cluster:</b> 67% to 80% of a call passage&#x27;s nearest neighbours come from the same company (chance 13%).</li><li><b>Providers mix:</b> 41% to 50% of a call passage&#x27;s neighbours are the same company in another transcript dataset, so the provider is not what groups calls.</li><li><b>Presidents differ:</b> 36% to 50% of a presidential passage&#x27;s neighbours come from the same president&#x27;s term (chance 5%).</li><li><b>Vocabularies differ:</b> &#x27;Climate&#x27; appears in 17% of presidential passages and 2% of call passages; &#x27;energy&#x27; in 50% and 42%.</li></ul>
+<h2>Where the overnight pipeline stands</h2><table><thead><tr><th>step</th><th>status</th><th>result</th><th>record commit</th></tr></thead><tbody><tr><td>Sample of 100 companies</td><td>done</td><td>50 per stratum; the first 10 and 50 unchanged</td><td>56f3c25</td></tr><tr><td>Call parsing and checks</td><td>done</td><td>6,222 calls kept; parsed roles match the turn-level dataset for 94.9% (flat) and 99.2% (Fool)</td><td>2bb31d5</td></tr><tr><td>Passage pool</td><td>done</td><td>38,063 call and 1,747 presidential passages</td><td>d9381ea</td></tr><tr><td>Relevance filter, pilot</td><td>done</td><td>models agree on 90.7% (gate 90%); projected 6,856,949 tokens (gate 15,000,000)</td><td>9a3482c</td></tr><tr><td>Relevance filter, full</td><td>done</td><td>26,132 passages labelled, 0 failed batches</td><td>2572dcf</td></tr><tr><td>Frozen input and snapshots</td><td>done</td><td>10,112 relevant passages frozen; 6 snapshots</td><td>b52571c</td></tr><tr><td>Exploration, 2,000-passage sample</td><td>done</td><td>2,000 passages, both encoders</td><td>52e1c59</td></tr><tr><td>Exploration, full sample</td><td>done</td><td>5,000 passages, both encoders</td><td>e2a9f78</td></tr><tr><td>REAP smoke test</td><td>done</td><td>4 of 4 jobs done; longest 12 min; peak 1.5 GB</td><td>1f91d4f</td></tr><tr><td>REAP full runs</td><td>done</td><td>6 of 6 jobs done; longest 83 min; peak 2.9 GB</td><td>e2a9f78</td></tr></tbody></table>
+<h2>REAP results (full run)</h2><p class="note">Green: better for REAP than every baseline. Red: worse than every baseline. Silhouette says how tight and separate the clusters are on a method's own map; trustworthiness says how many of each passage's nearest neighbours the map keeps; between-seed-set ARI says how closely the clusters repeat when the whole run is redone with 30 new seeds; seed-to-consensus ARI says how closely the method's clusters match each single seed's clusters.</p><ul class="heads"><li><b>Single-source clusters (e5):</b> 6 of 6 REAP clusters are at least 90% one source (seed set A).</li><li class="up"><b>Tighter clusters (e5):</b> Consensus silhouette 0.665 for REAP against 0.498 to 0.566 for the 5 baselines (above 5 of 5).</li><li><b>Similar faithfulness (e5):</b> Trustworthiness 0.924 for REAP against 0.897 to 0.940 for the 5 baselines (above 1 of 5).</li><li class="down"><b>Less repeatable clusters (e5):</b> Between-seed-set ARI 0.823 for REAP against 0.828 to 0.965 for the 5 baselines (above 0 of 5).</li><li class="down"><b>Further from single seeds (e5):</b> Seed-to-consensus ARI 0.789 for REAP against 0.806 to 0.930 for the 5 baselines (above 0 of 5).</li><li><b>Same cluster count (e5):</b> K 7.0 for REAP against 7.0 to 7.3 for the 5 baselines (above 0 of 5).</li><li class="up"><b>Some paired-test wins (e5):</b> REAP is significantly better (Holm) in at least one seed set in 5 of 15 metric-baseline pairs: naive average on silhouette_C (1 of 3 sets) and s2c_ari (1 of 3 sets); parametric UMAP on silhouette_C (3 of 3 sets), s2c_ari (2 of 3 sets) and s2c_ami (2 of 3 sets).</li><li class="down"><b>Many paired-test losses (e5):</b> The baseline is better in every seed set in 10 of 15 metric-baseline pairs: best of N on silhouette_C, s2c_ari and s2c_ami; Procrustes on silhouette_C, s2c_ari and s2c_ami; BERTopic on silhouette_C, s2c_ari and s2c_ami; naive average on s2c_ami.</li><li><b>Mostly single-source clusters (openai):</b> 13 of 14 REAP clusters are at least 90% one source (seed set A).</li><li class="up"><b>Tighter clusters (openai):</b> Consensus silhouette 0.553 for REAP against 0.488 to 0.514 for the 5 baselines (above 5 of 5).</li><li><b>Similar faithfulness (openai):</b> Trustworthiness 0.956 for REAP against 0.946 to 0.967 for the 5 baselines (above 1 of 5).</li><li class="down"><b>Less repeatable clusters (openai):</b> Between-seed-set ARI 0.633 for REAP against 0.827 to 0.994 for the 5 baselines (above 0 of 5).</li><li class="down"><b>Further from single seeds (openai):</b> Seed-to-consensus ARI 0.417 for REAP against 0.852 to 0.923 for the 5 baselines (above 0 of 5).</li><li><b>More clusters (openai):</b> K 19.3 for REAP against 5.0 to 5.7 for the 5 baselines (above 5 of 5).</li><li><b>No paired-test wins (openai):</b> REAP is significantly better (Holm) in at least one seed set in 0 of 15 metric-baseline pairs.</li><li class="down"><b>Many paired-test losses (openai):</b> The baseline is better in every seed set in 15 of 15 metric-baseline pairs: best of N on silhouette_C, s2c_ari and s2c_ami; naive average on silhouette_C, s2c_ari and s2c_ami; Procrustes on silhouette_C, s2c_ari and s2c_ami; BERTopic on silhouette_C, s2c_ari and s2c_ami; parametric UMAP on silhouette_C, s2c_ari and s2c_ami.</li><li><b>Encoder agreement:</b> The e5 and OpenAI REAP clusterings of the same passages have ARI 0.180 to 0.274 and AMI 0.392 to 0.411 across 3 seed sets.</li></ul><h3>e5: methods (mean ± SD over 3 seed sets)</h3><table><thead><tr><th>method</th><th>consensus silhouette</th><th>consensus trustworthiness</th><th>seed-to-consensus ARI</th><th>seed-to-seed ARI</th><th>K</th><th>seconds</th></tr></thead><tbody><tr><td>single seed</td><td>n/a</td><td>n/a</td><td>n/a</td><td>0.904 ± 0.004</td><td>n/a</td><td>565 ± 2</td></tr><tr><td>best of N</td><td>0.504 ± 0.001</td><td>0.939 ± 0.000</td><td>0.925 ± 0.003</td><td>0.904 ± 0.004</td><td>7.0 ± 0.0</td><td>1252 ± 1</td></tr><tr><td>naive average</td><td>0.499 ± 0.014</td><td>0.938 ± 0.001</td><td>0.892 ± 0.046</td><td>0.904 ± 0.004</td><td>7.3 ± 0.6</td><td>635 ± 0</td></tr><tr><td>Procrustes</td><td>0.508 ± 0.001</td><td>0.937 ± 0.001</td><td>0.930 ± 0.007</td><td>0.904 ± 0.004</td><td>7.0 ± 0.0</td><td>492 ± 0</td></tr><tr><td>REAP</td><td>0.665 ± 0.011</td><td>0.924 ± 0.000</td><td>0.789 ± 0.094</td><td>0.904 ± 0.004</td><td>7.0 ± 1.0</td><td>514 ± 0</td></tr><tr><td>BERTopic</td><td>0.498 ± 0.001</td><td>0.940 ± 0.000</td><td>0.914 ± 0.004</td><td>0.904 ± 0.004</td><td>7.0 ± 0.0</td><td>526 ± 5</td></tr><tr><td>parametric UMAP</td><td>0.566 ± 0.008</td><td>0.897 ± 0.002</td><td>0.806 ± 0.021</td><td>0.904 ± 0.004</td><td>7.3 ± 0.6</td><td>662 ± 5</td></tr></tbody></table><p class="note">Single seed has no consensus, so its consensus columns are empty.</p><h3>e5: how well clusters repeat across seed sets</h3><table><thead><tr><th>method</th><th>between-seed-set ARI</th><th>between-seed-set AMI</th></tr></thead><tbody><tr><td>best of N</td><td>0.948</td><td>0.935</td></tr><tr><td>naive average</td><td>0.881</td><td>0.899</td></tr><tr><td>Procrustes</td><td>0.965</td><td>0.957</td></tr><tr><td>REAP</td><td>0.823</td><td>0.916</td></tr><tr><td>BERTopic</td><td>0.945</td><td>0.932</td></tr><tr><td>parametric UMAP</td><td>0.828</td><td>0.848</td></tr></tbody></table><p class="note">Mean over the three pairs of seed sets (A-B, A-C, B-C).</p><h3>e5: REAP against each baseline (paired tests)</h3><table><thead><tr><th>metric</th><th>baseline</th><th>mean difference (REAP minus baseline)</th><th>sets where REAP is better</th><th>of those, significant after Holm</th><th>sets where the baseline is better</th><th>Cliff&#x27;s delta</th></tr></thead><tbody><tr><td>silhouette_C</td><td>best of N</td><td>-0.036</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>silhouette_C</td><td>naive average</td><td>-0.027</td><td>1 of 3</td><td>1</td><td>2 of 3</td><td>-0.40</td></tr><tr><td>silhouette_C</td><td>Procrustes</td><td>-0.036</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>silhouette_C</td><td>BERTopic</td><td>-0.032</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>silhouette_C</td><td>parametric UMAP</td><td>0.009</td><td>3 of 3</td><td>3</td><td>0 of 3</td><td>0.95</td></tr><tr><td>s2c_ari</td><td>best of N</td><td>-0.136</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-0.90</td></tr><tr><td>s2c_ari</td><td>naive average</td><td>-0.103</td><td>1 of 3</td><td>1</td><td>2 of 3</td><td>-0.46</td></tr><tr><td>s2c_ari</td><td>Procrustes</td><td>-0.141</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-0.90</td></tr><tr><td>s2c_ari</td><td>BERTopic</td><td>-0.125</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-0.86</td></tr><tr><td>s2c_ari</td><td>parametric UMAP</td><td>-0.017</td><td>2 of 3</td><td>2</td><td>1 of 3</td><td>0.10</td></tr><tr><td>s2c_ami</td><td>best of N</td><td>-0.087</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-0.97</td></tr><tr><td>s2c_ami</td><td>naive average</td><td>-0.066</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-0.92</td></tr><tr><td>s2c_ami</td><td>Procrustes</td><td>-0.092</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-0.97</td></tr><tr><td>s2c_ami</td><td>BERTopic</td><td>-0.076</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-0.95</td></tr><tr><td>s2c_ami</td><td>parametric UMAP</td><td>0.020</td><td>2 of 3</td><td>2</td><td>1 of 3</td><td>0.51</td></tr></tbody></table><p class="note">silhouette_C: silhouette of the method's consensus clusters measured on each single seed's map. s2c_ari and s2c_ami: agreement of each single seed's clusters with the method's consensus clusters. Wilcoxon signed-rank tests over the 30 paired seeds of each seed set, one-sided (REAP better), Holm-corrected; Cliff's delta of -1 means the baseline is better on all 30 seeds. Left out, with no difference by design (measured on the seed maps every method shares): calinski_harabasz, continuity, davies_bouldin, silhouette_A, trustworthiness.</p><h3>openai: methods (mean ± SD over 3 seed sets)</h3><table><thead><tr><th>method</th><th>consensus silhouette</th><th>consensus trustworthiness</th><th>seed-to-consensus ARI</th><th>seed-to-seed ARI</th><th>K</th><th>seconds</th></tr></thead><tbody><tr><td>single seed</td><td>n/a</td><td>n/a</td><td>n/a</td><td>0.899 ± 0.005</td><td>n/a</td><td>584 ± 1</td></tr><tr><td>best of N</td><td>0.495 ± 0.001</td><td>0.967 ± 0.000</td><td>0.910 ± 0.020</td><td>0.899 ± 0.005</td><td>5.3 ± 0.6</td><td>1279 ± 1</td></tr><tr><td>naive average</td><td>0.503 ± 0.005</td><td>0.965 ± 0.000</td><td>0.917 ± 0.018</td><td>0.899 ± 0.005</td><td>5.0 ± 0.0</td><td>619 ± 0</td></tr><tr><td>Procrustes</td><td>0.505 ± 0.002</td><td>0.965 ± 0.000</td><td>0.923 ± 0.012</td><td>0.899 ± 0.005</td><td>5.3 ± 0.6</td><td>496 ± 1</td></tr><tr><td>REAP</td><td>0.553 ± 0.019</td><td>0.956 ± 0.000</td><td>0.417 ± 0.116</td><td>0.899 ± 0.005</td><td>19.3 ± 8.4</td><td>515 ± 1</td></tr><tr><td>BERTopic</td><td>0.488 ± 0.004</td><td>0.967 ± 0.000</td><td>0.919 ± 0.009</td><td>0.899 ± 0.005</td><td>5.3 ± 0.6</td><td>535 ± 6</td></tr><tr><td>parametric UMAP</td><td>0.514 ± 0.005</td><td>0.946 ± 0.002</td><td>0.852 ± 0.011</td><td>0.899 ± 0.005</td><td>5.7 ± 0.6</td><td>679 ± 1</td></tr></tbody></table><p class="note">Single seed has no consensus, so its consensus columns are empty.</p><h3>openai: how well clusters repeat across seed sets</h3><table><thead><tr><th>method</th><th>between-seed-set ARI</th><th>between-seed-set AMI</th></tr></thead><tbody><tr><td>best of N</td><td>0.893</td><td>0.918</td></tr><tr><td>naive average</td><td>0.994</td><td>0.988</td></tr><tr><td>Procrustes</td><td>0.906</td><td>0.939</td></tr><tr><td>REAP</td><td>0.633</td><td>0.820</td></tr><tr><td>BERTopic</td><td>0.895</td><td>0.922</td></tr><tr><td>parametric UMAP</td><td>0.827</td><td>0.856</td></tr></tbody></table><p class="note">Mean over the three pairs of seed sets (A-B, A-C, B-C).</p><h3>openai: REAP against each baseline (paired tests)</h3><table><thead><tr><th>metric</th><th>baseline</th><th>mean difference (REAP minus baseline)</th><th>sets where REAP is better</th><th>of those, significant after Holm</th><th>sets where the baseline is better</th><th>Cliff&#x27;s delta</th></tr></thead><tbody><tr><td>silhouette_C</td><td>best of N</td><td>-0.158</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>silhouette_C</td><td>naive average</td><td>-0.160</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>silhouette_C</td><td>Procrustes</td><td>-0.160</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>silhouette_C</td><td>BERTopic</td><td>-0.159</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>silhouette_C</td><td>parametric UMAP</td><td>-0.142</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>s2c_ari</td><td>best of N</td><td>-0.493</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>s2c_ari</td><td>naive average</td><td>-0.500</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>s2c_ari</td><td>Procrustes</td><td>-0.506</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>s2c_ari</td><td>BERTopic</td><td>-0.503</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>s2c_ari</td><td>parametric UMAP</td><td>-0.436</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>s2c_ami</td><td>best of N</td><td>-0.261</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>s2c_ami</td><td>naive average</td><td>-0.268</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>s2c_ami</td><td>Procrustes</td><td>-0.272</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>s2c_ami</td><td>BERTopic</td><td>-0.267</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr><tr><td>s2c_ami</td><td>parametric UMAP</td><td>-0.205</td><td>0 of 3</td><td>0</td><td>3 of 3</td><td>-1.00</td></tr></tbody></table><p class="note">silhouette_C: silhouette of the method's consensus clusters measured on each single seed's map. s2c_ari and s2c_ami: agreement of each single seed's clusters with the method's consensus clusters. Wilcoxon signed-rank tests over the 30 paired seeds of each seed set, one-sided (REAP better), Holm-corrected; Cliff's delta of -1 means the baseline is better on all 30 seeds. Left out, with no difference by design (measured on the seed maps every method shares): calinski_harabasz, continuity, davies_bouldin, silhouette_A, trustworthiness.</p>
+<figure><img src="../../reap_runs/full/summary/consensus_by_source.png" alt="REAP's consensus embedding, coloured by source"><figcaption>REAP's consensus embedding, coloured by source (full run; one seed of the view, for looking only).</figcaption></figure>
+<figure><img src="../../reap_runs/full/summary/consensus_e5_by_cluster.png" alt="e5: REAP's consensus clusters"><figcaption>e5: REAP's consensus clusters (full run; one seed of the view, for looking only).</figcaption></figure>
+<figure><img src="../../reap_runs/full/summary/consensus_openai_by_cluster.png" alt="OpenAI: REAP's consensus clusters"><figcaption>OpenAI: REAP's consensus clusters (full run; one seed of the view, for looking only).</figcaption></figure>
+<h3>e5: what REAP's clusters contain (full run)</h3><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>cluster</th>
+      <th>n</th>
+      <th>share_presidential</th>
+      <th>top_terms</th>
+      <th>top_companies</th>
+      <th>datasets</th>
+      <th>distinctive_words</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0</td>
+      <td>1871</td>
+      <td>0.006</td>
+      <td>call|biden 25%; call|obama 24%; call|before_window 24%</td>
+      <td>WMB 4%; AEP 4%; SRE 4%</td>
+      <td>sp500_call_turns 91%; sp500_transcripts 5%; fool_transcripts 4%</td>
+      <td>fedex, nucor, lfp, steelmaking, nickel, nucor's, aussie, powerwall, tesla, octane</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>645</td>
+      <td>0.988</td>
+      <td>presidential|biden 56%; presidential|obama 26%; presidential|trump_2 10%</td>
+      <td>(presidential) 99%; A 0%; AES 0%</td>
+      <td>white_house 99%; sp500_call_turns 1%</td>
+      <td>americans, laughter, cooperation, existential, putin, forests, applause, inaudible, deficit, threat</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>940</td>
+      <td>0.000</td>
+      <td>call|biden 26%; call|before_window 25%; call|obama 22%</td>
+      <td>AEE 10%; DUK 10%; D 10%</td>
+      <td>sp500_call_turns 95%; fool_transcripts 4%; sp500_transcripts 1%</td>
+      <td>ameren, nstar, verde, acc, missouri's, aep's, callaway, icc, psa, recommended</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>737</td>
+      <td>0.005</td>
+      <td>call|obama 27%; call|trump_1 24%; call|before_window 23%</td>
+      <td>COP 4%; AMAT 4%; APA 4%</td>
+      <td>sp500_call_turns 93%; sp500_transcripts 4%; fool_transcripts 3%</td>
+      <td>curious, wondered, follow-up, baccini, wondering, signoff, wafer, apologize, clarification, ees</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>305</td>
+      <td>0.000</td>
+      <td>call|biden 53%; call|trump_1 16%; call|before_window 15%</td>
+      <td>GE 23%; ADI 10%; VRSK 6%</td>
+      <td>sp500_call_turns 94%; fool_transcripts 5%; sp500_transcripts 1%</td>
+      <td>adi's, xylem, yum, rockwell, fortive, aero, high-performance, iot, xerox, adi</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>502</td>
+      <td>0.000</td>
+      <td>call|before_window 32%; call|trump_1 24%; call|obama 22%</td>
+      <td>HAL 23%; OXY 15%; WMB 13%</td>
+      <td>sp500_call_turns 96%; fool_transcripts 3%; sp500_transcripts 1%</td>
+      <td>boe, fracturing, hosn, dolphin, halliburton's, cis, apache's, wireline, boes, lyondellbasell's</td>
+    </tr>
+  </tbody>
+</table>
+<h3>openai: what REAP's clusters contain (full run)</h3><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>cluster</th>
+      <th>n</th>
+      <th>share_presidential</th>
+      <th>top_terms</th>
+      <th>top_companies</th>
+      <th>datasets</th>
+      <th>distinctive_words</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0</td>
+      <td>669</td>
+      <td>0.003</td>
+      <td>call|before_window 31%; call|trump_1 23%; call|obama 21%</td>
+      <td>OXY 20%; WMB 20%; APA 19%</td>
+      <td>sp500_call_turns 96%; fool_transcripts 3%; sp500_transcripts 0%</td>
+      <td>apache, arthur, boe, boes, hosn, eor, wolfcamp, appraisal, dolphin, oxychem</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>630</td>
+      <td>0.000</td>
+      <td>call|before_window 25%; call|trump_1 24%; call|obama 23%</td>
+      <td>EXC+POM 18%; D 16%; FE 16%</td>
+      <td>sp500_call_turns 96%; fool_transcripts 4%</td>
+      <td>peco, comed, nstar, hampshire, pepco, firstenergy, exgen, phi, piedmont, jcp</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>301</td>
+      <td>0.010</td>
+      <td>call|biden 38%; call|trump_1 20%; call|before_window 20%</td>
+      <td>GNRC 19%; TSLA 15%; AMAT 14%</td>
+      <td>sp500_call_turns 80%; sp500_transcripts 10%; fool_transcripts 9%</td>
+      <td>sunfab, crystalline, ecobee, lfp, powerwall, accelera, cummins, electrolyzer, electrolyzers, optimus</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>626</td>
+      <td>0.997</td>
+      <td>presidential|biden 57%; presidential|obama 26%; presidential|trump_2 11%</td>
+      <td>(presidential) 100%; NUE 0%; TSLA 0%</td>
+      <td>white_house 100%; sp500_call_turns 0%</td>
+      <td>laughter, americans, existential, putin, forests, applause, deficit, kids, cancer, child</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>850</td>
+      <td>0.000</td>
+      <td>call|obama 36%; call|trump_1 26%; call|before_window 20%</td>
+      <td>HAL 18%; LYB 10%; J 7%</td>
+      <td>sp500_call_turns 89%; sp500_transcripts 9%; fool_transcripts 2%</td>
+      <td>halliburton, fracturing, welding, stimulation, oxyfuels, woodmac, halliburton's, butane, cis, naphtha</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>398</td>
+      <td>0.000</td>
+      <td>call|before_window 33%; call|obama 29%; call|biden 19%</td>
+      <td>LUV 12%; NEM 9%; AAL 8%</td>
+      <td>sp500_call_turns 92%; fool_transcripts 4%; sp500_transcripts 4%</td>
+      <td>fedex, aussie, tanami, fares, boddington, fcc, hpc, marked-to-market, newmont, asphalt</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>109</td>
+      <td>0.000</td>
+      <td>call|biden 25%; call|trump_1 24%; call|obama 23%</td>
+      <td>AEE 76%; EVRG 24%</td>
+      <td>sp500_call_turns 94%; fool_transcripts 6%</td>
+      <td>missouri's, evergy, ameren, callaway, wolf, missouri, ameren's, noranda, amerenue, rebuttal</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>218</td>
+      <td>0.005</td>
+      <td>call|biden 71%; call|trump_1 16%; call|before_window 6%</td>
+      <td>ADI 17%; J 9%; FTV 7%</td>
+      <td>sp500_call_turns 96%; fool_transcripts 4%; white_house 0%</td>
+      <td>adi, bms, adi's, xylem, computing, yum, autodesk, cocoa, compute, high-performance</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>646</td>
+      <td>0.006</td>
+      <td>call|biden 27%; call|before_window 25%; call|obama 21%</td>
+      <td>AES 17%; NRG 16%; AEP 9%</td>
+      <td>sp500_call_turns 96%; fool_transcripts 3%; sp500_transcripts 1%</td>
+      <td>nrg, aes, ipl, opgc, nucor's, vivint, dpl, genon, philippines, gener</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>70</td>
+      <td>0.014</td>
+      <td>call|biden 51%; call|trump_1 21%; call|obama 19%</td>
+      <td>CCL 47%; NCLH 39%; AAL 7%</td>
+      <td>sp500_call_turns 90%; sp500_transcripts 7%; fool_transcripts 1%</td>
+      <td>ships, cruise, mgo, guests, carnival, itineraries, sail, aidanova, princess, guest</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>248</td>
+      <td>0.000</td>
+      <td>call|before_window 30%; call|biden 26%; call|trump_1 23%</td>
+      <td>GE 46%; AJG 14%; ES 7%</td>
+      <td>sp500_call_turns 95%; fool_transcripts 3%; sp500_transcripts 2%</td>
+      <td>alstom, aero, agps, cfm, roxar, selectivity, turbo, rockwell, genx, npi</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>63</td>
+      <td>0.270</td>
+      <td>call|biden 21%; call|before_window 19%; presidential|trump_1 18%</td>
+      <td>DTE 73%; (presidential) 27%</td>
+      <td>sp500_call_turns 68%; white_house 27%; fool_transcripts 5%</td>
+      <td>dte, michcon, favorability, non-utility, poland, vantage, michigan's, detroit, seas, polish</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>69</td>
+      <td>0.000</td>
+      <td>call|before_window 39%; call|obama 22%; call|trump_1 22%</td>
+      <td>PNW 99%; AEE 1%</td>
+      <td>sp500_call_turns 100%</td>
+      <td>verde, acc, aps, psa, ballot, aps's, palo, seats, steyer-funded, arizona's</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>103</td>
+      <td>0.010</td>
+      <td>call|biden 50%; call|before_window 18%; call|trump_2 16%</td>
+      <td>WM 30%; RSG 18%; PSA 13%</td>
+      <td>sp500_call_turns 87%; fool_transcripts 11%; sp500_transcripts 1%</td>
+      <td>devina, corn, turnover, rin, rins, employer, soybean, crop, cng, occupancy</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Is it the K choice? Repeatability at fixed K</h2><p>Each method's consensus map clustered by k-means at the same K in every seed set, then compared across seed sets (mean ARI of the three pairs).</p><ul class="heads"><li><b>Fixed K (e5):</b> REAP's clusters repeat less than every baseline's at 2 of 5 K values and more than every baseline's at 0; REAP's own K rule chose 6, 8, 7 in seed sets A, B and C, and its averaged distance matrices differ between seed sets by 1.0% to 1.1%.</li><li class="down"><b>Fixed K (openai):</b> REAP's clusters repeat less than every baseline's at 3 of 5 K values and more than every baseline's at 0; REAP's own K rule chose 14, 15, 29 in seed sets A, B and C, and its averaged distance matrices differ between seed sets by 0.9% to 2.1%.</li></ul><h3>e5</h3><table><thead><tr><th>method</th><th>K=5</th><th>K=7</th><th>K=10</th><th>K=15</th><th>K=20</th></tr></thead><tbody><tr><td>REAP</td><td>0.796</td><td>0.953</td><td>0.829</td><td>0.725</td><td>0.825</td></tr><tr><td>Procrustes</td><td>0.994</td><td>0.989</td><td>0.929</td><td>0.942</td><td>0.803</td></tr><tr><td>best of N</td><td>0.967</td><td>0.946</td><td>0.907</td><td>0.791</td><td>0.751</td></tr><tr><td>naive average</td><td>0.982</td><td>0.988</td><td>0.920</td><td>0.873</td><td>0.885</td></tr><tr><td>BERTopic</td><td>0.966</td><td>0.947</td><td>0.940</td><td>0.796</td><td>0.701</td></tr><tr><td>parametric UMAP</td><td>0.639</td><td>0.870</td><td>0.873</td><td>0.727</td><td>0.715</td></tr></tbody></table><h3>openai</h3><table><thead><tr><th>method</th><th>K=5</th><th>K=7</th><th>K=10</th><th>K=15</th><th>K=20</th></tr></thead><tbody><tr><td>REAP</td><td>0.833</td><td>0.644</td><td>0.770</td><td>0.713</td><td>0.748</td></tr><tr><td>Procrustes</td><td>0.998</td><td>0.991</td><td>0.972</td><td>0.879</td><td>0.856</td></tr><tr><td>best of N</td><td>0.979</td><td>0.965</td><td>0.812</td><td>0.784</td><td>0.814</td></tr><tr><td>naive average</td><td>0.994</td><td>0.979</td><td>0.980</td><td>0.769</td><td>0.805</td></tr><tr><td>BERTopic</td><td>0.983</td><td>0.937</td><td>0.950</td><td>0.769</td><td>0.768</td></tr><tr><td>parametric UMAP</td><td>0.928</td><td>0.871</td><td>0.860</td><td>0.672</td><td>0.722</td></tr></tbody></table>
+<h2>Notes left by cleaning</h2><p>Cleaning rule cp-clean-v1, which built the input of both full REAP runs, missed some stage directions and transcriber notes. Rule cp-clean-v2 removes them; this check re-embeds the changed passages with both encoders. The control re-embeds them unchanged, to show the encoders' own noise.</p><ul class="heads"><li><b>Leftover notes (call):</b> 99 of 4,347 passages (2.3%) hold a note cleaning v1 missed.</li><li><b>Leftover notes (presidential):</b> 103 of 653 passages (15.8%) hold a note cleaning v1 missed.</li><li><b>Embedding shift (e5):</b> median cosine 0.997 between a changed passage as it is and cleaned by v2 (lowest 0.971).</li><li><b>Embedding shift (openai):</b> median cosine 0.994 between a changed passage as it is and cleaned by v2 (lowest 0.892).</li><li><b>Neighbour change (e5):</b> of their 10 nearest neighbours, call passages keep 87.5% of their neighbours (control 100.0%), and 99.7% then 99.7% of them are the same source; presidential passages keep 83.6% of their neighbours (control 100.0%), and 93.3% then 93.0% of them are the same source.</li><li><b>Neighbour change (openai):</b> of their 10 nearest neighbours, call passages keep 93.8% of their neighbours (control 99.8%), and 99.9% then 99.8% of them are the same source; presidential passages keep 88.6% of their neighbours (control 99.5%), and 97.9% then 97.2% of them are the same source.</li></ul><table><thead><tr><th>kind of note</th><th>call</th><th>presidential</th></tr></thead><tbody><tr><td>editorial correction</td><td>0 passages (0 notes)</td><td>9 passages (13 notes)</td></tr><tr><td>inline time stamp</td><td>21 passages (23 notes)</td><td>2 passages (2 notes)</td></tr><tr><td>room description</td><td>0 passages (0 notes)</td><td>9 passages (9 notes)</td></tr><tr><td>stage direction</td><td>1 passages (1 notes)</td><td>78 passages (103 notes)</td></tr><tr><td>transcription note</td><td>77 passages (84 notes)</td><td>13 passages (16 notes)</td></tr></tbody></table>
+<h2>Before any number here is cited</h2><p>The preprocessing review's confirmation pass returned <b>revise</b>: the input is fine for development runs, not yet for citable ones.</p><ul class="heads"><li><b>Presidential unit:</b> register that only the sitting president&#x27;s own turns are used, and build an all-speaker version as a comparison.</li><li><b>Parsers:</b> check every parser against hand-coded full transcripts, by layout and period.</li><li><b>Keyword hits:</b> show, for every keyword hit, which speaker said it and that nothing was spliced around it.</li><li><b>Relevance filter:</b> check it against human coding by source and call dataset, not only against a second model.</li><li><b>Encoder inputs:</b> done in part: e5&#x27;s longest input is 384 tokens (limit 512) and OpenAI accepted all 10,112 inputs; one frozen manifest for both encoders is still to be written.</li><li><b>Cleaning:</b> rebuild the input with cleaning rule cp-clean-v2, which removes the notes v1 missed (see the section on notes left by cleaning), and rerun REAP on it.</li><li><b>Protocol:</b> ratify the v1.7 amendment (REAP PR #27) and audit each result tree.</li></ul>
+<h2>The frozen REAP sample (5,000 passages: call 4,347, presidential 653)</h2><table><thead><tr><th>encoder</th><th>presidential: neighbours presidential</th><th>calls: neighbours from calls</th><th>calls: same company</th><th>presidential: same term</th></tr></thead><tbody><tr><td>e5_large_v2</td><td>92.6% (chance 13.0%)</td><td>99.4% (chance 86.9%)</td><td>40.5% (chance 1.9%)</td><td>64.0% (chance 5.2%)</td></tr><tr><td>openai_3_large</td><td>97.0% (chance 13.0%)</td><td>99.8% (chance 86.9%)</td><td>55.1% (chance 1.9%)</td><td>75.9% (chance 5.2%)</td></tr></tbody></table><figure><img src="../frozen_eda/2026-11-20/umap_by_source.png" alt="UMAP by source"><figcaption>The REAP sample under both encoders, coloured by source (one seed, for looking only).</figcaption></figure><figure><img src="../frozen_eda/2026-11-20/umap_by_term.png" alt="UMAP by term"><figcaption>The REAP sample under both encoders, coloured by term (one seed, for looking only).</figcaption></figure><figure><img src="../frozen_eda/2026-11-20/umap_by_dataset.png" alt="UMAP by dataset"><figcaption>The REAP sample under both encoders, coloured by dataset (one seed, for looking only).</figcaption></figure>
+<h2>Details of the exploration</h2>
+<h2>1. Where do a passage's nearest neighbours come from?</h2><p>Sample: fool_transcripts 83, reports 120, sp500_call_turns 120, sp500_transcripts 120, white_house 120. 10 nearest neighbours by cosine; passages of the same document or call event are never neighbours.</p><table><thead><tr><th>Share of the 10 nearest neighbours</th><th>e5_large_v2</th><th>openai_3_large</th><th>openai_3_small</th><th>chance</th></tr></thead><tbody><tr><td>Presidential passages: neighbours presidential</td><td>94%</td><td>97%</td><td>93%</td><td>21%</td></tr><tr><td>Report passages: neighbours from reports</td><td>85%</td><td>90%</td><td>88%</td><td>21%</td></tr><tr><td>Call passages: neighbours from calls</td><td>99%</td><td>99%</td><td>98%</td><td>57%</td></tr><tr><td>Call passages: neighbours from the same company</td><td>67%</td><td>80%</td><td>73%</td><td>13%</td></tr><tr><td>… same company, another call dataset</td><td>41%</td><td>50%</td><td>45%</td><td></td></tr><tr><td>Presidential passages: same term</td><td>40%</td><td>50%</td><td>36%</td><td>5%</td></tr><tr><td>Turn-level calls: same call section</td><td>29%</td><td>24%</td><td>27%</td><td>7%</td></tr></tbody></table>
+<h3>e5_large_v2: neighbours by dataset, observed (chance)</h3><table><thead><tr><th>passage from</th><th>white_house</th><th>sp500_call_turns</th><th>sp500_transcripts</th><th>fool_transcripts</th><th>reports</th></tr></thead><tbody><tr><td>white_house</td><td>94% (21%)</td><td>2% (21%)</td><td>2% (21%)</td><td>2% (15%)</td><td>1% (21%)</td></tr><tr><td>sp500_call_turns</td><td>1% (21%)</td><td>37% (21%)</td><td>39% (21%)</td><td>23% (15%)</td><td>0% (21%)</td></tr><tr><td>sp500_transcripts</td><td>1% (21%)</td><td>31% (21%)</td><td>41% (21%)</td><td>27% (15%)</td><td>1% (21%)</td></tr><tr><td>fool_transcripts</td><td>1% (21%)</td><td>26% (21%)</td><td>38% (21%)</td><td>34% (14%)</td><td>0% (21%)</td></tr><tr><td>reports</td><td>1% (21%)</td><td>4% (21%)</td><td>6% (21%)</td><td>5% (15%)</td><td>85% (21%)</td></tr></tbody></table>
+<h3>openai_3_large: neighbours by dataset, observed (chance)</h3><table><thead><tr><th>passage from</th><th>white_house</th><th>sp500_call_turns</th><th>sp500_transcripts</th><th>fool_transcripts</th><th>reports</th></tr></thead><tbody><tr><td>white_house</td><td>97% (21%)</td><td>1% (21%)</td><td>0% (21%)</td><td>1% (15%)</td><td>1% (21%)</td></tr><tr><td>sp500_call_turns</td><td>0% (21%)</td><td>38% (21%)</td><td>37% (21%)</td><td>24% (15%)</td><td>1% (21%)</td></tr><tr><td>sp500_transcripts</td><td>0% (21%)</td><td>33% (21%)</td><td>39% (21%)</td><td>27% (15%)</td><td>1% (21%)</td></tr><tr><td>fool_transcripts</td><td>0% (21%)</td><td>29% (21%)</td><td>36% (21%)</td><td>34% (14%)</td><td>0% (21%)</td></tr><tr><td>reports</td><td>0% (21%)</td><td>2% (21%)</td><td>5% (21%)</td><td>2% (15%)</td><td>90% (21%)</td></tr></tbody></table>
+<h3>openai_3_small: neighbours by dataset, observed (chance)</h3><table><thead><tr><th>passage from</th><th>white_house</th><th>sp500_call_turns</th><th>sp500_transcripts</th><th>fool_transcripts</th><th>reports</th></tr></thead><tbody><tr><td>white_house</td><td>93% (21%)</td><td>2% (21%)</td><td>1% (21%)</td><td>1% (15%)</td><td>2% (21%)</td></tr><tr><td>sp500_call_turns</td><td>1% (21%)</td><td>37% (21%)</td><td>38% (21%)</td><td>23% (15%)</td><td>1% (21%)</td></tr><tr><td>sp500_transcripts</td><td>0% (21%)</td><td>34% (21%)</td><td>38% (21%)</td><td>26% (15%)</td><td>2% (21%)</td></tr><tr><td>fool_transcripts</td><td>0% (21%)</td><td>28% (21%)</td><td>36% (21%)</td><td>35% (14%)</td><td>1% (21%)</td></tr><tr><td>reports</td><td>0% (21%)</td><td>4% (21%)</td><td>5% (21%)</td><td>3% (15%)</td><td>88% (21%)</td></tr></tbody></table>
+<figure><img src="../embed_explore/pilot/umap_by_dataset.png" alt="UMAP of each encoder&#x27;s embeddings, coloured by dataset (one seed, exploratory)."><figcaption>UMAP of each encoder&#x27;s embeddings, coloured by dataset (one seed, exploratory).</figcaption></figure>
+<figure><img src="../embed_eda/pilot/umap_raw_and_centered.png" alt="The same, before and after subtracting each source&#x27;s mean vector."><figcaption>The same, before and after subtracting each source&#x27;s mean vector.</figcaption></figure>
+<h2>2. Which keyword families each dataset matches</h2><p>Share of passages matching each family (a passage can match several).</p><table><thead><tr><th>family</th><th>fool_transcripts</th><th>reports</th><th>sp500_call_turns</th><th>sp500_transcripts</th><th>white_house</th></tr></thead><tbody><tr><td>emissions</td><td>0%</td><td>51%</td><td>5%</td><td>10%</td><td>2%</td></tr><tr><td>climate</td><td>4%</td><td>50%</td><td>2%</td><td>2%</td><td>17%</td></tr><tr><td>energy</td><td>40%</td><td>43%</td><td>42%</td><td>43%</td><td>50%</td></tr><tr><td>carbon</td><td>5%</td><td>42%</td><td>5%</td><td>8%</td><td>3%</td></tr><tr><td>electric_vehicles</td><td>27%</td><td>2%</td><td>8%</td><td>12%</td><td>5%</td></tr><tr><td>greenhouse</td><td>0%</td><td>19%</td><td>1%</td><td>5%</td><td>1%</td></tr><tr><td>oil</td><td>4%</td><td>8%</td><td>14%</td><td>13%</td><td>18%</td></tr><tr><td>net_zero</td><td>0%</td><td>18%</td><td>2%</td><td>0%</td><td>0%</td></tr><tr><td>batteries</td><td>17%</td><td>1%</td><td>8%</td><td>12%</td><td>5%</td></tr><tr><td>renewables</td><td>2%</td><td>17%</td><td>5%</td><td>7%</td><td>2%</td></tr><tr><td>gas</td><td>4%</td><td>2%</td><td>10%</td><td>8%</td><td>15%</td></tr><tr><td>solar</td><td>6%</td><td>6%</td><td>7%</td><td>12%</td><td>7%</td></tr><tr><td>wind_power</td><td>12%</td><td>0%</td><td>9%</td><td>6%</td><td>3%</td></tr><tr><td>electricity_grid</td><td>10%</td><td>5%</td><td>7%</td><td>4%</td><td>2%</td></tr></tbody></table>
+<h2>3. Is the separation of sources a constant offset?</h2><p>Each source's mean vector subtracted. If the sources differed only by an offset, cross-source neighbours would then share keyword families as often as same-source ones.</p><table><thead><tr><th>encoder</th><th>embeddings</th><th>same source</th><th>calls: same company</th><th>cross-source pairs sharing a family</th><th>same-source pairs sharing a family</th></tr></thead><tbody><tr><td>e5_large_v2</td><td>raw</td><td>95%</td><td>67%</td><td>62%</td><td>57%</td></tr><tr><td>e5_large_v2</td><td>centered_by_source</td><td>77%</td><td>66%</td><td>46%</td><td>58%</td></tr><tr><td>openai_3_large</td><td>raw</td><td>97%</td><td>80%</td><td>71%</td><td>62%</td></tr><tr><td>openai_3_large</td><td>centered_by_source</td><td>84%</td><td>79%</td><td>53%</td><td>61%</td></tr><tr><td>openai_3_small</td><td>raw</td><td>95%</td><td>73%</td><td>65%</td><td>61%</td></tr><tr><td>openai_3_small</td><td>centered_by_source</td><td>79%</td><td>73%</td><td>49%</td><td>61%</td></tr></tbody></table>
+<h3>e5_large_v2: k-means clusters (K=6 by silhouette, best 0.088)</h3><table><thead><tr><th>cluster</th><th>n</th><th>datasets</th><th>top companies</th><th>most over-represented words</th></tr></thead><tbody><tr><td>0</td><td>82</td><td>fool_transcripts 11%, sp500_call_turns 56%, sp500_transcripts 33%</td><td>D 37%, PEP 20%, TSLA 23%</td><td>ramon, curious, guys, clarification, wondering, comment, quick, drink</td></tr><tr><td>1</td><td>120</td><td>fool_transcripts 1%, reports 98%, sp500_transcripts 1%</td><td>report:allbirds 5%, report:coca_cola 6%, report:pepsico 4%</td><td>ghg, air, intensity, science, baseline, net-zero, aim, waste</td></tr><tr><td>2</td><td>87</td><td>fool_transcripts 23%, sp500_call_turns 36%, sp500_transcripts 41%</td><td>D 100%</td><td>virginia, transmission, dominion, filed, carolina, rider, ebit, connecticut</td></tr><tr><td>3</td><td>119</td><td>white_house 100%</td><td>(none) 100%</td><td>iran, eggs, secretary, russia, americans, biden, laughter, minister</td></tr><tr><td>4</td><td>61</td><td>fool_transcripts 39%, reports 3%, sp500_call_turns 18%</td><td>DE 3%, TSLA 77%, UBER 7%</td><td>megapack, autonomy, cybertruck, optimus, phosphate, computer, self-driving, version</td></tr><tr><td>5</td><td>94</td><td>fool_transcripts 31%, sp500_call_turns 34%, sp500_transcripts 35%</td><td>DD 17%, DE 28%, ITW 21%</td><td>organic, currency, forestry, cbi, solid, oem, crop, realization</td></tr></tbody></table>
+<h3>openai_3_large: k-means clusters (K=6 by silhouette, best 0.155)</h3><table><thead><tr><th>cluster</th><th>n</th><th>datasets</th><th>top companies</th><th>most over-represented words</th></tr></thead><tbody><tr><td>0</td><td>89</td><td>fool_transcripts 37%, reports 2%, sp500_call_turns 20%</td><td>ITW 6%, TSLA 79%, UBER 8%</td><td>tesla, cells, cell, ira, megapack, autonomy, cybertruck, evs</td></tr><tr><td>1</td><td>119</td><td>fool_transcripts 1%, reports 98%, sp500_transcripts 1%</td><td>report:allbirds 5%, report:coca_cola 5%, report:pepsico 4%</td><td>ghg, waste, air, intensity, science, baseline, net-zero, aim</td></tr><tr><td>2</td><td>81</td><td>fool_transcripts 22%, sp500_call_turns 35%, sp500_transcripts 43%</td><td>DD 25%, DE 35%, ITW 30%</td><td>welding, currency, forestry, cbi, oem, crop, realization, argentina</td></tr><tr><td>3</td><td>125</td><td>fool_transcripts 18%, sp500_call_turns 48%, sp500_transcripts 34%</td><td>D 97%, DD 1%, TSLA 2%</td><td>dominion, virginia, transmission, carolina, millstone, review, filed, filing</td></tr><tr><td>4</td><td>29</td><td>fool_transcripts 28%, reports 3%, sp500_call_turns 45%</td><td>DD 3%, PEP 93%, report:coca_cola 3%</td><td>drinks, rockstar, dew, ramon, drink, gatorade, mountain, pbna</td></tr><tr><td>5</td><td>120</td><td>sp500_call_turns 1%, white_house 99%</td><td>(none) 99%, TSLA 1%</td><td>iran, eggs, secretary, russia, americans, biden, laughter, minister</td></tr></tbody></table>
+<h3>openai_3_small: k-means clusters (K=5 by silhouette, best 0.130)</h3><table><thead><tr><th>cluster</th><th>n</th><th>datasets</th><th>top companies</th><th>most over-represented words</th></tr></thead><tbody><tr><td>0</td><td>117</td><td>sp500_call_turns 1%, white_house 99%</td><td>(none) 99%, TSLA 1%</td><td>iran, eggs, secretary, russia, americans, biden, laughter, minister</td></tr><tr><td>1</td><td>105</td><td>fool_transcripts 20%, sp500_call_turns 44%, sp500_transcripts 36%</td><td>D 97%, DD 1%, TSLA 2%</td><td>dominion, virginia, transmission, carolina, review, filed, ebit, connecticut</td></tr><tr><td>2</td><td>119</td><td>fool_transcripts 19%, sp500_call_turns 44%, sp500_transcripts 36%</td><td>DE 21%, ITW 17%, PEP 26%</td><td>organic, currency, forestry, rockstar, dew, ramon, crop, gatorade</td></tr><tr><td>3</td><td>101</td><td>fool_transcripts 38%, reports 3%, sp500_call_turns 20%</td><td>DD 7%, ITW 9%, TSLA 65%</td><td>tesla, evs, cells, cell, ira, megapack, autonomy, cybertruck</td></tr><tr><td>4</td><td>121</td><td>fool_transcripts 1%, reports 97%, sp500_transcripts 1%</td><td>report:allbirds 5%, report:coca_cola 6%, report:pepsico 4%</td><td>ghg, waste, air, intensity, purpose, science, baseline, net-zero</td></tr></tbody></table>
+<h2>4. The candidate REAP input (all 4490 passages)</h2><table><thead><tr><th>encoder</th><th>same source</th><th>calls: same company</th><th>calls: same section</th><th>presidential: same term</th></tr></thead><tbody><tr><td>e5_large_v2</td><td>99%</td><td>86%</td><td>85%</td><td>68%</td></tr><tr><td>openai_3_large</td><td>100%</td><td>93%</td><td>76%</td><td>77%</td></tr></tbody></table><p>Neighbour-set overlap between encoders (Jaccard): {&#x27;e5_large_v2|openai_3_large&#x27;: 0.3037}.</p>
+</main></body></html>

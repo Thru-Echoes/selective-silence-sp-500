@@ -1,0 +1,55 @@
+{
+ "company_id": "USB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.usbank.com/about-us-bank/community.html",
+   "https://www.usbank.com/es/about-us-bank/community.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/about-us-bank/corporate-responsibility-report.pdf",
+    "title": "2025 Corporate Responsibility Report ([usbank.com](https://www.usbank.com/about-us-bank/community.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/about-us-bank/corporate-responsibility-report-2024.pdf",
+    "title": "2024 Corporate Responsibility Report ([usbank.com](https://www.usbank.com/about-us-bank/community.html))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://ir.usbank.com/files/doc_financials/2023/ar/USBank_CorporateResponsibilityReport2023_FINAL.pdf",
+    "title": "2023 Corporate Responsibility Report ([ir.usbank.com](https://ir.usbank.com/files/doc_financials/2023/ar/USBank_CorporateResponsibilityReport2023_FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/common/esg-report-2022.pdf",
+    "title": "2022 Environmental, Social and Governance Report ([usbank.com](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/common/esg-report-2022.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/common/esg-report-2021.pdf",
+    "title": "2021 ESG Report ([usbank.com](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/common/esg-report-2021.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.usbank.com/dam/en/documents/pdfs/common/esg-report-2020.pdf",
+    "title": "2020 Environmental, Social and Governance Report ([usbank.com](https://www.usbank.com/dam/en/documents/pdfs/common/esg-report-2020.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.usbank.com/dam/en/documents/pdfs/common/csr-report-2018.pdf",
+    "title": "2018 Corporate Social Responsibility Report ([usbank.com](https://www.usbank.com/dam/en/documents/pdfs/common/csr-report-2018.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 75814,
+  "output_tokens": 2230,
+  "web_search_calls": 10
+ },
+ "seconds": 58.7,
+ "error": "",
+ "at": "2026-11-19T07:27:06+00:00"
+}

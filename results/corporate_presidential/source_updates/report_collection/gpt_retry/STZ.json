@@ -1,0 +1,29 @@
+{
+ "company_id": "STZ",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cbrands.com/pages/reporting-resources"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://cdn.shopify.com/s/files/1/0614/2797/4201/files/FY18-CSR-Report.pdf?v=1743187374",
+    "title": "FY18 Corporate Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://cdn.shopify.com/s/files/1/0614/2797/4201/files/2021-CSR-Report-English_be630e0c-e442-46df-a090-c9a20bde26a8.pdf",
+    "title": "2021 Corporate Social Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 52337,
+  "output_tokens": 1497,
+  "web_search_calls": 9
+ },
+ "seconds": 41.1,
+ "error": "",
+ "at": "2026-11-19T10:14:24+00:00"
+}

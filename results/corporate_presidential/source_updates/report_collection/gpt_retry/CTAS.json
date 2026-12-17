@@ -1,0 +1,27 @@
+{
+ "company_id": "CTAS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://www.cintas.com/docs/default-source/impact/fy23_cintas_impact_report_interactive.pdf",
+    "title": "Fiscal 2023 Cintas Impact Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.cintas.com/docs/default-source/impact/fy24-impact-report.pdf",
+    "title": "Fiscal 2024 Cintas Community Impact Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55811,
+  "output_tokens": 1249,
+  "web_search_calls": 7
+ },
+ "seconds": 36.4,
+ "error": "",
+ "at": "2026-11-19T10:24:17+00:00"
+}

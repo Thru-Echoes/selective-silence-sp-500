@@ -1,0 +1,16 @@
+{
+ "company_id": "FICO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 31512,
+  "output_tokens": 637,
+  "web_search_calls": 4
+ },
+ "seconds": 20.2,
+ "error": "",
+ "at": "2026-11-19T06:01:21+00:00"
+}

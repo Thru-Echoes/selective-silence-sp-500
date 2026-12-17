@@ -1,0 +1,28 @@
+{
+ "schema_version": "1.0",
+ "name": "interim_centred",
+ "source_map": "interim",
+ "rule": "each source group's average vector over the map sample is removed from every passage of that group, map-forming or placed, and the result is rescaled to unit length",
+ "groups": [
+  "calls_answers",
+  "calls_prepared",
+  "calls_questions",
+  "pres_speech"
+ ],
+ "length_of_average": {
+  "calls_answers": 0.9089,
+  "calls_prepared": 0.9149,
+  "calls_questions": 0.9081,
+  "pres_speech": 0.911
+ },
+ "cosine_between_averages": {
+  "calls_answers|calls_prepared": 0.9813,
+  "calls_answers|calls_questions": 0.9768,
+  "calls_answers|pres_speech": 0.9726,
+  "calls_prepared|calls_questions": 0.9612,
+  "calls_prepared|pres_speech": 0.9626,
+  "calls_questions|pres_speech": 0.9469
+ },
+ "built_at_utc": "2026-11-21T21:23:45+00:00",
+ "code_commit": "acbe91393d3e8e8c6b8a597f41e29834625b9f35"
+}

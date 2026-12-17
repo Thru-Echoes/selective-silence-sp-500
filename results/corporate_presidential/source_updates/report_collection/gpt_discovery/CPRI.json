@@ -1,0 +1,49 @@
+{
+ "company_id": "CPRI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.capriholdings.com/impact/esg-resources/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s21.q4cdn.com/247539420/files/doc_downloads/impact/Capri-Holdings-2025-Impact-Report_12-11-25.pdf",
+    "title": "2025 Impact Report — latest available; primarily FY2025. ([s21.q4cdn.com](https://s21.q4cdn.com/247539420/files/doc_downloads/impact/Capri-Holdings-2025-Impact-Report_12-11-25.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s21.q4cdn.com/247539420/files/doc_financials/2024/esg/Capri-2024-CSR-Report.pdf",
+    "title": "2024 Corporate Social Responsibility Annual Update — primarily FY2024. ([s21.q4cdn.com](https://s21.q4cdn.com/247539420/files/doc_financials/2024/esg/Capri-2024-CSR-Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s21.q4cdn.com/247539420/files/doc_financials/2023/esg/Dec-12_2024_Capri.pdf",
+    "title": "2023 Corporate Social Responsibility Annual Update — primarily FY2023. ([s21.q4cdn.com](https://s21.q4cdn.com/247539420/files/doc_financials/2023/esg/Dec-12_2024_Capri.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s21.q4cdn.com/247539420/files/doc_financials/2022/esg/Capri_ESG22_Layout_14Dec_Individual_FINAL_02.pdf",
+    "title": "2022 Corporate Social Responsibility Annual Update — primarily FY2022. ([s21.q4cdn.com](https://s21.q4cdn.com/247539420/files/doc_financials/2022/esg/Capri_ESG22_Layout_14Dec_Individual_FINAL_02.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s21.q4cdn.com/247539420/files/doc_financials/2021/esg/Capri-Holdings-Limited_CSR-2021-Annual-Update-Report_12-15-21.pdf",
+    "title": "2021 Corporate Social Responsibility Annual Update — primarily FY2021. ([s21.q4cdn.com](https://s21.q4cdn.com/247539420/files/doc_financials/2021/esg/Capri-Holdings-Limited_CSR-2021-Annual-Update-Report_12-15-21.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": null,
+    "url": "https://s21.q4cdn.com/247539420/files/doc_financials/2020/esg/Capri-Corporate-Social-Responsibility-Report.pdf",
+    "title": "Corporate Social Responsibility Strategy — dated April 22, 2020; no single reporting year stated. Capri identifies this as its first group-wide report; no earlier report was found. ([s21.q4cdn.com](https://s21.q4cdn.com/247539420/files/doc_financials/2020/esg/Capri-Corporate-Social-Responsibility-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42073,
+  "output_tokens": 1513,
+  "web_search_calls": 5
+ },
+ "seconds": 28.9,
+ "error": "",
+ "at": "2026-11-19T06:27:00+00:00"
+}

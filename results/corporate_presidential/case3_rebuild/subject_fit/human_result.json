@@ -1,0 +1,368 @@
+{
+ "status": "placement check (check 2): two readings by one human, coded without the key (Oliver's report, 2026-11-24)",
+ "filled_workbook_sha256": "4b1f84125e553a33b5438851369aae39b74c2673171b471327128f556603576a",
+ "readings": {
+  "human_reading_1_subject_only": "grades fit to the passage's subject only, as the instructions ask",
+  "human_reading_2_form_counts": "starts from reading 1 and changes 'neither' to 'form_only' where the passage matches a cluster's form (G05 unscripted talk, G03 spoken remarks, G01 federal legal wording); a subject match still beats a form match"
+ },
+ "results": {
+  "human_reading_1_subject_only": {
+   "overall": {
+    "items": 200,
+    "neighbour": 0.27,
+    "head": 0.255,
+    "same": 0.475,
+    "fit_neighbour": {
+     "subject": 0.015,
+     "broad_subject": 0.335,
+     "form_only": 0.02,
+     "neither": 0.63
+    },
+    "fit_head": {
+     "subject": 0.01,
+     "broad_subject": 0.355,
+     "form_only": 0.0,
+     "neither": 0.635
+    }
+   },
+   "by_source": {
+    "calls_answers": {
+     "items": 50,
+     "neighbour": 0.3,
+     "head": 0.28,
+     "same": 0.42,
+     "fit_neighbour": {
+      "subject": 0.04,
+      "broad_subject": 0.34,
+      "form_only": 0.0,
+      "neither": 0.62
+     },
+     "fit_head": {
+      "subject": 0.0,
+      "broad_subject": 0.4,
+      "form_only": 0.0,
+      "neither": 0.6
+     }
+    },
+    "calls_prepared": {
+     "items": 50,
+     "neighbour": 0.22,
+     "head": 0.22,
+     "same": 0.56,
+     "fit_neighbour": {
+      "subject": 0.0,
+      "broad_subject": 0.24,
+      "form_only": 0.0,
+      "neither": 0.76
+     },
+     "fit_head": {
+      "subject": 0.0,
+      "broad_subject": 0.3,
+      "form_only": 0.0,
+      "neither": 0.7
+     }
+    },
+    "calls_questions": {
+     "items": 50,
+     "neighbour": 0.28,
+     "head": 0.26,
+     "same": 0.46,
+     "fit_neighbour": {
+      "subject": 0.02,
+      "broad_subject": 0.44,
+      "form_only": 0.0,
+      "neither": 0.54
+     },
+     "fit_head": {
+      "subject": 0.04,
+      "broad_subject": 0.36,
+      "form_only": 0.0,
+      "neither": 0.6
+     }
+    },
+    "reports": {
+     "items": 50,
+     "neighbour": 0.28,
+     "head": 0.26,
+     "same": 0.46,
+     "fit_neighbour": {
+      "subject": 0.0,
+      "broad_subject": 0.32,
+      "form_only": 0.08,
+      "neither": 0.6
+     },
+     "fit_head": {
+      "subject": 0.0,
+      "broad_subject": 0.36,
+      "form_only": 0.0,
+      "neither": 0.64
+     }
+    }
+   },
+   "decisive": {
+    "neighbour": 54,
+    "head": 51,
+    "neighbour_share": 0.514,
+    "wilson_95": [
+     0.42,
+     0.608
+    ],
+    "sign_test_p": 0.8454
+   }
+  },
+  "human_reading_2_form_counts": {
+   "overall": {
+    "items": 200,
+    "neighbour": 0.335,
+    "head": 0.34,
+    "same": 0.325,
+    "fit_neighbour": {
+     "subject": 0.015,
+     "broad_subject": 0.335,
+     "form_only": 0.24,
+     "neither": 0.41
+    },
+    "fit_head": {
+     "subject": 0.01,
+     "broad_subject": 0.355,
+     "form_only": 0.255,
+     "neither": 0.38
+    }
+   },
+   "by_source": {
+    "calls_answers": {
+     "items": 50,
+     "neighbour": 0.34,
+     "head": 0.36,
+     "same": 0.3,
+     "fit_neighbour": {
+      "subject": 0.04,
+      "broad_subject": 0.34,
+      "form_only": 0.38,
+      "neither": 0.24
+     },
+     "fit_head": {
+      "subject": 0.0,
+      "broad_subject": 0.4,
+      "form_only": 0.36,
+      "neither": 0.24
+     }
+    },
+    "calls_prepared": {
+     "items": 50,
+     "neighbour": 0.22,
+     "head": 0.42,
+     "same": 0.36,
+     "fit_neighbour": {
+      "subject": 0.0,
+      "broad_subject": 0.24,
+      "form_only": 0.0,
+      "neither": 0.76
+     },
+     "fit_head": {
+      "subject": 0.0,
+      "broad_subject": 0.3,
+      "form_only": 0.28,
+      "neither": 0.42
+     }
+    },
+    "calls_questions": {
+     "items": 50,
+     "neighbour": 0.44,
+     "head": 0.32,
+     "same": 0.24,
+     "fit_neighbour": {
+      "subject": 0.02,
+      "broad_subject": 0.44,
+      "form_only": 0.4,
+      "neither": 0.14
+     },
+     "fit_head": {
+      "subject": 0.04,
+      "broad_subject": 0.36,
+      "form_only": 0.38,
+      "neither": 0.22
+     }
+    },
+    "reports": {
+     "items": 50,
+     "neighbour": 0.34,
+     "head": 0.26,
+     "same": 0.4,
+     "fit_neighbour": {
+      "subject": 0.0,
+      "broad_subject": 0.32,
+      "form_only": 0.18,
+      "neither": 0.5
+     },
+     "fit_head": {
+      "subject": 0.0,
+      "broad_subject": 0.36,
+      "form_only": 0.0,
+      "neither": 0.64
+     }
+    }
+   },
+   "decisive": {
+    "neighbour": 67,
+    "head": 68,
+    "neighbour_share": 0.496,
+    "wilson_95": [
+     0.413,
+     0.58
+    ],
+    "sign_test_p": 1.0
+   }
+  },
+  "claude": {
+   "overall": {
+    "items": 200,
+    "neighbour": 0.36,
+    "head": 0.24,
+    "same": 0.4,
+    "fit_neighbour": {
+     "subject": 0.05,
+     "broad_subject": 0.41,
+     "form_only": 0.065,
+     "neither": 0.475
+    },
+    "fit_head": {
+     "subject": 0.045,
+     "broad_subject": 0.33,
+     "form_only": 0.0,
+     "neither": 0.625
+    }
+   },
+   "by_source": {
+    "calls_answers": {
+     "items": 50,
+     "neighbour": 0.34,
+     "head": 0.24,
+     "same": 0.42,
+     "fit_neighbour": {
+      "subject": 0.08,
+      "broad_subject": 0.42,
+      "form_only": 0.04,
+      "neither": 0.46
+     },
+     "fit_head": {
+      "subject": 0.08,
+      "broad_subject": 0.36,
+      "form_only": 0.0,
+      "neither": 0.56
+     }
+    },
+    "calls_prepared": {
+     "items": 50,
+     "neighbour": 0.26,
+     "head": 0.24,
+     "same": 0.5,
+     "fit_neighbour": {
+      "subject": 0.02,
+      "broad_subject": 0.4,
+      "form_only": 0.02,
+      "neither": 0.56
+     },
+     "fit_head": {
+      "subject": 0.02,
+      "broad_subject": 0.38,
+      "form_only": 0.0,
+      "neither": 0.6
+     }
+    },
+    "calls_questions": {
+     "items": 50,
+     "neighbour": 0.4,
+     "head": 0.24,
+     "same": 0.36,
+     "fit_neighbour": {
+      "subject": 0.04,
+      "broad_subject": 0.42,
+      "form_only": 0.1,
+      "neither": 0.44
+     },
+     "fit_head": {
+      "subject": 0.02,
+      "broad_subject": 0.36,
+      "form_only": 0.0,
+      "neither": 0.62
+     }
+    },
+    "reports": {
+     "items": 50,
+     "neighbour": 0.44,
+     "head": 0.24,
+     "same": 0.32,
+     "fit_neighbour": {
+      "subject": 0.06,
+      "broad_subject": 0.4,
+      "form_only": 0.1,
+      "neither": 0.44
+     },
+     "fit_head": {
+      "subject": 0.06,
+      "broad_subject": 0.22,
+      "form_only": 0.0,
+      "neither": 0.72
+     }
+    }
+   },
+   "decisive": {
+    "neighbour": 72,
+    "head": 48,
+    "neighbour_share": 0.6,
+    "wilson_95": [
+     0.511,
+     0.683
+    ],
+    "sign_test_p": 0.0353
+   }
+  }
+ },
+ "agreement_on_preference": {
+  "r1_vs_r2": {
+   "agreement": 0.85,
+   "kappa": 0.776
+  },
+  "r1_vs_claude": {
+   "agreement": 0.81,
+   "kappa": 0.708
+  },
+  "r2_vs_claude": {
+   "agreement": 0.735,
+   "kappa": 0.603
+  }
+ },
+ "form_matches_in_reading_2": {
+  "neighbour": {
+   "form_only_grades": 48,
+   "by_card": {
+    "G05": 39,
+    "G01": 8,
+    "G06": 1
+   },
+   "by_source": {
+    "calls_questions": 20,
+    "calls_answers": 19,
+    "reports": 9
+   }
+  },
+  "head": {
+   "form_only_grades": 51,
+   "by_card": {
+    "G03": 45,
+    "G05": 6
+   },
+   "by_source": {
+    "calls_questions": 19,
+    "calls_answers": 18,
+    "calls_prepared": 14
+   }
+  }
+ },
+ "cards": {
+  "G01": "cluster 5, executive-order and regulatory language",
+  "G03": "cluster 8, climate disasters and extreme weather (Biden speeches)",
+  "G05": "cluster 1, unscripted talk (mostly Trump speech)"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "company_id": "BBWI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.bbwinc.com/about-us/sustainability-and-impact/sustainability-and-impact-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://d27yqnus3zuzeu.cloudfront.net/bbw-staging/files/bath-%26-body-works-2025-sustainability-%26-impact-report_final.pdf",
+    "title": "2025 Sustainability and Impact Report — newest available. ([d27yqnus3zuzeu.cloudfront.net](https://d27yqnus3zuzeu.cloudfront.net/bbw-staging/files/bath-&-body-works-2025-sustainability-&-impact-report_final.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://d27yqnus3zuzeu.cloudfront.net/bbw-staging/files/bath-%26-body-works-2024-sustainability-%26-impact-report_final_.pdf",
+    "title": "2024 Sustainability & Impact Report. ([d27yqnus3zuzeu.cloudfront.net](https://d27yqnus3zuzeu.cloudfront.net/bbw-staging/files/bath-%26-body-works-2024-sustainability-%26-impact-report_final_.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://d27yqnus3zuzeu.cloudfront.net/bbw-staging/files/2023-esg-report_final_5.16.24.pdf",
+    "title": "2023 Environmental, Social and Governance Report. ([d27yqnus3zuzeu.cloudfront.net](https://d27yqnus3zuzeu.cloudfront.net/bbw-staging/files/2023-esg-report_final_5.16.24.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://d27yqnus3zuzeu.cloudfront.net/bbw-staging/files/bath-%26-body-works-2022-esg-report_final_5.4.2023.pdf",
+    "title": "2022 Environmental, Social and Governance Report — the company’s inaugural annual ESG report; no earlier annual ESG reports were identified for 2015–2021. ([d27yqnus3zuzeu.cloudfront.net](https://d27yqnus3zuzeu.cloudfront.net/bbw-staging/files/bath-%26-body-works-2022-esg-report_final_5.4.2023.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46632,
+  "output_tokens": 1284,
+  "web_search_calls": 6
+ },
+ "seconds": 27.6,
+ "error": "",
+ "at": "2026-11-19T06:20:20+00:00"
+}

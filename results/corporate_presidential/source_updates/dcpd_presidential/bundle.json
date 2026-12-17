@@ -1,0 +1,45 @@
+{
+  "record_format": "source-census-record/1.0",
+  "status": "EXPLORATORY",
+  "script": "scripts/collect_dcpd.py census",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "9904486fbc10db38c4e6f3127e80288867d317f1",
+    "scripts_dirty": false
+  },
+  "created_at": "2026-11-19T00:27:00+00:00",
+  "source": {
+    "name": "Daily Compilation of Presidential Documents, GovInfo",
+    "sitemaps": [
+      "DCPD_2025_sitemap.xml 60ee18f91d4b5c1aafe7a1b811fe8d07e0f371120cb04d3a4d039e3c64abea0b",
+      "DCPD_2026_sitemap.xml 36b553353c3ec5c8f91b2b1800c19d5af0524f6f3dd9953f51e0475abdba6555"
+    ],
+    "fetch": {
+      "requests": 1931,
+      "status_counts": {
+        "200": 1931
+      },
+      "first": "2026-11-18T23:04:28+00:00",
+      "last": "2026-11-18T23:24:37+00:00",
+      "user_agent": "REAP-research document collector (academic research)"
+    },
+    "raw_pages_kept_outside_repository": "reap-source-data/govinfo_dcpd/html",
+    "documents_jsonl_sha256": "e54bf02227e93f378a556908debc9f079bfd79d966c2efa6545733a6a6ceb3a0"
+  },
+  "rules": {
+    "chunking": "cp-chunk-v1",
+    "keywords": "cp-keywords-v1",
+    "reserve": "cp-reserve-v1",
+    "ceremonial": "cp-ceremonial-v1",
+    "app_tree_end": "2025-09-24",
+    "document_id": "dcpd-<package id>"
+  },
+  "outputs": {
+    "documents.csv": "e96f961b63accf766fa3bb08742031b0fca3850a6c466df247ad187e1177990c",
+    "summary.json": "eb0adf00d1e45415dc82cabcf1b459c35daa0d2d925aa02eed88c38605f14da2"
+  },
+  "environment": {
+    "python": "3.12.13",
+    "platform": "macOS-26.5.1-arm64-arm-64bit"
+  }
+}

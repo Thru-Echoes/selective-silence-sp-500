@@ -1,0 +1,69 @@
+{
+ "company_id": "BALL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ball.com/sustainability/sustainability-reporting/downloads"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.ball.com/getmedia/4dc26494-2141-42a6-82b1-61aada8b0f4c/Ball_2025_Combined_Report.pdf",
+    "title": "2025 Combined Annual & Sustainability Report — newest available ([ball.com](https://www.ball.com/getmedia/4dc26494-2141-42a6-82b1-61aada8b0f4c/Ball_2025_Combined_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.ball.com/getmedia/182162bf-ee62-434d-952a-da92302f37a7/Combined-Report-2024.pdf",
+    "title": "2024 Combined Annual & Sustainability Report ([ball.com](https://www.ball.com/getmedia/182162bf-ee62-434d-952a-da92302f37a7/Combined-Report-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.ball.com/getmedia/b59c067e-1ee9-49c1-9963-4ac9d94ded62/combined-report-04-02.pdf",
+    "title": "2023 Combined Annual & Sustainability Report ([ball.com](https://www.ball.com/getmedia/b59c067e-1ee9-49c1-9963-4ac9d94ded62/combined-report-04-02.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.ball.com/getmedia/cf6d3fc9-95de-482c-a219-adfe2c6f86d1/Ball2022_CR_PDF_031423-FINAL.pdf",
+    "title": "2022 Combined Report ([ball.com](https://www.ball.com/getmedia/cf6d3fc9-95de-482c-a219-adfe2c6f86d1/Ball2022_CR_PDF_031423-FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.ball.com/getattachment/03cb556b-9ace-4d8d-9b96-94c68079e06b/Ball-2021-Combined-Report.pdf",
+    "title": "2021 Business & Sustainability Update. Ball's archive does not list a main report covering 2020. ([ball.com](https://www.ball.com/getattachment/03cb556b-9ace-4d8d-9b96-94c68079e06b/Ball-2021-Combined-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.ball.com/getattachment/6e281e99-3361-4f4a-a964-ac312986bdf4/Ball-SR20-Web_FINAL.pdf",
+    "title": "2020 Sustainability Report — covers 2018–2019 ([ball.com](https://www.ball.com/getattachment/6e281e99-3361-4f4a-a964-ac312986bdf4/Ball-SR20-Web_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.ball.com/getattachment/6e281e99-3361-4f4a-a964-ac312986bdf4/Ball-SR20-Web_FINAL.pdf",
+    "title": "2020 Sustainability Report — covers 2018–2019 ([ball.com](https://www.ball.com/newswire/article/124026/ball-corporation-publishes-2020-sustainability-report-detailing-industry-framework-for-the?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.ball.com/getattachment/1ba77a7e-543b-4744-938e-73d6f0053717/Ball2018_SustainabilityReport-_Web.pdf",
+    "title": "2018 Sustainability Report — covers 2016–2017 ([ball.com](https://www.ball.com/getattachment/1ba77a7e-543b-4744-938e-73d6f0053717/Ball2018_SustainabilityReport-_Web.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.ball.com/getattachment/1ba77a7e-543b-4744-938e-73d6f0053717/Ball2018_SustainabilityReport-_Web.pdf",
+    "title": "2018 Sustainability Report — covers 2016–2017 ([ball.com](https://www.ball.com/getattachment/1ba77a7e-543b-4744-938e-73d6f0053717/Ball2018_SustainabilityReport-_Web.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.ball.com/getattachment/745d5779-dbe3-4b7a-987b-82a67536f2e0/2016BallSustainabilityReport.pdf",
+    "title": "2016 Sustainability Report — covers 2014–2015 ([ball.com](https://www.ball.com/getattachment/745d5779-dbe3-4b7a-987b-82a67536f2e0/2016BallSustainabilityReport.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51996,
+  "output_tokens": 2214,
+  "web_search_calls": 8
+ },
+ "seconds": 45.5,
+ "error": "",
+ "at": "2026-11-19T07:19:02+00:00"
+}

@@ -1,0 +1,24 @@
+{
+ "company_id": "IBM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ibm.com/impact/reports-and-policies"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.ibm.com/downloads/cas/BOPNXX18",
+    "title": "2022 ESG Report — IBM Impact ([onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/doi/full/10.1111/jbl.70085))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 83643,
+  "output_tokens": 2761,
+  "web_search_calls": 16
+ },
+ "seconds": 117.9,
+ "error": "",
+ "at": "2026-11-19T17:04:52+00:00"
+}

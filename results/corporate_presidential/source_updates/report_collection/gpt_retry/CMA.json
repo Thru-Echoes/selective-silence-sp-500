@@ -1,0 +1,24 @@
+{
+ "company_id": "CMA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.comerica.com/about-us/corporate-responsibility/corporate-responsibility-information/sustainability.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.comerica.com/content/dam/comerica/en/documents/resources/about/sustainability/2016_Comerica_Corporate_Responsibility_Report-Final073117.pdf",
+    "title": "2016 Corporate Responsibility Report — original PDF link; now redirects. ([prnewswire.com](https://www.prnewswire.com/news-releases/comerica-publishes-corporate-responsibility-report-300498438.html))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 71516,
+  "output_tokens": 2361,
+  "web_search_calls": 10
+ },
+ "seconds": 58.8,
+ "error": "",
+ "at": "2026-11-19T10:15:42+00:00"
+}

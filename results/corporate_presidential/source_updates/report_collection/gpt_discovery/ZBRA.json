@@ -1,0 +1,24 @@
+{
+ "company_id": "ZBRA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://devc-aurora.zebra.com/gb/en/about-zebra/company-information/corporate-social-responsibility.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.zebra.com/content/dam/zebra_dam/en/reports/industry-report/sustainability-report-industry-esg-en-us.pdf",
+    "title": "Sustainability Report — published in 2023; the latest main report found. No other qualifying main reports were found for 2015–2025. ([devc-aurora.zebra.com](https://devc-aurora.zebra.com/gb/en/about-zebra/company-information/corporate-social-responsibility.html))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42463,
+  "output_tokens": 1240,
+  "web_search_calls": 5
+ },
+ "seconds": 28.1,
+ "error": "",
+ "at": "2026-11-19T06:15:52+00:00"
+}

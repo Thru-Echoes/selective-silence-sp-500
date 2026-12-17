@@ -1,0 +1,8 @@
+file_name,action,list_save_as,reporting_year,document_type,note
+AMP_2024_1_Nov_2025.pdf,hold,,,cdp_climate_response,"CDP climate questionnaire response, not a sustainability report; kept apart as its own document type"
+DOV_2018_1.pdf,hold,,,cdp_climate_response,"CDP climate questionnaire response, not a sustainability report; kept apart as its own document type"
+DOV_2020_1.pdf,hold,,,cdp_climate_response,"CDP climate questionnaire response, not a sustainability report; kept apart as its own document type"
+DOV_2024_1.pdf,hold,,,cdp_climate_response,"CDP climate questionnaire response, not a sustainability report; kept apart as its own document type"
+CME_2016_1.pdf,skip,,,fragment,"Two-page fragment, not the full report; ignored for now"
+CME_2024_1.pdf,skip,,,fragment,"Eight-page workforce section, not the full report; ignored for now"
+BALL_2018_1.pdf,import,BALL_2016_1.pdf,2018,sustainability_report,"Ball's report titled 2018, reached from the link listed for 2016; it appears to cover 2010 to 2017; to confirm the reporting year later"

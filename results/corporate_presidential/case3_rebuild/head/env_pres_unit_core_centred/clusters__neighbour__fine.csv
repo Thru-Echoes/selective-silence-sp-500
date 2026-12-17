@@ -1,0 +1,27 @@
+cluster,kind,words,forms_the_map,passages,pres_speech,pres_written,calls_prepared,calls_answers,calls_questions,reports,presidential_obama,presidential_trump_1,presidential_biden,presidential_trump_2,calls_obama,calls_trump_1,calls_biden,calls_trump_2,reports_obama,reports_trump_1,reports_biden,reports_trump_2
+0,presidents,"energy, tax, clean energy, clean, billion, jobs, wind",146,1115,217,1,81,53,18,745,9,1,208,0,16,35,59,42,113,180,277,175
+1,shared,"clean, energy, clean energy, climate, jobs, communities, infrastructure",96,881,53,118,43,14,2,651,30,4,134,3,11,12,26,10,55,148,288,160
+2,presidents,"electric, vehicles, electric vehicles, stations, jobs, charging, workers",109,1025,153,0,71,37,10,754,6,5,141,1,16,29,57,16,87,184,272,211
+3,presidents,"change, climate, climate change, drill, warming, global warming, global",46,222,68,3,8,7,5,131,23,1,33,14,2,9,9,0,8,36,64,23
+4,presidents,"air, clean, water, coal, environmental, cleanest, clean air",107,506,161,5,28,33,8,271,31,87,8,40,11,21,20,17,56,74,91,50
+5,presidents,"water, pacific, dam, california, land, millions, beautiful",73,668,82,1,17,29,8,531,4,28,4,47,16,13,9,16,87,139,172,133
+6,presidents,"electric, mandate, car, accord, paris, scam, insane",46,245,60,4,12,14,4,151,0,17,4,43,4,12,9,5,11,32,57,51
+7,presidents,"windmills, green deal, green, wind, kill, deal, doesn",56,378,77,0,16,27,14,244,2,32,16,27,17,20,11,9,28,69,91,56
+8,presidents,"forest, trees, forest management, forests, fires, management, leaves",36,110,39,0,7,3,3,58,2,24,8,5,1,5,5,2,16,6,21,15
+9,presidents,"energy, solar, power, wind, clean energy, economy, jobs",83,591,143,1,36,25,5,381,126,0,16,2,6,17,36,7,52,132,105,92
+10,presidents,"climate, change, climate change, world, countries, energy, agreement",414,3196,597,43,238,155,54,2109,350,6,283,1,26,105,249,67,157,409,917,626
+11,companies,"area, canyon, species, mountains, landscape, including, desert",123,418,0,139,7,0,0,272,38,5,94,2,1,2,1,3,51,65,89,67
+12,presidents,"national, protect, lands, today, parks, conservation, tribal",110,441,119,9,18,9,3,283,28,14,84,2,2,7,10,11,25,77,92,89
+13,shared,"forests, lands, trees, forest, national, nation, administration",63,656,28,42,23,7,0,556,7,18,27,18,5,7,17,1,49,192,198,117
+14,companies,"justice, environmental justice, environmental, order, council, agency, shall",57,319,0,69,11,3,1,235,10,2,53,4,0,5,9,1,21,56,84,74
+15,companies,"shall, secretary, administrator, section, regulations, order, consistent",66,305,2,72,15,4,4,208,3,30,1,40,4,8,5,6,15,33,76,84
+16,companies,"federal, shall, environmental, secretary, emissions, agencies, climate",54,850,3,63,20,6,0,758,7,9,49,1,1,5,16,4,36,119,329,274
+17,companies,"fishing, iuu, iuu fishing, shall, seafood, labor, noaa",31,140,1,34,0,0,0,105,7,0,18,10,0,0,0,0,16,34,37,18
+18,companies,"invasive, invasive species, shall, agencies, species, bering, federal",96,768,2,122,20,15,1,608,74,19,7,24,4,12,12,8,45,115,218,230
+19,companies,"monument, proclamation, objects, marine, seamounts, act, canyons",58,125,1,58,0,0,2,64,18,10,15,16,0,0,1,1,11,14,23,16
+20,companies,"monument, management, shall, proclamation, secretary, management plan, secretary shall",49,156,0,57,4,4,1,90,22,2,27,6,1,3,1,4,11,16,39,24
+21,presidents,"lead, water, pipes, lead pipes, child, drinking, lakes",82,496,139,4,31,9,7,306,32,1,103,7,9,12,15,11,41,91,92,82
+22,presidents,"burned, extreme, jersey, state, weather, entire state, burned ground",77,277,81,3,14,5,4,170,8,0,76,0,4,5,9,5,6,38,68,58
+23,presidents,"communities, delaware, help, infrastructure, includes, fenceline, fires",43,137,48,1,10,6,1,71,9,0,40,0,3,3,8,3,2,15,27,27
+24,shared,"pits, burn, burn pits, veterans, toxic, iraq, cancer",27,84,36,5,7,4,1,31,2,1,38,0,4,4,3,1,5,6,15,5
+25,companies,"iceland, trade, whaling, cites, convention, whale, totoaba",26,99,0,26,1,2,0,70,13,3,8,2,0,1,2,0,13,14,36,7

@@ -1,0 +1,18 @@
+{
+ "company_id": "PLTR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.palantir.com/climate-pledge/"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 38099,
+  "output_tokens": 695,
+  "web_search_calls": 4
+ },
+ "seconds": 18.5,
+ "error": "",
+ "at": "2026-11-19T10:28:26+00:00"
+}

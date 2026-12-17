@@ -1,0 +1,189 @@
+{
+ "schema_version": "1.0",
+ "name": "interim",
+ "settings_scored_draw1": 44,
+ "eligible_draw1": 42,
+ "draw1_top5": [
+  {
+   "n_components": 10,
+   "n_neighbors": 65,
+   "min_dist": 0.0,
+   "score": 0.907,
+   "best_k": 4,
+   "trustworthiness": 0.8935,
+   "silhouette": 0.8429,
+   "stability": 0.9847
+  },
+  {
+   "n_components": 10,
+   "n_neighbors": 65,
+   "min_dist": 0.01,
+   "score": 0.9062,
+   "best_k": 4,
+   "trustworthiness": 0.8934,
+   "silhouette": 0.8405,
+   "stability": 0.9847
+  },
+  {
+   "n_components": 10,
+   "n_neighbors": 57,
+   "min_dist": 0.0,
+   "score": 0.8971,
+   "best_k": 4,
+   "trustworthiness": 0.8978,
+   "silhouette": 0.8055,
+   "stability": 0.988
+  },
+  {
+   "n_components": 10,
+   "n_neighbors": 50,
+   "min_dist": 0.0,
+   "score": 0.8971,
+   "best_k": 5,
+   "trustworthiness": 0.9001,
+   "silhouette": 0.8069,
+   "stability": 0.9843
+  },
+  {
+   "n_components": 18,
+   "n_neighbors": 50,
+   "min_dist": 0.0,
+   "score": 0.8956,
+   "best_k": 4,
+   "trustworthiness": 0.9005,
+   "silhouette": 0.8006,
+   "stability": 0.9857
+  }
+ ],
+ "round2_grid": [
+  [
+   10,
+   46,
+   0.0
+  ],
+  [
+   10,
+   46,
+   0.01
+  ],
+  [
+   10,
+   55,
+   0.0
+  ],
+  [
+   10,
+   55,
+   0.01
+  ],
+  [
+   10,
+   65,
+   0.01
+  ],
+  [
+   10,
+   75,
+   0.0
+  ],
+  [
+   10,
+   75,
+   0.01
+  ],
+  [
+   10,
+   84,
+   0.0
+  ],
+  [
+   10,
+   84,
+   0.01
+  ]
+ ],
+ "second_draw_settings": [
+  [
+   10,
+   65,
+   0.0
+  ],
+  [
+   10,
+   65,
+   0.01
+  ],
+  [
+   10,
+   57,
+   0.0
+  ],
+  [
+   10,
+   50,
+   0.0
+  ],
+  [
+   18,
+   50,
+   0.0
+  ]
+ ],
+ "two_draws": [
+  {
+   "n_components": 10,
+   "n_neighbors": 65,
+   "min_dist": 0.01,
+   "draw1": 0.9062,
+   "draw2": 0.91,
+   "mean": 0.9081
+  },
+  {
+   "n_components": 10,
+   "n_neighbors": 65,
+   "min_dist": 0.0,
+   "draw1": 0.907,
+   "draw2": 0.9074,
+   "mean": 0.9072
+  },
+  {
+   "n_components": 10,
+   "n_neighbors": 57,
+   "min_dist": 0.0,
+   "draw1": 0.8971,
+   "draw2": 0.8991,
+   "mean": 0.8981
+  },
+  {
+   "n_components": 10,
+   "n_neighbors": 50,
+   "min_dist": 0.0,
+   "draw1": 0.8971,
+   "draw2": 0.8907,
+   "mean": 0.8939
+  },
+  {
+   "n_components": 18,
+   "n_neighbors": 50,
+   "min_dist": 0.0,
+   "draw1": 0.8956,
+   "draw2": 0.8901,
+   "mean": 0.8928
+  }
+ ],
+ "chosen": {
+  "n_components": 10,
+  "n_neighbors": 65,
+  "min_dist": 0.01,
+  "best_k": 4,
+  "rule": "best mean score over both seed draws among the settings scored in both"
+ },
+ "single_umap_baseline": {
+  "n_components": 10,
+  "n_neighbors": 30,
+  "min_dist": 0.0,
+  "score": 0.8579
+ },
+ "built_at_utc": "2026-11-21T21:37:39+00:00",
+ "code_commit": "610064512045c5f4895f6a6cf2dfe1fa14fff32e"
+}

@@ -1,0 +1,76 @@
+{
+ "company_id": "F",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.ford.com/social-impact/sustainability/integrated-report-additional-documents/",
+   "https://corporate.ford.com/microsites/integrated-sustainability-and-financial-report-2021/esg-reporting-hub/index.html",
+   "https://corporate.ford.com/microsites/sustainability-report-2020/esg-reporting-hub.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-integrated-sustainability-and-financial-report.pdf",
+    "title": "Ford Integrated Sustainability and Financial Report 2026 — newest available ([corporate.ford.com](https://corporate.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-integrated-sustainability-and-financial-report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://corporate.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2025-integrated-sustainability-and-financial-report.pdf",
+    "title": "Ford Integrated Sustainability and Financial Report 2025 ([corporate.ford.com](https://corporate.ford.com/content/dam/na/ford/en_us/documents/corporate/reports/2025-integrated-sustainability-and-financial-report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://corporate.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2024-integrated-sustainability-and-financial-report.pdf",
+    "title": "Ford Integrated Sustainability and Financial Report 2024 ([corporate.ford.com](https://corporate.ford.com/social-impact/sustainability/integrated-report-additional-documents/?intcmp=corp-sustainability-cta-intreport-documents))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://corporate.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2023-integrated-sustainability-and-financial-report.pdf",
+    "title": "Ford Integrated Sustainability and Financial Report 2023 ([corporate.ford.com](https://corporate.ford.com/social-impact/sustainability/integrated-report-additional-documents/?intcmp=corp-sustainability-cta-intreport-documents))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://corporate.ford.com/content/dam/na/ford/en_us/documents/corporate/reports/integrated-sustainability-and-financial-report-2022.pdf?sf163356414=1",
+    "title": "Ford Integrated Sustainability and Financial Report 2022 ([corporate.ford.com](https://corporate.ford.com/content/dam/na/ford/en_us/documents/corporate/reports/integrated-sustainability-and-financial-report-2022.pdf?sf163356414=1&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://corporate.ford.com/microsites/integrated-sustainability-and-financial-report-2021/files/ir21.pdf",
+    "title": "Ford Integrated Sustainability and Financial Report 2021 ([corporate.ford.com](https://corporate.ford.com/microsites/integrated-sustainability-and-financial-report-2021/esg-reporting-hub/index.html))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://corporate.ford.com/microsites/integrated-sustainability-and-financial-report-2021/files/ir21-sr20.pdf",
+    "title": "Ford Sustainability Report 2019/20 — also covers early 2020 ([corporate.ford.com](https://corporate.ford.com/microsites/integrated-sustainability-and-financial-report-2021/files/ir21-sr20.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://corporate.ford.com/microsites/integrated-sustainability-and-financial-report-2021/files/ir21-sr18.pdf",
+    "title": "Ford Sustainability Report 2018/19 — also covers early 2019 ([corporate.ford.com](https://corporate.ford.com/microsites/integrated-sustainability-and-financial-report-2021/files/ir21-sr18.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://corporate.ford.com/microsites/integrated-sustainability-and-financial-report-2021/files/ir21-sr17.pdf",
+    "title": "Ford Sustainability Report 2017/18 — also covers early 2018 ([corporate.ford.com](https://corporate.ford.com/microsites/integrated-sustainability-and-financial-report-2021/files/ir21-sr17.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://corporate.ford.com/microsites/sustainability-report-2020/assets/files/sr16.pdf",
+    "title": "Ford Sustainability Report 2016/17 — also covers early 2017 ([corporate.ford.com](https://corporate.ford.com/microsites/sustainability-report-2020/assets/files/sr16.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/5979915/22295649.pdf",
+    "title": "Ford Sustainability Report 2015/16 — also covers early 2016; third-party-hosted copy ([wikirate-production-storage.fra1.cdn.digitaloceanspaces.com](https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/5979915/22295649.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 48512,
+  "output_tokens": 2054,
+  "web_search_calls": 6
+ },
+ "seconds": 38.6,
+ "error": "",
+ "at": "2026-11-19T07:24:42+00:00"
+}

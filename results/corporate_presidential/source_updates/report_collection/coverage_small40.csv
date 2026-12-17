@@ -1,0 +1,41 @@
+company_id,name,sector,years_covered,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
+WBA,"Walgreens Boots Alliance, Inc.",,4,0,0,0,0,1,1,0,0,0,1,1
+EMN,Eastman Chemical Company,Basic Materials,6,1,1,1,0,1,0,0,0,1,0,1
+OMC,Omnicom Group Inc.,Communication Services,4,0,0,0,0,1,1,0,0,1,1,0
+SBUX,Starbucks Corporation,Consumer Cyclical,2,0,1,0,0,0,0,0,0,0,0,1
+HRL,Hormel Foods Corporation,Consumer Defensive,6,0,0,0,0,0,1,1,1,1,1,1
+HAL,Halliburton Company,Energy,9,1,1,1,1,1,1,1,1,1,0,0
+RF,Regions Financial Corporation,Financial Services,4,1,0,0,1,0,0,0,0,0,1,1
+MTD,Mettler-Toledo International Inc.,Healthcare,10,1,0,1,1,1,1,1,1,1,1,1
+PNR,Pentair plc,Industrials,10,0,1,1,1,1,1,1,1,1,1,1
+REG,Regency Centers Corporation,Real Estate,3,0,0,0,1,0,0,0,0,0,1,1
+MSI,"Motorola Solutions, Inc.",Technology,8,0,0,0,1,1,1,1,1,1,1,1
+AEP,"American Electric Power Company, Inc.",Utilities,6,1,0,0,0,0,1,0,1,1,1,1
+MRO,MARATHON OIL CORP,,0,0,0,0,0,0,0,0,0,0,0,0
+ECL,Ecolab Inc.,Basic Materials,6,0,0,0,0,1,1,1,0,1,1,1
+DIS,The Walt Disney Company,Communication Services,7,0,0,1,0,0,1,1,1,1,1,1
+CZR,"Caesars Entertainment, Inc.",Consumer Cyclical,4,0,0,0,0,0,0,1,0,1,1,1
+STZ,"Constellation Brands, Inc.",Consumer Defensive,5,0,0,0,0,1,1,0,1,1,0,1
+KMI,"Kinder Morgan, Inc.",Energy,9,0,0,1,1,1,1,1,1,1,1,1
+ALL,The Allstate Corporation,Financial Services,0,0,0,0,0,0,0,0,0,0,0,0
+MCK,McKesson Corporation,Healthcare,1,0,0,0,0,0,0,0,0,0,1,0
+CSX,CSX Corporation,Industrials,9,1,1,0,0,1,1,1,1,1,1,1
+AMT,American Tower Corporation,Real Estate,1,0,0,0,0,0,0,0,0,0,0,1
+MU,"Micron Technology, Inc.",Technology,5,0,1,0,1,0,1,0,0,1,0,1
+NRG,"NRG Energy, Inc.",Utilities,9,1,1,1,0,1,1,1,1,1,0,1
+HES,Hess Corporation,,2,0,1,0,0,1,0,0,0,0,0,0
+ALB,Albemarle Corporation,Basic Materials,10,0,1,1,1,1,1,1,1,1,1,1
+T,AT&T Inc.,Communication Services,0,0,0,0,0,0,0,0,0,0,0,0
+NCLH,Norwegian Cruise Line Holdings Ltd.,Consumer Cyclical,7,0,0,0,0,1,1,1,1,1,1,1
+CAG,"Conagra Brands, Inc.",Consumer Defensive,5,1,1,1,1,0,1,0,0,0,0,0
+MPC,Marathon Petroleum Corporation,Energy,3,0,0,0,0,0,0,0,0,1,1,1
+NTRS,Northern Trust Corporation,Financial Services,6,1,1,0,0,1,0,0,0,1,1,1
+IQV,IQVIA Holdings Inc.,Healthcare,9,1,0,0,1,1,1,1,1,1,1,1
+MMM,3M Company,Industrials,2,0,0,0,0,0,0,0,0,0,1,1
+BXP,"BXP, Inc.",Real Estate,11,1,1,1,1,1,1,1,1,1,1,1
+STX,Seagate Technology Holdings plc,Technology,10,1,0,1,1,1,1,1,1,1,1,1
+NI,NiSource Inc.,Utilities,11,1,1,1,1,1,1,1,1,1,1,1
+IPG,"The Interpublic Group of Companies, Inc.",,3,0,0,0,0,0,0,1,1,1,0,0
+IFF,International Flavors & Fragrances Inc.,Basic Materials,10,1,0,1,1,1,1,1,1,1,1,1
+CCL,Carnival Corporation & plc,Consumer Cyclical,11,1,1,1,1,1,1,1,1,1,1,1
+SJM,The J. M. Smucker Company,Consumer Defensive,11,1,1,1,1,1,1,1,1,1,1,1

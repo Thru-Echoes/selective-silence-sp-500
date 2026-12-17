@@ -1,0 +1,29 @@
+{
+ "company_id": "TDC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.teradata.com/about-us/environmental-social-governance"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "http://assets.teradata.com/resources/ebooks/EB5902-eBook/EB5902.pdf",
+    "title": "2016 Teradata Corporate Social Responsibility Report — original link, currently returns 404 ([unglobalcompact.org](https://unglobalcompact.org/participation/report/cop/advanced/353971))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.teradata.com/About-Us/Corporate-Social-Responsibility/Teradata-ESG-Report.pdf",
+    "title": "Teradata 2020 ESG Report — original link; current availability could not be verified ([sec.gov](https://www.sec.gov/Archives/edgar/data/816761/000119312522082768/d222556ddef14a.htm?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59407,
+  "output_tokens": 1630,
+  "web_search_calls": 7
+ },
+ "seconds": 47.0,
+ "error": "",
+ "at": "2026-11-19T17:01:33+00:00"
+}

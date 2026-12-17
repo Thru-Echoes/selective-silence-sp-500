@@ -1,0 +1,34 @@
+{
+ "company_id": "ZION",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://zionsbancorporation.com/corporate-responsibility/corporate-responsibility/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s203.q4cdn.com/215756951/files/doc_downloads/2026/Zions-Corporate-Responsibility-Report-2025.pdf",
+    "title": "2025 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s203.q4cdn.com/215756951/files/doc_downloads/corporate-responsability/2025/09/Zions-Corporate-Responsibility-Report.pdf",
+    "title": "2024 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://zionsbancorporation.com/files/doc_downloads/zions-bancorp-corporate-responsibility-report-2023.pdf",
+    "title": "2023 Corporate Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50400,
+  "output_tokens": 1210,
+  "web_search_calls": 7
+ },
+ "seconds": 30.1,
+ "error": "",
+ "at": "2026-11-19T07:28:37+00:00"
+}

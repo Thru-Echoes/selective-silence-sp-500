@@ -1,0 +1,24 @@
+{
+ "company_id": "MHK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://mohawkind.com/sustainability/resources/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://mohawkind.com/_pdf/Mohawk_2017_Sustanability_Report.pdf",
+    "title": "2017 Sustainability Report: Believe in Better ([mohawkind.com](https://mohawkind.com/_pdf/Mohawk_2017_Sustanability_Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 48660,
+  "output_tokens": 1620,
+  "web_search_calls": 9
+ },
+ "seconds": 48.8,
+ "error": "",
+ "at": "2026-11-19T16:46:12+00:00"
+}

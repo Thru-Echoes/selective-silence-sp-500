@@ -1,0 +1,24 @@
+{
+ "company_id": "MOH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.molinahealthcare.com/corporate-responsibility-resources"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://investors.molinahealthcare.com/static-files/157c5f7c-b4b1-4864-b6b0-a857ea9c8aeb",
+    "title": "2025 Corporate Responsibility and Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 76212,
+  "output_tokens": 2071,
+  "web_search_calls": 10
+ },
+ "seconds": 51.8,
+ "error": "",
+ "at": "2026-11-19T10:33:30+00:00"
+}

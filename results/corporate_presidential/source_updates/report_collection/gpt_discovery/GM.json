@@ -1,0 +1,74 @@
+{
+ "company_id": "GM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.gm.com/governanceandsustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://investor.gm.com/static-files/28b9175c-3f26-427c-b416-496b8bff7001",
+    "title": "Climate-Related Disclosures 2025 Report — newest available ([investor.gm.com](https://investor.gm.com/static-files/28b9175c-3f26-427c-b416-496b8bff7001))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.gm.com/content/dam/company/docs/us/en/gmcom/company/2024_TCFD_Report.pdf",
+    "title": "2024 Task Force on Climate-related Financial Disclosures Report ([gm.com](https://www.gm.com/content/dam/company/docs/us/en/gmcom/company/2024_TCFD_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.gm.com/content/dam/company/docs/us/en/gmcom/company/GM_2023_SR.pdf",
+    "title": "2023 Sustainability Report: Journey to Zero ([gm.com](https://www.gm.com/content/dam/company/docs/us/en/gmcom/company/GM_2023_SR.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://investor.gm.com/static-files/3e80904d-b9f7-43aa-ae08-42175c9763ac",
+    "title": "2022 Sustainability Report ([investor.gm.com](https://investor.gm.com/static-files/3e80904d-b9f7-43aa-ae08-42175c9763ac?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://net0tracker.com/download/supporting_docs/general/General_Motors_2021_sustainability_report.pdf",
+    "title": "2021 Sustainability Report — third-party copy ([net0tracker.com](https://net0tracker.com/download/supporting_docs/general/General_Motors_2021_sustainability_report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://investor.gm.com/static-files/5c9ca57a-6168-4c2b-8087-c2c4dd69c31f",
+    "title": "2020 Sustainability Report ([investor.gm.com](https://investor.gm.com/static-files/5c9ca57a-6168-4c2b-8087-c2c4dd69c31f?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://investor.gm.com/static-files/13004aae-539d-4ee4-9c09-383800daee05",
+    "title": "2019 Sustainability Report ([investor.gm.com](https://investor.gm.com/static-files/13004aae-539d-4ee4-9c09-383800daee05))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://investor.gm.com/static-files/d9b65d36-31ba-4b31-97be-73ce5f48056b",
+    "title": "2018 Sustainability Report: Transformation in Progress ([investor.gm.com](https://investor.gm.com/static-files/d9b65d36-31ba-4b31-97be-73ce5f48056b))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://d306pr3pise04h.cloudfront.net/attachments/cop_2018/468471/original/GM_2017_Sustainability_Report_062718.pdf?1540233090=",
+    "title": "2017 Sustainability Report — UN Global Compact copy ([unglobalcompact.org](https://unglobalcompact.org/participation/report/cop/advanced/420145))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://d306pr3pise04h.cloudfront.net/attachments/cop_2017/432711/original/GM_2016_Sustainability_Report.pdf?1509213771=",
+    "title": "2016 Sustainability Report: Moving Forward — UN Global Compact copy ([unglobalcompact.org](https://unglobalcompact.org/participation/report/cop/advanced/385691))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://media.gm.com/dld/content/dam/Media/microsites/Plants/ca/en/oshawa/doc/GM_2015_Sustainability_Report.pdf",
+    "title": "2015 Sustainability Report: Accelerating Ahead ([media.gm.com](https://media.gm.com/dld/content/dam/Media/microsites/Plants/ca/en/oshawa/doc/GM_2015_Sustainability_Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 64657,
+  "output_tokens": 2180,
+  "web_search_calls": 9
+ },
+ "seconds": 49.1,
+ "error": "",
+ "at": "2026-11-19T07:30:22+00:00"
+}

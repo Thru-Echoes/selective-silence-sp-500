@@ -1,0 +1,54 @@
+{
+ "company_id": "PHM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://pultegroupinc.com/sustainability/sustainability-reports/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s204.q4cdn.com/680895981/files/doc_document_list/2026/Aug/2025_Sustainability_Report_Final.pdf",
+    "title": "2025 Sustainability Report — newest found; the company PDF URL was found but could not be opened by the browsing tool. ([asyousow.org](https://www.asyousow.org/resolutions/2026/11/16-nvr-disclose-greenhouse-gas-emissions?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s204.q4cdn.com/680895981/files/doc_downloads/2024/2024_Sustainability_Report-FINAL.pdf",
+    "title": "2024 Sustainability Report. ([s204.q4cdn.com](https://s204.q4cdn.com/680895981/files/doc_downloads/2024/2024_Sustainability_Report-FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s204.q4cdn.com/680895981/files/doc_downloads/SUSTAINABILITY/2023_Sustainability_Report_SinglePage.pdf",
+    "title": "2023 Sustainability Report. ([s204.q4cdn.com](https://s204.q4cdn.com/680895981/files/doc_downloads/SUSTAINABILITY/2023_Sustainability_Report_SinglePage.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s204.q4cdn.com/680895981/files/doc_downloads/SUSTAINABILITY/esg-22.pdf",
+    "title": "2022 ESG Report. ([s204.q4cdn.com](https://s204.q4cdn.com/680895981/files/doc_downloads/SUSTAINABILITY/esg-22.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s204.q4cdn.com/680895981/files/doc_downloads/SUSTAINABILITY/21-esg.pdf",
+    "title": "2021 Environmental, Social & Governance Report. ([s204.q4cdn.com](https://s204.q4cdn.com/680895981/files/doc_downloads/SUSTAINABILITY/21-esg.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://s22.q4cdn.com/957797852/files/doc_downloads/social-responsibility/Pulte_CSR_2018_WEB.PDF",
+    "title": "2018 Corporate Social Responsibility Report — describes progress since the 2016 report. No separate main reports were located for 2016, 2017, 2019 or 2020 reporting years. ([s22.q4cdn.com](https://s22.q4cdn.com/957797852/files/doc_downloads/social-responsibility/Pulte_CSR_2018_WEB.PDF))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://s204.q4cdn.com/680895981/files/doc_downloads/SUSTAINABILITY/PulteGroup_Corporate-Sustainability-Report_2016.pdf",
+    "title": "2016 Responsible Strategy Report — its financial information generally refers to fiscal 2015; the report is titled 2016. ([s204.q4cdn.com](https://s204.q4cdn.com/680895981/files/doc_downloads/SUSTAINABILITY/PulteGroup_Corporate-Sustainability-Report_2016.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 53351,
+  "output_tokens": 2077,
+  "web_search_calls": 8
+ },
+ "seconds": 52.3,
+ "error": "",
+ "at": "2026-11-19T07:31:17+00:00"
+}

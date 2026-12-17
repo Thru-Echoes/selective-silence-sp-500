@@ -1,0 +1,24 @@
+{
+ "company_id": "RL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.ralphlauren.com/reports-and-policies"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://careers.ralphlauren.com/portal/15/docs/Fiscal2017_CorporateResponsibilityReport.pdf",
+    "title": "Fiscal 2017 Corporate Responsibility Report ([careers.ralphlauren.com](https://careers.ralphlauren.com/portal/15/docs/Fiscal2017_CorporateResponsibilityReport.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 63608,
+  "output_tokens": 1410,
+  "web_search_calls": 7
+ },
+ "seconds": 44.0,
+ "error": "",
+ "at": "2026-11-19T16:57:52+00:00"
+}

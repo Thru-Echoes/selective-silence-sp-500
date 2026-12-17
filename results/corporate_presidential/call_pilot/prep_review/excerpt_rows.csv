@@ -1,0 +1,10 @@
+dataset,native_key,company_unit,call_date
+sp500_call_turns,DE|2009|1.0,DE,2009-02-18
+sp500_call_turns,ITW|2016|2.0,ITW,2016-07-20
+sp500_call_turns,VTR|2017|3.0,VTR,2017-10-27
+sp500_transcripts,DE|2022.0|3.0|2022-08-19,DE,2022-08-19
+sp500_transcripts,ITW|2021.0|1.0|2021-02-05,ITW,2021-02-05
+sp500_transcripts,TSLA|2019.0|4.0|2019-10-24,TSLA,2019-10-24
+fool_transcripts,796,ITW,2024-07-30
+fool_transcripts,2374,TSLA,2025-07-23
+fool_transcripts,7849,XRX,2026-05-01

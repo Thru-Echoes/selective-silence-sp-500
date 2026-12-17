@@ -1,0 +1,49 @@
+{
+ "company_id": "O",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.realtyincome.com/sustainability/sustainability-reporting"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.realtyincome.com/sites/realty-income/files/realty-income/sustainability/sustainability-report/2025-2026-business-impact-and-sustainability-report-realty-income.pdf",
+    "title": "2025–2026 Business Impact and Sustainability Report — covers full-year 2025, with selected updates through mid-2026; newest available. ([realtyincome.com](https://www.realtyincome.com/sustainability/sustainability-reporting))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.realtyincome.com/sites/realty-income/files/realty-income/sustainability/sustainability-report/2024-realty-income-business-impact-and-sustainability-report.pdf",
+    "title": "2024 Business Impact and Sustainability Report ([realtyincome.com](https://www.realtyincome.com/sites/realty-income/files/realty-income/sustainability/sustainability-report/2024-realty-income-business-impact-and-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.realtyincome.com/sites/realty-income/files/realty-income/sustainability/sustainability-report/realty-income-corporation-2023-sustainability-report.pdf",
+    "title": "2023 Sustainability Report ([realtyincome.com](https://www.realtyincome.com/sites/realty-income/files/realty-income/sustainability/sustainability-report/realty-income-corporation-2023-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.realtyincome.com/sites/realty-income/files/realty-income/sustainability/sustainability-report/realty-income-corporation-2022-sustainability-report.pdf",
+    "title": "2022 Sustainability Report ([realtyincome.com](https://www.realtyincome.com/sites/realty-income/files/realty-income/sustainability/sustainability-report/realty-income-corporation-2022-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.realtyincome.com/sites/realty-income/files/realty-income/sustainability/sustainability-report/Realty-Income-Corporation-2021-Sustainability-Report.pdf",
+    "title": "2021 Sustainability Report ([realtyincome.com](https://www.realtyincome.com/sites/realty-income/files/realty-income/sustainability/sustainability-report/Realty-Income-Corporation-2021-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.realtyincome.com/sites/realty-income/files/realty-income/sustainability/sustainability-report/Realty-Income-2020-Sustainability-Report.pdf",
+    "title": "2020 Sustainability Report — the company's inaugural report; no separate reports for 2015–2019 were found. ([realtyincome.com](https://www.realtyincome.com/sites/realty-income/files/realty-income/sustainability/sustainability-report/Realty-Income-2020-Sustainability-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 27222,
+  "output_tokens": 1249,
+  "web_search_calls": 4
+ },
+ "seconds": 22.3,
+ "error": "",
+ "at": "2026-11-19T06:18:38+00:00"
+}

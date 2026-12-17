@@ -1,0 +1,54 @@
+{
+ "company_id": "HOLX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.hologic.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.hologic.com/sites/default/files/2025-Hologic-Sustainability-Report.pdf",
+    "title": "Hologic FY2025 Sustainability Report ([hologic.com](https://www.hologic.com/about/press-release/hologic-2025-sustainability-report-40-years-impact?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.hologic.com/sites/default/files/2024_Hologic_Sustainability_Report.pdf",
+    "title": "Hologic 2024 Sustainability Report ([hologic.com](https://www.hologic.com/sites/default/files/2024_Hologic_Sustainability_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.hologic.com/sites/default/files/Hologic_SR2023_FullReport_R11_071724.pdf",
+    "title": "Hologic 2023 Sustainability Report ([hologic.com](https://www.hologic.com/sites/default/files/Hologic_SR2023_FullReport_R11_071724.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.hologic.com/sites/default/files/2023-02/22-CORP-22551-FullReport-v2.pdf",
+    "title": "Hologic 2022 Sustainability Report ([hologic.com](https://www.hologic.com/sites/default/files/2023-02/22-CORP-22551-FullReport-v2.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.hologic.com/sites/default/files/21-CORP-0077_Report_V20-spreads.pdf",
+    "title": "Hologic 2021 Sustainability Report ([hologic.com](https://www.hologic.com/sustainability))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.hologic.com/sites/default/files/Hologic-Sustainability-Report-2020_0.pdf",
+    "title": "Hologic 2020 Sustainability Report ([hologic.com](https://www.hologic.com/sites/default/files/Hologic-Sustainability-Report-2020_0.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.hologic.com/sites/default/files/Sustainability/Hologic-2019-Sustainability-Report.pdf",
+    "title": "Hologic 2019 Sustainability Report ([hologic.com](https://www.hologic.com/sites/default/files/Sustainability/Hologic-2019-Sustainability-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33929,
+  "output_tokens": 1314,
+  "web_search_calls": 5
+ },
+ "seconds": 26.4,
+ "error": "",
+ "at": "2026-11-19T06:13:54+00:00"
+}

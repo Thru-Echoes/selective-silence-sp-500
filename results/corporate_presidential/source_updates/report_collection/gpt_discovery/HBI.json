@@ -1,0 +1,24 @@
+{
+ "company_id": "HBI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://hbisustains.com/policies-and-reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://hbisustains.com/wp-content/uploads/2024/09/Hanesbrands-Draft-TCFD-Report-2023-Final-9.30.24.pdf",
+    "title": "HanesBrands 2023 TCFD Report ([hbisustains.com](https://hbisustains.com/wp-content/uploads/2024/09/Hanesbrands-Draft-TCFD-Report-2023-Final-9.30.24.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 45936,
+  "output_tokens": 1342,
+  "web_search_calls": 6
+ },
+ "seconds": 31.4,
+ "error": "",
+ "at": "2026-11-19T06:39:49+00:00"
+}

@@ -1,0 +1,69 @@
+{
+ "company_id": "AES",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.aes.com/sustainability-impact/accountability/sustainability-resources"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.aes.com/sites/vault/files/2026-08/2025-Improving-Lives-Report.pdf",
+    "title": "2025 Improving Lives Report — newest available ([aes.com](https://www.aes.com/sustainability-impact/accountability/sustainability-resources))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.aes.com/sites/vault/files/2025-06/2024%20Improving%20Lives%20Report-.pdf",
+    "title": "2024 Improving Lives Report ([aes.com](https://www.aes.com/sites/vault/files/2025-06/2024%20Improving%20Lives%20Report-.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.aes.com/sites/vault/files/2025-04/2023-AES-Improving-Lives-Report.pdf",
+    "title": "2023 Improving Lives Report ([aes.com](https://www.aes.com/sustainability-impact/accountability/sustainability-resources))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.aes.com/sites/vault/files/2025-04/2022%20Improving%20Lives%20Report.pdf",
+    "title": "2022 Improving Lives Report ([aes.com](https://www.aes.com/sustainability-impact/accountability/sustainability-resources))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.aes.com/sites/vault/files/2025-04/2021%20Improving%20Lives%20report_37.pdf",
+    "title": "2021 Improving Lives Report. No qualifying main report was found for 2020; AES lists 2020 Performance Indicators instead. ([aes.com](https://www.aes.com/sustainability-impact/accountability/sustainability-resources))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.aes.com/sites/vault/files/2025-04/aes-2019-sustainability-report_37.pdf",
+    "title": "2019 Sustainability Report ([aes.com](https://www.aes.com/sites/vault/files/2025-04/aes-2019-sustainability-report_37.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.aes.com/sites/vault/files/2025-04/2018-sustainability-report_37.pdf",
+    "title": "2018 Sustainability Report ([aes.com](https://www.aes.com/sites/vault/files/2025-04/2018-sustainability-report_37.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.aes.com/sites/vault/files/2025-04/2017_gri_preliminaryreport_v5_36.pdf",
+    "title": "2017 Sustainability Report ([aes.com](https://www.aes.com/sites/vault/files/2025-04/2017_gri_preliminaryreport_v5_36.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.aes.com/sites/vault/files/2025-04/2016-sustainability-report_36.pdf",
+    "title": "2016 Sustainability Report ([aes.com](https://www.aes.com/sustainability-impact/accountability/sustainability-resources))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.aes.com/sites/vault/files/2025-04/2015_aessustainabilityreport_35.pdf",
+    "title": "2015 Sustainability Report ([aes.com](https://www.aes.com/sustainability-impact/accountability/sustainability-resources))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 39950,
+  "output_tokens": 1680,
+  "web_search_calls": 5
+ },
+ "seconds": 32.9,
+ "error": "",
+ "at": "2026-11-19T05:59:19+00:00"
+}
