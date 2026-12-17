@@ -47,9 +47,9 @@ Requires Python 3.12 and [uv](https://docs.astral.sh/uv/).
 
 ```
 uv sync --extra dev
-uv run python -m pytest                                  # 485 pass; tests that need the encoders skip
+uv run python -m pytest                                  # 464 pass; tests that need the encoders skip
 uv sync --extra dev --extra models --extra collect       # everything, including the encoders
-uv run python -m pytest                                  # 510 pass
+uv run python -m pytest                                  # 489 pass
 ```
 
 The tests check the committed results, and several rebuild tables and figures from them and compare the output byte
