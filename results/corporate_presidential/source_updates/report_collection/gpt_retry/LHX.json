@@ -1,0 +1,22 @@
+{
+ "company_id": "LHX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://www.l3harris.com/sites/default/files/2025-04/L3Harris-2024-Sustainability-Report.pdf",
+    "title": "2024 Sustainability Report ([l3harris.com](https://www.l3harris.com/sites/default/files/2025-04/L3Harris-2024-Sustainability-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 61282,
+  "output_tokens": 1550,
+  "web_search_calls": 10
+ },
+ "seconds": 53.5,
+ "error": "",
+ "at": "2026-11-19T16:48:47+00:00"
+}

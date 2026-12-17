@@ -1,0 +1,27 @@
+{
+ "company_id": "CHTR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://corporate.charter.com/sites/default/files/2021-04/2019-Corporate-Responsibility-Report_0.pdf",
+    "title": "2019 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://web.archive.org/web/20251216194520/https://corporate.charter.com/esg-report.pdf",
+    "title": "2023 ESG Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 65031,
+  "output_tokens": 2036,
+  "web_search_calls": 11
+ },
+ "seconds": 53.8,
+ "error": "",
+ "at": "2026-11-19T10:26:06+00:00"
+}

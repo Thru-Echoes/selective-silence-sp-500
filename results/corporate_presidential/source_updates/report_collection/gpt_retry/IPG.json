@@ -1,0 +1,49 @@
+{
+ "company_id": "IPG",
+ "model": "gpt-6.2-sol",
+ "answer": {
+  "archive_pages": [
+   "https://www.interpublic.com/sustainability-reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.interpublic.com/wp-content/uploads/2019/08/2016_ipg-gri.pdf",
+    "title": "Global Reporting Initiative Index 2016"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.interpublic.com/wp-content/uploads/2019/08/2017_ipg-gri.pdf",
+    "title": "Global Reporting Initiative Index 2017"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.interpublic.com/wp-content/uploads/2019/08/2018_ipg-gri.pdf",
+    "title": "Global Reporting Initiative Index 2018"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.interpublic.com/wp-content/uploads/2020/04/2019_ipg-gri.pdf",
+    "title": "Global Reporting Initiative Index 2019"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.interpublic.com/wp-content/uploads/2023/11/IPG-2020-GRI-Report_Nov-23.pdf",
+    "title": "Global Reporting Initiative Index 2020"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.interpublic.com/wp-content/uploads/2023/11/IPG-2021-ESG-Report_Nov-2023.pdf",
+    "title": "2021 ESG Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 62638,
+  "output_tokens": 1879,
+  "web_search_calls": 8
+ },
+ "seconds": 37.9,
+ "error": "",
+ "at": "2026-11-19T05:42:39+00:00"
+}

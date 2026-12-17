@@ -1,0 +1,49 @@
+{
+ "company_id": "CAG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.conagrabrands.com/our-company/corporate-social-responsibility/citizenship-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://www.conagrabrands.com/citizenship-reports/2019",
+    "title": "Conagra Brands Citizenship Update 2019"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2021",
+    "title": "Conagra Brands Citizenship Report 2021"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2022",
+    "title": "Conagra Brands Citizenship Report 2022"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2023",
+    "title": "Conagra Brands Citizenship Report 2023"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2024",
+    "title": "Conagra Brands Citizenship Report 2024"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.conagrabrands.com/citizenship-reports/conagra-brands-citizenship-report-2025",
+    "title": "Conagra Brands Citizenship Report 2025"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 34124,
+  "output_tokens": 1177,
+  "web_search_calls": 4
+ },
+ "seconds": 22.3,
+ "error": "",
+ "at": "2026-11-19T10:26:08+00:00"
+}

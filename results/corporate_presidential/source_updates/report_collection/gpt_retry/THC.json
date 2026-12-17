@@ -1,0 +1,24 @@
+{
+ "company_id": "THC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.tenethealth.com/events-and-presentations/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://s23.q4cdn.com/674051945/files/doc_financials/2024/q1/2023-2024-Tenet-ESG-Report-030525.pdf",
+    "title": "Environmental, Social & Governance (ESG) 2024 Progress Report — although titled 2024, the report says it covers 2023 performance unless otherwise stated. ([s23.q4cdn.com](https://s23.q4cdn.com/674051945/files/doc_financials/2024/q1/2023-2024-Tenet-ESG-Report-030525.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42787,
+  "output_tokens": 1313,
+  "web_search_calls": 5
+ },
+ "seconds": 29.2,
+ "error": "",
+ "at": "2026-11-19T10:03:36+00:00"
+}

@@ -1,0 +1,39 @@
+{
+ "company_id": "THC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.tenethealth.com/events-and-presentations/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://s23.q4cdn.com/674051945/files/doc_financials/2024/q1/2023-2024-Tenet-ESG-Report-030525.pdf",
+    "title": "Environmental, Social & Governance (ESG) 2024 Progress Report — newest located; despite its title, it states that it covers 2023 performance. ([s23.q4cdn.com](https://s23.q4cdn.com/674051945/files/doc_financials/2024/q1/2023-2024-Tenet-ESG-Report-030525.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s23.q4cdn.com/674051945/files/doc_presentations/2023/Tenet_ESG_Report_2023.pdf",
+    "title": "Environmental, Social and Governance Report 2023 — principally 2022 progress. ([s23.q4cdn.com](https://s23.q4cdn.com/674051945/files/doc_presentations/2023/Tenet_ESG_Report_2023.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s23.q4cdn.com/674051945/files/doc_presentations/2022/ESG_Report_2022.pdf",
+    "title": "Environmental, Social & Governance (ESG) 2022 Progress Report — principally 2021 progress. ([s23.q4cdn.com](https://s23.q4cdn.com/674051945/files/doc_presentations/2022/ESG_Report_2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s23.q4cdn.com/674051945/files/doc_presentations/2021/326-ESG-Report.pdf",
+    "title": "ESG Report 2021: Commitment to our Communities — principally 2020 information. ([s23.q4cdn.com](https://s23.q4cdn.com/674051945/files/doc_presentations/2021/326-ESG-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50781,
+  "output_tokens": 1684,
+  "web_search_calls": 6
+ },
+ "seconds": 35.9,
+ "error": "",
+ "at": "2026-11-19T05:57:17+00:00"
+}

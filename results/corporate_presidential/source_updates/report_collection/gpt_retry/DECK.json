@@ -1,0 +1,54 @@
+{
+ "company_id": "DECK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.deckers.com/responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.deckers.com/sites/default/files/images/responsibility/Corporate%20Responsibility%20Report%202016.pdf",
+    "title": "Corporate Responsibility Report Fiscal Year 2016 ([deckers.com](https://www.deckers.com/sites/default/files/images/responsibility/Corporate%20Responsibility%20Report%202016.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.deckers.com/sites/default/files/images/responsibility/Corporate_Responsibility_Report_2017.pdf",
+    "title": "Corporate Responsibility Update Fiscal Year 2017 ([deckers.com](https://www.deckers.com/sites/default/files/images/responsibility/Corporate_Responsibility_Report_2017.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.deckers.com/sites/default/files/images/responsibility/Corporate_Responsibility_Report_2018.pdf",
+    "title": "Corporate Responsibility Report 2018 ([deckers.com](https://www.deckers.com/sites/default/files/images/responsibility/Corporate_Responsibility_Report_2018.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.deckers.com/sites/default/files/images/responsibility/Deckers%202020%20Corporate%20Responsibility%20Report.pdf",
+    "title": "Creating Change: Corporate Responsibility and Sustainability Report FY 2020 ([deckers.com](https://www.deckers.com/sites/default/files/images/responsibility/Deckers%202020%20Corporate%20Responsibility%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://dms.deckers.com/hoka/image/upload/v1684804417/JP/S23/5/FY22_Creating_Change_Report.pdf",
+    "title": "Creating Change: FY22 Corporate Responsibility and Sustainability Report ([dms.deckers.com](https://dms.deckers.com/hoka/image/upload/v1684804417/JP/S23/5/FY22_Creating_Change_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://deckers.com/sites/default/files/images/responsibility/FY23_Deckers_Creating_Change_10.30w.pdf",
+    "title": "Creating Change: FY 2023 Corporate Responsibility and Sustainability Report ([deckers.com](https://deckers.com/sites/default/files/images/responsibility/FY23_Deckers_Creating_Change_10.30w.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://deckers.com/sites/default/files/pdf/FY24%20Deckers%20Creating%20Change%20Report.pdf",
+    "title": "Creating Change: FY 2024 Corporate Responsibility and Sustainability Report ([deckers.com](https://deckers.com/sites/default/files/pdf/FY24%20Deckers%20Creating%20Change%20Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57164,
+  "output_tokens": 1697,
+  "web_search_calls": 7
+ },
+ "seconds": 38.4,
+ "error": "",
+ "at": "2026-11-19T10:22:39+00:00"
+}

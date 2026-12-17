@@ -1,0 +1,64 @@
+{
+ "company_id": "SRE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://sempra.com/our-business/sustainability/resource-library"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sempra.com/sites/default/files/content/files/node-page/file-list/2018/2017-corporate-sustainability-report-sempra.pdf",
+    "title": "Corporate Sustainability Report 2017: Sustainable Future ([sempra.com](https://www.sempra.com/sites/default/files/content/files/node-page/file-list/2018/2017-corporate-sustainability-report-sempra.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sempra.com/sites/default/files/content/files/node-page/file-list/2019/2018-corporate-sustainability-report-sempra.pdf",
+    "title": "Corporate Sustainability Report 2018: Delivering Energy With Purpose ([sempra.com](https://www.sempra.com/sites/default/files/content/files/node-page/file-list/2019/2018-corporate-sustainability-report-sempra.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.sempra.com/sites/default/files/content/files/node-media-document/2019/2019-sempra-corporate-sustainability-report.pdf",
+    "title": "Corporate Sustainability Report 2019: Shaping the Future ([sempra.com](https://www.sempra.com/sites/default/files/content/files/node-media-document/2019/2019-sempra-corporate-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sempra.com/sites/default/files/resource-library/reports/2020/Sempra_2020_Corporate-Sustainability-Report.pdf",
+    "title": "2020 Corporate Sustainability Report: Innovation, Sustainability and Leadership ([sempra.com](https://www.sempra.com/sites/default/files/resource-library/reports/2020/Sempra_2020_Corporate-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.sempra.com/sites/default/files/content/files/node-report/2022/2021_sempra_corporate_sustainability_report.pdf",
+    "title": "2021 Corporate Sustainability Report: Advancing a Better Future for All ([sempra.com](https://www.sempra.com/sites/default/files/content/files/node-report/2022/2021_sempra_corporate_sustainability_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://csr.sempra.com/wp-content/uploads/sempra_csr_2022_rgb.pdf",
+    "title": "2022 Corporate Sustainability Report — original Sempra link; current availability could not be verified ([sempra.com](https://www.sempra.com/sites/default/files/2023-09/Sempra_CDP_Climate_Change_Questionnaire_2023_final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://sempra.com/sites/default/files/csr-2023/SEMPRA-2023-CSR-FINAL.pdf",
+    "title": "2023 Corporate Sustainability Report: Ideas With Energy ([sempra.com](https://sempra.com/our-business/sustainability/resource-library))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://sempra.com/sites/default/files/CSR/SEMPRA_CSR_2024_FINAL.pdf",
+    "title": "2024 Corporate Sustainability Report: Powering Potential ([sempra.com](https://sempra.com/our-business/sustainability/resource-library))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://sempra.com/sites/default/files/CSR/Sempra_CSR_2025.pdf",
+    "title": "2025 Corporate Sustainability Report: Momentum ([sempra.com](https://sempra.com/sites/default/files/CSR/Sempra_CSR_2025.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 64415,
+  "output_tokens": 2606,
+  "web_search_calls": 9
+ },
+ "seconds": 59.0,
+ "error": "",
+ "at": "2026-11-19T10:15:42+00:00"
+}

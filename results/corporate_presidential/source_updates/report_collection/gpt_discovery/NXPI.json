@@ -1,0 +1,64 @@
+{
+ "company_id": "NXPI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.nxp.com/company/about-nxp/sustainability/sustainability-approach/sustainability-documents:NXP-ESG-DOCUMENTATION"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.nxp.com/docs/en/supporting-information/Corporate-Sustainability-Report-2025.pdf",
+    "title": "2025 Corporate Sustainability Report — newest available ([nxp.com](https://www.nxp.com/docs/en/supporting-information/Corporate-Sustainability-Report-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.nxp.com/docs/en/supporting-information/Corporate-Sustainability-Report-2024.pdf",
+    "title": "2024 Corporate Sustainability Report ([nxp.com](https://www.nxp.com/docs/en/supporting-information/Corporate-Sustainability-Report-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.nxp.com/docs/en/supporting-information/Corporate-Sustainability-Report-2023.pdf",
+    "title": "2023 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.nxp.com/docs/en/supporting-information/Corporate-Sustainability-Report-2022.pdf",
+    "title": "2022 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.nxp.com/docs/en/supporting-information/Corporate-Sustainability-Report-2021.pdf",
+    "title": "2021 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.nxp.com/docs/en/supporting-information/Corporate-Sustainability-Report-2020.pdf",
+    "title": "2020 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.nxp.com/docs/en/supporting-information/CSR-Report-2019.pdf",
+    "title": "2019 Corporate Sustainability Report ([nxp.com](https://www.nxp.com/docs/en/supporting-information/CSR-Report-2019.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.nxp.com/docs/en/supporting-information/CSR-Report-2018.pdf",
+    "title": "2018 NXP Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.nxp.com/docs/en/supporting-information/2017-CR-Report-Final.pdf",
+    "title": "2017 NXP Corporate Responsibility Report. NXP's archive lists no main corporate sustainability report for 2015 or 2016. ([nxp.com](https://www.nxp.com/company/about-nxp/sustainability/sustainability-approach/sustainability-documents:NXP-ESG-DOCUMENTATION))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 32642,
+  "output_tokens": 1546,
+  "web_search_calls": 4
+ },
+ "seconds": 29.2,
+ "error": "",
+ "at": "2026-11-19T06:38:05+00:00"
+}

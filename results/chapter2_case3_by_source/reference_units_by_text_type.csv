@@ -1,0 +1,37 @@
+text_type,cluster,label,units,units_of_text_type,share,share_low,share_high
+all,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",351,2174,0.16145354185832567,0.13669412925190733,0.18866344927608708
+all,1,"Unscripted talk on the environment, mostly Trump's",364,2174,0.16743330266789327,0.13976555455365194,0.1978072233513525
+all,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",497,2174,0.22861085556577737,0.1934338553822045,0.26644112594869557
+all,3,Landscapes described in monument proclamations,123,2174,0.05657773689052438,0.026278069756330624,0.09160313955411027
+all,4,"Conservation and public lands: parks, forests, stewardship",173,2174,0.07957681692732291,0.0554282832172604,0.10665363189629934
+all,5,Executive-order and regulatory language,304,2174,0.13983440662373506,0.09368569407842614,0.189298655261837
+all,6,Management clauses of monument proclamations,107,2174,0.04921803127874885,0.0267022696929239,0.0750107204898189
+all,7,"Lead pipes, drinking water and the Great Lakes",63,2174,0.028978840846366146,0.019893255701115962,0.03947958725886048
+all,8,"Climate disasters and disaster aid, with fenceline pollution",120,2174,0.05519779208831647,0.04192173745925095,0.06994424733907754
+all,9,Burn pits and the toxic exposure of veterans,27,2174,0.012419503219871205,0.007795582503248159,0.017695200199155173
+all,10,"International wildlife trade, whaling and fisheries",26,2174,0.011959521619135235,0.0045105999097880016,0.02125694205831872
+all,11,The Flint water crisis,19,2174,0.008739650413983441,0.0009505703422053232,0.020641194554238032
+speech,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",278,1459,0.19054146675805347,0.1582045262486203,0.22483239440667976
+speech,1,"Unscripted talk on the environment, mostly Trump's",353,1459,0.2419465387251542,0.20507809238268204,0.28180674153912005
+speech,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",474,1459,0.32488005483207677,0.28032680359938855,0.3704664540531734
+speech,3,Landscapes described in monument proclamations,0,1459,0.0,0.0,0.0
+speech,4,"Conservation and public lands: parks, forests, stewardship",129,1459,0.0884167237834133,0.05476529160739687,0.12553809772245927
+speech,5,Executive-order and regulatory language,3,1459,0.00205620287868403,0.0,0.005559416261292564
+speech,6,Management clauses of monument proclamations,1,1459,0.0006854009595613434,0.0,0.0022123893805309734
+speech,7,"Lead pipes, drinking water and the Great Lakes",59,1459,0.04043865661411926,0.028150970241801448,0.05445189386488315
+speech,8,"Climate disasters and disaster aid, with fenceline pollution",119,1459,0.08156271418779987,0.0629326511711307,0.10181311018131102
+speech,9,Burn pits and the toxic exposure of veterans,24,1459,0.01644962302947224,0.009993337774816789,0.023809523809523808
+speech,10,"International wildlife trade, whaling and fisheries",0,1459,0.0,0.0,0.0
+speech,11,The Flint water crisis,19,1459,0.013022618231665525,0.0014285714285714286,0.030638852672750978
+written,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",73,715,0.1020979020979021,0.0743438298201708,0.13676731793960922
+written,1,"Unscripted talk on the environment, mostly Trump's",11,715,0.015384615384615385,0.005376344086021506,0.029141104294478526
+written,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",23,715,0.032167832167832165,0.015294027702824257,0.05325443786982249
+written,3,Landscapes described in monument proclamations,123,715,0.17202797202797201,0.08571428571428572,0.26504481434058896
+written,4,"Conservation and public lands: parks, forests, stewardship",44,715,0.06153846153846154,0.038620689655172416,0.09104944328158612
+written,5,Executive-order and regulatory language,301,715,0.42097902097902096,0.3078259422701295,0.5279257176393677
+written,6,Management clauses of monument proclamations,106,715,0.14825174825174825,0.08429752066115702,0.2210242587601078
+written,7,"Lead pipes, drinking water and the Great Lakes",4,715,0.005594405594405594,0.0,0.019300361881785282
+written,8,"Climate disasters and disaster aid, with fenceline pollution",1,715,0.0013986013986013986,0.0,0.004878048780487805
+written,9,Burn pits and the toxic exposure of veterans,3,715,0.004195804195804196,0.0,0.010033549724510368
+written,10,"International wildlife trade, whaling and fisheries",26,715,0.03636363636363636,0.013681592039800995,0.06666666666666667
+written,11,The Flint water crisis,0,715,0.0,0.0,0.0

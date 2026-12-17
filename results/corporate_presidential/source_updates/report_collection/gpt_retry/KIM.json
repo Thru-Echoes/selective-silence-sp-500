@@ -1,0 +1,49 @@
+{
+ "company_id": "KIM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.kimcorealty.com/corporate-responsibility/reporting/1000"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.kimcorealty.com/asset/file/cr-report-2016/pdf/1007/view",
+    "title": "2016 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.kimcorealty.com/asset/file/cr-report-2017/pdf/1023/view",
+    "title": "2017 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://p.widencdn.net/abjhsi/Kimco-Realty-2018-CR-Report-6.11b",
+    "title": "2018 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://p.widencdn.net/dt2xtc/Kimco-2019-CR-Report-FINAL",
+    "title": "2019 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://kimcorealty.widen.net/content/mj4pkrhmxw/original/2024-Corporate-Responsiblity-Report.docx?download=true&u=sznxvv",
+    "title": "2024 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://kimcorealty.widen.net/content/sdz3anuno6/original/2025-Corporate-Responsiblity-Report.docx?download=true&u=sznxvv",
+    "title": "2025 Corporate Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59253,
+  "output_tokens": 2321,
+  "web_search_calls": 11
+ },
+ "seconds": 59.8,
+ "error": "",
+ "at": "2026-11-19T10:20:36+00:00"
+}

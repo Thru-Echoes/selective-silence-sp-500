@@ -1,0 +1,546 @@
+{
+ "at": "2026-11-19T17:56:09+00:00",
+ "model": "gpt-6.2-sol",
+ "prompt": "List, as completely as you can, the names that large US-listed and global companies have given to their sustainability, ESG, corporate responsibility, environmental, climate and related public reports from 2012 to today. Include the main annual report names (for example the words in the title), environment- and climate-specific reports, reports driven by frameworks or regulation (for example TCFD, CDP, SASB, GRI, ISSB, CSRD/ESRS, transition plans), data supplements and indexes, summary or web-only formats, and adjacent social or governance reports that sometimes replace or sit beside the main report. Say when each name was in use, whether it is still common, and give example companies where you know them. Search the web to check names and recent changes, including renamings since 2023. Then describe how naming changed over the period and give advice on search phrases that would find each company's reports for every year, including older years.",
+ "seconds": 293.6,
+ "usage": {
+  "input_tokens": 118204,
+  "output_tokens": 16063,
+  "web_search_calls": 18
+ },
+ "token_cost_usd": 0.397,
+ "answer": {
+  "terms": [
+   {
+    "term": "Sustainability Report / Corporate Sustainability Report / Global Sustainability Report",
+    "kind": "main_report_name",
+    "years_in_use": "2012\u20132026",
+    "still_common": true,
+    "example_companies": "Toyota and Shell (2012); Amazon (2025 edition, published July 1, 2026); ExxonMobil (2026); Abbott and PG&E for the Global and Corporate variants.",
+    "notes": "The best first search, but not a universal title. Search all three variants, with and without the company name inside the quotation marks. ([global.toyota](https://global.toyota/en/detail/126050?utm_source=openai))"
+   },
+   {
+    "term": "ESG Report / Environmental, Social and Governance Report",
+    "kind": "main_report_name",
+    "years_in_use": "Especially late 2010s\u20132026; prominent in U.S. samples in 2022\u20132023",
+    "still_common": true,
+    "example_companies": "FedEx (2021\u20132024); JPMorganChase (2020\u20132023); Mastercard (2023); Walmart (FY2025\u2013FY2026); Infosys (FY2025\u201326); Tencent (2025).",
+    "notes": "Less popular on recent U.S. covers, but still a productive search term globally. Try `ESG`, the spelled-out phrase, and versions with `and` or `&`. ([teneo.com](https://www.teneo.com/insights/articles/whats-esg-got-to-do-with-it-the-current-state-of-us-sustainability-reporting/?utm_source=openai))"
+   },
+   {
+    "term": "Corporate Responsibility Report / Responsibility Report",
+    "kind": "main_report_name",
+    "years_in_use": "2012\u20132026; Home Depot's shorter variant documented in 2016\u20132020",
+    "still_common": true,
+    "example_companies": "Intel (2012 through 2025\u201326 examples); Wendy's (2023\u20132025); FedEx (2025\u20132026); Campbell's (2026); Home Depot (2016\u20132020).",
+    "notes": "The full title is an established current choice, not just a legacy term. Search `CR report` as a fallback, not as the first query. ([intel.la](https://www.intel.la/content/dam/www/public/us/en/documents/reports/corporate-responsibility-2012-report.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Corporate Social Responsibility Report / CSR Report",
+    "kind": "main_report_name",
+    "years_in_use": "2012\u20132026 search range; especially useful for 2010s archives",
+    "still_common": false,
+    "example_companies": "Campbell's (2015 update); Microsoft (2016\u20132020); Adobe (2023).",
+    "notes": "A legacy title in much of U.S. large-cap reporting, not an obsolete search term. A site may still be labeled CSR after the cover title changes. ([thecampbellscompany.com](https://www.thecampbellscompany.com/our-impact/reports-and-policies/?utm_source=openai))"
+   },
+   {
+    "term": "Citizenship Report / Corporate Citizenship Report / Global Citizenship Report",
+    "kind": "main_report_name",
+    "years_in_use": "Especially 2012\u20132020 in the checked archives",
+    "still_common": false,
+    "example_companies": "Microsoft (2012); ExxonMobil and Agilent (2012); FedEx (2012\u20132020 editions in its archive).",
+    "notes": "For older reports, search `citizenship` without requiring either `corporate` or `global`; also try `Global Citizenship Annual Report`. ([download.microsoft.com](https://download.microsoft.com/download/0/B/4/0B45C094-CAF2-4909-99FB-897BB65B4815/MS%202012%20Citizenship%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Citizenship & Sustainability Report / Citizenship & Sustainability Annual Report / Global Citizenship & Sustainability Report",
+    "kind": "main_report_name",
+    "years_in_use": "2012\u2013early 2020s examples",
+    "still_common": false,
+    "example_companies": "Johnson & Johnson (2012 and 2013 reporting); the global variant appears in Teneo's 2021 sample.",
+    "notes": "J&J was using Health for Humanity Report by the 2016 edition. An archive may include or omit `Annual` in the link label. ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/j/NYSE_JNJ_2012.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Global Responsibility Report",
+    "kind": "main_report_name",
+    "years_in_use": "2012\u20132010s; also recorded in a 2021 U.S. sample",
+    "still_common": false,
+    "example_companies": "Starbucks (FY2012, subtitle Goals and Progress); Walmart (2013 and 2015 editions).",
+    "notes": "Walmart's 2013 edition covers achievements in 2012. Both year searches matter. ([content-prod-live.cert.starbucks.com](https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-71964.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Sustainable Development Report",
+    "kind": "main_report_name",
+    "years_in_use": "2012\u20132026 examples",
+    "still_common": false,
+    "example_companies": "Rio Tinto (2012); Mondi (2025 edition, published March 5, 2026).",
+    "notes": "Still used, especially worth trying for industrial and resource companies. Include the issuer name to avoid unrelated national or UN reports. ([riotinto.com](https://www.riotinto.com/-/media/Content/Documents/Invest/Reports/Sustainable-development-reports/RT-Sustainable-development-2012.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Sustainable Business Report / Sustainable Business Performance Summary",
+    "kind": "main_report_name",
+    "years_in_use": "FY2012/13\u2013FY2016/17 in Nike's archive",
+    "still_common": false,
+    "example_companies": "Nike.",
+    "notes": "Nike used Sustainable Business Performance Summary for FY12/13 and Sustainable Business Report for FY14/15 and FY16/17. One edition can cover two fiscal years. ([about.nike.com](https://about.nike.com/en/resources/nike-inc-impact-report-archive?utm_source=openai))"
+   },
+   {
+    "term": "Responsible Business Report / Responsible Business Update",
+    "kind": "main_report_name",
+    "years_in_use": "At least 2021\u20132026",
+    "still_common": true,
+    "example_companies": "Hershey and Synopsys (2025 reports); Verizon (2024 Responsible Business Update, after its 2023 ESG Report).",
+    "notes": "Check the cover: Verizon's PDF filename says `Report`, but the title inside says `Update`. ([teneo.com](https://www.teneo.com/app/uploads/2021/09/Teneo_The-State-of-U.S.-Sustainability-Reporting.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Business & Sustainability Report / Business Impact and Sustainability Report",
+    "kind": "main_report_name",
+    "years_in_use": "2021\u20132026 examples",
+    "still_common": false,
+    "example_companies": "Aflac (Business & Sustainability Report, 2024\u20132025); Realty Income (Business Impact and Sustainability Report, 2026).",
+    "notes": "A recurring family of titles rather than a dominant label. Search with and without `Impact`. ([teneo.com](https://www.teneo.com/app/uploads/2021/09/Teneo_The-State-of-U.S.-Sustainability-Reporting.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Sustainability & Governance Report / Sustainability and Governance Report",
+    "kind": "main_report_name",
+    "years_in_use": "2024\u20132026 verified",
+    "still_common": false,
+    "example_companies": "Target.",
+    "notes": "A current company-specific title. Target also publishes a report appendix and a separate metrics workbook. ([corporate.target.com](https://corporate.target.com/sustainability-governance/governance-and-reporting/reporting-progress/archive?utm_source=openai))"
+   },
+   {
+    "term": "Impact Report / Global Impact Report",
+    "kind": "main_report_name",
+    "years_in_use": "Late 2010s\u20132026",
+    "still_common": true,
+    "example_companies": "Nike (FY2018\u2013FY2023); eBay (2025); Mastercard (2024\u20132025); 3M (2025\u20132026 Global Impact Report); Starbucks (FY2025).",
+    "notes": "Check whether the issuer is the company or its foundation. Mastercard's 2023 cover used Environmental, Social and Governance Report. ([about.nike.com](https://about.nike.com/en/resources/nike-inc-impact-report-archive?utm_source=openai))"
+   },
+   {
+    "term": "Sustainable Impact Report / Sustainability Progress Report",
+    "kind": "main_report_name",
+    "years_in_use": "Sustainable Impact documented in 2021\u20132024 editions; Sustainability Progress documented for 2025, published in 2026",
+    "still_common": false,
+    "example_companies": "HP Inc.",
+    "notes": "HP's 2024 cover says Sustainable Impact Report; its current resources page lists 2025 Sustainability Progress Report and a separate Customer Report. Do not confuse HP Inc. with Hewlett Packard Enterprise. ([teneo.com](https://www.teneo.com/app/uploads/2021/09/Teneo_The-State-of-U.S.-Sustainability-Reporting.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Stakeholder Impact Report",
+    "kind": "main_report_name",
+    "years_in_use": "Early 2020s\u2013FY2026; branded archive reaches back to FY2012",
+    "still_common": false,
+    "example_companies": "Salesforce.",
+    "notes": "Salesforce groups older reports under this heading. Verify each PDF's original cover before assuming it used the current title. ([salesforce.com](https://www.salesforce.com/company/impact/reports-policies/?bc=OTH&utm_source=openai))"
+   },
+   {
+    "term": "Purpose Report / Purpose & Impact Report",
+    "kind": "main_report_name",
+    "years_in_use": "Early 2020s\u20132026 examples",
+    "still_common": false,
+    "example_companies": "Cisco (FY2023\u2013FY2025 examples); McDonald's (2023\u20132024 and 2025 reporting).",
+    "notes": "Cisco's report covers environmental and social topics as well as purpose. McDonald's has paired the report with its SASB Index and also published the index separately. ([investor.cisco.com](https://investor.cisco.com/news/news-details/2023/Cisco-Exceeds-Goal-to-Positively-Impact-One-Billion-People/default.aspx?utm_source=openai))"
+   },
+   {
+    "term": "ESG Action Report / ESG Impact Report",
+    "kind": "main_report_name",
+    "years_in_use": "2020\u20132026 examples",
+    "still_common": false,
+    "example_companies": "AbbVie (ESG Action Report, 2020\u20132025); Constellation Brands (ESG Impact Report, 2025\u20132026).",
+    "notes": "These are exact branded variants; do not assume that a search for the exact phrase `ESG Report` will find them. ([abbvie.com](https://www.abbvie.com/sustainability/environmental-social-and-governance/resources.html?utm_source=openai))"
+   },
+   {
+    "term": "Social Impact and Sustainability Report / Sustainability & Social Impact Report / Environmental and Social Impact Report",
+    "kind": "main_report_name",
+    "years_in_use": "2021\u20132026 examples",
+    "still_common": false,
+    "example_companies": "Oracle (2024 Environmental and Social Impact Report); Dollar Tree (2026 Sustainability & Social Impact Report).",
+    "notes": "Reverse the word order and try `Global Environmental & Social Impact Report`, another documented variant. ([teneo.com](https://www.teneo.com/app/uploads/2021/09/Teneo_The-State-of-U.S.-Sustainability-Reporting.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Health for Humanity Report / Living Progress Report / Travel with Purpose Report",
+    "kind": "main_report_name",
+    "years_in_use": "J&J: 2016\u20132025 editions verified; HPE: FY2015\u2013FY2025; Hilton: 2025 edition verified",
+    "still_common": false,
+    "example_companies": "Johnson & Johnson; Hewlett Packard Enterprise; Hilton, respectively.",
+    "notes": "These are current issuer-specific names, not generic categories. Search the branded phrase on the issuer domain, and search previous names separately. ([jnj.com](https://www.jnj.com/media-center/press-releases/johnson-johnson-releases-2016-health-for-humanity-report?utm_source=openai))"
+   },
+   {
+    "term": "Living Our Values Report",
+    "kind": "main_report_name",
+    "years_in_use": "FY2024\u2013FY2025 editions, released in 2025\u20132026",
+    "still_common": false,
+    "example_companies": "Home Depot.",
+    "notes": "Its archive lists Sustainability Report for 2015, Responsibility Report for 2016\u20132020, ESG Report for 2021\u20132024, then FY24 and FY25 Living Our Values. Search both `2024 ESG Report` and `FY24 Living Our Values`; they are separate archive entries. ([corporate.homedepot.com](https://corporate.homedepot.com/page/resources-reports?utm_source=openai))"
+   },
+   {
+    "term": "Creating Shared Value Report / Creating Shared Value and Sustainability Report / Creating Shared Value at Nestl\u00e9",
+    "kind": "main_report_name",
+    "years_in_use": "2010s\u20132025 editions, with 2025 materials published in 2026",
+    "still_common": false,
+    "example_companies": "Nestl\u00e9.",
+    "notes": "Try `Nestl\u00e9 in society` for older editions. The 2023 report used Creating Shared Value and Sustainability Report; for 2024\u20132025 search the Creating Shared Value publication and the separate Non-Financial Statement. ([nestle.com](https://www.nestle.com/sites/default/files/asset-library/documents/library/documents/corporate_social_responsibility/nestle-csv-full-report-2016-en.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Sustainable Living Report / Sustainable Living Plan: Progress Report / Performance Summary",
+    "kind": "main_report_name",
+    "years_in_use": "2012\u20132019 examples in Unilever's archive",
+    "still_common": false,
+    "example_companies": "Unilever.",
+    "notes": "The 2012 online Sustainable Living Report and the downloadable 2012 Progress Report were distinct. Also try `Sustainable Living Plan Summary of Progress` for later 2010s editions. ([unilever.com](https://www.unilever.com/files/origin/c9eee4b1879b6af98a4b7464d8f2d0b14e201a59.pdf/uslp-progress-report-2012-fi.pdf?utm_source=openai))"
+   },
+   {
+    "term": "360\u00b0 Value Report",
+    "kind": "main_report_name",
+    "years_in_use": "FY2022\u2013FY2025 examples",
+    "still_common": false,
+    "example_companies": "Accenture.",
+    "notes": "A branded integrated-reporting title. Search `360 Value Report` without the degree symbol as well. ([accenture.com](https://www.accenture.com/content/dam/accenture/final/corporate/corporate-initiatives/sustainability/document/360-Value-Report-2022.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Integrated Report / Integrated Annual Report / Integrated Sustainability and Financial Report",
+    "kind": "main_report_name",
+    "years_in_use": "2012\u20132026 family; Ford's exact title 2021\u20132026",
+    "still_common": true,
+    "example_companies": "Toyota; SAP (2025); Infosys (2025\u201326); Ford (2021\u20132026).",
+    "notes": "Look under Investor Relations as well as Sustainability. These can coexist with a data book, sustainability statement or separate securities filing. ([global.toyota](https://global.toyota/en/ir/library/annual/archives/index.html?utm_source=openai))"
+   },
+   {
+    "term": "Environmental Report / Environment Report",
+    "kind": "environment_or_climate_report",
+    "years_in_use": "2012\u20132026",
+    "still_common": true,
+    "example_companies": "Toyota (2012; folded into its Sustainability Data Book in FY2022); Google (annual series since 2016, 2026 edition covers 2025).",
+    "notes": "May be the principal public report, or a specialist companion. Search the operating brand, such as Google, as well as the listed parent. ([global.toyota](https://global.toyota/en/sustainability/report/archives/?trk=public_post_comment-text&utm_source=openai))"
+   },
+   {
+    "term": "Environmental Responsibility Report / Environmental Progress Report",
+    "kind": "environment_or_climate_report",
+    "years_in_use": "Apple's archive spans 2012\u20132026; Responsibility verified in 2014, Progress in 2026",
+    "still_common": false,
+    "example_companies": "Apple.",
+    "notes": "Both names matter. Apple's archive often shortens older links to `Progress Report`, even when the original document uses Environmental Responsibility Report. ([apple.com](https://www.apple.com/environment/?utm_source=openai))"
+   },
+   {
+    "term": "Environmental Sustainability Report / Environmental Update",
+    "kind": "environment_or_climate_report",
+    "years_in_use": "2021\u20132026 examples; Coca-Cola Environmental Updates for 2023\u20132025",
+    "still_common": true,
+    "example_companies": "Microsoft (Environmental Sustainability Report); Coca-Cola (Environmental Update).",
+    "notes": "Microsoft also has an Impact Summary. Coca-Cola lists separate Portfolio and People & Communities updates, so its Environmental Update is not a substitute for those subjects. ([microsoft.com](https://www.microsoft.com/en-us/corporate-responsibility/reports-hub?msockid=2414c4534df26b5509ccd2ce4cea6a75&utm_source=openai))"
+   },
+   {
+    "term": "Climate Report / Climate Change Report / Climate- and Water-Related Disclosures Report",
+    "kind": "environment_or_climate_report",
+    "years_in_use": "Late 2010s\u20132026 examples",
+    "still_common": true,
+    "example_companies": "JPMorganChase (2022\u20132024 Climate Reports); Ford (2023 Climate Change Report); Microsoft (Climate- and Water-Related Disclosures Report).",
+    "notes": "A climate report can sit beside an ESG or sustainability report for the same year. Also try `Climate Disclosures` and `Climate Risk Report`. ([jpmorganchase.com](https://www.jpmorganchase.com/about/governance/sustainability?utm_source=openai))"
+   },
+   {
+    "term": "Managing Climate Change Risks / Climate Change Resilience Report / Energy & Carbon Summary",
+    "kind": "environment_or_climate_report",
+    "years_in_use": "2017\u20132023 verified sector examples",
+    "still_common": false,
+    "example_companies": "Chevron (Managing Climate Change Risks, 2017; Climate Change Resilience, 2018 and 2023); ExxonMobil (Energy & Carbon Summary, 2018).",
+    "notes": "Useful for finding early investor-facing scenarios and resilience work. Search `scenario analysis`, `resilience` and `carbon` even if the report predates the issuer's TCFD series. ([www-test.chevron.com](https://www-test.chevron.com/investors/esg/reports-and-statements?utm_source=openai))"
+   },
+   {
+    "term": "Advancing Climate Solutions Report / Sustainability & Climate Progress Report",
+    "kind": "environment_or_climate_report",
+    "years_in_use": "Early 2020s\u20132026 examples",
+    "still_common": false,
+    "example_companies": "ExxonMobil (Advancing Climate Solutions, 2026); TotalEnergies (Sustainability & Climate Progress Report, 2025\u20132026).",
+    "notes": "Both are active branded series. ExxonMobil issued a separate Sustainability Report on the same day; TotalEnergies says its progress report supplements its statutory sustainability disclosures. ([corporate.exxonmobil.com](https://corporate.exxonmobil.com/publications/about-our-sustainability-and-reports-and-legal-information?utm_source=openai))"
+   },
+   {
+    "term": "Climate Transition Plan / Climate Transition Action Plan / Net Zero Transition Plan",
+    "kind": "framework_or_regulatory_disclosure",
+    "years_in_use": "2021\u20132026 examples",
+    "still_common": true,
+    "example_companies": "Unilever (Climate Transition Action Plan, 2021 and 2024); BHP (Climate Transition Action Plan, 2024, with updates in later annual reports).",
+    "notes": "Try `CTAP`, `TPT`, `transition plan`, `net zero` and `decarbonisation`. A plan is forward-looking and may not be reissued annually. The IFRS Foundation published transition-plan disclosure guidance in 2025 building on TPT materials. ([unilever.com](https://www.unilever.com/sustainability/responsible-business/reporting-archive/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))"
+   },
+   {
+    "term": "Energy Transition Strategy / Energy Transition Progress Report",
+    "kind": "environment_or_climate_report",
+    "years_in_use": "2024 editions verified; still listed in 2026",
+    "still_common": false,
+    "example_companies": "Shell.",
+    "notes": "Search strategy and progress separately; they are distinct publications. ([shell.com](https://www.shell.com/what-we-do/our-strategy/sustainability/reporting-centre.html?utm_source=openai))"
+   },
+   {
+    "term": "GHG Inventory / GHG Emissions Report / Emissions Reporting",
+    "kind": "environment_or_climate_report",
+    "years_in_use": "2010s\u20132026; exact recent examples verified",
+    "still_common": true,
+    "example_companies": "Aflac (2025 GHG Emissions); Verizon (Emissions Reporting); American Eagle Outfitters (Annual GHG Inventory Results).",
+    "notes": "Also try `carbon emissions report`, `carbon footprint`, `scope 1 2 3` and `emissions verification`. An inventory or assurance schedule is not necessarily a narrative climate report. ([investors.aflac.com](https://investors.aflac.com/sustainability/?utm_source=openai))"
+   },
+   {
+    "term": "Water Stewardship Report / Water Stewardship Project Portfolio / Methane Report / Sustainable Commodities Report",
+    "kind": "environment_or_climate_report",
+    "years_in_use": "2022\u20132026 exact examples; search the topic in older reports too",
+    "still_common": false,
+    "example_companies": "Google (Water Stewardship Project Portfolio, 2025\u20132026); Chevron (Methane Report, 2022); Walmart (Sustainable Commodities Report, FY2026).",
+    "notes": "Specialist titles vary by sector. Try `water`, `methane`, `forestry`, `packaging`, or `commodities` with `report`, `update` or `portfolio`. ([sustainability.google](https://sustainability.google/operations/?utm_source=openai))"
+   },
+   {
+    "term": "Product Environmental Report / Product Carbon Footprint / Life Cycle Assessment Report",
+    "kind": "environment_or_climate_report",
+    "years_in_use": "2012\u20132026 examples",
+    "still_common": true,
+    "example_companies": "Apple (device-level reports back to 2012); Ford (vehicle life-cycle assessments and methodology report).",
+    "notes": "Search the model and model year. These concern an individual product, not the corporate footprint. ([apple.com](https://www.apple.com/environment/reports/index.html?utm_source=openai))"
+   },
+   {
+    "term": "TCFD Report / TCFD Disclosures / TCFD Index",
+    "kind": "framework_or_regulatory_disclosure",
+    "years_in_use": "2017 recommendations; company examples from 2019 through 2026",
+    "still_common": true,
+    "example_companies": "eBay (standalone 2019\u20132021 reports); Ford (2020 Index); Verizon (2025 report); Aflac (2026 report).",
+    "notes": "The task force disbanded in October 2023, not the disclosure practice. IFRS S2 incorporates its recommendations; companies still use the old title, embed a table, or relabel it `Climate Indices`. ([ifrs.org](https://www.ifrs.org/sustainability/tcfd/?trk=public_post-text&utm_source=openai))"
+   },
+   {
+    "term": "CDP Response / CDP Report / CDP Survey / CDP Corporate Questionnaire",
+    "kind": "framework_or_regulatory_disclosure",
+    "years_in_use": "2012\u20132026 search range; separate topic responses before the single corporate questionnaire introduced in 2024",
+    "still_common": true,
+    "example_companies": "HP, Unilever, Coca-Cola, FedEx, Walmart and Aflac.",
+    "notes": "For older years try `Carbon Disclosure Project`, `CDP Climate Change`, `CDP Water Security` and `CDP Forests`; for 2024 onward try `integrated questionnaire` or `corporate questionnaire`. The questionnaire year can be one year later than the underlying data. ([cdp.net](https://www.cdp.net/en/data/corporate-environmental-action-tracker?utm_source=openai))"
+   },
+   {
+    "term": "SASB Report / SASB Index / SASB Summary / SASB Mapping",
+    "kind": "framework_or_regulatory_disclosure",
+    "years_in_use": "Late 2010s\u20132026",
+    "still_common": true,
+    "example_companies": "Nike (SASB Summary); McDonald's (SASB Index); Unilever (SASB mapping); eBay (combined index).",
+    "notes": "Try `Sustainability Accounting Standards Board` and the industry metric code if known. SASB remains relevant under ISSB; a SASB table is not by itself an IFRS S1 compliance claim. ([about.nike.com](https://about.nike.com/en/resources/nike-inc-impact-report-archive?utm_source=openai))"
+   },
+   {
+    "term": "GRI Report / GRI Index / GRI Content Index / GRI Standards Index",
+    "kind": "framework_or_regulatory_disclosure",
+    "years_in_use": "2012\u20132026",
+    "still_common": true,
+    "example_companies": "Starbucks (2012 GRI Index using G3); FedEx (2016\u20132020 GRI index examples); Ford (2020 and 2026); eBay (2025 combined indices).",
+    "notes": "Search `GRI G3` or `GRI G4` for older material and `GRI Standards` for later editions. An index may point to several documents rather than duplicate the disclosures. ([content-prod-live.cert.starbucks.com](https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-71964.pdf?utm_source=openai))"
+   },
+   {
+    "term": "ISSB Index / IFRS S1 Sustainability-related Financial Disclosures / IFRS S2 Climate-related Disclosures",
+    "kind": "framework_or_regulatory_disclosure",
+    "years_in_use": "Standards issued June 2023; effective from 2024 under the standards; issuer examples through 2026",
+    "still_common": true,
+    "example_companies": "Ford (first ISSB index in its 2026 report); Walmart (IFRS S2 guides its FY2025 reporting); CSL (2026 AASB S2 disclosures).",
+    "notes": "Search the standard number and local equivalent, not only `ISSB Report`. Distinguish a cross-reference or reporting influence from an explicit compliance statement. ([ifrs.org](https://www.ifrs.org/supporting-implementation/supporting-materials-for-ifrs-sustainability-disclosure-standards/ifrs-s1/?utm_source=openai))"
+   },
+   {
+    "term": "Sustainability Statement / Sustainability Statements / CSRD or ESRS Sustainability Information",
+    "kind": "framework_or_regulatory_disclosure",
+    "years_in_use": "FY2024\u20132026 reporting",
+    "still_common": true,
+    "example_companies": "SAP (since FY2024); Shell and Unilever (FY2025); Ford (separate 2026 statement); TotalEnergies (in its Universal Registration Document).",
+    "notes": "Search within the management report, Annual Report and Accounts, Integrated Report or Universal Registration Document. Also try `ESRS 2`, `EU Taxonomy` and `double materiality`. Scope and timing are not universal: the EU amended requirements with Directive (EU) 2026/470, and some issuers report voluntarily. ([sap.com](https://www.sap.com/integrated-reports/2025/en/csrd.html?utm_source=openai))"
+   },
+   {
+    "term": "Non-Financial Statement / Non-Financial Report / Consolidated Non-Financial Statement",
+    "kind": "framework_or_regulatory_disclosure",
+    "years_in_use": "Late 2010s\u20132026; particularly useful for pre-CSRD European reporting",
+    "still_common": true,
+    "example_companies": "Nestl\u00e9 (2024 and 2025 Non-Financial Statements).",
+    "notes": "A legacy EU-era search phrase that remains a current title in some markets, including Switzerland. Try `nonfinancial`, `extra-financial` and the local-language equivalent; do not infer the applicable legal regime from the title alone. ([nestle.com](https://www.nestle.com/sites/default/files/2025-02/creating-shared-value-nestle-2024.pdf?trk=public_post_comment-text&utm_source=openai))"
+   },
+   {
+    "term": "Business Responsibility Report (BRR) / Business Responsibility and Sustainability Report (BRSR) / BRSR Core",
+    "kind": "framework_or_regulatory_disclosure",
+    "years_in_use": "BRR from FY2012\u201313 examples; BRSR mandatory for covered Indian issuers from FY2022\u201323; BRSR Core in later editions",
+    "still_common": true,
+    "example_companies": "Infosys (BRR in fiscal 2013; BRSR in its 2025\u201326 Integrated Annual Report).",
+    "notes": "BRSR Core is a subset, not a replacement name for the whole report. Search `Business Responsibility & Sustainability Report` too. ([infosys.com](https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf?utm_source=openai))"
+   },
+   {
+    "term": "TNFD Report / Nature-related Financial Disclosures / Integrated TCFD + TNFD Report",
+    "kind": "framework_or_regulatory_disclosure",
+    "years_in_use": "2023\u20132026",
+    "still_common": true,
+    "example_companies": "Kirin Holdings (2025); LIXIL (combined climate and nature reporting, 2024); other issuer filings in TNFD's examples library.",
+    "notes": "An established but specialist label. Also search `nature`, `biodiversity` and `LEAP` inside annual or sustainability reports. TNFD alignment need not mean a standalone PDF. ([tnfd.global](https://tnfd.global/knowledge-hub/example-tnfd-reporting/?utm_source=openai))"
+   },
+   {
+    "term": "Climate-Related Financial Risk Report / California AB 1305 Disclosure / Voluntary Carbon Market Disclosures",
+    "kind": "framework_or_regulatory_disclosure",
+    "years_in_use": "2024\u20132026 examples",
+    "still_common": true,
+    "example_companies": "AbbVie (Climate-Related Financial Risk Report); FedEx, Microsoft and HPE (AB 1305 or Voluntary Carbon Market Disclosures).",
+    "notes": "Search `SB 261`, `SB 253` and `AB 1305` separately; they are not interchangeable. CARB's page notes non-enforcement of the January 1, 2026 SB 261 deadline under a court order. Treat these as retrieval terms, not a statement that any given issuer must publish. ([abbvie.com](https://www.abbvie.com/sustainability/environmental-social-and-governance/resources.html?utm_source=openai))"
+   },
+   {
+    "term": "Communication on Progress (CoP) / UN Global Compact Report / SDG Report or Index / WEF IBC Disclosure Index",
+    "kind": "framework_or_regulatory_disclosure",
+    "years_in_use": "2012\u20132026 family; SDG and WEF variants appear later",
+    "still_common": true,
+    "example_companies": "Unilever (2022 CoP and WEF IBC index); Microsoft (2020\u20132023 UNSDG Reports); Infosys (2025\u201326 ESG report also serves as its CoP); Ford (2020 indices).",
+    "notes": "These may be submissions, mappings or sections, not separate annual reports. For older records search `UNGC COP`, `Global Compact Principles` and `GRI` together. ([unilever.com](https://www.unilever.com/files/origin/c9eee4b1879b6af98a4b7464d8f2d0b14e201a59.pdf/uslp-progress-report-2012-fi.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Sustainability Data Book / ESG Databook / ESG Standards and Databook",
+    "kind": "data_supplement_or_index",
+    "years_in_use": "2012\u20132026 search range; Toyota's series predates 2012",
+    "still_common": true,
+    "example_companies": "Toyota; Infosys (FY2025\u201326); BHP (2026).",
+    "notes": "Search `data book`, `databook` and `data-book`. Toyota updates its book as needed, so record the version date as well as the reporting year. ([global.toyota](https://global.toyota/en/sustainability/report/archives/?trk=public_post_comment-text&utm_source=openai))"
+   },
+   {
+    "term": "Sustainability Data / ESG Data Tables / Sustainability Performance Data / Nonfinancial Metrics / Data Summary",
+    "kind": "data_supplement_or_index",
+    "years_in_use": "2010s\u20132026 examples",
+    "still_common": true,
+    "example_companies": "Nike (FY2024\u2013FY2025 Sustainability Data); JPMorganChase (ESG data and climate data tables); Ford (2020 Sustainability Performance Data and 2021 Integrated Performance Data); 3M and HPE (2025 metrics or data summary).",
+    "notes": "Download spreadsheets as well as PDFs. Nike's FY2024\u2013FY2025 data series is the next place to look after the FY2023 Impact Report; a data publication may be the most substantial public document you find for a year. ([about.nike.com](https://about.nike.com/en/resources/nike-inc-impact-report-archive?utm_source=openai))"
+   },
+   {
+    "term": "Data Appendix / Report Appendix / Content Index / Reporting Frameworks and Content Indices",
+    "kind": "data_supplement_or_index",
+    "years_in_use": "2010s\u20132026 examples",
+    "still_common": true,
+    "example_companies": "FedEx (2018 Data Appendix; 2026 Content Index); Target (2026 Report Appendix); Tencent (2025 Reporting Frameworks and Content Indices); eBay (2025 GRI, SASB, and Climate Indices).",
+    "notes": "Search `supplement`, `appendices`, `index`, `indices`, and `metrics`, and check the last pages of the main PDF as well as the downloads page. ([fedex.com](https://www.fedex.com/en-us/sustainability/reports.html?utm_source=openai))"
+   },
+   {
+    "term": "Scorecard / KPI Summary / Report by the Numbers / Environment Facts & Figures",
+    "kind": "data_supplement_or_index",
+    "years_in_use": "2012\u20132026 examples",
+    "still_common": true,
+    "example_companies": "Starbucks (Global Responsibility Scorecard 2012); Toyota (Environment Facts & Figures, 2012); FedEx (2022 Report by the Numbers); OVS (2026 Sustainability KPI Summary).",
+    "notes": "These are often shorter than a data book. Try `key performance indicators`, `performance summary`, `fact sheet` and `factsheet`. ([content-prod-live.cert.starbucks.com](https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-71964.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Basis of Preparation / Calculation Methodology / Limited Assurance Report / Independent Accountant\u2019s Review Report",
+    "kind": "data_supplement_or_index",
+    "years_in_use": "2012\u20132026 examples",
+    "still_common": true,
+    "example_companies": "Unilever (Basis of Preparation and assurance from 2012); PepsiCo (2023\u20132024 Calculation Methodology); Salesforce (FY26 selected-metrics schedules); eBay (2025 ESG Assurance Statements).",
+    "notes": "Search the issuer and auditor names. Check the scope: assurance of selected emissions or employee data does not mean the full report was assured. ([unilever.com](https://www.unilever.com/sustainability/responsible-business/reporting-archive/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))"
+   },
+   {
+    "term": "Executive Summary / Highlights / Year in Review / Report Overview / ESG Summary / Impact Summary",
+    "kind": "summary_or_web_format",
+    "years_in_use": "2012\u20132026 family",
+    "still_common": true,
+    "example_companies": "Toyota (2012 Key Messages/digest); Walmart (FY2022 and FY2024 ESG Summary Report, FY2023 ESG Highlights); PepsiCo (2023\u20132025 ESG Summary); Microsoft (2021\u20132025 Impact Summary); Amazon (2025 Year in Review); FedEx (2026 Executive Summary).",
+    "notes": "A summary can be a companion or the main download. Look for the full report, web chapters and separate data before marking coverage complete. ([global.toyota](https://global.toyota/en/detail/126050?utm_source=openai))"
+   },
+   {
+    "term": "ESG Reporting Hub / Purpose Reporting Hub / Resource Center / Sustainability Update / Web Report",
+    "kind": "summary_or_web_format",
+    "years_in_use": "2012\u20132026; exact hub labels vary",
+    "still_common": true,
+    "example_companies": "Unilever (2012 online report); Ford (2020 ESG reporting hub); McDonald's (2020 ESG Reporting Website Archive); Cisco (Purpose Reporting Hub); eBay (2025 full report in web and PDF forms).",
+    "notes": "Start without `filetype:pdf`. A live hub may be undated or overwritten; look for `website archive`, `previous reports`, `download center` and year-specific snapshots. ([unilever.com](https://www.unilever.com/files/origin/c9eee4b1879b6af98a4b7464d8f2d0b14e201a59.pdf/uslp-progress-report-2012-fi.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Human Rights Report / Human Rights Progress Report / Human Rights Briefing Paper",
+    "kind": "social_or_governance_report",
+    "years_in_use": "Mid-2010s\u20132026 examples",
+    "still_common": true,
+    "example_companies": "Unilever (2017 and 2020 Human Rights Reports, 2021 Progress Report); HPE (2022 and 2024); TotalEnergies (2026 Briefing Paper); Microsoft (Human Rights Report).",
+    "notes": "Try `UNGP`, `UNGPRF`, `human rights saliency assessment`, `human rights impact assessment` and `due diligence`. A policy is not evidence of an annual progress report. ([unilever.com](https://www.unilever.com/sustainability/responsible-business/reporting-archive/?utm_source=openai))"
+   },
+   {
+    "term": "Modern Slavery Statement / Modern Slavery and Human Trafficking Statement / Human Rights and Anti-Modern Slavery Statement",
+    "kind": "social_or_governance_report",
+    "years_in_use": "Mid-2010s\u20132026",
+    "still_common": true,
+    "example_companies": "Mastercard, Ford, 3M, Hershey and Johnson & Johnson.",
+    "notes": "Check the year, country and legal entity. The parent, UK subsidiary and Australian subsidiary can have different statements. ([mastercard.com](https://www.mastercard.com/us/en/for-the-world/about-us/reports-policies-and-statements.html?utm_source=openai))"
+   },
+   {
+    "term": "Supplier Responsibility Progress Report / People and Environment in Our Supply Chain: Annual Update / Responsible Sourcing Report",
+    "kind": "social_or_governance_report",
+    "years_in_use": "2012\u20132026 examples",
+    "still_common": true,
+    "example_companies": "Apple (2013 Supplier Responsibility report covering 2012 audits; 2026 People and Environment in Our Supply Chain); Home Depot (2025 Responsible Sourcing Report).",
+    "notes": "May cover supplier labor, safety and environmental audits. Do not confuse it with a supplier code of conduct or the conflict-minerals filing. ([apple.com](https://www.apple.com/mideast/supplier-responsibility/pdf/Apple_SR_2013_Progress_Report.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Conflict Minerals Report / Specialized Disclosure Report on Form SD",
+    "kind": "framework_or_regulatory_disclosure",
+    "years_in_use": "2013 reporting period / 2014 filings through 2026",
+    "still_common": true,
+    "example_companies": "Apple, Ford, 3M and Unilever.",
+    "notes": "Search EDGAR for `SD` and inspect exhibits. The filing and a standalone Conflict Minerals Report are not interchangeable: Apple's 2026 Form SD for calendar 2025 says it did not file a separate Conflict Minerals Report. ([sec.gov](https://www.sec.gov/Archives/edgar/data/101829/000010182914000020/a2014-06x02formsd.htm?utm_source=openai))"
+   },
+   {
+    "term": "Diversity & Inclusion Report / DEI Report / Belonging Report / Workforce Data / EEO-1 Report",
+    "kind": "social_or_governance_report",
+    "years_in_use": "2010s\u20132026 family; individual series may stop or change form",
+    "still_common": true,
+    "example_companies": "Microsoft (D&I archive and EEO-1 reports); Walmart (Belonging Report and EEO-1); Target (Workforce Data); HPE and Mastercard (EEO-1).",
+    "notes": "Try `inclusion`, `belonging`, `human capital`, `workforce demographics` and `EEO-1 Component 1`. A U.S. EEO-1 table is not a global workforce narrative. ([microsoft.com](https://www.microsoft.com/en-us/diversity/inside-microsoft/annual-report?utm_source=openai))"
+   },
+   {
+    "term": "Gender Pay Gap Report / Pay Equity Report or Disclosure",
+    "kind": "social_or_governance_report",
+    "years_in_use": "Late 2010s\u20132026 examples",
+    "still_common": true,
+    "example_companies": "Microsoft (country or region pay reports); Mastercard (UK gender pay gap reports for 2023\u20132025 and a separate pay equity disclosure).",
+    "notes": "Search with the country and local employer name. Pay-gap statistics and adjusted pay-equity analyses are different measures. ([microsoft.com](https://www.microsoft.com/en-us/diversity/inside-microsoft/annual-report?utm_source=openai))"
+   },
+   {
+    "term": "Community Involvement Report / People & Communities Update / Worker Dignity Report / Racial Equity Assessment",
+    "kind": "social_or_governance_report",
+    "years_in_use": "Legacy and current titles; 2024\u20132026 examples for the recent variants",
+    "still_common": false,
+    "example_companies": "Target (historical Community Involvement Report); Coca-Cola (People & Communities Update); Walmart (Report on Worker Dignity); Home Depot (Racial Equity Assessment).",
+    "notes": "Also try `community impact`, `social impact`, `foundation annual report` and `racial equity audit`. Check whether the issuer is the operating company or a related foundation. ([corporate.target.com](https://corporate.target.com/sustainability-governance/governance-and-reporting/reporting-progress/archive?utm_source=openai))"
+   },
+   {
+    "term": "Corporate Governance Report / Corporate Governance Statement / Directors\u2019 Remuneration Report / Proxy Statement",
+    "kind": "social_or_governance_report",
+    "years_in_use": "2012\u20132026 search range",
+    "still_common": true,
+    "example_companies": "Toyota (Corporate Governance Report); Unilever (2025 Directors\u2019 Remuneration Report); Walmart and 3M (2026 Proxy Statements).",
+    "notes": "Often published under Investor Relations, not Sustainability. In U.S. EDGAR search `DEF 14A`; for overseas issuers also check the annual report and exchange filings. ([global.toyota](https://global.toyota/pages/global_toyota/sustainability/report/sdb/sdb21_en.pdf?utm_source=openai))"
+   },
+   {
+    "term": "Political Engagement Report / Political Contributions Report / Climate and Energy Transition Lobbying Report",
+    "kind": "social_or_governance_report",
+    "years_in_use": "2012\u20132026 examples",
+    "still_common": true,
+    "example_companies": "J&J (political contributions archived since 2012); Verizon (Political Engagement Reports); Shell (2025 Climate and Energy Transition Lobbying Report).",
+    "notes": "Also search `political disclosure`, `trade associations` and `lobbying alignment`. These reports may sit beside rather than inside the ESG report. ([investor.jnj.com](https://investor.jnj.com/governance/political-engagement/default.aspx?utm_source=openai))"
+   },
+   {
+    "term": "Transparency Report / Responsible AI Transparency Report / Privacy & Data Protection Report",
+    "kind": "social_or_governance_report",
+    "years_in_use": "2010s\u20132026 family; responsible-AI examples from 2024",
+    "still_common": true,
+    "example_companies": "Apple and Verizon (Transparency Reports); Microsoft (Responsible AI Transparency Reports, 2024\u20132025, and Responsible AI Report, 2026); Mastercard (Privacy & Data Protection Report).",
+    "notes": "Search by topic too: `privacy`, `government requests`, `content moderation`, `Digital Services Act` or `responsible AI`. These are topic disclosures, not substitutes for group-wide sustainability reporting. ([investor.apple.com](https://investor.apple.com/our_values/?utm_source=openai))"
+   },
+   {
+    "term": "Tax Transparency Report / Public Country-by-Country Report / Report on Payments Made to Governments",
+    "kind": "social_or_governance_report",
+    "years_in_use": "2010s\u20132026 family; recent examples verified",
+    "still_common": true,
+    "example_companies": "TotalEnergies (Tax Transparency and Payments Made to Governments); Mastercard (2025 Spain Public Country by Country Reporting); Microsoft (EU Directive 2021/2101 report).",
+    "notes": "Search `CbCR`, `tax contribution`, `payments to governments` and `EITI`. These labels cover different types of disclosures. ([totalenergies.com](https://totalenergies.com/sustainability/our-approach/esg-documentation?utm_source=openai))"
+   },
+   {
+    "term": "Green Bond Impact Report / Sustainable Bond Report / Social Bond Annual Report / Sustainable Financing Report",
+    "kind": "other",
+    "years_in_use": "2010s\u20132026 family; exact examples from 2021\u20132026",
+    "still_common": true,
+    "example_companies": "Apple (Annual Green Bond Impact Report: FY2025 Update); JPMorganChase (green, social and sustainable bond reports); Mastercard (Sustainability Bond Reports); Ford (Sustainable Financing Report).",
+    "notes": "Search `allocation report`, `use of proceeds` and `impact report` with the instrument name. A financing framework describes the program; an allocation or impact report describes what happened under it. ([investor.apple.com](https://investor.apple.com/our_values/?utm_source=openai))"
+   },
+   {
+    "term": "Annual Report / Annual Report and Accounts / Form 10-K / Form 20-F / Universal Registration Document",
+    "kind": "other",
+    "years_in_use": "2012\u20132026",
+    "still_common": true,
+    "example_companies": "Ford (10-K); Unilever (Annual Report and Accounts and 20-F); TotalEnergies (Universal Registration Document); Shell (Annual Report and Accounts).",
+    "notes": "These are containers to search when there is no standalone report or when it has moved. Look inside for `sustainability statement`, `human capital`, `climate`, `risk factors` and `non-financial`. Do not assume there is a universal SEC climate report: the SEC proposed rescinding its stayed 2024 rules on May 29, 2026. ([corporate.ford.com](https://corporate.ford.com/acslibs/content/dam/na/ford/en_us/documents/corporate/reports/2026-integrated-sustainability-and-financial-report.pdf?utm_source=openai))"
+   }
+  ],
+  "naming_trends": "Scope: 2012 through November 19, 2026. This is a vocabulary inventory with verified issuer examples, not a census of every cover or company-year. Dates describe observed use or a useful search era, not a claim of uninterrupted publication. `still_common` means the label or format recurs today, sometimes within a sector or jurisdiction. A false value can mean an active but issuer-specific title, not a discontinued report.\n\n2012\u2013mid-2010s: Sustainability, corporate responsibility, CSR, citizenship, global responsibility and sustainable development already coexisted. Reporting was not simply one annual PDF: Toyota offered a digest and environmental facts and figures in 2012, and Unilever distinguished its online report from its downloadable progress report. Later in the 2010s and early 2020s, ESG became more prominent on U.S. covers, while separate GRI, SASB, TCFD and CDP documents gave readers different ways to find the underlying disclosures. ([global.toyota](https://global.toyota/en/detail/126050?utm_source=openai))\n\n2023\u20132026: In Teneo's U.S. large-company samples, the reported title-keyword shares for 2023, 2024 and 2025 were Sustainability 33%, 39%, 47%; ESG 35%, 24%, 8%; Impact 6%, 10%, 14%; and Corporate Responsibility 16%, 12%, 18%. These are sample results by publication year, not global prevalence or fiscal-year counts. Teneo's September 2026 review of 250 S&P 500 reports found reporting persisted as terminology evolved. Walmart and Infosys still use ESG; dropping it from a cover is not proof that the underlying reporting stopped. ([teneo.com](https://www.teneo.com/app/uploads/2025/09/2025-State-of-Sustainability-Reports.pdf?utm_source=openai))\n\nVerified recent changes illustrate why one keyword will miss years: JPMorganChase went from 2023 ESG Report to 2024 Sustainability Report; Mastercard from 2023 Environmental, Social and Governance Report to 2024 Impact Report; Verizon from 2023 ESG Report to 2024 Responsible Business Update; FedEx from 2024 ESG Report to 2025 Corporate Responsibility Report, after an older Global Citizenship series; Home Depot from its 2024 ESG Report to FY24 Living Our Values; and HP from its 2024 Sustainable Impact Report to the 2025 Sustainability Progress Report listed on its current site. Nike's archive stops the Impact Report series at FY2023 and lists FY2024 and FY2025 separately as Sustainability Data: that is a format change, not just a synonym. ([jpmorganchase.com](https://www.jpmorganchase.com/about/governance/sustainability?utm_source=openai))\n\nThe other major change was where to look. A branded narrative, a statutory statement, a transition plan and a metrics workbook can now coexist for the same year. TCFD disbanded in October 2023, but its label lives on alongside IFRS S2; CDP combined its corporate questionnaire starting in 2024; and ESRS sustainability statements appeared for FY2024 reporting, sometimes inside the annual report and sometimes separately. Ford's 2026 package is a good example: integrated report, separate Sustainability Statement, and an ISSB index. ([ifrs.org](https://www.ifrs.org/sustainability/tcfd/?trk=public_post-text&utm_source=openai))",
+  "search_advice": "1. Start with the issuer's own archive. Search `COMPANY sustainability reporting archive`, `COMPANY ESG reports and resources`, `COMPANY corporate responsibility report archive`, and `COMPANY investor relations annual reports`. Check the sustainability, investor, governance and newsroom sites, including their separate document subdomains. Keep a list of exact cover titles and use each title to search neighboring years. ([fedex.com](https://www.fedex.com/en-us/sustainability/reports.html?utm_source=openai))\n\n2. For every target year Y, search the same issuer and title for `Y`, `FY Y`, `FY` plus the two-digit year, `Y/Y+1`, and publication year `Y+1`. Also try `Y-1/Y` for fiscal years spanning two calendar years. For example, `\"FedEx\" \"2026 Corporate Responsibility Report\"` finds a report covering FY2025, while `\"Amazon\" \"2025 Sustainability Report\"` finds a report published July 1, 2026. Record three separate fields: printed edition year, period covered, and publication date. Target explicitly says it changed its convention in 2018 and has no report labeled 2017; an apparent gap is not always a missing disclosure. ([fedex.com](https://www.fedex.com/en-us/sustainability/reports.html?utm_source=openai))\n\n3. Rotate title families rather than sending one large query. For 2012\u20132017, start with `\"corporate responsibility\"`, `\"corporate social responsibility\"`, `\"citizenship report\"`, `\"global responsibility\"`, `\"sustainable development\"`, `\"environmental report\"` and `\"sustainability report\"`. For 2018\u20132023 add `\"ESG report\"`, `\"impact report\"`, `\"responsible business\"`, `\"integrated report\"` and `\"purpose report\"`. For 2024\u20132026 keep all those and add `\"sustainability statement\"`, `\"sustainability data\"`, `\"non-financial statement\"`, `\"update\"`, and any company slogan found in the archive. Try `COMPANY Y \"EXACT TITLE\" filetype:pdf`, then rerun without `filetype:pdf` and without exact quotes. Try both `&` and `and`, old company names, trading names, and the legal parent. For global issuers also try local terms such as `Nachhaltigkeitsbericht`, `rapport de durabilit\u00e9`, `informe de sostenibilidad`, `\u7d71\u5408\u5831\u544a\u66f8` and `\u53ef\u6301\u7eed\u53d1\u5c55\u62a5\u544a`. ([teneo.com](https://www.teneo.com/app/uploads/2021/09/Teneo_The-State-of-U.S.-Sustainability-Reporting.pdf?utm_source=openai))\n\n4. Run companion searches for each company-year. Add `TCFD`, `CDP climate water forests`, `GRI content index`, `SASB index`, `ISSB IFRS S2`, `TNFD`, `ESRS`, `BRSR`, `transition action plan`, `databook`, `metrics xlsx`, `assurance`, `modern slavery`, `EEO-1`, `Form SD`, and `green bond allocation` as relevant. Search within the annual report and supplements, not only across filenames. Use EDGAR for 10-K, 20-F, DEF 14A and SD; use the home exchange and annual report for local filings. Some questionnaire responses are found on the issuer site even when they are not in the report archive. ([sec.gov](https://www.sec.gov/search-filings/edgar-search-assistance/using-edgar-research-investments?utm_source=openai))\n\n5. Recover older or missing years using the issuer's dated release, historical domain, PDF filename, or a web-archive snapshot of the old report hub. Use Corporate Register, SustainabilityReports.com or ResponsibilityReports as discovery tools, then confirm against the cover and reporting-scope page. For instance, 3M says it removed reports from before its 2024 health-care spinoff; a missing link on the current site is not evidence that the report never existed. In your year-by-year log distinguish `standalone found`, `embedded`, `web only`, `multi-year edition`, `no separate edition confirmed`, and `not found`. No search phrase can guarantee a standalone file for every company-year. ([3m.com](https://www.3m.com/3M/en_US/sustainability-us/reports/?utm_source=openai))"
+ }
+}

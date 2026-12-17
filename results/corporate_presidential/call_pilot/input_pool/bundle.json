@@ -1,0 +1,109 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "P2",
+  "run_id": "corporate_presidential/call_pilot/input_pool",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "d9381ea4ca713ab1210bdb02b6e4b2ff8e3a43dd",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "p1_chosen_turns",
+      "path": "reap_data:call_pilot/p1_parse/chosen_turns.jsonl",
+      "sha256": "53936c8e38d4b70026ac976a7093b7cafc81d4ab49178e1fb25b72ef1d72141d",
+      "n_rows": null
+    },
+    {
+      "role": "white_house_sources",
+      "path": "results/corporate_presidential/label_discovery/d0_passage_pool/white_house_sources.jsonl.gz",
+      "sha256": "f73f9850f6710940b5945593ffbb4d109e078a0555a81dd1e41a51c29ea95902",
+      "n_rows": null
+    },
+    {
+      "role": "existing_reserve_split",
+      "path": "results/corporate_presidential/label_exploration/e0_reserve/split.json",
+      "sha256": "c327e692e1170ba1d5b5e92790d6d28be2d90a74ff9005f0624d91bab1b12ec4",
+      "n_rows": null
+    },
+    {
+      "role": "white_house_tree",
+      "path": "white_house_root:",
+      "sha256": "66f6a7c4ee76918e5c322be500d4db6e6e0da93874b124064031378c1ffae387",
+      "n_rows": 597
+    }
+  ],
+  "outputs": [
+    {
+      "role": "pool",
+      "path": "results/corporate_presidential/call_pilot/input_pool/pool.csv.gz",
+      "sha256": "7a98fb0263714d3eb9c24b633b40b5f9431b84c732dde9eb6a1aae97648b3987",
+      "n_rows": 39810
+    },
+    {
+      "role": "white_house_speakers",
+      "path": "results/corporate_presidential/call_pilot/input_pool/white_house_speakers.csv",
+      "sha256": "cf094aeefffb709a69cfc9b92fb2d9a5a6b82255864ab950f67050644b3cd4ba",
+      "n_rows": 597
+    },
+    {
+      "role": "summary",
+      "path": "results/corporate_presidential/call_pilot/input_pool/summary.json",
+      "sha256": "21b8b647adfccad3022dd57a4bb94f7a14ccf56204e3ea2a7832b01121e4cc97",
+      "n_rows": null
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/input_pool/README.md",
+      "sha256": "76b8576a3fcfc5b085011d5fd3398b6656090e8805d284505c4e502f88908be0",
+      "n_rows": null
+    },
+    {
+      "role": "pool_outside_repository",
+      "path": "reap_data:call_pilot/input_pool/pool.jsonl",
+      "sha256": "8e1da25e47c30ab28f269fc0afee1eef79ba1f48a1beffd6986dcccf97d7abfa",
+      "n_rows": 39810
+    }
+  ],
+  "config": {
+    "cleaning_rule": "cp-clean-v1",
+    "chunking_rule": {
+      "rule_id": "cp-chunk-v1",
+      "max_words": 250,
+      "max_paragraphs": 3,
+      "min_words": 40,
+      "heading_max_words": 8
+    },
+    "keyword_list": "cp-keywords-v1",
+    "president_names": {
+      "obama": "OBAMA",
+      "trump_1": "TRUMP",
+      "biden": "BIDEN",
+      "trump_2": "TRUMP"
+    },
+    "call_strata": [
+      "management_prepared",
+      "management_answer",
+      "analyst_question"
+    ]
+  },
+  "seeds": [],
+  "models": [],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T05:15:56.628060Z",
+  "finished_at": "2026-11-20T05:17:59.848548Z"
+}

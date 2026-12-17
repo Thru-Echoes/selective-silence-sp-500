@@ -1,0 +1,18 @@
+{
+ "company_id": "SNA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.snapon.com/EN/InvestorRelations/ESG-Reporting"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 33454,
+  "output_tokens": 681,
+  "web_search_calls": 4
+ },
+ "seconds": 15.5,
+ "error": "",
+ "at": "2026-11-19T06:23:08+00:00"
+}

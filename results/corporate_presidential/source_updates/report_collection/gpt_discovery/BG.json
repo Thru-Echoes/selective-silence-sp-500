@@ -1,0 +1,75 @@
+{
+ "company_id": "BG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.bunge.com/sustainability/policies-and-reports",
+   "https://bunge.com.br/sustentabilidade/nossos-relatorios"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://delivery.bunge.com/-/media/files/sustainability/2026_bunge_sustainabilityreport.ashx",
+    "title": "2026 Global Sustainability Report — newest available ([bunge.com](https://www.bunge.com/sustainability/policies-and-reports))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://delivery.bunge.com/-/media/files/2025/2025-global-sustainability-report.ashx",
+    "title": "2025 Global Sustainability Report ([delivery.bunge.com](https://delivery.bunge.com/-/media/Files/2025/2025-Bunge-Global-Sustainability-Report.ashx))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://delivery.bunge.com/-/media/Files/pdf/2024-Bunge-Global-Sustainability-Report.ashx",
+    "title": "2024 Global Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://delivery.bunge.com/-/media/Files/00-Certification-Documents/2023-Bunge-Sustainability-Report.ashx",
+    "title": "2023 Global Sustainability Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://delivery.bunge.com/-/media/Files/2022/pdf/2022_global_sustainability_report.ashx",
+    "title": "2022 Global Sustainability Report ([delivery.bunge.com](https://delivery.bunge.com/-/media/Files/2022/pdf/2022_global_sustainability_report.ashx))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://delivery.bunge.com/-/media/Files/2022/pdf/2021_global_sustainability_report.ashx",
+    "title": "2021 Global Sustainability Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://delivery.bunge.com/-/media/Files/2022/pdf/2020_global_sustainability_report_0.ashx",
+    "title": "2020 Global Sustainability Report ([delivery.bunge.com](https://delivery.bunge.com/-/media/Files/2022/pdf/2020_global_sustainability_report_0.ashx))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://delivery.bunge.com/-/media/Files/2022/pdf/2019_global_sustainability_report.ashx",
+    "title": "2019 Global Sustainability Report ([bunge.com](https://www.bunge.com/press-releases/bunge-publishes-2019-global-sustainability-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://delivery.bunge.com/-/media/Files/2022/pdf/2018_gri_sustainability_report.ashx",
+    "title": "2018 Sustainability Report — GRI Core Option ([delivery.bunge.com](https://delivery.bunge.com/-/media/Files/2022/pdf/2018_gri_sustainability_report.ashx))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://delivery.bunge.com/-/media/files/brazil/relatorios/bunge_rs17.ashx",
+    "title": "2017 Sustainability Report — Brazil only, in Portuguese ([bunge.com.br](https://bunge.com.br/sustentabilidade/nossos-relatorios))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://delivery.bunge.com/-/media/files/brazil/relatorios/bunge_rs16.ashx",
+    "title": "2016 Sustainability Report — Brazil only, in Portuguese ([bunge.com.br](https://bunge.com.br/sustentabilidade/nossos-relatorios))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46575,
+  "output_tokens": 1973,
+  "web_search_calls": 6
+ },
+ "seconds": 38.4,
+ "error": "",
+ "at": "2026-11-19T06:33:17+00:00"
+}

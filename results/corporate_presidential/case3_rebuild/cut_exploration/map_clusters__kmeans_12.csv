@@ -1,0 +1,13 @@
+cluster,map_passages,speech,written,climate,term_obama,term_trump_1,term_biden,term_trump_2,words
+0,351,278,73,0.92,24,4,320,3,"['energy', 'clean', 'electric', 'jobs', 'going', 'clean energy', 'climate', 'america', 'billion', 'vehicles']"
+1,364,353,11,0.42,37,144,55,128,"['water', 'know', 'don', 'going', 'want', 'like', 'said', 'years', 've', 'just']"
+2,497,474,23,0.952,303,2,192,0,"['climate', 'energy', 'change', 'climate change', 've', 'going', 'world', 'carbon', 'countries', 'clean']"
+3,123,0,123,0.065,36,4,81,2,"['area', 'canyon', 'species', 'including', 'mountains', 'landscape', 'desert', 'region', 'habitat', 'mountain']"
+4,173,129,44,0.306,29,26,102,16,"['national', 'lands', 'forests', 'protect', 'today', 'parks', 'nation', 'america', 'natural', 'conservation']"
+5,304,3,301,0.299,83,46,109,66,"['shall', 'environmental', 'agencies', 'federal', 'order', 'secretary', 'agency', 'section', 'appropriate', 'including']"
+6,107,1,106,0.037,37,11,37,22,"['monument', 'proclamation', 'management', 'objects', 'shall', 'marine', 'act', 'lands', 'secretary', 'national']"
+7,63,59,4,0.19,2,1,55,5,"['lead', 'pipes', 'water', 'lead pipes', 'america', 'going', 'lakes', 'drinking', 'great lakes', 'internet']"
+8,120,119,1,0.808,15,0,105,0,"['climate', 've', 'state', 'burned', 'know', 'new', 'extreme', 'going', 'weather', 'year']"
+9,27,24,3,0.0,1,0,26,0,"['pits', 'burn', 'burn pits', 'veterans', 'toxic', 'iraq', 'cancer', 'football', 'afghanistan', 'jet']"
+10,26,0,26,0.077,13,3,8,2,"['iceland', 'trade', 'cites', 'whaling', 'convention', 'whale', 'totoaba', 'fin', 'mexico', 'international']"
+11,19,19,0,0.0,18,0,0,1,"['water', 'flint', 'filter', 'lead', 'safe', 'just', 'know', 'going', 'need', 'people']"

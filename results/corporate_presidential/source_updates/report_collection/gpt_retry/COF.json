@@ -1,0 +1,22 @@
+{
+ "company_id": "COF",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://ecm.capitalone.com/Release/wcm/COF_corporate-social-responsibility-2019-2020.pdf",
+    "title": "The Power of Persistence: Corporate Social Responsibility Report 2019–2020 (primarily covers 2019, with a 2020 mid-year update)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54513,
+  "output_tokens": 1050,
+  "web_search_calls": 7
+ },
+ "seconds": 30.7,
+ "error": "",
+ "at": "2026-11-19T16:56:08+00:00"
+}

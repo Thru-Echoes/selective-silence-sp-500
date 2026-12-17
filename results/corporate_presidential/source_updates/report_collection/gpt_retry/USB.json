@@ -1,0 +1,18 @@
+{
+ "company_id": "USB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.usbank.com/about-us-bank/community.html"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 72794,
+  "output_tokens": 2794,
+  "web_search_calls": 13
+ },
+ "seconds": 77.2,
+ "error": "",
+ "at": "2026-11-19T16:58:27+00:00"
+}

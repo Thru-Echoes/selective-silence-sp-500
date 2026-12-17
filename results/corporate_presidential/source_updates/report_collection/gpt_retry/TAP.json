@@ -1,0 +1,30 @@
+{
+ "company_id": "TAP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.molsoncoors.com/sustainability-past-reports",
+   "https://www.molsoncoors.com/goals-and-reporting"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://www.molsoncoors.com/sites/molsonco/files/2020-01/OBP-Report-EN-2018.pdf",
+    "title": "Our Beer Print Report 2018 (FY2017) ([molsoncoors.com](https://www.molsoncoors.com/sites/molsonco/files/2020-01/OBP-Report-EN-2018.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.molsoncoors.com/sites/molsonco/files/MCBC%202026%20Our%20Imprint%20Report%20FY2025_20260707.pdf",
+    "title": "2026 Our Imprint Report (FY2025) ([molsoncoors.com](https://www.molsoncoors.com/sites/molsonco/files/MCBC%202026%20Our%20Imprint%20Report%20FY2025_20260707.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 43700,
+  "output_tokens": 806,
+  "web_search_calls": 6
+ },
+ "seconds": 20.2,
+ "error": "",
+ "at": "2026-11-19T10:34:06+00:00"
+}

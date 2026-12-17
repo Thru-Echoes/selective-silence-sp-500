@@ -1,0 +1,102 @@
+{
+ "status": "EXPLORATORY",
+ "cut": "kmeans_12",
+ "map": "env_pres_unit_core_centred",
+ "seed": 20261128,
+ "coders": {
+  "subject_fit_claude": {
+   "overall": {
+    "items": 200,
+    "neighbour": 0.36,
+    "head": 0.24,
+    "same": 0.4,
+    "fit_neighbour": {
+     "subject": 0.05,
+     "broad_subject": 0.41,
+     "form_only": 0.065,
+     "neither": 0.475
+    },
+    "fit_head": {
+     "subject": 0.045,
+     "broad_subject": 0.33,
+     "form_only": 0.0,
+     "neither": 0.625
+    }
+   },
+   "by_source": {
+    "calls_answers": {
+     "items": 50,
+     "neighbour": 0.34,
+     "head": 0.24,
+     "same": 0.42,
+     "fit_neighbour": {
+      "subject": 0.08,
+      "broad_subject": 0.42,
+      "form_only": 0.04,
+      "neither": 0.46
+     },
+     "fit_head": {
+      "subject": 0.08,
+      "broad_subject": 0.36,
+      "form_only": 0.0,
+      "neither": 0.56
+     }
+    },
+    "calls_prepared": {
+     "items": 50,
+     "neighbour": 0.26,
+     "head": 0.24,
+     "same": 0.5,
+     "fit_neighbour": {
+      "subject": 0.02,
+      "broad_subject": 0.4,
+      "form_only": 0.02,
+      "neither": 0.56
+     },
+     "fit_head": {
+      "subject": 0.02,
+      "broad_subject": 0.38,
+      "form_only": 0.0,
+      "neither": 0.6
+     }
+    },
+    "calls_questions": {
+     "items": 50,
+     "neighbour": 0.4,
+     "head": 0.24,
+     "same": 0.36,
+     "fit_neighbour": {
+      "subject": 0.04,
+      "broad_subject": 0.42,
+      "form_only": 0.1,
+      "neither": 0.44
+     },
+     "fit_head": {
+      "subject": 0.02,
+      "broad_subject": 0.36,
+      "form_only": 0.0,
+      "neither": 0.62
+     }
+    },
+    "reports": {
+     "items": 50,
+     "neighbour": 0.44,
+     "head": 0.24,
+     "same": 0.32,
+     "fit_neighbour": {
+      "subject": 0.06,
+      "broad_subject": 0.4,
+      "form_only": 0.1,
+      "neither": 0.44
+     },
+     "fit_head": {
+      "subject": 0.06,
+      "broad_subject": 0.22,
+      "form_only": 0.0,
+      "neither": 0.72
+     }
+    }
+   }
+  }
+ }
+}

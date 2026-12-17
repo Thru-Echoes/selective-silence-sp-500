@@ -1,0 +1,74 @@
+{
+ "company_id": "DECK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://deckers.com/responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://deckers.com/sites/default/files/2026-04/FY26_Deckers_CCR.pdf",
+    "title": "Creating Change: FY 2026 Corporate Responsibility and Sustainability Report — newest available. ([financialfilings.com](https://financialfilings.com/filings/deckers-outdoor-corp/environmental-social-information/2026/75593116/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://deckers.com/sites/default/files/2026-04/FY25_Deckers_Creating-Change-Report_33126.pdf",
+    "title": "Creating Change: FY 2025 Corporate Responsibility and Sustainability Report. ([deckers.com](https://deckers.com/sites/default/files/2026-04/FY25_Deckers_Creating-Change-Report_33126.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://deckers.com/sites/default/files/pdf/FY24%20Deckers%20Creating%20Change%20Report.pdf",
+    "title": "Creating Change: FY 2024 Corporate Responsibility and Sustainability Report. ([deckers.com](https://deckers.com/sites/default/files/pdf/FY24%20Deckers%20Creating%20Change%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://deckers.com/sites/default/files/images/responsibility/FY23_Deckers_Creating_Change_10.30w.pdf",
+    "title": "Creating Change: FY 2023 Corporate Responsibility and Sustainability Report. ([deckers.com](https://deckers.com/sites/default/files/images/responsibility/FY23_Deckers_Creating_Change_10.30w.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://d306pr3pise04h.cloudfront.net/attachments/cop_2022/519534/original/FY22_Creating%20Change%20Report%20FINAL.pdf?1667139172=",
+    "title": "Creating Change: FY 2022 Corporate Responsibility and Sustainability Report — hosted by the UN Global Compact. ([unglobalcompact.org](https://unglobalcompact.org/participation/report/cop/active/476202))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/13831150/34837417.pdf",
+    "title": "Creating Change: FY 2021 Corporate Responsibility and Sustainability Report — hosted by Wikirate. ([wikirate-production-storage.fra1.cdn.digitaloceanspaces.com](https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/13831150/34837417.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.deckers.com/sites/default/files/images/responsibility/Deckers%202020%20Corporate%20Responsibility%20Report.pdf",
+    "title": "Creating Change: 2020 Corporate Responsibility and Sustainability Report. ([deckers.com](https://www.deckers.com/sites/default/files/images/responsibility/Deckers%202020%20Corporate%20Responsibility%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.koolaburra.com/on/demandware.static/-/Sites-KOOLABURRA-US-Library/default/dw06cbecf7/pdf/Deckers_CR_Report_2019.pdf",
+    "title": "Corporate Responsibility Report 2019 — hosted on the Koolaburra brand site. ([koolaburra.com](https://www.koolaburra.com/on/demandware.static/-/Sites-KOOLABURRA-US-Library/default/dw06cbecf7/pdf/Deckers_CR_Report_2019.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.deckers.com/sites/default/files/images/responsibility/Corporate_Responsibility_Report_2018.pdf",
+    "title": "Corporate Responsibility Report 2018. ([deckers.com](https://www.deckers.com/sites/default/files/images/responsibility/Corporate_Responsibility_Report_2018.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.deckers.com/sites/default/files/images/responsibility/Corporate_Responsibility_Report_2017.pdf",
+    "title": "Corporate Responsibility Report FY 2017. ([deckers.com](https://www.deckers.com/sites/default/files/images/responsibility/Corporate_Responsibility_Report_2017.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.deckers.com/sites/default/files/images/responsibility/Corporate%20Responsibility%20Report%202016.pdf",
+    "title": "Corporate Responsibility Report Fiscal Year 2016. No separate FY 2015 report was found; Deckers identifies its preceding report as having been released in 2014. ([deckers.com](https://www.deckers.com/sites/default/files/images/responsibility/Corporate%20Responsibility%20Report%202016.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 61843,
+  "output_tokens": 2384,
+  "web_search_calls": 7
+ },
+ "seconds": 48.2,
+ "error": "",
+ "at": "2026-11-19T06:19:26+00:00"
+}

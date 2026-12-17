@@ -1,0 +1,45 @@
+{
+ "company_id": "LH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.labcorp.com/corporate-governance",
+   "https://www.labcorp.com/about/our-impact/esg"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.labcorp.com/content/dam/labcorp/files/about/2001700-0326-1_BRO_Corporate%20responsibility%20report%202025_FINAL.pdf",
+    "title": "2025 Corporate Responsibility Report — newest available ([labcorp.gcs-web.com](https://labcorp.gcs-web.com/news-releases/news-release-details/labcorp-publishes-2025-corporate-responsibility-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.labcorp.com/content/dam/labcorp/files/about/1329701_Labcorp_CRR_2024_041625_Final.pdf",
+    "title": "2024 Corporate Responsibility Report ([labcorp.com](https://www.labcorp.com/content/dam/labcorp/files/about/1329701_Labcorp_CRR_2024_041625_Final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.labcorp.com/content/dam/labcorp/files/about/Labcorp_Corporate_Responsibility_Report_2023_Final%202_9.pdf",
+    "title": "2023 Corporate Responsibility Report ([labcorp.com](https://www.labcorp.com/content/dam/labcorp/files/about/Labcorp_Corporate_Responsibility_Report_2023_Final%202_9.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://ir.labcorp.com/static-files/bf3a9aa6-c28e-49c1-8e29-893703174a16",
+    "title": "2022 Corporate Responsibility Report ([ir.labcorp.com](https://ir.labcorp.com/static-files/bf3a9aa6-c28e-49c1-8e29-893703174a16?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://ir.labcorp.com/static-files/3a704175-bfa7-40d2-ba1c-2d5f820a5d35",
+    "title": "2021 Corporate Responsibility Report ([ir.labcorp.com](https://ir.labcorp.com/static-files/3a704175-bfa7-40d2-ba1c-2d5f820a5d35?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50383,
+  "output_tokens": 1429,
+  "web_search_calls": 6
+ },
+ "seconds": 33.3,
+ "error": "",
+ "at": "2026-11-19T05:57:59+00:00"
+}

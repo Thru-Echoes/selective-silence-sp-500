@@ -1,0 +1,74 @@
+{
+ "company_id": "FCX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.fcx.com/sustainability/reports-and-documents"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.fcx.com/sites/fcx/files/documents/sustainability/2025-annual-report-on-sustainability.pdf",
+    "title": "2025 Annual Report on Sustainability ([fcx.com](https://www.fcx.com/sustainability/reports-and-documents))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.fcx.com/sites/fcx/files/documents/sustainability/2024-annual-report-on-sustainability.pdf",
+    "title": "2024 Annual Report on Sustainability ([fcx.com](https://www.fcx.com/sites/fcx/files/documents/sustainability/2024-annual-report-on-sustainability.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.fcx.com/sites/fcx/files/documents/sustainability/2023-annual-report-on-sustainability.pdf",
+    "title": "2023 Annual Report on Sustainability"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.fcx.com/sites/fcx/files/documents/sustainability/2022-annual-report-on-sustainability.pdf",
+    "title": "2022 Annual Report on Sustainability"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.fcx.com/sites/fcx/files/documents/sustainability/2021-annual-report-on-sustainability.pdf",
+    "title": "2021 Annual Report on Sustainability"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.fcx.com/sites/fcx/files/documents/sustainability/2020-annual-report-on-sustainability.pdf",
+    "title": "2020 Annual Report on Sustainability"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.fcx.com/sites/fcx/files/documents/sustainability/2019-annual-report-on-sustainability.pdf",
+    "title": "2019 Annual Report on Sustainability ([fcx.com](https://www.fcx.com/sites/fcx/files/documents/sustainability/2019-annual-report-on-sustainability.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.fcx.com/sites/fcx/files/documents/sustainability/wtsd_2018.pdf",
+    "title": "2018 Working Toward Sustainable Development Report ([fcx.com](https://www.fcx.com/sites/fcx/files/documents/sustainability/wtsd_2018.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.fcx.com/sites/fcx/files/documents/sustainability/wtsd_2017.pdf",
+    "title": "2017 Working Toward Sustainable Development Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.fcx.com/sites/fcx/files/documents/sustainability/wtsd_2016.pdf",
+    "title": "2016 Working Toward Sustainable Development Report ([fcx.com](https://www.fcx.com/sites/fcx/files/documents/sustainability/wtsd_2016.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.fcx.com/sites/fcx/files/documents/sustainability/wtsd_2015.pdf",
+    "title": "2015 Working Toward Sustainable Development Report ([fcx.com](https://www.fcx.com/sites/fcx/files/documents/sustainability/wtsd_2015.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29386,
+  "output_tokens": 1595,
+  "web_search_calls": 4
+ },
+ "seconds": 29.0,
+ "error": "",
+ "at": "2026-11-19T06:10:02+00:00"
+}

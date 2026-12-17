@@ -1,0 +1,44 @@
+{
+ "company_id": "APTV",
+ "model": "gpt-6.2-sol",
+ "answer": {
+  "archive_pages": [
+   "https://www.aptiv.com/about/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://studylib.net/doc/18671719/2015-csr-report",
+    "title": "Delphi Automotive 2015 Corporate Social Responsibility Report (third-party copy)"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://downloads.aptiv.com/libraries/docs/default-source/aptiv-storage/csr-report-2016.pdf",
+    "title": "Delphi Automotive 2016 Corporate Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.aptiv.com/docs/default-source/sustainability-report/2023_aptiv_sustainability_report.pdf?sfvrsn=b2229f37_13",
+    "title": "2023 Consolidated Sustainability Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.aptiv.com/docs/default-source/sustainability-report/2024_aptiv_digital_sustainability_report.pdf?sfvrsn=eb229f37_17",
+    "title": "2024 Consolidated Sustainability Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.aptiv.com/docs/default-source/sustainability-report/2026-aptiv-digital-sustainability-report.pdf",
+    "title": "2026 Aptiv Sustainability Report: Sustainability in Action"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 79950,
+  "output_tokens": 3113,
+  "web_search_calls": 12
+ },
+ "seconds": 65.8,
+ "error": "",
+ "at": "2026-11-19T05:38:36+00:00"
+}

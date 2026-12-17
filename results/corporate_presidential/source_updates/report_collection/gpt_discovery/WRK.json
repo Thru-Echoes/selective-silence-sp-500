@@ -1,0 +1,65 @@
+{
+ "company_id": "WRK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.smurfitwestrock.com/sustainability/reporting",
+   "https://www.smurfitwestrock.com/sustainability/download-centre"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://fliphtml5.com/kuken2119snxg/Reportx/",
+    "title": "WestRock 2016 Sustainability Report: Responsibility to Results — covers July–December 2015 and FY2016; online copy, not a PDF. ([fliphtml5.com](https://fliphtml5.com/kuken2119snxg/Reportx/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/10788/2025/RNS/10788_rns_2025-11-18_eb6a5eb8-7509-45bf-94fb-76e295524545.pdf",
+    "title": "WestRock 2017–2018 Global Reporting Initiative Report — covers FY2017 and FY2018. ([cdn.financialreports.eu](https://cdn.financialreports.eu/financialreports/media/filings/10788/2025/RNS/10788_rns_2025-11-18_eb6a5eb8-7509-45bf-94fb-76e295524545.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/10788/2025/RNS/10788_rns_2025-11-18_490ea2cc-053c-4dfb-947f-89f537aea9fb.pdf",
+    "title": "WestRock 2019 GRI Report — FY2019. ([cdn.financialreports.eu](https://cdn.financialreports.eu/financialreports/media/filings/10788/2025/RNS/10788_rns_2025-11-18_490ea2cc-053c-4dfb-947f-89f537aea9fb.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/10788/2025/RNS/10788_rns_2025-11-18_49f41d0b-1e36-4aea-8213-95f575b871cf.pdf",
+    "title": "WestRock 2020 GRI Report — FY2020. ([financialfilings.com](https://financialfilings.com/filings/westrock-co/environmental-social-information/2025/74362899/))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/10788/2025/RNS/10788_rns_2025-11-18_95e5e350-9cb1-4a91-8547-f09bf347ecb5.pdf",
+    "title": "WestRock 2021 Sustainability Report — FY2021. ([cdn.financialreports.eu](https://cdn.financialreports.eu/financialreports/media/filings/10788/2025/RNS/10788_rns_2025-11-18_95e5e350-9cb1-4a91-8547-f09bf347ecb5.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://cdn.smurfitwestrock.com/docs/WestRock_Sustainability_Report_2022_pdf.pdf",
+    "title": "WestRock 2022 Sustainability Report — FY2022. ([cdn.smurfitwestrock.com](https://cdn.smurfitwestrock.com/docs/WestRock_Sustainability_Report_2022_pdf.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.smurfitwestrock.com/-/m/files/smurfit-westrock/westrock-sustainability-report-2023.pdf?rev=1b7a32f00e204b29b39818662563cfab",
+    "title": "WestRock 2023 Sustainability Report — FY2023. ([smurfitwestrock.com](https://www.smurfitwestrock.com/-/m/files/smurfit-westrock/westrock-sustainability-report-2023.pdf?rev=1b7a32f00e204b29b39818662563cfab&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.smurfitkappa.com/us/-/m/files/publications---global/sr-2024-downloads/smurfit_westrock_sustainability_report_2024.pdf?rev=-1",
+    "title": "Smurfit Westrock Sustainability Report 2024 — first report of the combined company, including applicable legacy-company progress. ([smurfitkappa.com](https://www.smurfitkappa.com/us/-/m/files/publications---global/sr-2024-downloads/smurfit_westrock_sustainability_report_2024.pdf?rev=-1&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.smurfitwestrock.com/-/m/files/publications---global/sr-2025-downloads/smurfit_westrock_sustainability_report_2025.pdf?rev=6007465af80e4591b94f6df090645845",
+    "title": "Smurfit Westrock Sustainability Report 2025 — calendar year 2025; newest available report. ([smurfitkappa.com](https://www.smurfitkappa.com/-/m/files/publications---global/sr-2025-downloads/smurfit_westrock_sustainability_report_2025.pdf?rev=6007465af80e4591b94f6df090645845&utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 62437,
+  "output_tokens": 2171,
+  "web_search_calls": 9
+ },
+ "seconds": 53.4,
+ "error": "",
+ "at": "2026-11-19T07:20:56+00:00"
+}

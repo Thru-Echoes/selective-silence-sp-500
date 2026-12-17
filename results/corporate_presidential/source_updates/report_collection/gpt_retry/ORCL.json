@@ -1,0 +1,29 @@
+{
+ "company_id": "ORCL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.oracle.com/social-impact/practices/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.oracle.com/a/ocom/docs/corporate/citizenship/oracle-corp-citizenship-report-3941904.pdf",
+    "title": "Oracle Corporate Citizenship Report — FY2016 and FY2017"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.oracle.com/a/ocom/docs/corporate/citizenship/ccr2019-report.pdf",
+    "title": "Oracle Corporate Citizenship Report — listed as 2019 in Oracle’s archive; reporting period FY2018"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55273,
+  "output_tokens": 1694,
+  "web_search_calls": 7
+ },
+ "seconds": 46.4,
+ "error": "",
+ "at": "2026-11-19T16:41:52+00:00"
+}

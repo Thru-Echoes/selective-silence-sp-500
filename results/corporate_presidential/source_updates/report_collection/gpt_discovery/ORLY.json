@@ -1,0 +1,29 @@
+{
+ "company_id": "ORLY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.oreillyauto.com/impact-report/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.oreillyauto.com/wp-content/uploads/2026/08/ORO-1778-FINAL-High-Res-260813.pdf",
+    "title": "2025 Impact Report ([corporate.oreillyauto.com](https://corporate.oreillyauto.com/impact-report/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/29885/2025/RNS/29885_rns_2025-07-25_4e857ac3-ceb6-4e2b-9c6d-cac7121a8e26.pdf",
+    "title": "2024 Impact Report ([financialfilings.com](https://financialfilings.com/filings/o-reilly-automotive-inc/environmental-social-information/2025/74216729/))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50819,
+  "output_tokens": 1327,
+  "web_search_calls": 8
+ },
+ "seconds": 33.6,
+ "error": "",
+ "at": "2026-11-19T06:43:19+00:00"
+}

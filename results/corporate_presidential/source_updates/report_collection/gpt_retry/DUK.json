@@ -1,0 +1,44 @@
+{
+ "company_id": "DUK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.duke-energy.com/esg/governance-documents/default.aspx/1000/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://p-micro.duke-energy.com/esg/-/media/pdfs/our-company/esg-archive/2017-duke-energy-sustainability-report-complete.pdf",
+    "title": "2017 Sustainability Report — PDF access could not be verified ([illumination.duke-energy.com](https://illumination.duke-energy.com/articles/by-the-numbers-a-commitment-to-sustainability))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://p-micro.duke-energy.com/esg/-/media/pdfs/our-company/esg-archive/2019-duke-energy-sustainability-report-complete.pdf",
+    "title": "2019 Sustainability Report — PDF access could not be verified ([illumination.duke-energy.com](https://illumination.duke-energy.com/articles/duke-energy-cuts-carbon-emissions-with-eye-toward-net-zero-by-2050))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://p-micro.duke-energy.com/esg/-/media/pdfs/our-company/esg/2021-esg-report-full.pdf",
+    "title": "2021 ESG Report — PDF access could not be verified ([uraniumresourcesfund.li](https://www.uraniumresourcesfund.li/ws/media-library/0cd62b8996a44d15810eebf1ff2f3208/solving-the-energy-trilemma-the-case-for-nuclear...---oktober-2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s201.q4cdn.com/583395453/files/doc_downloads/esg-key-documents/2023/06/impact-report-2022.pdf",
+    "title": "2022 Impact Report ([s201.q4cdn.com](https://s201.q4cdn.com/583395453/files/doc_downloads/esg-key-documents/2023/06/impact-report-2022.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://p-micro.duke-energy.com/impact/-/media/pdfs/our-company/esg/2023-impact-report.pdf?rev=7b7bcad8db084cd5b92b2ff123bd08c2",
+    "title": "2023 Impact Report — PDF access could not be verified ([psc.ky.gov](https://psc.ky.gov/pscecf/2024-00197/e.rolfes-adkins%40duke-energy.com/10162024074117/DEK_R_KSESDR2_101624.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 70135,
+  "output_tokens": 2589,
+  "web_search_calls": 10
+ },
+ "seconds": 58.0,
+ "error": "",
+ "at": "2026-11-19T10:19:01+00:00"
+}

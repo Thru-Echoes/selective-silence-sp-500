@@ -1,0 +1,54 @@
+{
+ "company_id": "EXR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.extraspace.com/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s205.q4cdn.com/976395199/files/doc_downloads/2026/2025-Sustainability-Report-Final.pdf",
+    "title": "2025 Sustainability Report — newest available; published June 23, 2026. ([news.extraspace.com](https://news.extraspace.com/press-releases/press-release-details/2026/Extra-Space-Storage-Releases-2025-Sustainability-Report/default.aspx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s205.q4cdn.com/976395199/files/doc_downloads/2025/06/2024-Extra-Space-Storage-Sustainability-Report-Final.pdf",
+    "title": "2024 Sustainability Report. ([s205.q4cdn.com](https://s205.q4cdn.com/976395199/files/doc_downloads/2025/06/2024-Extra-Space-Storage-Sustainability-Report-Final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s205.q4cdn.com/976395199/files/doc_downloads/2023-Sustainability-Report.pdf",
+    "title": "2023 Sustainability Report. ([s205.q4cdn.com](https://s205.q4cdn.com/976395199/files/doc_downloads/2023-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.sustainabilityreports.com/extra-space-storage/2022/sustainability-report",
+    "title": "2022 Sustainability Report — third-party download page; no company-hosted PDF found. ([sustainabilityreports.com](https://www.sustainabilityreports.com/extra-space-storage/2022/sustainability-report))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.sustainabilityreports.com/extra-space-storage/2021/sustainability-report-highlights-and-strategy",
+    "title": "2021 Sustainability Report — third-party download page for the full report; no company-hosted PDF found. ([sustainabilityreports.com](https://www.sustainabilityreports.com/extra-space-storage/2021/sustainability-report-highlights-and-strategy))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sustainabilityreports.com/extra-space-storage/2020/sustainability-report",
+    "title": "2020 Sustainability Report — third-party page listed in the archive, but the page could not be verified because it timed out. ([sustainabilityreports.com](https://www.sustainabilityreports.com/extra-space-storage))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.sustainabilityreports.com/extra-space-storage/2019/sustainability-report",
+    "title": "2019 Sustainability Report — third-party download page; no company-hosted PDF found. No qualifying reports were found for 2015–2018. ([sustainabilityreports.com](https://www.sustainabilityreports.com/extra-space-storage/2019/sustainability-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57819,
+  "output_tokens": 2336,
+  "web_search_calls": 8
+ },
+ "seconds": 48.4,
+ "error": "",
+ "at": "2026-11-19T06:05:42+00:00"
+}

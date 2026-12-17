@@ -1,0 +1,33 @@
+{
+ "schema_version": "1.0",
+ "status": "EXPLORATORY",
+ "map": "env_pres_unit_core_centred",
+ "cut": "kmeans_12 (rule_now)",
+ "folds": "five, by document, stratified by the 12 clusters (seed position 45)",
+ "vote_as_placed": {
+  "in_own_cluster": 0.9255,
+  "adjusted_rand": 0.8368326357435306,
+  "vote_sizes_by_fold": [
+   15,
+   10,
+   5,
+   15,
+   10
+  ]
+ },
+ "head": {
+  "in_own_cluster": 0.8399,
+  "adjusted_rand": 0.6706,
+  "setting": "reap_1024_256_d0.1"
+ },
+ "neighbour_position": {
+  "in_own_cluster": 0.8965,
+  "adjusted_rand": 0.7807
+ },
+ "recipe_note": "Different from Table 2.5: folds by document, cluster by a vote of nearest units. For Supplement 2.B beside the shares, not for Table 2.5.",
+ "source_record": "results/corporate_presidential/case3_rebuild/head/env_pres_unit_core_centred/heldout_k12.json",
+ "source_sha256": "6ad8b27efc55462ef70971e16ec345f66ef86d175ddd221ad6fcf55a7f1e4286",
+ "code_commit": "f5870453db2d0e306ace53a5bcf1f43a55b18a22",
+ "code_dirty": false,
+ "created_at_utc": "2026-11-25T18:54:25+00:00"
+}

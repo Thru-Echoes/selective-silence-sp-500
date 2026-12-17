@@ -1,0 +1,39 @@
+{
+ "company_id": "SRCL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://prod-gb.stericycle.com/en-gb/about-us/social-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://prod-gb.stericycle.com/content/dam/stericycle/uk/documents/UK_Stericycle-Corporate-Social-Responsibility-Report_2023.pdf",
+    "title": "2023 Corporate Social Responsibility Report — newest found; covers January 2022 through June 2023. ([prod-gb.stericycle.com](https://prod-gb.stericycle.com/content/dam/stericycle/uk/documents/UK_Stericycle-Corporate-Social-Responsibility-Report_2023.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.stericycle.com/content/dam/stericycle/global/documents/Stericycle-Corporate-Social-Responsibility-Report-Digital.pdf.coredownload.inline.pdf",
+    "title": "2022 Corporate Social Responsibility Update — covers 2021, with early-2022 developments. ([stericycle.com](https://www.stericycle.com/content/dam/stericycle/global/documents/Stericycle-Corporate-Social-Responsibility-Report-Digital.pdf.coredownload.inline.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.stericycle.com/content/dam/stericycle/global/documents/Stericycle-Corporate-Social-Responsibility-Report-2021.pdf.coredownload.inline.pdf",
+    "title": "2021 Corporate Social Responsibility Report — primarily covers 2020, with early-2021 developments. ([stericycle.com](https://www.stericycle.com/content/dam/stericycle/global/documents/Stericycle-Corporate-Social-Responsibility-Report-2021.pdf.coredownload.inline.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.stericycle.com/content/dam/stericycle/global/documents/corporate-social-responsibility-2019.pdf",
+    "title": "2019 Corporate Social Responsibility Overview — a 29-page standalone report drawing primarily on 2018 results; no formal reporting period is stated. ([stericycle.com](https://www.stericycle.com/content/dam/stericycle/global/documents/corporate-social-responsibility-2019.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 61973,
+  "output_tokens": 1963,
+  "web_search_calls": 8
+ },
+ "seconds": 42.9,
+ "error": "",
+ "at": "2026-11-19T06:00:17+00:00"
+}

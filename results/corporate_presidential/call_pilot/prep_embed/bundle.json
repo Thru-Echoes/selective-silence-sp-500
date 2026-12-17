@@ -1,0 +1,133 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "PREP",
+  "run_id": "corporate_presidential/call_pilot/prep_embed",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "05ea4030f15616caa0f26cd50a560cbae0edd18e",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "p0_registry",
+      "path": "results/corporate_presidential/call_pilot/p0_registry/registry.csv.gz",
+      "sha256": "6f8c4cac308182b41582815860c52a57b61d9d6cc39e8dd3c5d872e3a94102ae",
+      "n_rows": null
+    },
+    {
+      "role": "p0_sample",
+      "path": "results/corporate_presidential/call_pilot/p0_sample_company/sample.csv",
+      "sha256": "c6704b24df88e50896eab1d9de38dc18c6bac2e5e9cf12e3dac29f9828976fe8",
+      "n_rows": null
+    },
+    {
+      "role": "existing_reserve_split",
+      "path": "results/corporate_presidential/label_exploration/e0_reserve/split.json",
+      "sha256": "c327e692e1170ba1d5b5e92790d6d28be2d90a74ff9005f0624d91bab1b12ec4",
+      "n_rows": null
+    },
+    {
+      "role": "passage_pool",
+      "path": "results/corporate_presidential/label_discovery/d0_passage_pool/pool.jsonl.gz",
+      "sha256": "3e64e77bdf91a33ece305b92f902368996a09aee1873f68b458add4d6c6944ff",
+      "n_rows": null
+    },
+    {
+      "role": "call_text:sp500_call_turns",
+      "path": "external_datasets:zcyeee__sp500-earnings-call-turns/data/train-00001-of-00004.parquet",
+      "sha256": "69ac7096a51dd37f66213245701a4d67c52459fe7bc4d3c5c39cb0b24acbf853",
+      "n_rows": null
+    },
+    {
+      "role": "call_text:sp500_call_turns",
+      "path": "external_datasets:zcyeee__sp500-earnings-call-turns/data/train-00002-of-00004.parquet",
+      "sha256": "24701da9e3bb74a80257ebd84301e05531fa4f2fb15d37333e793fc6cec55a88",
+      "n_rows": null
+    },
+    {
+      "role": "call_text:sp500_call_turns",
+      "path": "external_datasets:zcyeee__sp500-earnings-call-turns/data/train-00003-of-00004.parquet",
+      "sha256": "c0a1107eae8150c25e5dd416fe033e7202dfc20a1ea5930cc08ec98d86c1d27b",
+      "n_rows": null
+    }
+  ],
+  "outputs": [
+    {
+      "role": "diagnostics",
+      "path": "results/corporate_presidential/call_pilot/prep_embed/diagnostics.json",
+      "sha256": "68e6df4c667d07c252cc360f8949fb2f17443a2c204faad2efa5ed846b0dbef4",
+      "n_rows": null
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/prep_embed/README.md",
+      "sha256": "a62b4116201b4c2904329e736fa717b859aeb2548d5f4c02826f26aa406abb7a",
+      "n_rows": null
+    },
+    {
+      "role": "embeddings:e5_large_v2",
+      "path": "reap_cache:call_pilot_prep/e5_large_v2/embeddings.npy",
+      "sha256": "1f1ce36dc616ef96cba102dee4f131087ed34e4f07d0bec59ddf5adb04bf0fd7",
+      "n_rows": 4490
+    },
+    {
+      "role": "embeddings:openai_3_large",
+      "path": "reap_cache:call_pilot_prep/openai_3_large/embeddings.npy",
+      "sha256": "68ab4c34a8a1b8025d01d7dbea6699d7384826c0cdf72c72c0258112653a87ac",
+      "n_rows": 4490
+    }
+  ],
+  "config": {
+    "encoders": [
+      {
+        "key": "e5_large_v2",
+        "model": "intfloat/e5-large-v2",
+        "provider": "local",
+        "revision": "f169b11e22de13617baa190a028a32f3493550b6",
+        "prefix": "query: ",
+        "max_tokens": 512,
+        "role": "candidate",
+        "note": "The AI-art case study's encoder (1,024 dimensions), with its 'query: ' prefix."
+      },
+      {
+        "key": "openai_3_large",
+        "model": "text-embedding-3-large",
+        "provider": "openai",
+        "revision": "api",
+        "prefix": "",
+        "max_tokens": 8191,
+        "role": "candidate",
+        "note": "OpenAI's largest embedding model (3,072 dimensions); rejects, never cuts, longer inputs."
+      }
+    ],
+    "k": 10,
+    "batch_size_local": 8,
+    "chunking_rule": {
+      "rule_id": "cp-chunk-v1",
+      "max_words": 250,
+      "max_paragraphs": 3,
+      "min_words": 40,
+      "heading_max_words": 8
+    },
+    "stage": 10
+  },
+  "seeds": [],
+  "models": [],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T04:35:24.691749Z",
+  "finished_at": "2026-11-20T04:35:34.968806Z"
+}

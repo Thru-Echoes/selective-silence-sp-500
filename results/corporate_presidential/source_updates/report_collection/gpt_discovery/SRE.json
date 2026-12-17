@@ -1,0 +1,69 @@
+{
+ "company_id": "SRE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.sempra.com/our-business/sustainability/resource-library"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://sempra.gcs-web.com/static-files/be15c0dd-0288-4dd4-a82d-a20909db7852",
+    "title": "2025 Corporate Sustainability Report: Momentum (latest; updated July 2026) ([sempra.gcs-web.com](https://sempra.gcs-web.com/static-files/be15c0dd-0288-4dd4-a82d-a20909db7852))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.sempra.com/sites/default/files/CSR/SEMPRA_CSR_2024_FINAL.pdf",
+    "title": "2024 Corporate Sustainability Report: Powering Potential ([sempra.com](https://www.sempra.com/sites/default/files/CSR/SEMPRA_CSR_2024_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.sempra.com/sites/default/files/csr-2023/SEMPRA-2023-CSR-FINAL.pdf",
+    "title": "2023 Corporate Sustainability Report: Ideas with Energy ([sempra.com](https://www.sempra.com/sites/default/files/csr-2023/SEMPRA-2023-CSR-FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.sempra.com/sites/default/files/resource-library/reports/2021/sempra_sustainability-report_2021_5.18.22.pdf",
+    "title": "2021 Corporate Sustainability Report: Advancing a Better Future for All ([sempra.com](https://www.sempra.com/sites/default/files/resource-library/reports/2021/sempra_sustainability-report_2021_5.18.22.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sempra.com/sites/default/files/resource-library/reports/2020/Sempra_2020_Corporate-Sustainability-Report.pdf",
+    "title": "2020 Corporate Sustainability Report: Innovation, Sustainability and Leadership ([sempra.com](https://www.sempra.com/sites/default/files/resource-library/reports/2020/Sempra_2020_Corporate-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.sempra.com/sites/default/files/content/files/node-media-document/2019/2019-sempra-corporate-sustainability-report.pdf",
+    "title": "2019 Corporate Sustainability Report: Shaping the Future ([sempra.com](https://www.sempra.com/sites/default/files/content/files/node-media-document/2019/2019-sempra-corporate-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sempra.com/sites/default/files/content/files/node-page/file-list/2019/2018-corporate-sustainability-report-sempra.pdf",
+    "title": "2018 Corporate Sustainability Report: Delivering Energy with Purpose ([sempra.com](https://www.sempra.com/sites/default/files/content/files/node-page/file-list/2019/2018-corporate-sustainability-report-sempra.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sempra.com/sites/default/files/content/files/node-page/file-list/2018/2017-corporate-sustainability-report-sempra.pdf",
+    "title": "2017 Corporate Sustainability Report ([sempra.com](https://www.sempra.com/sites/default/files/content/files/node-page/file-list/2018/2017-corporate-sustainability-report-sempra.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sempra.com/sites/default/files/2017-09/2016-corporate-responsibility-report-sempra.pdf",
+    "title": "2016 Corporate Responsibility Report: Sustainable Growth ([sempra.com](https://www.sempra.com/sites/default/files/2017-09/2016-corporate-responsibility-report-sempra.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sempra.com/sites/default/files/2017-09/corporate-responsability-report-2015-sempra.pdf",
+    "title": "2015 Corporate Responsibility Report ([sempra.com](https://www.sempra.com/sites/default/files/2017-09/corporate-responsability-report-2015-sempra.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54400,
+  "output_tokens": 1866,
+  "web_search_calls": 6
+ },
+ "seconds": 41.4,
+ "error": "",
+ "at": "2026-11-19T06:10:10+00:00"
+}

@@ -1,0 +1,80 @@
+{
+ "schema_version": "1.0",
+ "name": "speech",
+ "vote_size": 10,
+ "leave_one_document_out_ari_by_vote_size": {
+  "5": 0.9200587288113663,
+  "10": 0.9348300860955083,
+  "15": 0.9335286356489377,
+  "25": 0.9333467686185796
+ },
+ "similarity_cutoff": 0.8442,
+ "min_vote_share": 0.5,
+ "by_group": {
+  "calls_answers": {
+   "passages": 11208,
+   "placed": 9705,
+   "unplaced_no_close_match": 275,
+   "unplaced_split_vote": 1228
+  },
+  "calls_prepared": {
+   "passages": 9719,
+   "placed": 9559,
+   "unplaced_no_close_match": 8,
+   "unplaced_split_vote": 152
+  },
+  "calls_questions": {
+   "passages": 5472,
+   "placed": 5198,
+   "unplaced_no_close_match": 98,
+   "unplaced_split_vote": 176
+  },
+  "pres_speech": {
+   "passages": 2270,
+   "placed": 2234,
+   "unplaced_no_close_match": 23,
+   "unplaced_split_vote": 13
+  }
+ },
+ "placed_by_cluster": {
+  "0": {
+   "calls_prepared": 9184,
+   "calls_answers": 445,
+   "calls_questions": 10,
+   "pres_speech": 3
+  },
+  "1": {
+   "calls_answers": 5269,
+   "calls_prepared": 235,
+   "calls_questions": 95,
+   "pres_speech": 4
+  },
+  "2": {
+   "pres_speech": 2214,
+   "calls_answers": 33,
+   "calls_prepared": 5,
+   "calls_questions": 1
+  },
+  "3": {
+   "calls_questions": 4989,
+   "calls_answers": 187,
+   "calls_prepared": 15,
+   "pres_speech": 3
+  },
+  "4": {
+   "calls_answers": 3771,
+   "calls_prepared": 120,
+   "calls_questions": 103,
+   "pres_speech": 10
+  }
+ },
+ "embedding": {
+  "encoder": "intfloat/e5-large-v2",
+  "revision": "f169b11e22de13617baa190a028a32f3493550b6",
+  "prefix": "query: ",
+  "cached": 28669,
+  "encoded": 0
+ },
+ "built_at_utc": "2026-11-22T00:04:57+00:00",
+ "code_commit": "0a64e9bb3e140ca9ae34b3beb99356f36554a008"
+}

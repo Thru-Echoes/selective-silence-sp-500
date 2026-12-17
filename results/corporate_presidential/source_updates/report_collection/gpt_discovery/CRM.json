@@ -1,0 +1,64 @@
+{
+ "company_id": "CRM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.salesforce.com/company/impact/reports-policies/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/white-papers/salesforce-fy26-stakeholder-impact-report.pdf",
+    "title": "FY26 Stakeholder Impact Report — newest available; February 1, 2025–January 31, 2026"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/white-papers/salesforce-fy25-stakeholder-impact-report.pdf?bc=OTH",
+    "title": "FY25 Stakeholder Impact Report — February 1, 2024–January 31, 2025"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/white-papers/salesforce-fy24-stakeholder-impact-report.pdf?bc=OTH",
+    "title": "FY24 Stakeholder Impact Report — February 1, 2023–January 31, 2024"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.salesforce.com/content/dam/web/en_us/www/documents/white-papers/FY20-stakeholder-impact-report.pdf",
+    "title": "FY20 Stakeholder Impact Report — February 1, 2019–January 31, 2020"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.salesforce.com/content/dam/web/en_us/www/documents/reports/sustainability-FY19-stakeholder-impact-report.pdf",
+    "title": "FY19 Stakeholder Impact Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.salesforce.com/content/dam/web/en_us/www/documents/reports/sustainability-FY18-stakeholder-impact-report.pdf",
+    "title": "FY18 Stakeholder Impact Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.salesforce.com/content/dam/web/en_us/www/documents/datasheets/sfdc-fy17-stakeholder-impact.pdf",
+    "title": "FY17 Stakeholder Impact Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.salesforce.com/content/dam/web/en_us/www/assets/pdf/datasheets/sustainability-report-fy1516.pdf",
+    "title": "FY15–FY16 Sustainability Report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.salesforce.com/content/dam/web/en_us/www/assets/pdf/datasheets/sustainability-report-fy1516.pdf",
+    "title": "FY15–FY16 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 56054,
+  "output_tokens": 2310,
+  "web_search_calls": 8
+ },
+ "seconds": 49.1,
+ "error": "",
+ "at": "2026-11-19T05:57:30+00:00"
+}

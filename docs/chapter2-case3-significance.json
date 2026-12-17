@@ -1,0 +1,4657 @@
+{
+  "schema_version": 2,
+  "case_study": "US presidents and S&P 500 companies",
+  "chapter_version": "version 26 of 8 December 2026",
+  "chapter_file": "dissertation project, chapters/02-reap/draft/chapter2-draft-2026-12-08-v26.docx",
+  "chapter_sha256": "9243543509da43d3545fa9fd1e2463233dd972771834aa70bb92cdd693e75afe",
+  "read_on": "2026-12-08",
+  "in_short": "The chapter's story stands and no number in it changes. Two sets of results bear on version 26. The tables by source, presidential term and sector are already in the chapter. The comparison of the sampling word lists with the terms other studies use corrects one sentence of the supplement and makes the chapter's claims stronger and wider. The fall on earnings calls appears with other studies' own terms and no model. In their reports companies kept the subject and changed its words, while aloud they said half as much in any words. Counts of words misled in both directions, which adds a second dimension to the chapter's thesis: what a study finds depends on the record it reads and on whether it counts words or statements. On the map, presidents' speech and writing differ in subject and moved together, while companies' calls and reports share their subjects and moved apart.",
+  "rule_for_changes": "The author's rule: proposed wording states each claim as strongly and as widely as its numbers carry it, and no change is proposed that qualifies, weakens or adds a reservation to a claim of the chapter. What a result does not show is kept with the result, so that the text never claims it.",
+  "result_sets": [
+    {
+      "id": "tables-by-source",
+      "name": "Tables by source, presidential term and sector",
+      "folder": "results/chapter2_case3_by_source",
+      "produced_on": "2026-12-07"
+    },
+    {
+      "id": "word-lists",
+      "name": "Sampling word lists compared with the terms other studies use",
+      "folder": "results/chapter2_case3_vocabulary_check",
+      "produced_on": "2026-12-08"
+    }
+  ],
+  "points": [
+    {
+      "id": "presidents-fell-silent",
+      "sections": [
+        "Abstract",
+        "3.1",
+        "Table 2.3",
+        "4"
+      ],
+      "point": "Environmental language all but left presidential speech each time the presidency passed to Trump.",
+      "quote": "its share fell from 9.3% to 1.7% after Obama and from 10.8% to 1.5% after Biden",
+      "numbers": [
+        {
+          "label": "Environmental share of presidential speech, Obama's second term",
+          "value": 9.3,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "pres_speech",
+            "term": "obama",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of presidential speech, Trump's first term",
+          "value": 1.7,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "pres_speech",
+            "term": "trump_1",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of presidential speech, Biden's term",
+          "value": 10.8,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "pres_speech",
+            "term": "biden",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of presidential speech, Trump's second term",
+          "value": 1.5,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "pres_speech",
+            "term": "trump_2",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ]
+    },
+    {
+      "id": "calls-halved",
+      "sections": [
+        "Abstract",
+        "3.1",
+        "Table 2.3",
+        "4.1"
+      ],
+      "point": "On earnings calls the environmental share rose through Biden's term and halved in Trump's second: half as much aloud.",
+      "quote": "On earnings calls the environmental share more than doubled from Obama's second term to Trump's first (0.9% to 2.0%), rose again under Biden (3.7%), and halved in Trump's second (1.9%)",
+      "numbers": [
+        {
+          "label": "Environmental share of call passages, Obama's second term",
+          "value": 0.9,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "obama",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, Trump's first term",
+          "value": 2.0,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "trump_1",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, Biden's term",
+          "value": 3.7,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "biden",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, Trump's second term",
+          "value": 1.9,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "trump_2",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ]
+    },
+    {
+      "id": "every-part-of-the-call",
+      "sections": [
+        "Abstract",
+        "3.1",
+        "Table 2.3",
+        "4.1"
+      ],
+      "point": "The fall came in every part of the call: management's prepared remarks, management's answers and analysts' questions.",
+      "quote": "The share more than halved in management's prepared remarks (9.50% to 4.30%) and in analysts' questions (1.48% to 0.56%)",
+      "numbers": [
+        {
+          "label": "Environmental share of prepared remarks, Biden's term",
+          "value": 9.5,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_section_term.csv",
+          "where": {
+            "section": "calls_prepared",
+            "term": "biden",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of prepared remarks, Trump's second term",
+          "value": 4.3,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_section_term.csv",
+          "where": {
+            "section": "calls_prepared",
+            "term": "trump_2",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of analysts' questions, Biden's term",
+          "value": 1.48,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_section_term.csv",
+          "where": {
+            "section": "calls_questions",
+            "term": "biden",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of analysts' questions, Trump's second term",
+          "value": 0.56,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_section_term.csv",
+          "where": {
+            "section": "calls_questions",
+            "term": "trump_2",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ]
+    },
+    {
+      "id": "reports-held",
+      "sections": [
+        "Abstract",
+        "3.1",
+        "Table 2.3",
+        "4.1",
+        "5"
+      ],
+      "point": "Sustainability reports said no less about the environment, and more about climate with each term.",
+      "quote": "Sustainability reports said no less (47.9%, then 49.9%), and more about climate with each term (17.1%, 20.6%, 27.7%, 29.1%)",
+      "numbers": [
+        {
+          "label": "Environmental share of report passages, Biden's term",
+          "value": 47.9,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "reports",
+            "term": "biden",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of report passages, Trump's second term",
+          "value": 49.9,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "reports",
+            "term": "trump_2",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Climate share of report passages, Obama's second term",
+          "value": 17.1,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "reports",
+            "term": "obama",
+            "measure": "sub_climate"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Climate share of report passages, Trump's first term",
+          "value": 20.6,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "reports",
+            "term": "trump_1",
+            "measure": "sub_climate"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Climate share of report passages, Biden's term",
+          "value": 27.7,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "reports",
+            "term": "biden",
+            "measure": "sub_climate"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Climate share of report passages, Trump's second term",
+          "value": 29.1,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "reports",
+            "term": "trump_2",
+            "measure": "sub_climate"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ]
+    },
+    {
+      "id": "selective-silence",
+      "sections": [
+        "Title",
+        "Abstract",
+        "4",
+        "5"
+      ],
+      "point": "Companies' silence was selective, by record, by presidential term and by subject, so a study of sustainability reports alone would have found no silence.",
+      "quote": "Companies' silence was therefore selective: by record, by presidential term, and by subject.",
+      "numbers": []
+    },
+    {
+      "id": "what-left-the-calls",
+      "sections": [
+        "Abstract",
+        "3.4",
+        "4.1",
+        "Table 2.D1",
+        "Table 2.D2"
+      ],
+      "point": "On the presidential map, about half of the fall on calls was language about climate change as a global problem, while reports gave regulatory language a growing share.",
+      "quote": "passages assigned to the cluster on climate change as a global problem accounted for 0.9 points of the 1.8-point fall in the environmental share of earnings calls",
+      "numbers": [
+        {
+          "label": "Global-climate cluster, share of projected call passages, Biden's term",
+          "value": 48.1,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_term.csv",
+          "where": {
+            "source": "calls",
+            "term": "biden",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of projected call passages, Trump's second term",
+          "value": 30.0,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_term.csv",
+          "where": {
+            "source": "calls",
+            "term": "trump_2",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, share of projected report passages, Biden's term",
+          "value": 19.6,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_term.csv",
+          "where": {
+            "source": "reports",
+            "term": "biden",
+            "cluster": "5"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, share of projected report passages, Trump's second term",
+          "value": 24.1,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_term.csv",
+          "where": {
+            "source": "reports",
+            "term": "trump_2",
+            "cluster": "5"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ]
+    },
+    {
+      "id": "company-shares-against-presidents",
+      "sections": [
+        "3.3",
+        "Table 2.4",
+        "4.1"
+      ],
+      "point": "Measured against the presidents, both company sources gave more of their environmental language to clean-energy investment and to climate change as a global problem, and regulatory language separated the two sources.",
+      "quote": "Both sources gave more of their environmental language than the presidents did to clean-energy investment and to climate change as a global problem, and regulatory language separated the two sources.",
+      "numbers": [
+        {
+          "label": "Clean-energy cluster, share of projected call passages",
+          "value": 24.2,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source.csv",
+          "where": {
+            "source": "calls",
+            "cluster": "0"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Clean-energy cluster, share of projected report passages",
+          "value": 22.4,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source.csv",
+          "where": {
+            "source": "reports",
+            "cluster": "0"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of projected call passages",
+          "value": 37.4,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source.csv",
+          "where": {
+            "source": "calls",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of projected report passages",
+          "value": 25.4,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source.csv",
+          "where": {
+            "source": "reports",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, share of projected call passages",
+          "value": 7.0,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source.csv",
+          "where": {
+            "source": "calls",
+            "cluster": "5"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, share of projected report passages",
+          "value": 19.0,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source.csv",
+          "where": {
+            "source": "reports",
+            "cluster": "5"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Clean-energy cluster, share of presidential units",
+          "value": 16.1,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/reference_units_by_text_type.csv",
+          "where": {
+            "text_type": "all",
+            "cluster": "0"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of presidential units",
+          "value": 22.9,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/reference_units_by_text_type.csv",
+          "where": {
+            "text_type": "all",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, share of presidential units",
+          "value": 14.0,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/reference_units_by_text_type.csv",
+          "where": {
+            "text_type": "all",
+            "cluster": "5"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ]
+    },
+    {
+      "id": "two-steps-by-year",
+      "sections": [
+        "Abstract",
+        "3.1",
+        "Figure 2.2",
+        "4.1"
+      ],
+      "point": "By year, the fall on calls came in two steps: after 2021, and in 2025.",
+      "quote": "The fall came in two steps: from 5.3% in 2021 to about 3% from 2022 to 2024, and then to 1.9% in 2025.",
+      "numbers": [
+        {
+          "label": "Environmental share of call passages, 2021",
+          "value": 5.3,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_year.csv",
+          "where": {
+            "part": "calls",
+            "year": "2021",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, 2024",
+          "value": 2.9,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_year.csv",
+          "where": {
+            "part": "calls",
+            "year": "2024",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, 2025",
+          "value": 1.9,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_year.csv",
+          "where": {
+            "part": "calls",
+            "year": "2025",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ]
+    },
+    {
+      "id": "sector-groups",
+      "sections": [
+        "3.1",
+        "Table 2.D3"
+      ],
+      "point": "In both sector groups the environmental share of calls rose through Biden's term and then fell.",
+      "quote": "In both groups of companies the environmental share of earnings calls rose through Biden's term and then fell, by about half in the first group and by more than half in the second.",
+      "numbers": []
+    },
+    {
+      "id": "report-dates",
+      "sections": [
+        "2.1",
+        "3.1",
+        "4.1"
+      ],
+      "point": "A report belongs to the term of the year it covers, and the shares of reports hold when reports are grouped by the date their files were made.",
+      "quote": "With each report assigned to the term of its file date, the environmental shares were 43.1%, 42.9%, 46.8%, and 50.2% over the four terms, so the result holds when reports are grouped by the date their files were made.",
+      "numbers": []
+    },
+    {
+      "id": "stable-on-refit",
+      "sections": [
+        "Abstract",
+        "3.5",
+        "Table 2.5",
+        "5"
+      ],
+      "point": "Refitting the map changed each cluster's share of company passages by at most 2 percentage points.",
+      "quote": "the largest change of a cluster's share between the reported map and a refit map was 1.54 percentage points for earnings calls and 1.79 for sustainability reports",
+      "numbers": []
+    },
+    {
+      "id": "single-record-studies",
+      "sections": [
+        "1",
+        "4.1"
+      ],
+      "point": "Studies of one record since the 2024 election each found part of the pattern, and none put what the same companies said aloud beside what they wrote.",
+      "quote": "Bochkay et al. (2026) reported a shift from politically loaded terms to neutral terms in 10-K filings. We counted whether a passage made an environmental statement, not whether it used a particular term, and the share fell in every part of the call.",
+      "numbers": []
+    },
+    {
+      "id": "calls-only-measure",
+      "sections": [
+        "4.1"
+      ],
+      "point": "A climate measure built from earnings calls alone would record the retreat on calls and miss what reports did.",
+      "quote": "A measure of corporate attention to climate that is built from earnings calls alone, as the exposure measure of Sautner et al. (2023) is, would record the retreat and miss the rise.",
+      "numbers": [
+        {
+          "label": "Climate share of call passages, Biden's term",
+          "value": 2.34,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "biden",
+            "measure": "sub_climate"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Climate share of call passages, Trump's second term",
+          "value": 0.97,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "trump_2",
+            "measure": "sub_climate"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ]
+    },
+    {
+      "id": "keywords-in-filings",
+      "sections": [
+        "1",
+        "4.1"
+      ],
+      "point": "The chapter cites an unchanged count of environmental keywords in 10-K filings beside its own finding that the written record held.",
+      "quote": "Environmental keywords in 10-K filings did not change significantly from 2024 to 2025 (Artiga González et al. 2025).",
+      "numbers": []
+    },
+    {
+      "id": "sampling-of-passages",
+      "sections": [
+        "2.1",
+        "Supplement 2.A"
+      ],
+      "point": "The shares come from a weighted probability sample of 83,402 passages, in which word lists decided how often a passage was sampled.",
+      "quote": "A passage was identified by a vocabulary list when any of four lists found it.",
+      "numbers": []
+    },
+    {
+      "id": "reference-map",
+      "sections": [
+        "2.3",
+        "3.2",
+        "3.3",
+        "Table 2.4"
+      ],
+      "point": "The reference map is built from 2,174 presidential units, and 1,365 call passages and 9,853 report passages are projected onto it.",
+      "quote": "We built the reference map from 2,174 presidential reference units.",
+      "numbers": [
+        {
+          "label": "Presidential units of the reference map",
+          "value": 2174.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/presidential_reference_units_by_how_found.csv",
+          "where": {},
+          "column": "units",
+          "scale": 1.0,
+          "rows": "sum"
+        },
+        {
+          "label": "Projected call passages",
+          "value": 1365.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/eligible_company_passages_by_how_found.csv",
+          "where": {
+            "source": "calls"
+          },
+          "column": "projected",
+          "scale": 1.0,
+          "rows": "sum"
+        },
+        {
+          "label": "Projected report passages",
+          "value": 9853.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/eligible_company_passages_by_how_found.csv",
+          "where": {
+            "source": "reports"
+          },
+          "column": "projected",
+          "scale": 1.0,
+          "rows": "sum"
+        }
+      ]
+    },
+    {
+      "id": "coding-by-a-model",
+      "sections": [
+        "2.1",
+        "3.1",
+        "Supplement 2.A"
+      ],
+      "point": "A language model coded each sampled passage against a written codebook, and a second model and an expert checked the selection.",
+      "quote": "The two models that selected environmental passages agreed on environmental status for 98.3% of the 2,000 passages that both read, with a kappa of 0.95",
+      "numbers": []
+    }
+  ],
+  "links": [
+    {
+      "id": "cluster-table-by-source",
+      "result_set": "tables-by-source",
+      "points": [
+        "company-shares-against-presidents",
+        "reference-map"
+      ],
+      "result": "Each cluster's share of the 1,365 projected call passages and of the 9,853 projected report passages, with a 95% interval from resampling whole companies (181 companies for calls, 372 for reports), beside its share of the 2,174 presidential units.",
+      "numbers": [
+        {
+          "label": "Projected call passages",
+          "value": 1365.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source.csv",
+          "where": {
+            "source": "calls",
+            "cluster": "0"
+          },
+          "column": "passages_of_source",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Projected report passages",
+          "value": 9853.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source.csv",
+          "where": {
+            "source": "reports",
+            "cluster": "0"
+          },
+          "column": "passages_of_source",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Companies with projected call passages",
+          "value": 181.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source.csv",
+          "where": {
+            "source": "calls",
+            "cluster": "0"
+          },
+          "column": "companies_of_source",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Companies with projected report passages",
+          "value": 372.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source.csv",
+          "where": {
+            "source": "reports",
+            "cluster": "0"
+          },
+          "column": "companies_of_source",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Presidential units",
+          "value": 2174.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_by_source/reference_units_by_text_type.csv",
+          "where": {
+            "text_type": "all",
+            "cluster": "0"
+          },
+          "column": "units_of_text_type",
+          "scale": 1.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "supports",
+      "implication": "This is the table behind Table 2.4. Version 26 gives each company source its own column and interval, as the review of the chapter asked.",
+      "changes": [],
+      "priority": null,
+      "status": "applied",
+      "does_not_show": []
+    },
+    {
+      "id": "regulatory-language-is-written",
+      "result_set": "tables-by-source",
+      "points": [
+        "company-shares-against-presidents"
+      ],
+      "result": "Executive-order and regulatory language holds 42.1% of the presidents' written units and 0.2% of their units of speech: 301 of the cluster's 304 presidential units are written documents. It holds 19.0% of projected report passages and 7.0% of projected call passages, against 14.0% of all presidential units. In both actors the written record carries it.",
+      "numbers": [
+        {
+          "label": "Regulatory cluster, share of presidential written units",
+          "value": 42.1,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "presidential text of the same kind",
+            "cluster": "5"
+          },
+          "column": "benchmark_share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, share of presidential units of speech",
+          "value": 0.2,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "calls",
+            "benchmark": "presidential text of the same kind",
+            "cluster": "5"
+          },
+          "column": "benchmark_share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, share of projected report passages",
+          "value": 19.0,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "all presidential units",
+            "cluster": "5"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, share of projected call passages",
+          "value": 7.0,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "calls",
+            "benchmark": "all presidential units",
+            "cluster": "5"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, share of all presidential units",
+          "value": 14.0,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "all presidential units",
+            "cluster": "5"
+          },
+          "column": "benchmark_share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, presidential written units",
+          "value": 301.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_by_source/reference_units_by_text_type.csv",
+          "where": {
+            "text_type": "written",
+            "cluster": "5"
+          },
+          "column": "units",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, presidential units",
+          "value": 304.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_by_source/reference_units_by_text_type.csv",
+          "where": {
+            "text_type": "all",
+            "cluster": "5"
+          },
+          "column": "units",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports minus presidential written documents",
+          "value": -23.1,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "presidential text of the same kind",
+            "cluster": "5"
+          },
+          "column": "difference",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports minus all presidential units",
+          "value": 5.0,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "all presidential units",
+            "cluster": "5"
+          },
+          "column": "difference",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same, presidential share resampled, lower bound",
+          "value": 2.0,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "all presidential units",
+            "cluster": "5"
+          },
+          "column": "difference_low",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same, presidential share resampled, upper bound",
+          "value": 8.0,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "all presidential units",
+            "cluster": "5"
+          },
+          "column": "difference_high",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same, without the allowance for the share of documents sampled, lower bound",
+          "value": -0.1,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "all presidential units",
+            "cluster": "5"
+          },
+          "column": "difference_low_without_factor",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same, without the allowance, upper bound",
+          "value": 9.8,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "all presidential units",
+            "cluster": "5"
+          },
+          "column": "difference_high_without_factor",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same, with weights and widening, lower bound",
+          "value": -0.8,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "all presidential units",
+            "cluster": "5"
+          },
+          "column": "weighted_difference_low_all_at_once",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same, with weights and widening, upper bound",
+          "value": 8.6,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "all presidential units",
+            "cluster": "5"
+          },
+          "column": "weighted_difference_high_all_at_once",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "extends",
+      "implication": "The chapter can state the finding at its full width: regulatory language is a language of writing for presidents and for companies alike. The proposed sentence gives both pairs of shares, which says more than the count of units it replaces.",
+      "changes": [
+        {
+          "section": "3.3, paragraph 'Earnings calls and sustainability reports'",
+          "action": "replace",
+          "find": "Of the 304 presidential units in that cluster, 301 are written documents",
+          "wording": "Regulatory language belongs to the written record of both presidents and companies: the cluster holds 42.1% of the presidents' written units and 0.2% of their units of speech, and 19.0% of companies' report passages against 7.0% of their call passages."
+        }
+      ],
+      "priority": "recommended",
+      "status": "proposed",
+      "does_not_show": [
+        "That reports give the cluster more than the presidents' written documents do: reports are above the presidents' text as a whole (14.0%) and 23.1 points below the presidents' written documents (42.1%).",
+        "A reports' excess over all presidential units that is firm under every version of the comparison: with the presidential share resampled as well, the excess of 5.0 points has an interval of 2.0 to 8.0, of -0.1 to 9.8 without the allowance for the share of presidential documents sampled, and of -0.8 to 8.6 with weights and widening added."
+      ]
+    },
+    {
+      "id": "presidential-share-treated-as-fixed",
+      "result_set": "tables-by-source",
+      "points": [
+        "company-shares-against-presidents"
+      ],
+      "result": "The intervals of the cluster table resample companies and treat the presidential share as fixed. Clean-energy investment in reports (22.4%) is above the presidential share under every version of the comparison, against all presidential units (16.1%) and against presidential written documents (10.2%); on calls (24.2%) it is above the share of all presidential units under every version. Climate change as a global problem on calls (37.4%) is above the share of all presidential units (22.9%) under every version.",
+      "numbers": [
+        {
+          "label": "Clean-energy cluster, share of projected report passages",
+          "value": 22.4,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "all presidential units",
+            "cluster": "0"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Clean-energy cluster, share of all presidential units",
+          "value": 16.1,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "all presidential units",
+            "cluster": "0"
+          },
+          "column": "benchmark_share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Clean-energy cluster, share of presidential written units",
+          "value": 10.2,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "presidential text of the same kind",
+            "cluster": "0"
+          },
+          "column": "benchmark_share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Clean-energy cluster, share of projected call passages",
+          "value": 24.2,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "calls",
+            "benchmark": "all presidential units",
+            "cluster": "0"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of projected call passages",
+          "value": 37.4,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "calls",
+            "benchmark": "all presidential units",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of all presidential units",
+          "value": 22.9,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "calls",
+            "benchmark": "all presidential units",
+            "cluster": "2"
+          },
+          "column": "benchmark_share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of projected report passages",
+          "value": 25.4,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "all presidential units",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports minus all presidential units, global-climate cluster",
+          "value": 2.6,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "all presidential units",
+            "cluster": "2"
+          },
+          "column": "difference",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same, presidential share resampled, lower bound",
+          "value": -0.1,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "all presidential units",
+            "cluster": "2"
+          },
+          "column": "difference_low",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same, presidential share resampled, upper bound",
+          "value": 5.2,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/readings_by_check.csv",
+          "where": {
+            "source": "reports",
+            "benchmark": "all presidential units",
+            "cluster": "2"
+          },
+          "column": "difference_high",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "qualifies",
+      "implication": "The chapter's statements about clean-energy investment, and about climate change as a global problem on calls, hold under every version of the comparison. Section 3.3 states the rule it reads by (an interval that excludes the presidential percentage), so nothing in the text follows from this.",
+      "changes": [],
+      "priority": null,
+      "status": "no change",
+      "does_not_show": [
+        "That reports gave climate change as a global problem more than the presidents did once the presidential share is resampled as well: reports give it 25.4%, the difference is 2.6 points, and its interval is -0.1 to 5.2."
+      ]
+    },
+    {
+      "id": "company-records-share-their-subjects",
+      "result_set": "tables-by-source",
+      "points": [
+        "company-shares-against-presidents",
+        "selective-silence",
+        "presidents-fell-silent"
+      ],
+      "result": "Over the 12 clusters, the distributions of calls and reports differ by a total variation distance of 0.196, against 0.775 between presidential speech and presidential written documents. Calls sit 0.178 from presidential speech and 0.722 from presidential written documents; reports sit 0.267 from presidential speech and 0.543 from presidential written documents.",
+      "numbers": [
+        {
+          "label": "Total variation distance, earnings calls and sustainability reports",
+          "value": 0.196,
+          "decimals": 3,
+          "unit": "number",
+          "file": "results/chapter2_case3_by_source/total_variation_between_sources.csv",
+          "where": {
+            "a": "Earnings calls",
+            "b": "Sustainability reports"
+          },
+          "column": "total_variation",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Total variation distance, presidential speech and presidential written documents",
+          "value": 0.775,
+          "decimals": 3,
+          "unit": "number",
+          "file": "results/chapter2_case3_by_source/total_variation_between_sources.csv",
+          "where": {
+            "a": "Presidential speech",
+            "b": "Presidential written documents"
+          },
+          "column": "total_variation",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Total variation distance, earnings calls and presidential speech",
+          "value": 0.178,
+          "decimals": 3,
+          "unit": "number",
+          "file": "results/chapter2_case3_by_source/total_variation_between_sources.csv",
+          "where": {
+            "a": "Earnings calls",
+            "b": "Presidential speech"
+          },
+          "column": "total_variation",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Total variation distance, earnings calls and presidential written documents",
+          "value": 0.722,
+          "decimals": 3,
+          "unit": "number",
+          "file": "results/chapter2_case3_by_source/total_variation_between_sources.csv",
+          "where": {
+            "a": "Earnings calls",
+            "b": "Presidential written documents"
+          },
+          "column": "total_variation",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Total variation distance, sustainability reports and presidential speech",
+          "value": 0.267,
+          "decimals": 3,
+          "unit": "number",
+          "file": "results/chapter2_case3_by_source/total_variation_between_sources.csv",
+          "where": {
+            "a": "Sustainability reports",
+            "b": "Presidential speech"
+          },
+          "column": "total_variation",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Total variation distance, sustainability reports and presidential written documents",
+          "value": 0.543,
+          "decimals": 3,
+          "unit": "number",
+          "file": "results/chapter2_case3_by_source/total_variation_between_sources.csv",
+          "where": {
+            "a": "Sustainability reports",
+            "b": "Presidential written documents"
+          },
+          "column": "total_variation",
+          "scale": 1.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "extends",
+      "implication": "This gives the chapter a second finding about speech and writing, the reverse of the first: for presidents the two records differ in subject and move together in amount; for companies they share their subjects and move apart.",
+      "changes": [
+        {
+          "section": "4.1, third paragraph",
+          "action": "insert after",
+          "find": "The split between speech and writing is therefore a finding about companies.",
+          "wording": "On the map the two actors mirror each other. The presidents' speech and writing differ in their subjects (a total variation distance of 0.775 between their distributions over the 12 clusters) and moved together in amount. Companies' calls and reports share their subjects (0.196) and moved apart in amount. Both company records sit closer to presidential speech (0.178 for calls and 0.267 for reports) than to presidential writing (0.722 and 0.543): companies write about the subjects that presidents speak about, not the ones that presidents sign."
+        }
+      ],
+      "priority": "recommended",
+      "status": "proposed",
+      "does_not_show": [
+        "Likeness of wording: the distances compare distributions over these 12 clusters of the projected passages, counted without weights."
+      ]
+    },
+    {
+      "id": "changes-hold-under-every-check",
+      "result_set": "tables-by-source",
+      "points": [
+        "what-left-the-calls"
+      ],
+      "result": "From Biden's term to Trump's second, the share of projected call passages in the cluster on climate change as a global problem fell by 18.1 points (9.8 to 27.0). It fell by 18.5 points (10.0 to 28.5) with sampling weights, by 17.7 points (7.7 to 27.7) among the 67 companies with projected call passages in both terms, in each part of the call (prepared remarks 47.0% to 31.3%, management's answers 47.3% to 29.6%, analysts' questions 56.2% to 21.1%), and without the screening step (45.8% to 30.1%). The regulatory cluster's share of projected report passages rose by 4.5 points (2.0 to 7.0): by 5.0 points (2.6 to 7.5) with sampling weights, by 5.1 points (2.6 to 7.5) among the 254 companies with projected report passages in both terms, and from 23.3% to 26.3% without the screening step.",
+      "numbers": [
+        {
+          "label": "Calls, global-climate cluster, change in share of projected passages",
+          "value": -18.1,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms.csv",
+          "where": {
+            "source": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "2"
+          },
+          "column": "change",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Calls, global-climate cluster, change in share of projected passages, lower bound",
+          "value": -27.0,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms.csv",
+          "where": {
+            "source": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "2"
+          },
+          "column": "change_low",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Calls, global-climate cluster, change in share of projected passages, upper bound",
+          "value": -9.8,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms.csv",
+          "where": {
+            "source": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "2"
+          },
+          "column": "change_high",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same with sampling weights",
+          "value": -18.5,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms_weighted.csv",
+          "where": {
+            "source": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "2"
+          },
+          "column": "change",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same with sampling weights, lower bound",
+          "value": -28.5,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms_weighted.csv",
+          "where": {
+            "source": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "2"
+          },
+          "column": "change_low",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same with sampling weights, upper bound",
+          "value": -10.0,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms_weighted.csv",
+          "where": {
+            "source": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "2"
+          },
+          "column": "change_high",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same among the companies in both terms",
+          "value": -17.7,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_common_companies.csv",
+          "where": {
+            "source": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "2"
+          },
+          "column": "change",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same among the companies in both terms, lower bound",
+          "value": -27.7,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_common_companies.csv",
+          "where": {
+            "source": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "2"
+          },
+          "column": "change_low",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same among the companies in both terms, upper bound",
+          "value": -7.7,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_common_companies.csv",
+          "where": {
+            "source": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "2"
+          },
+          "column": "change_high",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Companies with projected call passages in both terms",
+          "value": 67.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_common_companies.csv",
+          "where": {
+            "source": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "2"
+          },
+          "column": "companies_in_both_terms",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of projected prepared remarks, Biden's term",
+          "value": 47.0,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_call_part_and_term.csv",
+          "where": {
+            "part_of_call": "calls_prepared",
+            "term": "biden",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of projected prepared remarks, Trump's second term",
+          "value": 31.3,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_call_part_and_term.csv",
+          "where": {
+            "part_of_call": "calls_prepared",
+            "term": "trump_2",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of projected management's answers, Biden's term",
+          "value": 47.3,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_call_part_and_term.csv",
+          "where": {
+            "part_of_call": "calls_answers",
+            "term": "biden",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of projected management's answers, Trump's second term",
+          "value": 29.6,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_call_part_and_term.csv",
+          "where": {
+            "part_of_call": "calls_answers",
+            "term": "trump_2",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of projected analysts' questions, Biden's term",
+          "value": 56.2,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_call_part_and_term.csv",
+          "where": {
+            "part_of_call": "calls_questions",
+            "term": "biden",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of projected analysts' questions, Trump's second term",
+          "value": 21.1,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_call_part_and_term.csv",
+          "where": {
+            "part_of_call": "calls_questions",
+            "term": "trump_2",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of eligible call passages without the screening step, Biden's term",
+          "value": 45.8,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_term_without_screening.csv",
+          "where": {
+            "source": "calls",
+            "term": "biden",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of eligible call passages without the screening step, Trump's second term",
+          "value": 30.1,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_term_without_screening.csv",
+          "where": {
+            "source": "calls",
+            "term": "trump_2",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports, regulatory cluster, change in share of projected passages",
+          "value": 4.5,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms.csv",
+          "where": {
+            "source": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "5"
+          },
+          "column": "change",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports, regulatory cluster, change in share of projected passages, lower bound",
+          "value": 2.0,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms.csv",
+          "where": {
+            "source": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "5"
+          },
+          "column": "change_low",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports, regulatory cluster, change in share of projected passages, upper bound",
+          "value": 7.0,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms.csv",
+          "where": {
+            "source": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "5"
+          },
+          "column": "change_high",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same with sampling weights",
+          "value": 5.0,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms_weighted.csv",
+          "where": {
+            "source": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "5"
+          },
+          "column": "change",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same with sampling weights, lower bound",
+          "value": 2.6,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms_weighted.csv",
+          "where": {
+            "source": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "5"
+          },
+          "column": "change_low",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same with sampling weights, upper bound",
+          "value": 7.5,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms_weighted.csv",
+          "where": {
+            "source": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "5"
+          },
+          "column": "change_high",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same among the companies in both terms",
+          "value": 5.1,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_common_companies.csv",
+          "where": {
+            "source": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "5"
+          },
+          "column": "change",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same among the companies in both terms, lower bound",
+          "value": 2.6,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_common_companies.csv",
+          "where": {
+            "source": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "5"
+          },
+          "column": "change_low",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "The same among the companies in both terms, upper bound",
+          "value": 7.5,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_common_companies.csv",
+          "where": {
+            "source": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "5"
+          },
+          "column": "change_high",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Companies with projected report passages in both terms",
+          "value": 254.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_common_companies.csv",
+          "where": {
+            "source": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "5"
+          },
+          "column": "companies_in_both_terms",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, share of eligible report passages without the screening step, Biden's term",
+          "value": 23.3,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_term_without_screening.csv",
+          "where": {
+            "source": "reports",
+            "term": "biden",
+            "cluster": "5"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, share of eligible report passages without the screening step, Trump's second term",
+          "value": 26.3,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_term_without_screening.csv",
+          "where": {
+            "source": "reports",
+            "term": "trump_2",
+            "cluster": "5"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "supports",
+      "implication": "The two changes that the chapter reads from the map do not depend on weights, on which companies are present, on the part of the call, or on the screening step. The text can say so in one sentence each.",
+      "changes": [
+        {
+          "section": "3.4, paragraph 'Earnings calls'",
+          "action": "insert after",
+          "find": "From Biden's term to Trump's second its share fell by 18.1 percentage points",
+          "wording": "The fall holds with sampling weights (18.5 points), in each part of the call (prepared remarks 47.0% to 31.3%, management's answers 47.3% to 29.6%, analysts' questions 56.2% to 21.1%), and without the screening step (45.8% to 30.1%)."
+        },
+        {
+          "section": "3.4, paragraph 'Sustainability reports'",
+          "action": "insert after",
+          "find": "From Biden's term to Trump's second its share rose by 4.5 points (2.0 to 7.0).",
+          "wording": "The rise holds with sampling weights (5.0 points), among the 254 companies with projected report passages in both terms (5.1 points), and without the screening step (23.3% to 26.3%)."
+        }
+      ],
+      "priority": "recommended",
+      "status": "proposed",
+      "does_not_show": []
+    },
+    {
+      "id": "stated-changes-survive-many-comparisons",
+      "result_set": "tables-by-source",
+      "points": [
+        "what-left-the-calls"
+      ],
+      "result": "Of the 72 changes in cluster shares between consecutive terms, 19 have a 95% interval that excludes zero, and 9 of those still do when the interval is widened for the 24 changes of their pair of terms. The three changes that version 26 states for the step from Biden's term to Trump's second are among the 9: on calls the fall of climate change as a global problem and the rise of unscripted talk, in reports the rise of regulatory language.",
+      "numbers": [
+        {
+          "label": "Changes between consecutive terms",
+          "value": 72.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms.csv",
+          "where": {},
+          "column": "change",
+          "scale": 1.0,
+          "rows": "count"
+        },
+        {
+          "label": "Changes with an interval that excludes zero",
+          "value": 19.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms.csv",
+          "where": {
+            "interval_against_zero": [
+              "above",
+              "below"
+            ]
+          },
+          "column": "change",
+          "scale": 1.0,
+          "rows": "count"
+        },
+        {
+          "label": "Changes that still exclude zero after widening",
+          "value": 9.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms.csv",
+          "where": {
+            "widened_interval_against_zero": [
+              "above",
+              "below"
+            ]
+          },
+          "column": "change",
+          "scale": 1.0,
+          "rows": "count"
+        },
+        {
+          "label": "Calls, climate change as a global problem: widened interval excludes zero (1 means yes)",
+          "value": 1.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms.csv",
+          "where": {
+            "source": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "2",
+            "widened_interval_against_zero": [
+              "above",
+              "below"
+            ]
+          },
+          "column": "change",
+          "scale": 1.0,
+          "rows": "count"
+        },
+        {
+          "label": "Calls, unscripted talk: widened interval excludes zero (1 means yes)",
+          "value": 1.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms.csv",
+          "where": {
+            "source": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "1",
+            "widened_interval_against_zero": [
+              "above",
+              "below"
+            ]
+          },
+          "column": "change",
+          "scale": 1.0,
+          "rows": "count"
+        },
+        {
+          "label": "Reports, regulatory language: widened interval excludes zero (1 means yes)",
+          "value": 1.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_by_source/cluster_share_changes_between_terms.csv",
+          "where": {
+            "source": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2",
+            "cluster": "5",
+            "widened_interval_against_zero": [
+              "above",
+              "below"
+            ]
+          },
+          "column": "change",
+          "scale": 1.0,
+          "rows": "count"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "supports",
+      "implication": "The changes the chapter states are the ones that survive an allowance for all the comparisons of that step, which a reader of Tables 2.D1 and 2.D2 will ask about.",
+      "changes": [
+        {
+          "section": "3.4, paragraph 'Sustainability reports'",
+          "action": "insert after",
+          "find": "Climate change as a global problem held 27.3% and then 26.3%.",
+          "wording": "The three changes stated here (on calls, the fall of climate change as a global problem and the rise of unscripted talk; in reports, the rise of regulatory language) keep intervals that exclude zero when the intervals are widened for all 24 changes of that step."
+        }
+      ],
+      "priority": "optional",
+      "status": "proposed",
+      "does_not_show": [
+        "That the other differences between terms in Tables 2.D1 and 2.D2 are changes: 63 of the 72 do not keep an interval that excludes zero after widening."
+      ]
+    },
+    {
+      "id": "weights-move-little",
+      "result_set": "tables-by-source",
+      "points": [
+        "company-shares-against-presidents",
+        "what-left-the-calls"
+      ],
+      "result": "The cluster tables count sampled passages without weights. With each passage weighted by its sampling weight, no cluster's share of a source moves by more than 1.3 points, and no share within a term by more than 2.9 points on calls or 1.9 in reports. Trump's second term holds 28.1% of the projected report passages and 12.6% of their weighted total.",
+      "numbers": [
+        {
+          "label": "Global-climate cluster, weighted share of projected call passages",
+          "value": 38.7,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source_weighted.csv",
+          "where": {
+            "source": "calls",
+            "cluster": "2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, weighted share of projected report passages",
+          "value": 18.1,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source_weighted.csv",
+          "where": {
+            "source": "reports",
+            "cluster": "5"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [
+        "1.3",
+        "2.9",
+        "1.9",
+        "28.1",
+        "12.6"
+      ],
+      "relation": "supports",
+      "implication": "Table 2.4 can be read as it stands: weighting does not move it.",
+      "changes": [
+        {
+          "section": "3.3, first paragraph",
+          "action": "insert after",
+          "find": "The 95% intervals are for the company percentages, from resampling whole companies.",
+          "wording": "The percentages count sampled passages; with each passage weighted by its sampling weight, no cluster's share of a source moves by more than 1.3 points."
+        }
+      ],
+      "priority": "optional",
+      "status": "proposed",
+      "does_not_show": []
+    },
+    {
+      "id": "screening-passes-subjects-unevenly",
+      "result_set": "tables-by-source",
+      "points": [
+        "company-shares-against-presidents",
+        "what-left-the-calls"
+      ],
+      "result": "The screening step passes subjects at different rates: in reports it passed 64% of the passages voted into the regulatory cluster and 85% of those voted into the clean-energy cluster. With every eligible passage counted in the cluster its vote chooses, the regulatory cluster holds 22.3% of eligible report passages, against 19.0% of projected ones.",
+      "numbers": [
+        {
+          "label": "Regulatory cluster in reports, share of voted passages that passed the screening",
+          "value": 64.0,
+          "decimals": 0,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source_without_screening.csv",
+          "where": {
+            "source": "reports",
+            "cluster": "5"
+          },
+          "column": "pass_rate",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Clean-energy cluster in reports, share of voted passages that passed the screening",
+          "value": 85.0,
+          "decimals": 0,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source_without_screening.csv",
+          "where": {
+            "source": "reports",
+            "cluster": "0"
+          },
+          "column": "pass_rate",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, share of eligible report passages without the screening step",
+          "value": 22.3,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source_without_screening.csv",
+          "where": {
+            "source": "reports",
+            "cluster": "5"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, share of projected report passages",
+          "value": 19.0,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/cluster_shares_by_source.csv",
+          "where": {
+            "source": "reports",
+            "cluster": "5"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "limits",
+      "implication": "The direction of every stated result is the same with and without the screening step, so nothing in the text follows from this.",
+      "changes": [],
+      "priority": null,
+      "status": "no change",
+      "does_not_show": [
+        "Shares of all eligible passages: the shares of the cluster table are shares of the passages that passed the screening, as the methods state."
+      ]
+    },
+    {
+      "id": "subject-tied-to-amount",
+      "result_set": "tables-by-source",
+      "points": [
+        "what-left-the-calls",
+        "calls-halved"
+      ],
+      "result": "From Biden's term to Trump's second the environmental share of all call passages fell from 3.67% to 1.87%. Passages in the cluster on climate change as a global problem went from 1.29% to 0.38% of all call passages, passages in the clean-energy cluster from 0.67% to 0.34%, and the cluster of unscripted talk from 0.31% to 0.30%. In reports the environmental share went from 47.93% to 49.92%, and passages in the regulatory cluster from 5.37% to 6.99% of all report passages.",
+      "numbers": [
+        {
+          "label": "Environmental passages, share of all call passages, Biden's term",
+          "value": 3.67,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_term.csv",
+          "where": {
+            "source": "calls",
+            "term": "biden",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental passages, share of all call passages, Trump's second term",
+          "value": 1.87,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_term.csv",
+          "where": {
+            "source": "calls",
+            "term": "trump_2",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of all call passages, Biden's term",
+          "value": 1.29,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_term.csv",
+          "where": {
+            "source": "calls",
+            "term": "biden",
+            "measure": "cluster_2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Global-climate cluster, share of all call passages, Trump's second term",
+          "value": 0.38,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_term.csv",
+          "where": {
+            "source": "calls",
+            "term": "trump_2",
+            "measure": "cluster_2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Clean-energy cluster, share of all call passages, Biden's term",
+          "value": 0.67,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_term.csv",
+          "where": {
+            "source": "calls",
+            "term": "biden",
+            "measure": "cluster_0"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Clean-energy cluster, share of all call passages, Trump's second term",
+          "value": 0.34,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_term.csv",
+          "where": {
+            "source": "calls",
+            "term": "trump_2",
+            "measure": "cluster_0"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Unscripted talk, share of all call passages, Biden's term",
+          "value": 0.31,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_term.csv",
+          "where": {
+            "source": "calls",
+            "term": "biden",
+            "measure": "cluster_1"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Unscripted talk, share of all call passages, Trump's second term",
+          "value": 0.3,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_term.csv",
+          "where": {
+            "source": "calls",
+            "term": "trump_2",
+            "measure": "cluster_1"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental passages, share of all report passages, Biden's term",
+          "value": 47.93,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_term.csv",
+          "where": {
+            "source": "reports",
+            "term": "biden",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental passages, share of all report passages, Trump's second term",
+          "value": 49.92,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_term.csv",
+          "where": {
+            "source": "reports",
+            "term": "trump_2",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, share of all report passages, Biden's term",
+          "value": 5.37,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_term.csv",
+          "where": {
+            "source": "reports",
+            "term": "biden",
+            "measure": "cluster_5"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Regulatory cluster, share of all report passages, Trump's second term",
+          "value": 6.99,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_term.csv",
+          "where": {
+            "source": "reports",
+            "term": "trump_2",
+            "measure": "cluster_5"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "supports",
+      "implication": "This ties what the map shows to how much was said. Version 26 carries it in 3.4, in the discussion and in the abstract: about half of the fall on calls was language about climate change as a global problem.",
+      "changes": [],
+      "priority": null,
+      "status": "applied",
+      "does_not_show": []
+    },
+    {
+      "id": "shares-by-year",
+      "result_set": "tables-by-source",
+      "points": [
+        "two-steps-by-year",
+        "calls-halved"
+      ],
+      "result": "By year, environmental passages were 5.3% of call passages in 2021, 3.1%, 3.1% and 2.9% in 2022 to 2024, 1.9% in 2025 and 1.7% in the part of 2026 that the calls cover.",
+      "numbers": [
+        {
+          "label": "Environmental share of call passages, 2021",
+          "value": 5.3,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_year.csv",
+          "where": {
+            "part": "calls",
+            "year": "2021",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, 2022",
+          "value": 3.1,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_year.csv",
+          "where": {
+            "part": "calls",
+            "year": "2022",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, 2023",
+          "value": 3.1,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_year.csv",
+          "where": {
+            "part": "calls",
+            "year": "2023",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, 2024",
+          "value": 2.9,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_year.csv",
+          "where": {
+            "part": "calls",
+            "year": "2024",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, 2025",
+          "value": 1.9,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_year.csv",
+          "where": {
+            "part": "calls",
+            "year": "2025",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, 2026",
+          "value": 1.7,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_year.csv",
+          "where": {
+            "part": "calls",
+            "year": "2026",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "supports",
+      "implication": "Version 26 carries it in Figure 2.2 and in 3.1: the fall came in two steps.",
+      "changes": [],
+      "priority": null,
+      "status": "applied",
+      "does_not_show": []
+    },
+    {
+      "id": "report-dates",
+      "result_set": "tables-by-source",
+      "points": [
+        "report-dates",
+        "reports-held"
+      ],
+      "result": "Grouped by the term of the date their files were made, the environmental share of reports is 43.1%, 42.9%, 46.8% and 50.2% over the four terms, against 43.6%, 43.4%, 47.9% and 49.9% by the year covered.",
+      "numbers": [
+        {
+          "label": "Environmental share of reports by file date, Obama's second term",
+          "value": 43.1,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/reports_environmental_share_by_term_rule.csv",
+          "where": {
+            "rule": "file date",
+            "term": "obama"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of reports by file date, Trump's first term",
+          "value": 42.9,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/reports_environmental_share_by_term_rule.csv",
+          "where": {
+            "rule": "file date",
+            "term": "trump_1"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of reports by file date, Biden's term",
+          "value": 46.8,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/reports_environmental_share_by_term_rule.csv",
+          "where": {
+            "rule": "file date",
+            "term": "biden"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of reports by file date, Trump's second term",
+          "value": 50.2,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/reports_environmental_share_by_term_rule.csv",
+          "where": {
+            "rule": "file date",
+            "term": "trump_2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of reports by year covered, Obama's second term",
+          "value": 43.6,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/reports_environmental_share_by_term_rule.csv",
+          "where": {
+            "rule": "year covered (as the chapter)",
+            "term": "obama"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of reports by year covered, Trump's first term",
+          "value": 43.4,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/reports_environmental_share_by_term_rule.csv",
+          "where": {
+            "rule": "year covered (as the chapter)",
+            "term": "trump_1"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of reports by year covered, Biden's term",
+          "value": 47.9,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/reports_environmental_share_by_term_rule.csv",
+          "where": {
+            "rule": "year covered (as the chapter)",
+            "term": "biden"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of reports by year covered, Trump's second term",
+          "value": 49.9,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/reports_environmental_share_by_term_rule.csv",
+          "where": {
+            "rule": "year covered (as the chapter)",
+            "term": "trump_2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "supports",
+      "implication": "The finding that reports held does not depend on how a report is assigned to a term. Version 26 states the rule in 2.1 and both sets of shares in 3.1 and 4.1.",
+      "changes": [],
+      "priority": null,
+      "status": "applied",
+      "does_not_show": [
+        "A date of publication: the file date is the creation date in the file's metadata."
+      ]
+    },
+    {
+      "id": "sector-groups",
+      "result_set": "tables-by-source",
+      "points": [
+        "sector-groups",
+        "calls-halved"
+      ],
+      "result": "The environmental share of call passages over the four terms is 2.12%, 4.06%, 7.99% and 4.10% for utilities, energy, industrials and basic materials, and 0.27%, 0.95%, 1.73% and 0.66% for the other sectors.",
+      "numbers": [
+        {
+          "label": "Environmental share of call passages, utilities, energy, industrials and basic materials, Obama's second term",
+          "value": 2.12,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_sector_group_and_term.csv",
+          "where": {
+            "source": "calls",
+            "sector_group": "high_exposure",
+            "term": "obama"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, utilities, energy, industrials and basic materials, Trump's first term",
+          "value": 4.06,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_sector_group_and_term.csv",
+          "where": {
+            "source": "calls",
+            "sector_group": "high_exposure",
+            "term": "trump_1"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, utilities, energy, industrials and basic materials, Biden's term",
+          "value": 7.99,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_sector_group_and_term.csv",
+          "where": {
+            "source": "calls",
+            "sector_group": "high_exposure",
+            "term": "biden"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, utilities, energy, industrials and basic materials, Trump's second term",
+          "value": 4.1,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_sector_group_and_term.csv",
+          "where": {
+            "source": "calls",
+            "sector_group": "high_exposure",
+            "term": "trump_2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, other sectors, Obama's second term",
+          "value": 0.27,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_sector_group_and_term.csv",
+          "where": {
+            "source": "calls",
+            "sector_group": "other",
+            "term": "obama"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, other sectors, Trump's first term",
+          "value": 0.95,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_sector_group_and_term.csv",
+          "where": {
+            "source": "calls",
+            "sector_group": "other",
+            "term": "trump_1"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, other sectors, Biden's term",
+          "value": 1.73,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_sector_group_and_term.csv",
+          "where": {
+            "source": "calls",
+            "sector_group": "other",
+            "term": "biden"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, other sectors, Trump's second term",
+          "value": 0.66,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_by_source/environmental_share_by_sector_group_and_term.csv",
+          "where": {
+            "source": "calls",
+            "sector_group": "other",
+            "term": "trump_2"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "supports",
+      "implication": "The rise and the fall on calls are not the work of one group of sectors. Version 26 carries it in 3.1 and Table 2.D3.",
+      "changes": [],
+      "priority": null,
+      "status": "applied",
+      "does_not_show": []
+    },
+    {
+      "id": "refit-by-source",
+      "result_set": "tables-by-source",
+      "points": [
+        "stable-on-refit"
+      ],
+      "result": "Between the reported map and a refit map, the largest change of a cluster's share is 1.54 points for calls and 1.79 points for reports.",
+      "numbers": [
+        {
+          "label": "Largest change of a cluster's share on a refit map, calls",
+          "value": 1.54,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/refit_summary_by_source.csv",
+          "where": {
+            "source": "calls"
+          },
+          "column": "largest_absolute_change",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Largest change of a cluster's share on a refit map, reports",
+          "value": 1.79,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_by_source/refit_summary_by_source.csv",
+          "where": {
+            "source": "reports"
+          },
+          "column": "largest_absolute_change",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "supports",
+      "implication": "Version 26 carries it in 3.5 and in the conclusion.",
+      "changes": [],
+      "priority": null,
+      "status": "applied",
+      "does_not_show": []
+    },
+    {
+      "id": "sampling-sentence",
+      "result_set": "word-lists",
+      "points": [
+        "sampling-of-passages"
+      ],
+      "result": "The sampling rule identified a passage when one of seven word lists found it (four written for this sample and three used earlier to build the passage table) or when it sat next to a passage that the first keyword list found. Of the 189,215 identified passages in the sampled documents, 24,915 were identified only by an earlier list or by their place next to a keyword match; in calls 8,978 of 27,660.",
+      "numbers": [
+        {
+          "label": "Identified passages, all sources",
+          "value": 189215.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/how_passages_were_found.csv",
+          "where": {
+            "part": "all sources",
+            "found_by": [
+              "four lists and an earlier list",
+              "four lists only",
+              "four lists and next to a keyword match",
+              "an earlier list only",
+              "next to a keyword match only"
+            ]
+          },
+          "column": "passages",
+          "scale": 1.0,
+          "rows": "sum"
+        },
+        {
+          "label": "Identified only by an earlier list or a place next to a keyword match, all sources",
+          "value": 24915.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/how_passages_were_found.csv",
+          "where": {
+            "part": "all sources",
+            "found_by": [
+              "an earlier list only",
+              "next to a keyword match only"
+            ]
+          },
+          "column": "passages",
+          "scale": 1.0,
+          "rows": "sum"
+        },
+        {
+          "label": "Identified passages, calls",
+          "value": 27660.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/how_passages_were_found.csv",
+          "where": {
+            "part": "calls",
+            "found_by": [
+              "four lists and an earlier list",
+              "four lists only",
+              "four lists and next to a keyword match",
+              "an earlier list only",
+              "next to a keyword match only"
+            ]
+          },
+          "column": "passages",
+          "scale": 1.0,
+          "rows": "sum"
+        },
+        {
+          "label": "Identified only by an earlier list or a place next to a keyword match, calls",
+          "value": 8978.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/how_passages_were_found.csv",
+          "where": {
+            "part": "calls",
+            "found_by": [
+              "an earlier list only",
+              "next to a keyword match only"
+            ]
+          },
+          "column": "passages",
+          "scale": 1.0,
+          "rows": "sum"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "corrects",
+      "implication": "No estimate depends on the sentence. The corrected sentence describes the rule that the code applied.",
+      "changes": [
+        {
+          "section": "Supplement 2.A, paragraph 'Sampling of passages'",
+          "action": "replace",
+          "find": "A passage was identified by a vocabulary list when any of four lists found it.",
+          "wording": "A passage was identified when one of seven word lists found it, or when it sat next to a passage that the first keyword list found. Four of the lists were written for this sample, and three had been used earlier to build the passage table."
+        }
+      ],
+      "priority": "required",
+      "status": "proposed",
+      "does_not_show": []
+    },
+    {
+      "id": "lists-missed-little",
+      "result_set": "word-lists",
+      "points": [
+        "sampling-of-passages"
+      ],
+      "result": "Of the 8,137 sampled passages that no list identified, the codebook coded 46 environmental, 2 of them on earnings calls. For 261 of the 329 terms taken from 11 other studies the sampling rule identified every passage with the term, and none of the 46 passages contains an environmental term of any of those studies.",
+      "numbers": [
+        {
+          "label": "Sampled passages that no list identified",
+          "value": 8137.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "term": "all terms"
+          },
+          "column": "nothing_found_sampled",
+          "scale": 1.0,
+          "rows": "sum"
+        },
+        {
+          "label": "Of those, coded environmental",
+          "value": 46.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "term": "all terms"
+          },
+          "column": "coded_environmental",
+          "scale": 1.0,
+          "rows": "sum"
+        },
+        {
+          "label": "Of those, on earnings calls",
+          "value": 2.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "calls",
+            "term": "all terms"
+          },
+          "column": "coded_environmental",
+          "scale": 1.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "supports",
+      "implication": "The sample was steered widely enough that the environmental word lists of other studies add nothing to it. The lists need no update and no new sample is called for.",
+      "changes": [
+        {
+          "section": "Supplement 2.A, paragraph 'Sampling of passages'",
+          "action": "insert after",
+          "find": "We recorded each passage's inclusion probability when we drew it",
+          "wording": "The lists missed little. Of the 8,137 sampled passages that no list identified, 46 were environmental, 2 of them on earnings calls. We compared the lists with the 329 terms that 11 other studies use to find climate and environmental language: none of the 46 passages contains an environmental term from any of those studies, so their environmental word lists would not have found what ours missed."
+        }
+      ],
+      "priority": "recommended",
+      "status": "proposed",
+      "does_not_show": [
+        "Every study in the field: the 11 studies are the ones that were held and read."
+      ]
+    },
+    {
+      "id": "text-no-list-identified",
+      "result_set": "word-lists",
+      "points": [
+        "calls-halved",
+        "sampling-of-passages"
+      ],
+      "result": "Passages that no list identified were sampled at one in twenty, coded like the rest and weighted up, so the shares already count them. On calls in Trump's second term none of the 736 sampled passages of this kind was coded environmental, so such text could add at most 0.27 percentage points to the environmental share, which fell from 3.67% to 1.87%.",
+      "numbers": [
+        {
+          "label": "Sampled call passages that no list identified, Trump's second term",
+          "value": 736.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "calls",
+            "term": "trump_2"
+          },
+          "column": "nothing_found_sampled",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Of those, coded environmental",
+          "value": 0.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "calls",
+            "term": "trump_2"
+          },
+          "column": "coded_environmental",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Most that such text could add to the environmental share of calls (95% upper bound)",
+          "value": 0.27,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "calls",
+            "term": "trump_2"
+          },
+          "column": "points_of_all_passages_upper95",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, Biden's term",
+          "value": 3.67,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "biden",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, Trump's second term",
+          "value": 1.87,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "trump_2",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "supports",
+      "implication": "The fall on calls is not a product of where the lists looked. Companies did not keep the subject in words that the lists do not hold.",
+      "changes": [
+        {
+          "section": "3.1, paragraph 'Earnings calls from Biden's term to Trump's second'",
+          "action": "insert after",
+          "find": "The fall came in two steps: from 5.3% in 2021",
+          "wording": "The fall is not a product of where the word lists looked: among the 736 sampled call passages of Trump's second term that no list identified, none was environmental, so such text could add at most 0.27 points to the share."
+        }
+      ],
+      "priority": "recommended",
+      "status": "proposed",
+      "does_not_show": [
+        "An exact count: the bound treats the sampled passages as independent draws."
+      ]
+    },
+    {
+      "id": "other-studies-terms-on-calls",
+      "result_set": "word-lists",
+      "points": [
+        "calls-halved",
+        "calls-only-measure"
+      ],
+      "result": "Counting the 100 leading climate bigrams of Sautner et al. (2023), with no model involved, gives the same course on calls: 0.49%, 0.83%, 1.55% and 0.74% of call passages over the four terms. Among the 304 companies with a sampled call in both of the last two terms the share fell by 0.80 points (0.53 to 1.12). The climate terms of Baz et al. (2026) fell from 0.41% to 0.12% among the same companies.",
+      "numbers": [
+        {
+          "label": "Call passages with a bigram of Sautner et al., Obama's second term",
+          "value": 0.49,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_by_source_and_term.csv",
+          "where": {
+            "outside_list": "Sautner: top-100 bigrams of climate change exposure",
+            "part": "calls",
+            "term": "obama"
+          },
+          "column": "share_of_all_passages",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Call passages with a bigram of Sautner et al., Trump's first term",
+          "value": 0.83,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_by_source_and_term.csv",
+          "where": {
+            "outside_list": "Sautner: top-100 bigrams of climate change exposure",
+            "part": "calls",
+            "term": "trump_1"
+          },
+          "column": "share_of_all_passages",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Call passages with a bigram of Sautner et al., Biden's term",
+          "value": 1.55,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_by_source_and_term.csv",
+          "where": {
+            "outside_list": "Sautner: top-100 bigrams of climate change exposure",
+            "part": "calls",
+            "term": "biden"
+          },
+          "column": "share_of_all_passages",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Call passages with a bigram of Sautner et al., Trump's second term",
+          "value": 0.74,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_by_source_and_term.csv",
+          "where": {
+            "outside_list": "Sautner: top-100 bigrams of climate change exposure",
+            "part": "calls",
+            "term": "trump_2"
+          },
+          "column": "share_of_all_passages",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Change among the same companies, bigrams of Sautner et al., calls",
+          "value": -0.8,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Sautner: top-100 bigrams of climate change exposure",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "change",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Change among the same companies, bigrams of Sautner et al., calls, lower bound",
+          "value": -1.12,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Sautner: top-100 bigrams of climate change exposure",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "lo95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Change among the same companies, bigrams of Sautner et al., calls, upper bound",
+          "value": -0.53,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Sautner: top-100 bigrams of climate change exposure",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "hi95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Companies with a sampled call in both terms",
+          "value": 304.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: loaded environmental terms",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "companies_in_both_terms",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Call passages with a climate term of Baz et al., same companies, Biden's term",
+          "value": 0.41,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Baz: climate terms in the worked example",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "share_from",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Call passages with a climate term of Baz et al., same companies, Trump's second term",
+          "value": 0.12,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Baz: climate terms in the worked example",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "share_to",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "supports",
+      "implication": "The headline for calls does not rest on the codebook or on the model that applied it: a published word list built for earnings calls shows the same rise and the same fall in this collection of calls.",
+      "changes": [
+        {
+          "section": "3.1, paragraph 'Earnings calls from Biden's term to Trump's second'",
+          "action": "insert after",
+          "find": "The fall came in two steps: from 5.3% in 2021",
+          "wording": "Nor does the fall depend on our codebook or on the model that applied it. The 100 leading climate bigrams of Sautner et al. (2023), counted in the same calls, follow the same course: 0.49%, 0.83%, 1.55%, and 0.74% of call passages over the four terms. Among the 304 companies with a sampled call in both terms the share fell by 0.80 points (95% interval 0.53 to 1.12), and the climate terms of Baz et al. (2026) fell from 0.41% to 0.12%."
+        },
+        {
+          "section": "Supplement 2.D",
+          "action": "add",
+          "find": "",
+          "wording": "Table 2.D4. Share of passages that contain a term of each published list, by source and presidential term, with 95% intervals, and the change from Biden's term to Trump's second among the same companies. Rows: the 100 leading climate bigrams of Sautner et al. (2023), the climate terms of Baz et al. (2026), the loaded and the neutral environmental terms of Bochkay et al. (2026), and the environmental keywords of Artiga González et al. (2025). Values: `outside_lists_by_source_and_term.csv` and `outside_lists_change_same_companies.csv` in `results/chapter2_case3_vocabulary_check/`."
+        }
+      ],
+      "priority": "recommended",
+      "status": "proposed",
+      "does_not_show": [
+        "The exposure measure of Sautner et al. itself, which counts bigrams over a whole transcript: the count here is the share of passages with at least one of the 100 bigrams they print, matched approximately because they are printed in a reduced form."
+      ]
+    },
+    {
+      "id": "words-changed-in-reports",
+      "result_set": "word-lists",
+      "points": [
+        "reports-held",
+        "selective-silence",
+        "single-record-studies"
+      ],
+      "result": "Among the 266 companies with a sampled report in both terms, the share of report passages with a politically loaded term of Bochkay, Sellhorn and Weiß (2026) fell by 8.5 points (6.2 to 10.8) from Biden's term to Trump's second, and the share with one of their neutral terms rose by 5.5 points (2.9 to 8.2). 'ESG' went from 130.4 to 33.2 per 1,000 report passages. Among the 304 companies with a sampled call in both terms, the loaded share fell by 0.80 points (0.59 to 1.02) and the neutral share by 0.45 points (0.05 to 0.84).",
+      "numbers": [
+        {
+          "label": "Companies with a sampled report in both terms",
+          "value": 266.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: loaded environmental terms",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "companies_in_both_terms",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports, loaded terms, change among the same companies",
+          "value": -8.5,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: loaded environmental terms",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "change",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports, loaded terms, change among the same companies, lower bound",
+          "value": -10.8,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: loaded environmental terms",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "lo95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports, loaded terms, change among the same companies, upper bound",
+          "value": -6.2,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: loaded environmental terms",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "hi95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports, neutral terms, change among the same companies",
+          "value": 5.5,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: neutral environmental terms",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "change",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports, neutral terms, change among the same companies, lower bound",
+          "value": 2.9,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: neutral environmental terms",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "lo95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports, neutral terms, change among the same companies, upper bound",
+          "value": 8.2,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: neutral environmental terms",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "hi95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "'ESG' in reports, Biden's term",
+          "value": 130.4,
+          "decimals": 1,
+          "unit": "per 1,000 passages",
+          "file": "results/chapter2_case3_vocabulary_check/outside_terms_by_source_and_term.csv",
+          "where": {
+            "term": "ESG",
+            "outside_list": "Bochkay: loaded environmental terms",
+            "part": "reports",
+            "presidential_term": "biden"
+          },
+          "column": "per_1000_passages",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "'ESG' in reports, Trump's second term",
+          "value": 33.2,
+          "decimals": 1,
+          "unit": "per 1,000 passages",
+          "file": "results/chapter2_case3_vocabulary_check/outside_terms_by_source_and_term.csv",
+          "where": {
+            "term": "ESG",
+            "outside_list": "Bochkay: loaded environmental terms",
+            "part": "reports",
+            "presidential_term": "trump_2"
+          },
+          "column": "per_1000_passages",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Companies with a sampled call in both terms",
+          "value": 304.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: loaded environmental terms",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "companies_in_both_terms",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Calls, loaded terms, change among the same companies",
+          "value": -0.8,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: loaded environmental terms",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "change",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Calls, loaded terms, change among the same companies, lower bound",
+          "value": -1.02,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: loaded environmental terms",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "lo95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Calls, loaded terms, change among the same companies, upper bound",
+          "value": -0.59,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: loaded environmental terms",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "hi95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Calls, neutral terms, change among the same companies",
+          "value": -0.45,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: neutral environmental terms",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "change",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Calls, neutral terms, change among the same companies, lower bound",
+          "value": -0.84,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: neutral environmental terms",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "lo95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Calls, neutral terms, change among the same companies, upper bound",
+          "value": -0.05,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: neutral environmental terms",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "hi95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Call passages with a neutral term that the codebook coded environmental, Biden's term",
+          "value": 71.0,
+          "decimals": 0,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_by_source_and_term.csv",
+          "where": {
+            "outside_list": "Bochkay: neutral environmental terms",
+            "part": "calls",
+            "term": "biden"
+          },
+          "column": "share_coded_environmental",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Call passages with a neutral term that the codebook coded environmental, Trump's second term",
+          "value": 39.0,
+          "decimals": 0,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_by_source_and_term.csv",
+          "where": {
+            "outside_list": "Bochkay: neutral environmental terms",
+            "part": "calls",
+            "term": "trump_2"
+          },
+          "column": "share_coded_environmental",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [
+        "1,000"
+      ],
+      "relation": "extends",
+      "implication": "Reports kept the subject and changed its words; calls lost both kinds of words. The two records differ in kind, not only in amount. This is the shift that Bochkay et al. found in 10-K filings, now found in sustainability reports and set beside the same companies' calls, which the introduction says no study had done.",
+      "changes": [
+        {
+          "section": "Abstract",
+          "action": "replace",
+          "find": "Sustainability reports said no less (47.9%, then 49.9%)",
+          "wording": "Sustainability reports said no less (47.9%, then 49.9%), and more about climate with each term (17.1%, 20.6%, 27.7%, 29.1%), in different words: the term ESG fell by three quarters, from 130.4 to 33.2 of every 1,000 report passages."
+        },
+        {
+          "section": "4, first paragraph",
+          "action": "insert after",
+          "find": "Companies' silence was therefore selective: by record, by presidential term, and by subject.",
+          "wording": "The politically loaded vocabulary retreated in both records, and the subject retreated in only one."
+        },
+        {
+          "section": "4.1, paragraph 'Studies of single records since the 2024 election'",
+          "action": "insert after",
+          "find": "Bochkay et al. (2026) reported a shift from politically loaded terms to neutral terms in 10-K filings.",
+          "wording": "We found that shift in sustainability reports and not on earnings calls. Among the 266 companies with a sampled report in both terms, the share of report passages with one of their loaded terms fell by 8.5 points (95% interval 6.2 to 10.8) from Biden's term to Trump's second, and the share with one of their neutral terms rose by 5.5 points (2.9 to 8.2). The term ESG went from 130.4 to 33.2 of every 1,000 report passages while the environmental share of reports went from 47.9% to 49.9%. Among the 304 companies with a sampled call in both terms, the loaded share fell by 0.80 points (0.59 to 1.02) and the neutral share fell as well, by 0.45 points (0.05 to 0.84). In writing, companies kept the subject and changed its words. Aloud, they said half as much in any words."
+        }
+      ],
+      "priority": "recommended",
+      "status": "proposed",
+      "does_not_show": [
+        "What a passage says: these are counts of words, which is why the chapter's shares rest on the codebook and not on them.",
+        "A change within each company: the comparison is of one set of companies in two terms.",
+        "That a neutral term on a call marks an environmental passage: the codebook coded 71% of the call passages with a neutral term environmental in Biden's term and 39% in Trump's second."
+      ]
+    },
+    {
+      "id": "calls-only-measure-on-both-records",
+      "result_set": "word-lists",
+      "points": [
+        "reports-held",
+        "calls-only-measure"
+      ],
+      "result": "Among the same companies, the share of passages with one of the bigrams of Sautner et al. went from 1.55% to 0.75% on calls and from 21.5% to 21.3% in reports, a change of -0.26 points (-1.70 to 1.48). The climate terms of Baz et al. changed by 0.79 points (-0.43 to 2.11) in reports. By the codebook, passages about climate reached 29.1% of report passages in Trump's second term, their largest share of the four terms (17.1%, 20.6%, 27.7%, 29.1%).",
+      "numbers": [
+        {
+          "label": "Calls with a bigram of Sautner et al., same companies, Biden's term",
+          "value": 1.55,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Sautner: top-100 bigrams of climate change exposure",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "share_from",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Calls with a bigram of Sautner et al., same companies, Trump's second term",
+          "value": 0.75,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Sautner: top-100 bigrams of climate change exposure",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "share_to",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports with a bigram of Sautner et al., same companies, Biden's term",
+          "value": 21.5,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Sautner: top-100 bigrams of climate change exposure",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "share_from",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports with a bigram of Sautner et al., same companies, Trump's second term",
+          "value": 21.3,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Sautner: top-100 bigrams of climate change exposure",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "share_to",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Change among the same companies, bigrams of Sautner et al., reports",
+          "value": -0.26,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Sautner: top-100 bigrams of climate change exposure",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "change",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Change among the same companies, bigrams of Sautner et al., reports, lower bound",
+          "value": -1.7,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Sautner: top-100 bigrams of climate change exposure",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "lo95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Change among the same companies, bigrams of Sautner et al., reports, upper bound",
+          "value": 1.48,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Sautner: top-100 bigrams of climate change exposure",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "hi95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Change among the same companies, climate terms of Baz et al., reports",
+          "value": 0.79,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Baz: climate terms in the worked example",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "change",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Change among the same companies, climate terms of Baz et al., reports, lower bound",
+          "value": -0.43,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Baz: climate terms in the worked example",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "lo95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Change among the same companies, climate terms of Baz et al., reports, upper bound",
+          "value": 2.11,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Baz: climate terms in the worked example",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "hi95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Climate share of report passages, Biden's term, lower bound",
+          "value": 25.9,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "reports",
+            "term": "biden",
+            "measure": "sub_climate"
+          },
+          "column": "lo95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Climate share of report passages, Biden's term, upper bound",
+          "value": 29.6,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "reports",
+            "term": "biden",
+            "measure": "sub_climate"
+          },
+          "column": "hi95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Climate share of report passages, Trump's second term, lower bound",
+          "value": 27.1,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "reports",
+            "term": "trump_2",
+            "measure": "sub_climate"
+          },
+          "column": "lo95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Climate share of report passages, Trump's second term, upper bound",
+          "value": 31.3,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "reports",
+            "term": "trump_2",
+            "measure": "sub_climate"
+          },
+          "column": "hi95",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "supports",
+      "implication": "The chapter's claim about a calls-only measure is now tested with that measure's own vocabulary on both records of the same companies: it halves on calls and does not move in reports.",
+      "changes": [
+        {
+          "section": "4.1, paragraph 'Studies of single records since the 2024 election'",
+          "action": "replace",
+          "find": "A measure of corporate attention to climate that is built from earnings calls alone",
+          "wording": "A measure of corporate attention to climate that is built from earnings calls alone, as the exposure measure of Sautner et al. (2023) is, records the retreat and nothing else. We counted that measure's own bigrams in both records of the same companies: from Biden's term to Trump's second the share of passages that contain one halved on calls (1.55% to 0.75%) and did not move in reports (21.5% and 21.3%), where passages about climate reached their largest share of the four terms (29.1%)."
+        }
+      ],
+      "priority": "recommended",
+      "status": "proposed",
+      "does_not_show": [
+        "A rise in the climate share of reports at the last step alone: it went from 27.7% (25.9 to 29.6) to 29.1% (27.1 to 31.3), the two intervals overlap, and no interval for the change has been computed. The proposed wording rests on the level of the last term and on the count of bigrams, which both hold."
+      ]
+    },
+    {
+      "id": "keyword-counts-miss-the-fall",
+      "result_set": "word-lists",
+      "points": [
+        "keywords-in-filings",
+        "single-record-studies",
+        "selective-silence"
+      ],
+      "result": "The 19 environmental keywords of Artiga González, Calluzzo and Gopal (2025) appear in 6.48% of call passages in Biden's term and in 6.48% in Trump's second, a change of 0.01 points (-0.69 to 0.68) among the same 304 companies, while the environmental share of call passages halved. The bare word 'environment' accounts for 1,298 of the 1,481 call passages with a keyword in Biden's term, and the codebook coded 17% and then 6% of the call passages with a keyword environmental. In reports the loaded terms of Bochkay et al. fell by 8.5 points among the same companies while the environmental share held.",
+      "numbers": [
+        {
+          "label": "Call passages with a keyword of Artiga González et al., Biden's term",
+          "value": 6.48,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_by_source_and_term.csv",
+          "where": {
+            "outside_list": "Artiga González: environmental keywords",
+            "part": "calls",
+            "term": "biden"
+          },
+          "column": "share_of_all_passages",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Call passages with a keyword of Artiga González et al., Trump's second term",
+          "value": 6.48,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_by_source_and_term.csv",
+          "where": {
+            "outside_list": "Artiga González: environmental keywords",
+            "part": "calls",
+            "term": "trump_2"
+          },
+          "column": "share_of_all_passages",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Change among the same companies, keywords of Artiga González et al., calls",
+          "value": 0.01,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Artiga González: environmental keywords",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "change",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Change among the same companies, keywords of Artiga González et al., calls, lower bound",
+          "value": -0.69,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Artiga González: environmental keywords",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "lo95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Change among the same companies, keywords of Artiga González et al., calls, upper bound",
+          "value": 0.68,
+          "decimals": 2,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Artiga González: environmental keywords",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "hi95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Companies with a sampled call in both terms",
+          "value": 304.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: loaded environmental terms",
+            "part": "calls",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "companies_in_both_terms",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Call passages with the word 'environment', Biden's term",
+          "value": 1298.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/outside_terms_by_source_and_term.csv",
+          "where": {
+            "term": "environment",
+            "outside_list": "Artiga González: environmental keywords",
+            "part": "calls",
+            "presidential_term": "biden"
+          },
+          "column": "passages",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Call passages with a keyword, Biden's term",
+          "value": 1481.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_by_source_and_term.csv",
+          "where": {
+            "outside_list": "Artiga González: environmental keywords",
+            "part": "calls",
+            "term": "biden"
+          },
+          "column": "passages_with_a_term",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Call passages with a keyword that the codebook coded environmental, Biden's term",
+          "value": 17.0,
+          "decimals": 0,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_by_source_and_term.csv",
+          "where": {
+            "outside_list": "Artiga González: environmental keywords",
+            "part": "calls",
+            "term": "biden"
+          },
+          "column": "share_coded_environmental",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Call passages with a keyword that the codebook coded environmental, Trump's second term",
+          "value": 6.0,
+          "decimals": 0,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_by_source_and_term.csv",
+          "where": {
+            "outside_list": "Artiga González: environmental keywords",
+            "part": "calls",
+            "term": "trump_2"
+          },
+          "column": "share_coded_environmental",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports, loaded terms, change among the same companies",
+          "value": -8.5,
+          "decimals": 1,
+          "unit": "points",
+          "file": "results/chapter2_case3_vocabulary_check/outside_lists_change_same_companies.csv",
+          "where": {
+            "outside_list": "Bochkay: loaded environmental terms",
+            "part": "reports",
+            "from_term": "biden",
+            "to_term": "trump_2"
+          },
+          "column": "change",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "extends",
+      "implication": "This adds a second dimension to the chapter's thesis. What a study finds depends on the record it reads and on whether it counts words or statements: a word count stayed flat through a halving on calls, and a word count fell while the subject held in reports. It also accounts for why studies of single records since the 2024 election disagree.",
+      "changes": [
+        {
+          "section": "Abstract",
+          "action": "replace",
+          "find": "What a study finds depends on the record it reads and, on a REAP map, no longer on which run was kept.",
+          "wording": "What a study finds depends on the record it reads and on whether it counts words or statements and, on a REAP map, no longer on which run was kept."
+        },
+        {
+          "section": "4.1, paragraph 'Studies of single records since the 2024 election'",
+          "action": "insert after",
+          "find": "Environmental keywords in 10-K filings did not change significantly from 2024 to 2025",
+          "wording": "A count of those keywords cannot see the fall we measured. On our earnings calls the same 19 keywords appear in 6.48% of passages in Biden's term and in 6.48% in Trump's second, while environmental statements halved. The bare word 'environment' accounts for 1,298 of the 1,481 call passages with a keyword in Biden's term, and only 17% and then 6% of the call passages with a keyword made an environmental statement."
+        },
+        {
+          "section": "4.1, paragraph 'Studies of single records since the 2024 election'",
+          "action": "insert after",
+          "find": "Analysts' discussion on more than 10,000 earnings calls was more informative than management's presentation",
+          "wording": "Word counts misled in both directions. In reports the loaded terms fell by 8.5 points while the environmental share held, and on calls a published keyword list stayed flat while the environmental share halved. What a study finds depends on whether it counts words or statements, as well as on the record it reads."
+        },
+        {
+          "section": "5, last paragraph",
+          "action": "replace",
+          "find": "What a study finds depends on the record it reads and, on a REAP map, no longer on which run was kept.",
+          "wording": "What a study finds depends on the record it reads and on whether it counts words or statements and, on a REAP map, no longer on which run was kept."
+        }
+      ],
+      "priority": "recommended",
+      "status": "proposed",
+      "does_not_show": [
+        "What the keywords do in 10-K filings, or how that study counted them: they were counted here by plain matching in the passages of calls and reports. The proposed wording states what the keyword list does in the chapter's own two records."
+      ]
+    },
+    {
+      "id": "energy-held-on-calls",
+      "result_set": "word-lists",
+      "points": [
+        "calls-halved",
+        "selective-silence"
+      ],
+      "result": "Call passages about energy were 8.25% (6.51 to 10.26) of call passages in Biden's term and 9.18% (7.48 to 11.26) in Trump's second, while environmental passages went from 3.67% to 1.87%.",
+      "numbers": [
+        {
+          "label": "Energy share of call passages, Biden's term",
+          "value": 8.25,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "biden",
+            "measure": "energy"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Energy share of call passages, Biden's term, lower bound",
+          "value": 6.51,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "biden",
+            "measure": "energy"
+          },
+          "column": "lo95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Energy share of call passages, Biden's term, upper bound",
+          "value": 10.26,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "biden",
+            "measure": "energy"
+          },
+          "column": "hi95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Energy share of call passages, Trump's second term",
+          "value": 9.18,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "trump_2",
+            "measure": "energy"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Energy share of call passages, Trump's second term, lower bound",
+          "value": 7.48,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "trump_2",
+            "measure": "energy"
+          },
+          "column": "lo95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Energy share of call passages, Trump's second term, upper bound",
+          "value": 11.26,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "trump_2",
+            "measure": "energy"
+          },
+          "column": "hi95",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, Biden's term",
+          "value": 3.67,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "biden",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Environmental share of call passages, Trump's second term",
+          "value": 1.87,
+          "decimals": 2,
+          "unit": "percent",
+          "file": "results/corporate_presidential/env_coding/floor/estimates/by_part_term.csv",
+          "where": {
+            "part": "calls",
+            "term": "trump_2",
+            "measure": "environmental"
+          },
+          "column": "share",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "extends",
+      "implication": "Companies did not stop talking about energy on calls. What left the call was the environmental statement, which says exactly what the silence consists of.",
+      "changes": [
+        {
+          "section": "3.1, paragraph 'Earnings calls from Biden's term to Trump's second'",
+          "action": "insert after",
+          "find": "Environmental passages went from 3.7% of call passages to 1.9% (Table 2.3).",
+          "wording": "Companies did not stop talking about energy: passages about energy were 8.25% of call passages in Biden's term and 9.18% in Trump's second. What left the call was the environmental statement."
+        }
+      ],
+      "priority": "recommended",
+      "status": "proposed",
+      "does_not_show": [
+        "That the same statements were recast as statements about energy: the energy passages have not been split by whether they also carry an environmental code."
+      ]
+    },
+    {
+      "id": "map-from-identified-text",
+      "result_set": "word-lists",
+      "points": [
+        "reference-map",
+        "what-left-the-calls"
+      ],
+      "result": "The reference map and the projected passages come from text that a list identified: 2 of the 2,174 presidential units, none of the 1,713 eligible call passages and 5 of the 13,134 eligible report passages came from text that no list identified.",
+      "numbers": [
+        {
+          "label": "Presidential units of the reference map from text that no list identified",
+          "value": 2.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/presidential_reference_units_by_how_found.csv",
+          "where": {
+            "found_by": "nothing"
+          },
+          "column": "units",
+          "scale": 1.0,
+          "rows": "sum"
+        },
+        {
+          "label": "Eligible call passages",
+          "value": 1713.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/eligible_company_passages_by_how_found.csv",
+          "where": {
+            "source": "calls"
+          },
+          "column": "eligible",
+          "scale": 1.0,
+          "rows": "sum"
+        },
+        {
+          "label": "Eligible call passages from text that no list identified",
+          "value": 0.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/eligible_company_passages_by_how_found.csv",
+          "where": {
+            "source": "calls",
+            "found_by": "nothing"
+          },
+          "column": "eligible",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Eligible report passages",
+          "value": 13134.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/eligible_company_passages_by_how_found.csv",
+          "where": {
+            "source": "reports"
+          },
+          "column": "eligible",
+          "scale": 1.0,
+          "rows": "sum"
+        },
+        {
+          "label": "Eligible report passages from text that no list identified",
+          "value": 5.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/eligible_company_passages_by_how_found.csv",
+          "where": {
+            "source": "reports",
+            "found_by": "nothing"
+          },
+          "column": "eligible",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Share of environmental passages in text that no list identified, presidential speech",
+          "value": 7.4,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "pres_speech",
+            "term": "all terms"
+          },
+          "column": "share_of_environmental_passages_nothing_found",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Share of environmental passages in text that no list identified, presidential written documents",
+          "value": 8.0,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "pres_written",
+            "term": "all terms"
+          },
+          "column": "share_of_environmental_passages_nothing_found",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Share of environmental passages in text that no list identified, calls",
+          "value": 2.5,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "calls",
+            "term": "all terms"
+          },
+          "column": "share_of_environmental_passages_nothing_found",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Share of environmental passages in text that no list identified, reports",
+          "value": 0.6,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "reports",
+            "term": "all terms"
+          },
+          "column": "share_of_environmental_passages_nothing_found",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Share of environmental passages in text that no list identified, presidential speech in Trump's first term",
+          "value": 24.6,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "pres_speech",
+            "term": "trump_1"
+          },
+          "column": "share_of_environmental_passages_nothing_found",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Share of environmental passages in text that no list identified, presidential speech in Trump's second term",
+          "value": 18.6,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "pres_speech",
+            "term": "trump_2"
+          },
+          "column": "share_of_environmental_passages_nothing_found",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Sampled environmental passages behind it, Trump's first term",
+          "value": 5.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "pres_speech",
+            "term": "trump_1"
+          },
+          "column": "coded_environmental",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Sampled environmental passages behind it, Trump's second term",
+          "value": 3.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "pres_speech",
+            "term": "trump_2"
+          },
+          "column": "coded_environmental",
+          "scale": 1.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "limits",
+      "implication": "Table 2.3 is unaffected, because its shares are weighted. The map tables describe environmental language that a list identified, which for companies is nearly all of it (2.5% of the environmental passages of calls and 0.6% of reports lie outside). Nothing in the text follows from this.",
+      "changes": [],
+      "priority": null,
+      "status": "no change",
+      "does_not_show": [
+        "The subjects of the presidential environmental passages that no list identified: weighted, they are 7.4% of the environmental passages of presidential speech and 8.0% of presidential written documents, and 24.6% and 18.6% for presidential speech in Trump's two terms, from 5 and 3 sampled passages."
+      ]
+    },
+    {
+      "id": "second-reader",
+      "result_set": "word-lists",
+      "points": [
+        "coding-by-a-model",
+        "reports-held"
+      ],
+      "result": "In the earlier check of the codes, a second, stronger reader coded 8 of 400 passages that no list identified as environmental, against 4 for the reader that coded the whole sample: 5 against 2 in reports, 3 against 2 in presidential written documents, and none for either reader in calls or in presidential speech.",
+      "numbers": [
+        {
+          "label": "All sources, of 400, reader of the whole sample",
+          "value": 4.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/two_readers_on_passages_nothing_found.csv",
+          "where": {
+            "part": "all sources"
+          },
+          "column": "environmental_first_reader",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "All sources, of 400, second reader",
+          "value": 8.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/two_readers_on_passages_nothing_found.csv",
+          "where": {
+            "part": "all sources"
+          },
+          "column": "environmental_second_reader",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports, of 100, reader of the whole sample",
+          "value": 2.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/two_readers_on_passages_nothing_found.csv",
+          "where": {
+            "part": "reports"
+          },
+          "column": "environmental_first_reader",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Reports, of 100, second reader",
+          "value": 5.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/two_readers_on_passages_nothing_found.csv",
+          "where": {
+            "part": "reports"
+          },
+          "column": "environmental_second_reader",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Presidential written documents, of 100, reader of the whole sample",
+          "value": 2.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/two_readers_on_passages_nothing_found.csv",
+          "where": {
+            "part": "pres_written"
+          },
+          "column": "environmental_first_reader",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Presidential written documents, of 100, second reader",
+          "value": 3.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/two_readers_on_passages_nothing_found.csv",
+          "where": {
+            "part": "pres_written"
+          },
+          "column": "environmental_second_reader",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Calls, of 100, reader of the whole sample",
+          "value": 0.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/two_readers_on_passages_nothing_found.csv",
+          "where": {
+            "part": "calls"
+          },
+          "column": "environmental_first_reader",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Calls, of 100, second reader",
+          "value": 0.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/two_readers_on_passages_nothing_found.csv",
+          "where": {
+            "part": "calls"
+          },
+          "column": "environmental_second_reader",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Presidential speech, of 100, reader of the whole sample",
+          "value": 0.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/two_readers_on_passages_nothing_found.csv",
+          "where": {
+            "part": "pres_speech"
+          },
+          "column": "environmental_first_reader",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Presidential speech, of 100, second reader",
+          "value": 0.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/two_readers_on_passages_nothing_found.csv",
+          "where": {
+            "part": "pres_speech"
+          },
+          "column": "environmental_second_reader",
+          "scale": 1.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "qualifies",
+      "implication": "If the second reader is right, the shares for reports and for presidential written documents are slightly higher than reported, which strengthens 'no less in writing'. The estimates for calls are not touched. Nothing in the text follows from this.",
+      "changes": [],
+      "priority": null,
+      "status": "no change",
+      "does_not_show": [
+        "A reading by a person: both readers are language models."
+      ]
+    },
+    {
+      "id": "unlisted-wording-in-2025-reports",
+      "result_set": "word-lists",
+      "points": [
+        "reports-held"
+      ],
+      "result": "Of the sampled report passages that no list identified, the codebook coded 12 of 385 environmental in Trump's second term, against 3 of 589 in Biden's term. Weighted, such text holds 1.0% of the environmental passages of reports in Trump's second term and 0.2% in Biden's.",
+      "numbers": [
+        {
+          "label": "Sampled report passages that no list identified, Trump's second term",
+          "value": 385.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "reports",
+            "term": "trump_2"
+          },
+          "column": "nothing_found_sampled",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Of those, coded environmental",
+          "value": 12.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "reports",
+            "term": "trump_2"
+          },
+          "column": "coded_environmental",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Sampled report passages that no list identified, Biden's term",
+          "value": 589.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "reports",
+            "term": "biden"
+          },
+          "column": "nothing_found_sampled",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Of those, coded environmental",
+          "value": 3.0,
+          "decimals": 0,
+          "unit": "count",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "reports",
+            "term": "biden"
+          },
+          "column": "coded_environmental",
+          "scale": 1.0,
+          "rows": "one"
+        },
+        {
+          "label": "Share of environmental report passages in text that no list identified, Trump's second term",
+          "value": 1.0,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "reports",
+            "term": "trump_2"
+          },
+          "column": "share_of_environmental_passages_nothing_found",
+          "scale": 100.0,
+          "rows": "one"
+        },
+        {
+          "label": "Share of environmental report passages in text that no list identified, Biden's term",
+          "value": 0.2,
+          "decimals": 1,
+          "unit": "percent",
+          "file": "results/chapter2_case3_vocabulary_check/passages_nothing_found.csv",
+          "where": {
+            "part": "reports",
+            "term": "biden"
+          },
+          "column": "share_of_environmental_passages_nothing_found",
+          "scale": 100.0,
+          "rows": "one"
+        }
+      ],
+      "other_numbers": [],
+      "relation": "supports",
+      "implication": "A side result that points the same way as the finding that reports kept the subject in other words: in the reports that cover 2025, more of the environmental passages hold none of the words of the seven lists. Nothing in the text follows from it.",
+      "changes": [],
+      "priority": null,
+      "status": "no change",
+      "does_not_show": [
+        "A change of wording on its own account: it rests on 12 and 3 sampled passages."
+      ]
+    }
+  ],
+  "unchanged": [
+    "No number in the chapter changes. Both sets of results tabulate saved codes and saved placements: no model was run, no sample was drawn and no map was fitted.",
+    "The title, the findings of the abstract and the three-part question stand.",
+    "The shares of Table 2.3 already count text that no list identified, because they are weighted.",
+    "The word lists need no update."
+  ],
+  "not_entered": [
+    "The reference map, its expert reading and its stability across seeds (Sections 3.2 and 3.5): results/corporate_presidential/case3_rebuild/",
+    "The comparison with five existing methods on three corpora (Supplement 2.C): results/chapter2_comparison/",
+    "The further coding of 2,313 company passages and the expert checks (Supplement 2.A)",
+    "The case studies of generative AI and art and of Korean forest policy (Sections 2.5 and 3.6)",
+    "The saved estimates behind Table 2.3 serve here as the source of numbers and have no entry of their own: results/corporate_presidential/env_coding/floor/estimates/"
+  ]
+}

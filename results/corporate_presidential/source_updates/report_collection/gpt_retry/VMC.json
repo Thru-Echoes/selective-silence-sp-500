@@ -1,0 +1,18 @@
+{
+ "company_id": "VMC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.vulcanmaterials.com/investors/corporate-governance/reports"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 51177,
+  "output_tokens": 1158,
+  "web_search_calls": 7
+ },
+ "seconds": 31.5,
+ "error": "",
+ "at": "2026-11-19T10:14:06+00:00"
+}

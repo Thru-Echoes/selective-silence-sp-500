@@ -1,0 +1,44 @@
+{
+ "company_id": "HIG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.thehartford.com/about-us/sustainability-reporting"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://assets.thehartford.com/image/upload/sustainability_highlight_report.pdf",
+    "title": "2025 Sustainability Report — newest available. ([assets.thehartford.com](https://assets.thehartford.com/image/upload/sustainability_highlight_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://companiesmarketcap.com/sustainability-reports/231.sar.en.2024.pdf",
+    "title": "2024 Sustainability Report. ([companiesmarketcap.com](https://companiesmarketcap.com/sustainability-reports/231.sar.en.2024.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.sustainabilityreports.com/hartford-insurance/2023/sustainability-report",
+    "title": "2023 Sustainability Report — download page. ([sustainabilityreports.com](https://www.sustainabilityreports.com/hartford-insurance/2023/sustainability-report))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://ts0.hfdstatic.com/sites/the_hartford/files/sustainability-highlight-report.pdf",
+    "title": "2022 Sustainability Report. ([ts0.hfdstatic.com](https://ts0.hfdstatic.com/sites/the_hartford/files/sustainability-highlight-report.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://assets.thehartford.com/image/upload/2015_sustainability_report.pdf",
+    "title": "2016 Sustainability Report — the report is for 2016 despite the filename. ([assets.thehartford.com](https://assets.thehartford.com/image/upload/2015_sustainability_report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 67747,
+  "output_tokens": 2478,
+  "web_search_calls": 10
+ },
+ "seconds": 56.8,
+ "error": "",
+ "at": "2026-11-19T07:29:32+00:00"
+}

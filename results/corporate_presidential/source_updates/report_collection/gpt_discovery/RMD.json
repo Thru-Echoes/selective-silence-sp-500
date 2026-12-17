@@ -1,0 +1,59 @@
+{
+ "company_id": "RMD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://me.resmed.com/impact/social-environmental-impact/what-esg-means-to-us/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://investor.resmed.com/_assets/_4cd4b18d36c978fea88fa67e6e83121c/resmed/files/pdfs/20261104/f29edfd3-5695-4a79-81a9-b4f800cac162.pdf",
+    "title": "2026 Sustainability Report — newest available ([investor.resmed.com](https://investor.resmed.com/_assets/_4cd4b18d36c978fea88fa67e6e83121c/resmed/files/pdfs/20261104/f29edfd3-5695-4a79-81a9-b4f800cac162.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://document.resmed.com/documents/global/ResMed_Sustainability_report.pdf",
+    "title": "2025 Sustainability Report ([document.resmed.com](https://document.resmed.com/documents/global/ResMed_Sustainability_report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://document.resmed.com/documents/ResMed_ESG_FY2023_vF_small.pdf",
+    "title": "2024 Sustainability Report ([document.resmed.com](https://document.resmed.com/documents/ResMed_ESG_FY2023_vF_small.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_02f64c104da5d4da93d83ae7671ad73f/resmed/files/pages/corporate-governance/corporate-citizenship/ResMed_FY2023_Sustainability_Report_vF_updated.pdf",
+    "title": "FY2023 Sustainability Report ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/_02f64c104da5d4da93d83ae7671ad73f/resmed/files/pages/corporate-governance/corporate-citizenship/ResMed_FY2023_Sustainability_Report_vF_updated.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.sustainabilityreports.com/resmed/2022/esg-report",
+    "title": "FY2022 Report on Environment, Social & Corporate Governance Topics — report download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/resmed/2022/esg-report))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sustainabilityreports.com/resmed/2020/economic-environmental-and-social-governance-report",
+    "title": "2020 Economic, Environmental, and Social Governance Report — report download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/resmed/2020/economic-environmental-and-social-governance-report))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://media.resmed.com/20220215203706/resmed-bids-esg-report.pdf",
+    "title": "2018/19 Sustainability Report, published June 2020 ([media.resmed.com](https://media.resmed.com/20220215203706/resmed-bids-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sustainabilityreports.com/resmed/2017/esg-report",
+    "title": "2016/17 Report on Environment, Social and Governance Issues — report download page; also presents FY2015 and FY2016 data. No separate accessible report links were verified for FY2015, FY2016, FY2018 or FY2021. ([sustainabilityreports.com](https://www.sustainabilityreports.com/resmed/2017/esg-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 75885,
+  "output_tokens": 2681,
+  "web_search_calls": 11
+ },
+ "seconds": 63.4,
+ "error": "",
+ "at": "2026-11-19T06:25:05+00:00"
+}

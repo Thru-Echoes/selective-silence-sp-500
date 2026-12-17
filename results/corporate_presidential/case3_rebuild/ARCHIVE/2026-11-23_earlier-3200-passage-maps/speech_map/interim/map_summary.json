@@ -1,0 +1,273 @@
+{
+ "schema_version": "1.0",
+ "name": "interim",
+ "setting": {
+  "n_components": 10,
+  "n_neighbors": 65,
+  "min_dist": 0.01,
+  "best_k": 4,
+  "rule": "best mean score over both seed draws among the settings scored in both"
+ },
+ "k": 5,
+ "k_rule": "speech_map.get_k_choice",
+ "k_at_edge": true,
+ "per_k": [
+  {
+   "k": 5,
+   "silhouette": 0.7394,
+   "smallest_cluster": 217,
+   "seed_agreement": 0.8986
+  },
+  {
+   "k": 6,
+   "silhouette": 0.763,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.8474
+  },
+  {
+   "k": 7,
+   "silhouette": 0.7052,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.7621
+  },
+  {
+   "k": 8,
+   "silhouette": 0.6403,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.7724
+  },
+  {
+   "k": 9,
+   "silhouette": 0.5628,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.7499
+  },
+  {
+   "k": 10,
+   "silhouette": 0.5414,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.7168
+  },
+  {
+   "k": 11,
+   "silhouette": 0.5683,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.7754
+  },
+  {
+   "k": 12,
+   "silhouette": 0.5622,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.8259
+  },
+  {
+   "k": 13,
+   "silhouette": 0.5479,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.7944
+  },
+  {
+   "k": 14,
+   "silhouette": 0.5579,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.7755
+  },
+  {
+   "k": 15,
+   "silhouette": 0.5492,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.7518
+  },
+  {
+   "k": 16,
+   "silhouette": 0.5176,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.7187
+  },
+  {
+   "k": 17,
+   "silhouette": 0.5164,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.703
+  },
+  {
+   "k": 18,
+   "silhouette": 0.5104,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.672
+  },
+  {
+   "k": 19,
+   "silhouette": 0.4958,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.6736
+  },
+  {
+   "k": 20,
+   "silhouette": 0.4873,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.6593
+  },
+  {
+   "k": 21,
+   "silhouette": 0.4918,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.6706
+  },
+  {
+   "k": 22,
+   "silhouette": 0.5006,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.6632
+  },
+  {
+   "k": 23,
+   "silhouette": 0.5006,
+   "smallest_cluster": 39,
+   "seed_agreement": 0.6821
+  },
+  {
+   "k": 24,
+   "silhouette": 0.5075,
+   "smallest_cluster": 26,
+   "seed_agreement": 0.6932
+  },
+  {
+   "k": 25,
+   "silhouette": 0.5054,
+   "smallest_cluster": 26,
+   "seed_agreement": 0.6925
+  },
+  {
+   "k": 26,
+   "silhouette": 0.4962,
+   "smallest_cluster": 26,
+   "seed_agreement": 0.6846
+  },
+  {
+   "k": 27,
+   "silhouette": 0.4998,
+   "smallest_cluster": 26,
+   "seed_agreement": 0.689
+  },
+  {
+   "k": 28,
+   "silhouette": 0.5031,
+   "smallest_cluster": 26,
+   "seed_agreement": 0.6944
+  },
+  {
+   "k": 29,
+   "silhouette": 0.494,
+   "smallest_cluster": 26,
+   "seed_agreement": 0.6731
+  },
+  {
+   "k": 30,
+   "silhouette": 0.4957,
+   "smallest_cluster": 26,
+   "seed_agreement": 0.6607
+  }
+ ],
+ "kmeans_seed_position": 39,
+ "clusters": {
+  "0": {
+   "passages": 217,
+   "groups": {
+    "calls_prepared": 205,
+    "calls_answers": 11,
+    "pres_speech": 1
+   },
+   "subjects": {
+    "climate": 162,
+    "energy_only": 55
+   },
+   "terms": {
+    "biden": 161,
+    "trump_1": 27,
+    "trump_2": 19,
+    "obama": 10
+   },
+   "companies": 45
+  },
+  "1": {
+   "passages": 796,
+   "groups": {
+    "calls_questions": 782,
+    "calls_answers": 14
+   },
+   "subjects": {
+    "energy_only": 690,
+    "climate": 106
+   },
+   "terms": {
+    "biden": 258,
+    "obama": 238,
+    "trump_1": 221,
+    "trump_2": 79
+   },
+   "companies": 74
+  },
+  "2": {
+   "passages": 808,
+   "groups": {
+    "pres_speech": 797,
+    "calls_answers": 9,
+    "calls_prepared": 1,
+    "calls_questions": 1
+   },
+   "subjects": {
+    "energy_only": 406,
+    "climate": 402
+   },
+   "terms": {
+    "biden": 352,
+    "obama": 243,
+    "trump_2": 133,
+    "trump_1": 80
+   },
+   "companies": 8
+  },
+  "3": {
+   "passages": 821,
+   "groups": {
+    "calls_answers": 743,
+    "calls_prepared": 60,
+    "calls_questions": 16,
+    "pres_speech": 2
+   },
+   "subjects": {
+    "energy_only": 505,
+    "climate": 316
+   },
+   "terms": {
+    "biden": 326,
+    "trump_1": 205,
+    "obama": 187,
+    "trump_2": 103
+   },
+   "companies": 82
+  },
+  "4": {
+   "passages": 558,
+   "groups": {
+    "calls_prepared": 534,
+    "calls_answers": 23,
+    "calls_questions": 1
+   },
+   "subjects": {
+    "energy_only": 320,
+    "climate": 238
+   },
+   "terms": {
+    "biden": 214,
+    "trump_1": 159,
+    "obama": 108,
+    "trump_2": 77
+   },
+   "companies": 54
+  }
+ },
+ "built_at_utc": "2026-11-21T21:37:46+00:00",
+ "code_commit": "610064512045c5f4895f6a6cf2dfe1fa14fff32e"
+}

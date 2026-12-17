@@ -1,0 +1,50 @@
+{
+ "company_id": "SPGI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.spglobal.com/en/who-we-are/corporate-responsibility/reports-commitments",
+   "https://investor.spglobal.com/corporate-governance/Impact-and-TCFD-Reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/SPGlobal_CR_Report_100417.pdf",
+    "title": "2016 Environmental, Social and Governance Report ([spglobal.com](https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/SPGlobal_CR_Report_100417.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.spglobal.com/en/who-we-are/corporate-responsibility/spgi-environmental-social-governance-report-2017.pdf",
+    "title": "2017 Environmental, Social and Governance Report ([spglobal.com](https://www.spglobal.com/en/who-we-are/corporate-responsibility/spgi-environmental-social-governance-report-2017.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/impact-report-2021.pdf",
+    "title": "Impact Report 2021 ([spglobal.com](https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/impact-report-2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/Impact-Report-2022.pdf",
+    "title": "Impact Report 2022 ([spglobal.com](https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/Impact-Report-2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.spglobal.com/en/who-we-are/corporate-responsibility/reports-commitments/sp-global-impact-report-2023.pdf",
+    "title": "Impact Report 2023 ([spglobal.com](https://www.spglobal.com/en/who-we-are/corporate-responsibility/reports-commitments/sp-global-impact-report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/sp-global-impact-report-2024.pdf",
+    "title": "Impact Report 2024 ([spglobal.com](https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/sp-global-impact-report-2024.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 63303,
+  "output_tokens": 2410,
+  "web_search_calls": 8
+ },
+ "seconds": 59.1,
+ "error": "",
+ "at": "2026-11-19T16:46:23+00:00"
+}

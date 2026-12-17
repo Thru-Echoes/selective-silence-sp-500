@@ -1,0 +1,90 @@
+reader,batch,kind,note,id
+terra,0.0,unclear,p014: Distinguishing non-environmental framing from opposition to environmental protection when a pipeline's water impact is dismissed.,
+terra,1.0,unclear,p013: Whether listing energy-sector expertise as a membership consideration constitutes an energy statement.,
+terra,1.0,unclear,p026: Whether monument land withdrawal implies environmental protection when protected objects are unspecified.,
+terra,2.0,missing,"Environmental justice, including distributional equity and community participation.",
+terra,2.0,unclear,p014: Whether naming clean air and water laws as disclosure authorities warrants air and water subtopics.,
+terra,3.0,unclear,Whether a financial statement about a water infrastructure segment counts as water: p011.,
+terra,3.0,unclear,Renewable power contracts without explicit climate framing: p029.,
+terra,4.0,unclear,p013: Whether renewable fuel standards belong under climate when emissions are not mentioned.,
+terra,4.0,unclear,p029: Utility demand is discussed without identifying electricity or another utility service.,
+terra,5.0,unclear,p008: Whether context-identified landfill volumes alone count as a waste statement.,
+terra,5.0,unclear,p014: Whether investment in zero-emission technologies implies climate support without explicit climate framing.,
+terra,5.0,unclear,"p019: LLS likely means Louisiana Light Sweet crude, but the acronym is not expanded.",
+terra,6.0,unclear,p008: Whether unexplained IRP and PPA acronyms sufficiently establish an energy subject.,
+terra,6.0,unclear,p013: Upstream exploration suggests oil and gas without naming either.,
+terra,6.0,unclear,p025: Whether transformer supply lead times count as an electricity-system statement.,
+terra,7.0,unclear,p002: Environmental training inferred from context despite passage's predominant workplace-safety focus.,
+terra,7.0,unclear,p006: Product component disposal regulations do not specify environmental harm or waste type.,
+terra,7.0,unclear,p020: GRI reporting is environmental only because context identifies the report's coverage.,
+terra,7.0,unclear,p025: Stance for reporting financed emissions targets and renewable investments without explicit endorsement.,
+terra,8.0,unclear,Reporting-scope footnotes may require context to identify the environmental metric (p002).,
+terra,,outside_codebook_passage,Environmental justice and nondiscrimination in federally assisted programs,dcpd-DCPD-202300319|s14
+claude,0.0,missing,"natural disasters and extreme weather with no stated climate link (hurricane response, storm recovery) have no place: 'environmental' covers human impact only",
+claude,0.0,missing,"environmental technology product lines named without a statement (water treatment equipment, heat pumps, 'new energy' units): need a rule",
+claude,0.0,missing,'new energy' or low-carbon business segments of oil and gas service firms sit between energy and climate transition,
+claude,0.0,missing,"agricultural inputs (pesticides, biologicals, GMO acceptance) only partly covered by waste_toxics_cleanup and land_nature",
+claude,0.0,remove_or_merge,efficiency was never needed on its own; energy efficiency appeared only together with climate. Consider folding it into climate or energy,
+claude,0.0,remove_or_merge,non_environmental_framing versus neutral is hard to separate for ordinary energy business; consider coding framing only when a policy position is argued,
+claude,0.0,unclear,stance of streamlining environmental review framed as 'removing unnecessary burdens' (c057): non_environmental_framing or anti_environmental?,
+claude,0.0,unclear,stance of an administration claiming a strong environmental record while rolling back rules (c064): pro_environmental taken at face value?,
+claude,0.0,unclear,"report navigation headers, index lines and section titles carrying environmental words (c229, c232, c241): need an explicit boilerplate rule",
+claude,0.0,unclear,non-English report text (c227): code or exclude?,
+claude,0.0,unclear,"passages that are on subject only through the context (c040, c121, c151): context use should be recorded separately from the code",
+claude,,outside_codebook_passage,"general permitting delays for infrastructure (environmental review implied, not named)",dcpd-DCPD-201800064|u0|s10
+claude,,outside_codebook_passage,hurricane disaster response with no stated climate link,dcpd-DCPD-202200839|u0|s4
+claude,,outside_codebook_passage,"heat pumps as an ordinary HVAC product line: energy, efficiency or neither?",sp500_call_turns|LII|2024|1.0|t98|s98
+claude,,outside_codebook_passage,agricultural biologicals versus GMO acceptance: environmental angle not stated,sp500_call_turns|FMC|2014|4.0|t25|s34
+claude,,outside_codebook_passage,"'new energy' business lines (carbon capture, hydrogen, geothermal) sit between energy and climate transition",sp500_call_turns|SLB|2023|4.0|t36|s43
+claude,,outside_codebook_passage,catalogue of water-treatment product lines with no statement: counts or not?,rep-ce1f4abc2a|pg18|s36
+claude,,outside_codebook_passage,non-English report text (French title page),rep-830b23fd80|pg0|s0
+claude,,outside_codebook_passage,report index line naming a nature-disclosure framework (TNFD) with no statement,rep-d67df32b9a|pg63|s204
+sol,0.0,missing,"Energy geopolitics: oil access and revenues linked to military intervention or sanctions (p015, p016, p029).",
+sol,0.0,missing,Household and community consequences of local energy-industry decline (p012).,
+sol,0.0,missing,Equity and Indigenous participation in climate decisions (p008).,
+sol,0.0,unclear,Distinguish defending a project against environmental concerns from opposing environmental protection itself (p002).,
+sol,0.0,unclear,"Clarify whether emergency water deliveries count without a stated access, quality, or infrastructure problem (p005).",
+sol,0.0,unclear,"Clarify whether toxic exposure and aid count without a stated environmental pathway, cleanup, or prevention measure (p011).",
+sol,0.0,unclear,Distinguish substantive advisory membership criteria from bare sector mentions (p017).,
+sol,0.0,unclear,"Clarify when natural history in a conservation document qualifies and when marine ecology takes both water and land_nature (p022, p030).",
+sol,0.0,unclear,"Clarify when to add regulation_compliance to a specific land protection action or project approval (p002, p024).",
+sol,0.0,unclear,Clarify whether an energy-related emissions trend alone also counts as an energy-system statement (p027).,
+sol,1.0,missing,"Energy-system disruptions and resilience without climate attribution, including storms and pandemics (p008, p010).",
+sol,1.0,missing,"Energy-only subtopics to distinguish supply and demand, infrastructure investment, and utility rates and cost recovery.",
+sol,1.0,remove_or_merge,"Limit regulation_compliance to distinct legal or compliance content; otherwise it can duplicate resource- or pollutant-specific codes (p002, p028).",
+sol,1.0,unclear,"Clarify when renewable fuel mandates or renewable energy tax credits count as climate policy without an explicit emissions rationale (p020, p024).",
+sol,1.0,unclear,Clarify when a short answer that only narrows the scope of a contextual claim inherits its topic (p027).,
+sol,1.0,unclear,Clarify when reporting pollution-control equipment in an operational forecast is neutral versus pro_environmental (p028).,
+sol,2.0,missing,"Energy subtopics for prices, procurement, upstream investment, and infrastructure reliability.",
+sol,2.0,missing,Equitable access to clean energy and its financing (p026).,
+sol,2.0,missing,"Integrated environmental and occupational safety management, distinct from safety-only reporting (p022, p030).",
+sol,2.0,unclear,Specify when generic volume forecasts inherit a waste-management referent from context (p002).,
+sol,2.0,unclear,"Clarify when industry acronyms or named businesses alone establish an energy referent (p005, p009, p012).",
+sol,2.0,unclear,Clarify how to separate environmental management claims from nearby occupational safety reporting (p022).,
+sol,2.0,unclear,Clarify when safety-driven gas pipe replacement counts as environmental without an explicit leak or emissions claim (p024).,
+sol,2.0,unclear,Clarify whether product listings for water treatment or energy metering count without an explicit performance claim (p025).,
+sol,2.0,unclear,"Clarify whether clean or new energy language triggers climate coding without explicit emissions or transition framing (p019, p026).",
+sol,2.0,unclear,Clarify when disclosure-index entries are substantive and when to apply both climate and sustainability_esg (p027).,
+sol,3.0,missing,"Energy access and equity, including electricity provision to underserved communities.",
+sol,3.0,missing,Ownership and allocation of renewable energy attributes distinct from carbon credits.,
+sol,3.0,remove_or_merge,"Climate and sustainability_esg overlap on emissions reporting (p001, p005); clarify when both apply rather than merging them.",
+sol,3.0,unclear,p003: Clarify whether broad stewardship and sustainable development language warrants sustainability_esg without formal reporting.,
+sol,3.0,unclear,p005: Clarify when a reporting-scope footnote inherits the environmental topic of its surrounding disclosure.,
+sol,,outside_codebook_passage,Emergency response to home losses without a stated environmental cause,dcpd-DCPD-201700636|u8|s11
+sol,,outside_codebook_passage,Water supplied as humanitarian relief without an identified water-system problem,dcpd-DCPD-202000594|u0|s0
+sol,,outside_codebook_passage,"Youth, civil society, and Indigenous participation in equitable climate action",dcpd-DCPD-202201033|u0|s19
+sol,,outside_codebook_passage,Support for veterans and families affected by toxic exposure,dcpd-DCPD-202400078|u2|s20
+sol,,outside_codebook_passage,Household relocation following the decline of a local energy industry,dcpd-DCPD-202400214|u0|s9
+sol,,outside_codebook_passage,Oil access presented as a benefit of military intervention,dcpd-DCPD-202600391|u83|s111
+sol,,outside_codebook_passage,Oil proceeds invoked to claim that military intervention paid for itself,dcpd-DCPD-202600446|u9|s14
+sol,,outside_codebook_passage,Cross-sector infrastructure security and resilience governance,dcpd-DCPD-201300681|s11
+sol,,outside_codebook_passage,Energy import restrictions as a foreign-policy sanction,dcpd-DCPD-202200567|s1
+sol,,outside_codebook_passage,Utility continuity and worker safety during a public health emergency,sp500_call_turns|FE|2020|1.0|t2|s1
+sol,,outside_codebook_passage,Weather-related disruption of energy operations without climate attribution,sp500_call_turns|TRGP|2021|1.0|t2|s3
+sol,,outside_codebook_passage,Social and governance pillars of corporate responsibility,rep-c7f4feee65|pg20|s35
+sol,,outside_codebook_passage,Integration of environmental management and occupational safety,rep-0f5588e959|pg93|s214
+sol,,outside_codebook_passage,Infrastructure safety as a distinct rationale for investment,rep-1187aa0458|pg23|s66
+sol,,outside_codebook_passage,Equitable access to solar financing and affordable clean energy,rep-7e55561491|pg24|s43
+sol,,outside_codebook_passage,Economic empowerment through small-business financing and support for social entrepreneurs,rep-2d36bcc010|pg20|s81
+sol,,outside_codebook_passage,Cross-country comparability of occupational health and safety metrics,rep-828a2121af|pg100|s191
+sol,,outside_codebook_passage,Electricity access for schools and clinics in communities with limited power infrastructure,rep-597676e8b4|pg28|s83

@@ -1,0 +1,42 @@
+{
+ "company_id": "DFS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://www.discover.com/content/dam/discover/en_us/esg/docs/2023_Discover%20Corporate%20Impact%20Report.pdf.coredownload.pdf",
+    "title": "2023 Corporate Impact Report — newest report found ([discover.com](https://www.discover.com/content/dam/discover/en_us/esg/docs/2023_Discover%20Corporate%20Impact%20Report.pdf.coredownload.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.discover.com/content/dam/discover/en_us/dei/docs/2022-esg-report/2022%20ESG%20Report_final_0925.pdf.coredownload.pdf",
+    "title": "2022 Environmental, Social, and Governance Report ([discover.com](https://www.discover.com/content/dam/discover/en_us/dei/docs/2022-esg-report/2022%20ESG%20Report_final_0925.pdf.coredownload.pdf?msockid=18ac69860e28633e279a7f1b0fe26240&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.discover.com/content/dam/discover/en_us/esg/docs/home/DFS_2021_CRR.pdf",
+    "title": "2021 Corporate Responsibility Report ([discover.com](https://www.discover.com/content/dam/discover/en_us/esg/docs/home/DFS_2021_CRR.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://corporatereport.com/discover/2020/crr/discover_2020_crr.pdf",
+    "title": "2020 Corporate Responsibility Report ([corporatereport.com](https://corporatereport.com/discover/2020/crr/discover_2020_crr.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.discover.com/company/corporate-responsibility/cr-report_2017.pdf",
+    "title": "2017 Corporate Responsibility Report ([discover.com](https://www.discover.com/company/corporate-responsibility/cr-report_2017.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 65712,
+  "output_tokens": 1865,
+  "web_search_calls": 8
+ },
+ "seconds": 47.6,
+ "error": "",
+ "at": "2026-11-19T05:57:28+00:00"
+}

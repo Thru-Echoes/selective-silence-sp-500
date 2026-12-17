@@ -1,0 +1,110 @@
+{
+  "codebook": {
+    "file": "results/corporate_presidential/call_pilot/pl_labels/codebook_v0.json",
+    "sha256": "5b1eb316b60771fff77c8e400706e4b111dfe920f9433011bc23eae70c25c602"
+  },
+  "entries": [
+    {
+      "at": "2026-11-20T02:02:29.031397+00:00",
+      "file": "reap_data:call_pilot/pl_v0/runs/sol_minimal/applied.json",
+      "job": "sol_minimal",
+      "kind": "apply_own",
+      "model": "gpt-6.1-sol",
+      "sha256": "31496cb81846831ac1c8f41d0188dfc929e6231904baf9747ab6f300fe87b6b8",
+      "status": "done"
+    },
+    {
+      "at": "2026-11-20T01:59:25.231328+00:00",
+      "file": "reap_data:call_pilot/pl_v0/runs/sol_minimal/system.json",
+      "job": "sol_minimal",
+      "kind": "generation",
+      "model": "gpt-6.1-sol",
+      "sha256": "9fcf661ec52a1d046653fa1d85314311fb2b146582f417a4035e6b63058dd899",
+      "status": "frozen"
+    },
+    {
+      "at": "2026-11-20T02:17:36.869412+00:00",
+      "file": "reap_data:call_pilot/pl_v0/runs/sol_ours_a/labels.json",
+      "job": "sol_ours_a",
+      "kind": "ours_v0",
+      "model": "gpt-6.1-sol",
+      "sha256": "f010cd60cc4b8ae834a16215421ee0bcf847087ffbcc52c6887d0feb7d3163c3",
+      "status": "done"
+    },
+    {
+      "at": "2026-11-20T02:20:41.285727+00:00",
+      "file": "reap_data:call_pilot/pl_v0/runs/sol_ours_b/labels.json",
+      "job": "sol_ours_b",
+      "kind": "ours_v0",
+      "model": "gpt-6.1-sol",
+      "sha256": "4b45e8a3517e01e6a061ede7873c69648cafa8b642cc51f58e6cd0639edb956f",
+      "status": "done"
+    },
+    {
+      "at": "2026-11-20T02:02:50.577307+00:00",
+      "file": "reap_data:call_pilot/pl_v0/runs/sol_taxonomy/applied.json",
+      "job": "sol_taxonomy",
+      "kind": "apply_own",
+      "model": "gpt-6.1-sol",
+      "sha256": "4ee859b2954ed046df0a64ce42c540c2fdedf02a444bfa865f7f1c6f033b6773",
+      "status": "done"
+    },
+    {
+      "at": "2026-11-20T01:59:30.315795+00:00",
+      "file": "reap_data:call_pilot/pl_v0/runs/sol_taxonomy/system.json",
+      "job": "sol_taxonomy",
+      "kind": "generation",
+      "model": "gpt-6.1-sol",
+      "sha256": "9ec86b0ceb48e9576b41b2ff44377994555a1b282ebda553dad0073bff625b9b",
+      "status": "frozen"
+    },
+    {
+      "at": "2026-11-20T02:07:21.583603+00:00",
+      "file": "reap_data:call_pilot/pl_v0/runs/sol_topic_direction/applied.json",
+      "job": "sol_topic_direction",
+      "kind": "apply_own",
+      "model": "gpt-6.1-sol",
+      "sha256": "ddc80ae0bd6e0a4e549892317760f0b62bdf0b071e84bb7290ece7658ade21e8",
+      "status": "done"
+    },
+    {
+      "at": "2026-11-20T01:59:53.309723+00:00",
+      "file": "reap_data:call_pilot/pl_v0/runs/sol_topic_direction/system.json",
+      "job": "sol_topic_direction",
+      "kind": "generation",
+      "model": "gpt-6.1-sol",
+      "sha256": "632dc80cfde469ad9867cb3c1da9dc097f5c79bbde09864ebb67b1510d9d47c2",
+      "status": "frozen"
+    },
+    {
+      "at": "2026-11-20T02:10:01.731948+00:00",
+      "file": "reap_data:call_pilot/pl_v0/runs/terra_ours_a/labels.json",
+      "job": "terra_ours_a",
+      "kind": "ours_v0",
+      "model": "gpt-6.1-terra",
+      "sha256": "3abcc3c6514a8c954553ad91a610209826431ba40821865fd961dff66ccb9002",
+      "status": "done"
+    },
+    {
+      "at": "2026-11-20T01:58:00.645503+00:00",
+      "file": "reap_data:call_pilot/pl_v0/runs/terra_taxonomy/applied.json",
+      "job": "terra_taxonomy",
+      "kind": "apply_own",
+      "model": "gpt-6.1-terra",
+      "sha256": "62aad67e483ca3446c606e57e86b74189b4ce24ea72baada508eeb436e8333e2",
+      "status": "done"
+    },
+    {
+      "at": "2026-11-20T01:56:25.244861+00:00",
+      "file": "reap_data:call_pilot/pl_v0/runs/terra_taxonomy/system.json",
+      "job": "terra_taxonomy",
+      "kind": "generation",
+      "model": "gpt-6.1-terra",
+      "sha256": "b3f3c7b95e314218a5731010c458285c98a42e80774fa7d5c7489312506a6c3b",
+      "status": "frozen"
+    }
+  ],
+  "errors": [],
+  "sealed": "outputs are kept outside the repository and from Oliver until his 60 author-reference labels and review notes are saved and hashed",
+  "tokens_spent": 786076
+}

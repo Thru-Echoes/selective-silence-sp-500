@@ -1,0 +1,13 @@
+oos_class_id,oos_class_name,accept_rate_mean,accept_rate_std,n_sets
+100,alt.atheism,1.0,0.0,3
+101,comp.os.ms-windows.misc,0.9866666666666667,0.009428090415820642,3
+102,comp.windows.x,0.9933333333333333,0.009428090415820642,3
+103,misc.forsale,1.0,0.0,3
+104,rec.autos,1.0,0.0,3
+105,rec.motorcycles,1.0,0.0,3
+106,rec.sport.baseball,0.9933333333333333,0.009428090415820642,3
+107,sci.crypt,1.0,0.0,3
+108,sci.electronics,1.0,0.0,3
+109,sci.med,1.0,0.0,3
+110,talk.politics.misc,1.0,0.0,3
+111,talk.religion.misc,1.0,0.0,3

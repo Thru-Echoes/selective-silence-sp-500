@@ -1,0 +1,229 @@
+{
+  "documents_parsed": 1931,
+  "date_range": [
+    "2025-01-01",
+    "2026-10-12"
+  ],
+  "after_app_tree": {
+    "documents": 979,
+    "date_range": [
+      "2025-09-25",
+      "2026-10-12"
+    ],
+    "by_category": {
+      "Addresses and Remarks": 265,
+      "Letters and Messages": 173,
+      "Interviews With the News Media": 171,
+      "Proclamations": 98,
+      "Executive Orders": 83,
+      "Communications to Federal Agencies": 50,
+      "Notices": 42,
+      "Joint Statements": 25,
+      "Statements by the President": 22,
+      "Meetings With Foreign Leaders and International Officials": 17,
+      "Permits": 11,
+      "Bill Signings and Vetoes": 10,
+      "Addresses to the Nation": 4,
+      "Orders": 2,
+      "Decisions": 1,
+      "Presidential Permits": 1,
+      "Appointments and Nominations": 1,
+      "Letters and Messages: World Trade Week": 1,
+      "Canada, imposition of additional duties to offset discrimination against U.S. commerce with respect to dairy": 1,
+      "Notices: Terrorist attacks, U.S. national emergency continuation": 1
+    },
+    "pooled_types": {
+      "documents": 643,
+      "kept_passages": 1726,
+      "kept_two_ids": 420,
+      "by_doc_type": {
+        "spoken_remarks": 269,
+        "interviews": 171,
+        "proclamations": 98,
+        "executive_orders": 83,
+        "statements": 22
+      }
+    },
+    "ceremonial_removed_documents": 71,
+    "after_ceremonial": {
+      "documents": 572,
+      "kept_passages": 1675,
+      "kept_passages_without_interviews": 1200,
+      "by_side": {
+        "explore": {
+          "documents": 278,
+          "kept_passages": 762
+        },
+        "reserve": {
+          "documents": 294,
+          "kept_passages": 913
+        }
+      },
+      "kept_by_month": {
+        "2025-09": 12,
+        "2025-10": 86,
+        "2025-11": 89,
+        "2025-12": 99,
+        "2026-01": 221,
+        "2026-02": 116,
+        "2026-03": 188,
+        "2026-04": 66,
+        "2026-05": 106,
+        "2026-06": 206,
+        "2026-07": 142,
+        "2026-08": 78,
+        "2026-09": 142,
+        "2026-10": 124
+      }
+    }
+  },
+  "overlap_with_app_tree": {
+    "dcpd_documents_in_overlap": 853,
+    "matched_by_date_and_title": 453,
+    "matched_by_category": {
+      "Executive Orders": [
+        180,
+        204
+      ],
+      "Addresses and Remarks": [
+        66,
+        185
+      ],
+      "Interviews With the News Media": [
+        73,
+        129
+      ],
+      "Proclamations": [
+        84,
+        87
+      ],
+      "Communications to Federal Agencies": [
+        0,
+        66
+      ],
+      "Letters and Messages": [
+        0,
+        63
+      ],
+      "Statements by the President": [
+        36,
+        38
+      ],
+      "Notices": [
+        0,
+        30
+      ],
+      "Meetings With Foreign Leaders and International Officials": [
+        2,
+        10
+      ],
+      "Orders": [
+        0,
+        8
+      ],
+      "Bill Signings and Vetoes": [
+        2,
+        8
+      ],
+      "Joint Statements": [
+        5,
+        8
+      ],
+      "Presidential Permits": [
+        0,
+        7
+      ],
+      "Addresses to the Nation": [
+        3,
+        3
+      ],
+      "Executive Grants of Clemency": [
+        0,
+        3
+      ],
+      "Appointments and Nominations": [
+        2,
+        2
+      ],
+      "Communications to Congress": [
+        0,
+        2
+      ]
+    },
+    "label_crosswalk": [
+      [
+        "executive_orders",
+        "executive_orders",
+        180
+      ],
+      [
+        "proclamations",
+        "proclamations",
+        84
+      ],
+      [
+        "spoken_remarks",
+        "spoken_remarks",
+        69
+      ],
+      [
+        "interviews",
+        "spoken_remarks",
+        65
+      ],
+      [
+        "statements",
+        "statements",
+        36
+      ],
+      [
+        "interviews",
+        "news_conferences",
+        8
+      ],
+      [
+        "Joint Statements",
+        "statements",
+        5
+      ],
+      [
+        "Appointments and Nominations",
+        "statements",
+        2
+      ],
+      [
+        "Meetings With Foreign Leaders and International Officials",
+        "spoken_remarks",
+        2
+      ],
+      [
+        "Bill Signings and Vetoes",
+        "spoken_remarks",
+        1
+      ],
+      [
+        "Bill Signings and Vetoes",
+        "statements",
+        1
+      ]
+    ],
+    "official_documents_by_type": {
+      "(unmapped)": 207,
+      "executive_orders": 204,
+      "spoken_remarks": 188,
+      "interviews": 129,
+      "proclamations": 87,
+      "statements": 38
+    },
+    "tree_documents_by_type": {
+      "executive_orders": 187,
+      "spoken_remarks": 158,
+      "proclamations": 89,
+      "statements": 50,
+      "news_conferences": 9
+    },
+    "app_contains_share_median": 1.0,
+    "app_contains_share_p10": 0.903,
+    "matched_with_share_at_least_0.9": 411
+  }
+}

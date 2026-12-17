@@ -1,0 +1,44 @@
+{
+ "company_id": "SE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.sea.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://cdn.sea.com/investor/Sustainability/r53shkuGQQUDuxEKKegkCnjuLPfCblWx/2024%20Sea%20Sustainability%20Report.pdf",
+    "title": "2024 Sea Sustainability Report ([cdn.sea.com](https://cdn.sea.com/investor/Sustainability/r53shkuGQQUDuxEKKegkCnjuLPfCblWx/2024%20Sea%20Sustainability%20Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://cdn.sea.com/webmain/static/resource/seagroup/Sustainability/Social%20Impact%20reports/Sea%20Sustainability%20Report%202023.pdf",
+    "title": "Sea Sustainability Report 2023 ([itdp-indonesia.org](https://itdp-indonesia.org/wp-content/uploads/2025/08/Background-study-on-Two-wheeler-Last-Mile-Delivery-Services-toward-Inclusive-Low-carbon-Transport-Transformation-in-Philippines.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://cdn.sea.com/webmain/static/resource/seagroup/Sustainability/Social%20Impact%20reports/Sea%20Sustainability%20Report%202022_1.pdf",
+    "title": "2022 Sea Sustainability Report ([cdn.sea.com](https://cdn.sea.com/webmain/static/resource/seagroup/Sustainability/Social%20Impact%20reports/Sea%20Sustainability%20Report%202022_1.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://cdn.sea.com/webmain/static/resource/seagroup/Sustainability/Social%20Impact%20reports/61m2ELuLpRBg1oEkjkbt/Sea%20Sustainability%20Report%202021.pdf",
+    "title": "2021 Sea Sustainability Report ([cdn.sea.com](https://cdn.sea.com/webmain/static/resource/seagroup/Sustainability/Social%20Impact%20reports/61m2ELuLpRBg1oEkjkbt/Sea%20Sustainability%20Report%202021.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://cdn.sea.com/webmain/static/resource/seagroup/Sustainability/Social%20Impact%20reports/Sea%20Sustainability%20Report%202020.pdf",
+    "title": "Sea Sustainability Report 2020 ([cdn.sea.com](https://cdn.sea.com/webmain/static/resource/seagroup/Sustainability/Social%20Impact%20reports/Sea%20Sustainability%20Report%202020.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 41753,
+  "output_tokens": 1385,
+  "web_search_calls": 5
+ },
+ "seconds": 28.2,
+ "error": "",
+ "at": "2026-11-19T06:27:00+00:00"
+}

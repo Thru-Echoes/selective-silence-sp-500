@@ -1,0 +1,176 @@
+source,year,part,share,environmental,lo95,hi95
+calls,2013,Climate change as a global problem,0.00091,0.01062,0.00597,0.01639
+calls,2013,Clean-energy investment and jobs,0.00121,0.01062,0.00597,0.01639
+calls,2013,Unscripted talk on the environment,0.00342,0.01062,0.00597,0.01639
+calls,2013,Executive-order and regulatory language,0.00064,0.01062,0.00597,0.01639
+calls,2013,Conservation and public lands,0.0002,0.01062,0.00597,0.01639
+calls,2013,the seven other clusters,0.00088,0.01062,0.00597,0.01639
+calls,2013,"environmental, not projected",0.00335,0.01062,0.00597,0.01639
+calls,2014,Climate change as a global problem,0.00066,0.00559,0.00218,0.00999
+calls,2014,Clean-energy investment and jobs,0.0006,0.00559,0.00218,0.00999
+calls,2014,Unscripted talk on the environment,0.00151,0.00559,0.00218,0.00999
+calls,2014,Executive-order and regulatory language,0.00015,0.00559,0.00218,0.00999
+calls,2014,Conservation and public lands,0.00016,0.00559,0.00218,0.00999
+calls,2014,the seven other clusters,0.0005300000000000001,0.00559,0.00218,0.00999
+calls,2014,"environmental, not projected",0.00197,0.00559,0.00218,0.00999
+calls,2015,Climate change as a global problem,0.00174,0.01113,0.00494,0.01831
+calls,2015,Clean-energy investment and jobs,0.00174,0.01113,0.00494,0.01831
+calls,2015,Unscripted talk on the environment,0.00241,0.01113,0.00494,0.01831
+calls,2015,Executive-order and regulatory language,0.00024,0.01113,0.00494,0.01831
+calls,2015,Conservation and public lands,0.0,0.01113,0.00494,0.01831
+calls,2015,the seven other clusters,0.00036,0.01113,0.00494,0.01831
+calls,2015,"environmental, not projected",0.00464,0.01113,0.00494,0.01831
+calls,2016,Climate change as a global problem,0.00116,0.00882,0.00404,0.01561
+calls,2016,Clean-energy investment and jobs,0.00174,0.00882,0.00404,0.01561
+calls,2016,Unscripted talk on the environment,0.00238,0.00882,0.00404,0.01561
+calls,2016,Executive-order and regulatory language,0.00061,0.00882,0.00404,0.01561
+calls,2016,Conservation and public lands,0.00021,0.00882,0.00404,0.01561
+calls,2016,the seven other clusters,0.00047000000000000004,0.00882,0.00404,0.01561
+calls,2016,"environmental, not projected",0.00226,0.00882,0.00404,0.01561
+calls,2017,Climate change as a global problem,0.00106,0.00988,0.00437,0.01679
+calls,2017,Clean-energy investment and jobs,0.00158,0.00988,0.00437,0.01679
+calls,2017,Unscripted talk on the environment,0.00206,0.00988,0.00437,0.01679
+calls,2017,Executive-order and regulatory language,0.00097,0.00988,0.00437,0.01679
+calls,2017,Conservation and public lands,0.0,0.00988,0.00437,0.01679
+calls,2017,the seven other clusters,0.00031,0.00988,0.00437,0.01679
+calls,2017,"environmental, not projected",0.00391,0.00988,0.00437,0.01679
+calls,2018,Climate change as a global problem,0.00464,0.0172,0.00881,0.02601
+calls,2018,Clean-energy investment and jobs,0.00392,0.0172,0.00881,0.02601
+calls,2018,Unscripted talk on the environment,0.00312,0.0172,0.00881,0.02601
+calls,2018,Executive-order and regulatory language,0.00187,0.0172,0.00881,0.02601
+calls,2018,Conservation and public lands,0.0,0.0172,0.00881,0.02601
+calls,2018,the seven other clusters,0.00075,0.0172,0.00881,0.02601
+calls,2018,"environmental, not projected",0.0029100000000000003,0.0172,0.00881,0.02601
+calls,2019,Climate change as a global problem,0.00415,0.0291,0.01517,0.04368
+calls,2019,Clean-energy investment and jobs,0.00354,0.0291,0.01517,0.04368
+calls,2019,Unscripted talk on the environment,0.00648,0.0291,0.01517,0.04368
+calls,2019,Executive-order and regulatory language,0.00164,0.0291,0.01517,0.04368
+calls,2019,Conservation and public lands,0.00068,0.0291,0.01517,0.04368
+calls,2019,the seven other clusters,0.00134,0.0291,0.01517,0.04368
+calls,2019,"environmental, not projected",0.01128,0.0291,0.01517,0.04368
+calls,2020,Climate change as a global problem,0.00796,0.02285,0.01262,0.03663
+calls,2020,Clean-energy investment and jobs,0.00243,0.02285,0.01262,0.03663
+calls,2020,Unscripted talk on the environment,0.00419,0.02285,0.01262,0.03663
+calls,2020,Executive-order and regulatory language,0.00135,0.02285,0.01262,0.03663
+calls,2020,Conservation and public lands,0.00072,0.02285,0.01262,0.03663
+calls,2020,the seven other clusters,0.00045000000000000004,0.02285,0.01262,0.03663
+calls,2020,"environmental, not projected",0.00575,0.02285,0.01262,0.03663
+calls,2021,Climate change as a global problem,0.02014,0.05311,0.03533,0.07419
+calls,2021,Clean-energy investment and jobs,0.00797,0.05311,0.03533,0.07419
+calls,2021,Unscripted talk on the environment,0.00421,0.05311,0.03533,0.07419
+calls,2021,Executive-order and regulatory language,0.00285,0.05311,0.03533,0.07419
+calls,2021,Conservation and public lands,0.00164,0.05311,0.03533,0.07419
+calls,2021,the seven other clusters,0.00164,0.05311,0.03533,0.07419
+calls,2021,"environmental, not projected",0.014669999999999999,0.05311,0.03533,0.07419
+calls,2022,Climate change as a global problem,0.0114,0.03061,0.02163,0.04215
+calls,2022,Clean-energy investment and jobs,0.00533,0.03061,0.02163,0.04215
+calls,2022,Unscripted talk on the environment,0.00315,0.03061,0.02163,0.04215
+calls,2022,Executive-order and regulatory language,0.00134,0.03061,0.02163,0.04215
+calls,2022,Conservation and public lands,0.00145,0.03061,0.02163,0.04215
+calls,2022,the seven other clusters,0.00083,0.03061,0.02163,0.04215
+calls,2022,"environmental, not projected",0.00712,0.03061,0.02163,0.04215
+calls,2023,Climate change as a global problem,0.00923,0.03097,0.01957,0.04454
+calls,2023,Clean-energy investment and jobs,0.00898,0.03097,0.01957,0.04454
+calls,2023,Unscripted talk on the environment,0.00107,0.03097,0.01957,0.04454
+calls,2023,Executive-order and regulatory language,0.00107,0.03097,0.01957,0.04454
+calls,2023,Conservation and public lands,0.00027,0.03097,0.01957,0.04454
+calls,2023,the seven other clusters,0.00135,0.03097,0.01957,0.04454
+calls,2023,"environmental, not projected",0.00899,0.03097,0.01957,0.04454
+calls,2024,Climate change as a global problem,0.00892,0.02861,0.01653,0.04364
+calls,2024,Clean-energy investment and jobs,0.00527,0.02861,0.01653,0.04364
+calls,2024,Unscripted talk on the environment,0.00317,0.02861,0.01653,0.04364
+calls,2024,Executive-order and regulatory language,0.00088,0.02861,0.01653,0.04364
+calls,2024,Conservation and public lands,0.00106,0.02861,0.01653,0.04364
+calls,2024,the seven other clusters,0.0013700000000000001,0.02861,0.01653,0.04364
+calls,2024,"environmental, not projected",0.00796,0.02861,0.01653,0.04364
+calls,2025,Climate change as a global problem,0.00341,0.01935,0.01217,0.0278
+calls,2025,Clean-energy investment and jobs,0.00337,0.01935,0.01217,0.0278
+calls,2025,Unscripted talk on the environment,0.00257,0.01935,0.01217,0.0278
+calls,2025,Executive-order and regulatory language,0.00068,0.01935,0.01217,0.0278
+calls,2025,Conservation and public lands,0.00068,0.01935,0.01217,0.0278
+calls,2025,the seven other clusters,0.00141,0.01935,0.01217,0.0278
+calls,2025,"environmental, not projected",0.00723,0.01935,0.01217,0.0278
+calls,2026,Climate change as a global problem,0.0041,0.01745,0.01091,0.02625
+calls,2026,Clean-energy investment and jobs,0.0033,0.01745,0.01091,0.02625
+calls,2026,Unscripted talk on the environment,0.00352,0.01745,0.01091,0.02625
+calls,2026,Executive-order and regulatory language,0.00086,0.01745,0.01091,0.02625
+calls,2026,Conservation and public lands,0.00055,0.01745,0.01091,0.02625
+calls,2026,the seven other clusters,0.0007899999999999999,0.01745,0.01091,0.02625
+calls,2026,"environmental, not projected",0.0043300000000000005,0.01745,0.01091,0.02625
+reports,2015,Climate change as a global problem,0.05388,0.44807,0.39763,0.50667
+reports,2015,Clean-energy investment and jobs,0.06026,0.44807,0.39763,0.50667
+reports,2015,Unscripted talk on the environment,0.07302,0.44807,0.39763,0.50667
+reports,2015,Executive-order and regulatory language,0.03616,0.44807,0.39763,0.50667
+reports,2015,Conservation and public lands,0.01524,0.44807,0.39763,0.50667
+reports,2015,the seven other clusters,0.03546,0.44807,0.39763,0.50667
+reports,2015,"environmental, not projected",0.17404999999999998,0.44807,0.39763,0.50667
+reports,2016,Climate change as a global problem,0.05796,0.42502,0.37784,0.4726
+reports,2016,Clean-energy investment and jobs,0.06385,0.42502,0.37784,0.4726
+reports,2016,Unscripted talk on the environment,0.06647,0.42502,0.37784,0.4726
+reports,2016,Executive-order and regulatory language,0.03078,0.42502,0.37784,0.4726
+reports,2016,Conservation and public lands,0.02096,0.42502,0.37784,0.4726
+reports,2016,the seven other clusters,0.030129999999999997,0.42502,0.37784,0.4726
+reports,2016,"environmental, not projected",0.15488,0.42502,0.37784,0.4726
+reports,2017,Climate change as a global problem,0.05729,0.46787,0.39296,0.54398
+reports,2017,Clean-energy investment and jobs,0.06904,0.46787,0.39296,0.54398
+reports,2017,Unscripted talk on the environment,0.0628,0.46787,0.39296,0.54398
+reports,2017,Executive-order and regulatory language,0.05215,0.46787,0.39296,0.54398
+reports,2017,Conservation and public lands,0.02387,0.46787,0.39296,0.54398
+reports,2017,the seven other clusters,0.02092,0.46787,0.39296,0.54398
+reports,2017,"environmental, not projected",0.18178,0.46787,0.39296,0.54398
+reports,2018,Climate change as a global problem,0.06815,0.41965,0.34236,0.49882
+reports,2018,Clean-energy investment and jobs,0.05951,0.41965,0.34236,0.49882
+reports,2018,Unscripted talk on the environment,0.0538,0.41965,0.34236,0.49882
+reports,2018,Executive-order and regulatory language,0.04221,0.41965,0.34236,0.49882
+reports,2018,Conservation and public lands,0.0339,0.41965,0.34236,0.49882
+reports,2018,the seven other clusters,0.03044,0.41965,0.34236,0.49882
+reports,2018,"environmental, not projected",0.13163999999999998,0.41965,0.34236,0.49882
+reports,2019,Climate change as a global problem,0.07065,0.42101,0.36713,0.47331
+reports,2019,Clean-energy investment and jobs,0.06447,0.42101,0.36713,0.47331
+reports,2019,Unscripted talk on the environment,0.04284,0.42101,0.36713,0.47331
+reports,2019,Executive-order and regulatory language,0.02925,0.42101,0.36713,0.47331
+reports,2019,Conservation and public lands,0.0276,0.42101,0.36713,0.47331
+reports,2019,the seven other clusters,0.02059,0.42101,0.36713,0.47331
+reports,2019,"environmental, not projected",0.1656,0.42101,0.36713,0.47331
+reports,2020,Climate change as a global problem,0.06402,0.44063,0.41003,0.46933
+reports,2020,Clean-energy investment and jobs,0.06269,0.44063,0.41003,0.46933
+reports,2020,Unscripted talk on the environment,0.04433,0.44063,0.41003,0.46933
+reports,2020,Executive-order and regulatory language,0.04397,0.44063,0.41003,0.46933
+reports,2020,Conservation and public lands,0.02754,0.44063,0.41003,0.46933
+reports,2020,the seven other clusters,0.02439,0.44063,0.41003,0.46933
+reports,2020,"environmental, not projected",0.17370000000000002,0.44063,0.41003,0.46933
+reports,2021,Climate change as a global problem,0.09413,0.476,0.41306,0.54298
+reports,2021,Clean-energy investment and jobs,0.07419,0.476,0.41306,0.54298
+reports,2021,Unscripted talk on the environment,0.03895,0.476,0.41306,0.54298
+reports,2021,Executive-order and regulatory language,0.05611,0.476,0.41306,0.54298
+reports,2021,Conservation and public lands,0.01866,0.476,0.41306,0.54298
+reports,2021,the seven other clusters,0.024120000000000003,0.476,0.41306,0.54298
+reports,2021,"environmental, not projected",0.16984,0.476,0.41306,0.54298
+reports,2022,Climate change as a global problem,0.06534,0.45661,0.41075,0.4991
+reports,2022,Clean-energy investment and jobs,0.06,0.45661,0.41075,0.4991
+reports,2022,Unscripted talk on the environment,0.04008,0.45661,0.41075,0.4991
+reports,2022,Executive-order and regulatory language,0.05229,0.45661,0.41075,0.4991
+reports,2022,Conservation and public lands,0.01627,0.45661,0.41075,0.4991
+reports,2022,the seven other clusters,0.02586,0.45661,0.41075,0.4991
+reports,2022,"environmental, not projected",0.19678,0.45661,0.41075,0.4991
+reports,2023,Climate change as a global problem,0.07923,0.48767,0.45291,0.51852
+reports,2023,Clean-energy investment and jobs,0.06237,0.48767,0.45291,0.51852
+reports,2023,Unscripted talk on the environment,0.04645,0.48767,0.45291,0.51852
+reports,2023,Executive-order and regulatory language,0.0509,0.48767,0.45291,0.51852
+reports,2023,Conservation and public lands,0.026,0.48767,0.45291,0.51852
+reports,2023,the seven other clusters,0.02326,0.48767,0.45291,0.51852
+reports,2023,"environmental, not projected",0.19945000000000002,0.48767,0.45291,0.51852
+reports,2024,Climate change as a global problem,0.07551,0.49978,0.45209,0.54992
+reports,2024,Clean-energy investment and jobs,0.06095,0.49978,0.45209,0.54992
+reports,2024,Unscripted talk on the environment,0.04126,0.49978,0.45209,0.54992
+reports,2024,Executive-order and regulatory language,0.05701,0.49978,0.45209,0.54992
+reports,2024,Conservation and public lands,0.02156,0.49978,0.45209,0.54992
+reports,2024,the seven other clusters,0.02735,0.49978,0.45209,0.54992
+reports,2024,"environmental, not projected",0.21613,0.49978,0.45209,0.54992
+reports,2025,Climate change as a global problem,0.07671,0.49917,0.47583,0.52468
+reports,2025,Clean-energy investment and jobs,0.05901,0.49917,0.47583,0.52468
+reports,2025,Unscripted talk on the environment,0.04151,0.49917,0.47583,0.52468
+reports,2025,Executive-order and regulatory language,0.06988,0.49917,0.47583,0.52468
+reports,2025,Conservation and public lands,0.01988,0.49917,0.47583,0.52468
+reports,2025,the seven other clusters,0.02495,0.49917,0.47583,0.52468
+reports,2025,"environmental, not projected",0.20724,0.49917,0.47583,0.52468

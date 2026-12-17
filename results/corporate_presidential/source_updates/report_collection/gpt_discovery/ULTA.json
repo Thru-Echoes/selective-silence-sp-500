@@ -1,0 +1,49 @@
+{
+ "company_id": "ULTA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ulta.com/investor/corporate-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_d051642c4375c5c91572b2ff43015cb3/ulta/db/1975/17667/description/ULTA-008_2025_CRR_Report_PDF_6_ADA_04.22.26.pdf",
+    "title": "2025 Corporate Responsibility Report (newest available) ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/_d051642c4375c5c91572b2ff43015cb3/ulta/db/1975/17667/description/ULTA-008_2025_CRR_Report_PDF_6_ADA_04.22.26.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_eb2de570f6a806bb23c38e6521755f78/ulta/files/pages/ulta/db/1975/description/Ulta_Beauty_2024_ESG_Report_PDF_6_042125.pdf",
+    "title": "2024 Environmental, Social and Governance Report ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/_eb2de570f6a806bb23c38e6521755f78/ulta/files/pages/ulta/db/1975/description/Ulta_Beauty_2024_ESG_Report_PDF_6_042125.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_d0e19df215dd3c194eba38db1b0655aa/ulta/files/pages/ulta/db/1975/description/Ulta_Beauty_2023_ESG_Report_Final_ADA_vF.pdf",
+    "title": "2023 ESG Report ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/_d0e19df215dd3c194eba38db1b0655aa/ulta/files/pages/ulta/db/1975/description/Ulta_Beauty_2023_ESG_Report_Final_ADA_vF.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_0c2ce48885ef6bc98055835484b8033d/ulta/files/pages/ulta/db/1975/description/ULTA-003_2022_ESG_Report_ADA_110623.pdf",
+    "title": "2022 Environmental, Social & Governance Report ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/_0c2ce48885ef6bc98055835484b8033d/ulta/files/pages/ulta/db/1975/description/ULTA-003_2022_ESG_Report_ADA_110623.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://d1io3yog0oux5.cloudfront.net/ulta/files/pages/ulta/db/1975/description/ULTA_002_2021_ESG_Report_v23_ADA_FINAL.pdf",
+    "title": "2021 Environmental, Social and Governance Report ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/ulta/files/pages/ulta/db/1975/description/ULTA_002_2021_ESG_Report_v23_ADA_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://d1io3yog0oux5.cloudfront.net/ulta/files/pages/ulta/db/1975/description/ULTA-001_2020-ESG-Report_14.0_%282%29.pdf",
+    "title": "2020 Environmental, Social & Governance Report (inaugural ESG report; no 2015–2019 main reports found) ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/ulta/files/pages/ulta/db/1975/description/ULTA-001_2020-ESG-Report_14.0_(2).pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 36953,
+  "output_tokens": 1557,
+  "web_search_calls": 5
+ },
+ "seconds": 31.0,
+ "error": "",
+ "at": "2026-11-19T06:13:03+00:00"
+}

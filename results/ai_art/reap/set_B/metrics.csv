@@ -1,0 +1,2 @@
+method,trustworthiness,trustworthiness_std,silhouette,silhouette_std,best_k,best_k_std,seed_to_seed_ari_mean,seed_to_seed_ari_std,seed_to_consensus_ari_mean,n_seeds,runtime_seconds
+reap,0.9171312624253136,0.0,0.6718620776991081,0.0,19,0.0,0.7616954557268559,0.07720271665018129,0.7064095824856725,30,45.09033354197163

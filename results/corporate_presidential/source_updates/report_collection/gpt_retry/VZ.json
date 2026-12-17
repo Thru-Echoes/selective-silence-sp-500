@@ -1,0 +1,29 @@
+{
+ "company_id": "VZ",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.verizon.com/about/investors/corporate-responsibility-report-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.verizon.com/about/sites/default/files/2015_Verizon_Corporate_Responsibility_Supplement.pdf",
+    "title": "2015 Corporate Responsibility Supplement ([verizon.com](https://www.verizon.com/about/sites/default/files/2015_Verizon_Corporate_Responsibility_Supplement.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.verizon.com/about/sites/default/files/VZ_CR16_CorpRespSupplement_v08c.pdf",
+    "title": "2016 Corporate Responsibility Supplement ([verizon.com](https://www.verizon.com/about/sites/default/files/VZ_CR16_CorpRespSupplement_v08c.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 34026,
+  "output_tokens": 916,
+  "web_search_calls": 4
+ },
+ "seconds": 21.6,
+ "error": "",
+ "at": "2026-11-19T10:22:20+00:00"
+}

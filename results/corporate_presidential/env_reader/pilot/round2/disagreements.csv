@@ -1,0 +1,6 @@
+id,first_reader,environmental,energy,stance,concept_first,concept_sol
+dcpd-DCPD-202200706|u0|s0,terra,False/False,True/False,neutral/none,Energy prices excluded from core inflation,
+sp500_call_turns|FMC|2020|3.0|t2|s5,terra,True/False,False/False,neutral/none,Demand for insecticides and herbicides,
+dcpd-DCPD-202100834|s29,claude,True/True,False/False,pro_environmental/neutral,"monument landscape, archaeology and desert habitat",Wildlife and riparian habitat in the Bears Ears landscape
+dcpd-DCPD-202300731|s0,claude,False/True,True/True,neutral/pro_environmental,clean energy economy for auto manufacturing jobs,Clean energy transition funding for auto plants and union jobs
+dcpd-DCPD-202500115|s9,claude,True/False,False/False,anti_environmental/none,revoking an order on climate change and migration,

@@ -1,0 +1,75 @@
+{
+ "company_id": "HAL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.halliburton.com/financial-information/annual-reports",
+   "https://www.halliburton.com/en/sustainability/annual-sustainability-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://ir.halliburton.com/static-files/7cd3e682-47a6-45d3-9dff-b64b33a489a2",
+    "title": "2025 Sustainability Report ([ir.halliburton.com](https://ir.halliburton.com/static-files/7cd3e682-47a6-45d3-9dff-b64b33a489a2))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://ir.halliburton.com/static-files/208af9f9-12e8-4dde-9741-7f6001db89ce",
+    "title": "2024 Annual & Sustainability Report ([ir.halliburton.com](https://ir.halliburton.com/financial-information/annual-reports))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://ir.halliburton.com/static-files/28c6bba5-b0b3-47c3-95c3-98cffa83efa5",
+    "title": "2023 Annual & Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://ir.halliburton.com/static-files/0f9b6778-5fd5-4b30-9201-1fb966b71ceb",
+    "title": "2022 Annual & Sustainability Report ([ir.halliburton.com](https://ir.halliburton.com/static-files/0f9b6778-5fd5-4b30-9201-1fb966b71ceb?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://ir.halliburton.com/static-files/1d2680de-5f74-46ba-a56b-50a8e62acb02",
+    "title": "2021 Annual & Sustainability Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://ir.halliburton.com/static-files/2a9fb08b-82df-478e-8301-109f95e103ee",
+    "title": "2020 Annual & Sustainability Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://ir.halliburton.com/static-files/672562d9-0e6c-442e-a3b5-69e9418dd7b6",
+    "title": "2019 Annual & Sustainability Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://ir.halliburton.com/static-files/5d071432-35d7-444e-a4cc-27281b9906bf",
+    "title": "2018 Annual & Sustainability Report ([ir.halliburton.com](https://ir.halliburton.com/static-files/5d071432-35d7-444e-a4cc-27281b9906bf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://cdn.brandfolder.io/EYFW0QO1/as/p5569st32pbzt8kg5cv9cb/sustainability-report-2017.pdf",
+    "title": "2017 Sustainability Report ([halliburton.com](https://www.halliburton.com/en/resources/2017-sustainability-report))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://cdn.brandfolder.io/XG3NESCC/at/b63r887jrw53mkx9cg4r99/sustainability-report-2016.pdf",
+    "title": "2016 Sustainability Report ([halliburton.com](https://www.halliburton.com/en/resources/2016-sustainability-report))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://cdn.brandfolder.io/EYFW0QO1/as/4bvppg5ff4zv8bhv4xrq39/sustainability-report-2015.pdf",
+    "title": "2015 Sustainability Report ([halliburton.com](https://www.halliburton.com/en/resources/2015-sustainability-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 36216,
+  "output_tokens": 1968,
+  "web_search_calls": 6
+ },
+ "seconds": 34.7,
+ "error": "",
+ "at": "2026-11-19T04:17:25+00:00"
+}

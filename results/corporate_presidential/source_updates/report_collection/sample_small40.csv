@@ -1,0 +1,41 @@
+company_id,name,sector
+WBA,"Walgreens Boots Alliance, Inc.",
+EMN,Eastman Chemical Company,Basic Materials
+OMC,Omnicom Group Inc.,Communication Services
+SBUX,Starbucks Corporation,Consumer Cyclical
+HRL,Hormel Foods Corporation,Consumer Defensive
+HAL,Halliburton Company,Energy
+RF,Regions Financial Corporation,Financial Services
+MTD,Mettler-Toledo International Inc.,Healthcare
+PNR,Pentair plc,Industrials
+REG,Regency Centers Corporation,Real Estate
+MSI,"Motorola Solutions, Inc.",Technology
+AEP,"American Electric Power Company, Inc.",Utilities
+MRO,MARATHON OIL CORP,
+ECL,Ecolab Inc.,Basic Materials
+DIS,The Walt Disney Company,Communication Services
+CZR,"Caesars Entertainment, Inc.",Consumer Cyclical
+STZ,"Constellation Brands, Inc.",Consumer Defensive
+KMI,"Kinder Morgan, Inc.",Energy
+ALL,The Allstate Corporation,Financial Services
+MCK,McKesson Corporation,Healthcare
+CSX,CSX Corporation,Industrials
+AMT,American Tower Corporation,Real Estate
+MU,"Micron Technology, Inc.",Technology
+NRG,"NRG Energy, Inc.",Utilities
+HES,Hess Corporation,
+ALB,Albemarle Corporation,Basic Materials
+T,AT&T Inc.,Communication Services
+NCLH,Norwegian Cruise Line Holdings Ltd.,Consumer Cyclical
+CAG,"Conagra Brands, Inc.",Consumer Defensive
+MPC,Marathon Petroleum Corporation,Energy
+NTRS,Northern Trust Corporation,Financial Services
+IQV,IQVIA Holdings Inc.,Healthcare
+MMM,3M Company,Industrials
+BXP,"BXP, Inc.",Real Estate
+STX,Seagate Technology Holdings plc,Technology
+NI,NiSource Inc.,Utilities
+IPG,"The Interpublic Group of Companies, Inc.",
+IFF,International Flavors & Fragrances Inc.,Basic Materials
+CCL,Carnival Corporation & plc,Consumer Cyclical
+SJM,The J. M. Smucker Company,Consumer Defensive

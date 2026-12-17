@@ -1,0 +1,45 @@
+{
+ "company_id": "ALK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.alaskaair.com/content/about-us/esg/accountability",
+   "https://www.alaskaair.com/content/about-us/corporate-impact"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.alaskaair.com/content/about-us/sustainability-report",
+    "title": "2016 Sustainability Report: Building a Sustainable Future"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://assets.contentstack.io/v3/assets/blt2cefe12c88e9dd91/bltac93f013fd640f87/AlaskaAirReport-Final-092418.pdf",
+    "title": "2017 Sustainability Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://assets.contentstack.io/v3/assets/blt2cefe12c88e9dd91/blt5a1586e3621867fe/AlaskaAirReport-082019_FINAL-1.pdf",
+    "title": "2018 Report: Creating Lift Through Sustainability"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://resource.alaskaair.net/v3/assets/blt2cefe12c88e9dd91/bltd011d4ff6a028fb5/2020%20Lift%20Report_Final?auto=webp&environment=production",
+    "title": "2020 Report: Creating Lift Through Sustainability"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://alaskaair.us.foleon.com/impact-report/2025/",
+    "title": "2025 Impact Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 72341,
+  "output_tokens": 1949,
+  "web_search_calls": 11
+ },
+ "seconds": 51.5,
+ "error": "",
+ "at": "2026-11-19T10:36:57+00:00"
+}

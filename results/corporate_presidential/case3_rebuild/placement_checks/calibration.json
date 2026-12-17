@@ -1,0 +1,62 @@
+{
+ "items": 200,
+ "fit_means": "subject or broad_subject in the first reading",
+ "halves": "split by rank of the confidence score, ties broken by item order",
+ "vote": {
+  "fit_share": 0.35,
+  "confidence": {
+   "vote_share": {
+    "auc_for_fit": 0.5143406593406593,
+    "auc_95_interval": [
+     0.4316392638784725,
+     0.5961756944231196
+    ],
+    "distinct_values": 197,
+    "fit_share_more_confident_half": 0.35,
+    "fit_share_less_confident_half": 0.35
+   },
+   "nearest_similarity": {
+    "auc_for_fit": 0.6069230769230769,
+    "auc_95_interval": [
+     0.526620531336367,
+     0.6913044354399056
+    ],
+    "distinct_values": 200,
+    "fit_share_more_confident_half": 0.43,
+    "fit_share_less_confident_half": 0.27
+   }
+  }
+ },
+ "head": {
+  "fit_share": 0.365,
+  "confidence": {
+   "vote_share": {
+    "auc_for_fit": 0.4810700032358969,
+    "auc_95_interval": [
+     0.4462587710796666,
+     0.5120920329670329
+    ],
+    "distinct_values": 3,
+    "fit_share_more_confident_half": 0.36,
+    "fit_share_less_confident_half": 0.37
+   },
+   "closeness_to_nearest_unit": {
+    "auc_for_fit": 0.6999244957394024,
+    "auc_95_interval": [
+     0.6225271089480875,
+     0.7731278024826153
+    ],
+    "distinct_values": 200,
+    "fit_share_more_confident_half": 0.5,
+    "fit_share_less_confident_half": 0.23
+   }
+  }
+ },
+ "schema_version": "1.0",
+ "map": "env_pres_unit_core_centred",
+ "cut": "kmeans_12 (rule_now)",
+ "head_setting": "reap_1024_256_d0.1",
+ "code_commit": "d074b6b991ed830afd2c68719fcda8e1f13ff086",
+ "code_dirty": false,
+ "created_at_utc": "2026-11-25T21:00:03+00:00"
+}

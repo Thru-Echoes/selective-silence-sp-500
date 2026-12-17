@@ -1,0 +1,49 @@
+{
+ "company_id": "NBR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.nabors.com/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.nabors.com/wp-content/uploads/2026/04/Sustainability-Report_2025_Final.pdf",
+    "title": "2025 Sustainability Report ([nabors.com](https://www.nabors.com/wp-content/uploads/2026/04/Sustainability-Report_2025_Final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.nabors.com/wp-content/uploads/2025/03/Sustainability-Report-2024_Final_11-12-2025-1.pdf",
+    "title": "2024 Sustainability Report ([nabors.com](https://www.nabors.com/sustainability/))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.nabors.com/wp-content/uploads/2025/03/nabors-esg-2023-sustainability-report_revised-August-2025.pdf",
+    "title": "2023 Sustainability Report ([nabors.com](https://www.nabors.com/wp-content/uploads/2025/03/nabors-esg-2023-sustainability-report_revised-August-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.nabors.com/wp-content/uploads/2022/08/Nabors_ESG_2022-Sustainability-report.pdf",
+    "title": "2022 Sustainability Report ([nabors.com](https://www.nabors.com/wp-content/uploads/2022/08/Nabors_ESG_2022-Sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.nabors.com/sustainability/Nabors-2021-ESG-Report-04",
+    "title": "Environmental, Social and Governance Report 2021 ([nabors.com](https://www.nabors.com/sustainability/Nabors-2021-ESG-Report-04))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.nabors.com/wp-content/uploads/2021/11/Nabors_ESG-2020-Report_REVISED.pdf",
+    "title": "Environmental, Social and Governance Report 2020 ([nabors.com](https://www.nabors.com/wp-content/uploads/2021/11/Nabors_ESG-2020-Report_REVISED.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54543,
+  "output_tokens": 1446,
+  "web_search_calls": 6
+ },
+ "seconds": 35.3,
+ "error": "",
+ "at": "2026-11-19T06:06:18+00:00"
+}

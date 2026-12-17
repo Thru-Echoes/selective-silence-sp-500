@@ -1,0 +1,104 @@
+{
+  "company_option_conflicts": [
+    "JPM",
+    "META",
+    "TGT"
+  ],
+  "event_option_conflicts": [],
+  "known_non_analytic_exposure": [
+    "Every collected report had its opening pages read by a model to check company, document type and year (collection verification); this is identity checking, not analysis, and forces nothing.",
+    "scripts/survey_external_datasets.py computed aggregate keyword and passage counts per company-year over the turn-level calls by code; no call text was read by a person or a model.",
+    "The two auxiliary call sets (Kaggle Motley Fool 2019 to 2023, Seeking Alpha 2020) were opened in another session; they are not in the registry and are used for nothing in this pilot."
+  ],
+  "reports_matching_explore_side_label_discovery_pdfs": [
+    "AAPL|597676e8b48ac45529303abc7ef47425ca62ff4efc3a375962a077a033525f74",
+    "ALB|bb54b0125f961c0ab8fdbed9e7016e8ad5e4c0b39cad11603eee045cd3ff0b93",
+    "BXP|9f5a4e13bcc40bfc7eab4cf1d740e24e1689e1d5284a6def45cba66906ec0148",
+    "COO|2e26cab074937afe2d1398817621893864d90291796936db7ce11d56eb3172e9",
+    "COP|3b9a525e3ba3c21609f113d6ca4d4a4158077deca56ad5f95e81b5e9b2533a21",
+    "CZR|f7c2c29e9fe4ee1674ddaeea5987b9b0bb55ecd44eedc19fa25ec5bea85c224a",
+    "DTE|51fb5490cd4cdd3cf26fbdd90d7976e476413db16f4a17e3a304a13fccd8c889",
+    "F|8d59c4c62ee3c327888d91076b1dece11c64460facf22e7af912415ddf7bc6c2",
+    "GPC|681b1dd1da3b1d4f95ccd19be3082bd5a5e18cb68b0317c99cae72d2ddfcb22e",
+    "IR|10fd0d375bf552b0118e0d9c964d22bf7b63b743a511ebd8262912ac844b21ef",
+    "JPM|1e50d70500c58b40682137173e47ef229f6eb4ad9aab1dd1aa9cc910051a22b8",
+    "JPM|879315b7be108129bd90ef097557f0d125a18a5f309a1d0d8cfb565989aa569a",
+    "JPM|aa28126ee09812f9a84ea0e18fa9804ad2f5ab6a244864147520efd049759bfd",
+    "JPM|b98663c0c08a6e55fc872e367d980ee36f39b1bc268d4b574ed28ce796ccb54c",
+    "JPM|c8a8a3bbf051b08b7a7b9b2365eff569505d649a9b87038b2af1d4c5399534ac",
+    "JPM|f0ade52595f7152af84ec408bac9c9e4ca50c767a20afeeee5305921bae8b295",
+    "META|068a0cbd8db0684c00dae6de57732216c63d658f9d8eafe13c064f62ab0aece6",
+    "TEL|0d9cb91c9d28e1ccfddb9adad7368de4638121fb083cf36bbba229b5e999dc8b",
+    "TGT|9e7d5aa9a025ee6ef4d4da5aa42463a64ee6361bb9f08e1149a4e5082ad21e5c",
+    "TGT|da1cd4a969fc01b2468e1cb9ae3042332550c92f80c0056c2cf6052415467b7b"
+  ],
+  "reports_matching_reserve_side_label_discovery_pdfs": [
+    "FLS|e60284016e91f188b1243ab5d80239a09c9356025907ec768ac1d86b2060de0e",
+    "IQV|523383f574d27fe69c960c945cbdf1523c5d104c2e76616cb8326540d51612dc",
+    "JPM|a01383a787c77eb3b9752ebb9b20d0854db0a5cf761903cc7ebc7bdd79fce173",
+    "META|baa83f6db0a2abab34c68a693d65f84284330ec1dc1d1b4fa8c37a44e3b27c95",
+    "TGT|20f108e2055c9f1b4b30e4ca03ca7fc918054697aadf51f2aed30bba18fae5fd",
+    "TGT|3c6cca6b0cd156e8bf29ce92536db4112b9fbcf5f9340a1e6987a0f4998b3f9d"
+  ],
+  "reports_under_document_veto": [
+    "FLS|e60284016e91f188b1243ab5d80239a09c9356025907ec768ac1d86b2060de0e",
+    "IQV|523383f574d27fe69c960c945cbdf1523c5d104c2e76616cb8326540d51612dc",
+    "JPM|a01383a787c77eb3b9752ebb9b20d0854db0a5cf761903cc7ebc7bdd79fce173",
+    "META|baa83f6db0a2abab34c68a693d65f84284330ec1dc1d1b4fa8c37a44e3b27c95",
+    "TGT|20f108e2055c9f1b4b30e4ca03ca7fc918054697aadf51f2aed30bba18fae5fd",
+    "TGT|3c6cca6b0cd156e8bf29ce92536db4112b9fbcf5f9340a1e6987a0f4998b3f9d"
+  ],
+  "rule": "documents read in earlier work are forced to the explore side; exposure covers the whole unit; a report file on the reserve side of the earlier reserve is never read, even when its company is on the explore side",
+  "stage0_reports": [
+    {
+      "company_unit": "ALB",
+      "doc_id": "rc-00a85d3bbaac",
+      "sha256": "00a85d3bbaac6f0d18ef5e7fee9512418bdadfa4add360c46d949dd98f94d6d3"
+    },
+    {
+      "company_unit": "NRG",
+      "doc_id": "rc-5a99f39a4cbb",
+      "sha256": "5a99f39a4cbb067deb321eb06a73845f773f1af54577802cb4f7e20d5dd03d4d"
+    },
+    {
+      "company_unit": "FCX",
+      "doc_id": "rc-782b8e8f6756",
+      "sha256": "782b8e8f67565c31c9a6768fde51725c860f59b3e726417f99e22bb8ce9522b9"
+    },
+    {
+      "company_unit": "XYL",
+      "doc_id": "rc-94877478ead5",
+      "sha256": "94877478ead5295968faf351d4dea953dab423c278b07da2d9c54bd1bdaa924b"
+    },
+    {
+      "company_unit": "WMT",
+      "doc_id": "rc-9a9ec2e66c48",
+      "sha256": "9a9ec2e66c48fc8e2519f145310575ef9967d90749144daa3a838793afc2880c"
+    },
+    {
+      "company_unit": "UDR",
+      "doc_id": "rc-a351d332d3af",
+      "sha256": "a351d332d3af020766bfacf5cb13c35a2c3a69087f2acdb8cbfe5e7f02436b13"
+    },
+    {
+      "company_unit": "EXC+POM",
+      "doc_id": "rc-c737f7c80f29",
+      "sha256": "c737f7c80f298e277f5de051c266e357cf925f72394a6ccbc8f1a430e9068500"
+    },
+    {
+      "company_unit": "STI+TFC",
+      "doc_id": "rc-d89c54068111",
+      "sha256": "d89c54068111a25799add0d70c6951d663a455cc4990fa544b9c276109d10b24"
+    },
+    {
+      "company_unit": "WBA",
+      "doc_id": "rc-dbc2df0c70fd",
+      "sha256": "dbc2df0c70fd16df603f2165a4096edaafe0d6e4a832dc6c40238adb556d1f7b"
+    },
+    {
+      "company_unit": "BLDR",
+      "doc_id": "rc-e69318fa7125",
+      "sha256": "e69318fa712571d62d6e6086bf6b795b370b13decbd1eb84016aac9ca53f6f92"
+    }
+  ]
+}

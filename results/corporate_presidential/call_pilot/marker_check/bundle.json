@@ -1,0 +1,101 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "PREP",
+  "run_id": "corporate_presidential/call_pilot/marker_check",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "74a924b049c311d45c1c2dfab85c205e60efebc5",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "rows_2026-11-20",
+      "path": "results/corporate_presidential/call_pilot/frozen_input/rows_2026-11-20.csv",
+      "sha256": "62a5f3092cd868367ea8e2f7c3d40774d7e46088ec904099dfc8a0d495178624",
+      "n_rows": 5000
+    }
+  ],
+  "outputs": [
+    {
+      "role": "summary",
+      "path": "results/corporate_presidential/call_pilot/marker_check/summary.json",
+      "sha256": "3edb0d1e1e0bc1d30a9b59797c91433bd19430ab86374185c4bb2a9bbaaae41e",
+      "n_rows": null
+    },
+    {
+      "role": "changed_passages",
+      "path": "results/corporate_presidential/call_pilot/marker_check/changed_passages.csv",
+      "sha256": "ec2fd7559037992ad2a8709130af1ea92d4436e5246985fe607f6b1de72b8343",
+      "n_rows": 202
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/marker_check/README.md",
+      "sha256": "5eacae53c28c4c7fbbf22222bbe0eb118272c060693a55fce25c2d70d5a12d04",
+      "n_rows": null
+    }
+  ],
+  "config": {
+    "snapshot_version": "2026-11-20",
+    "k": 10,
+    "rules": {
+      "before": "cp-clean-v1",
+      "after": "cp-clean-v2"
+    },
+    "encoders": {
+      "e5": "e5_large_v2",
+      "openai": "openai_3_large"
+    },
+    "cache": "reap_cache:call_pilot_marker"
+  },
+  "seeds": [],
+  "models": [
+    {
+      "provider": "openai",
+      "requested_model": "text-embedding-3-large",
+      "reported_models": [
+        "text-embedding-3-large"
+      ],
+      "settings": {
+        "batch_size": 128,
+        "texts": "as_is"
+      },
+      "n_calls": 2,
+      "prompt_tokens": 42738,
+      "completion_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    {
+      "provider": "openai",
+      "requested_model": "text-embedding-3-large",
+      "reported_models": [
+        "text-embedding-3-large"
+      ],
+      "settings": {
+        "batch_size": 128,
+        "texts": "v2"
+      },
+      "n_calls": 2,
+      "prompt_tokens": 41708,
+      "completion_tokens": 0,
+      "reasoning_tokens": 0
+    }
+  ],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T07:47:41.204464Z",
+  "finished_at": "2026-11-20T07:48:24.822967Z"
+}

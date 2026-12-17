@@ -1,0 +1,2782 @@
+{
+ "schema_version": "1.0",
+ "name": "env_pres_unit_core_centred",
+ "map_passages": 2174,
+ "other_eligible_passages": 0,
+ "rules": {
+  "two_level": {
+   "clusters": {
+    "0": {
+     "map_passages": 146,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 145,
+      "pres_written": 1
+     },
+     "all_by_group": {
+      "pres_speech": 145,
+      "pres_written": 1
+     },
+     "by_subject": {
+      "climate": 140,
+      "environmental_other": 6
+     },
+     "presidential_by_term": {
+      "biden": 140,
+      "obama": 4,
+      "trump_1": 1
+     },
+     "companies": 0,
+     "words": [
+      "energy",
+      "clean energy",
+      "tax",
+      "clean",
+      "billion",
+      "jobs",
+      "wind",
+      "solar",
+      "climate",
+      "investment"
+     ]
+    },
+    "1": {
+     "map_passages": 96,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 72,
+      "pres_speech": 24
+     },
+     "all_by_group": {
+      "pres_written": 72,
+      "pres_speech": 24
+     },
+     "by_subject": {
+      "climate": 81,
+      "environmental_other": 15
+     },
+     "presidential_by_term": {
+      "biden": 20,
+      "obama": 4
+     },
+     "companies": 0,
+     "words": [
+      "clean",
+      "energy",
+      "clean energy",
+      "climate",
+      "jobs",
+      "communities",
+      "water",
+      "infrastructure",
+      "america",
+      "crisis"
+     ]
+    },
+    "2": {
+     "map_passages": 109,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 109
+     },
+     "all_by_group": {
+      "pres_speech": 109
+     },
+     "by_subject": {
+      "climate": 102,
+      "environmental_other": 7
+     },
+     "presidential_by_term": {
+      "biden": 100,
+      "obama": 5,
+      "trump_1": 3,
+      "trump_2": 1
+     },
+     "companies": 0,
+     "words": [
+      "electric",
+      "vehicles",
+      "electric vehicles",
+      "jobs",
+      "stations",
+      "charging",
+      "workers",
+      "rail",
+      "charging stations",
+      "buses"
+     ]
+    },
+    "3": {
+     "map_passages": 46,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 43,
+      "pres_written": 3
+     },
+     "all_by_group": {
+      "pres_speech": 43,
+      "pres_written": 3
+     },
+     "by_subject": {
+      "climate": 45,
+      "environmental_other": 1
+     },
+     "presidential_by_term": {
+      "biden": 23,
+      "obama": 11,
+      "trump_2": 9
+     },
+     "companies": 0,
+     "words": [
+      "climate",
+      "change",
+      "climate change",
+      "drill",
+      "warming",
+      "global warming",
+      "global",
+      "drill drill",
+      "problem",
+      "remember"
+     ]
+    },
+    "4": {
+     "map_passages": 107,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 102,
+      "pres_written": 5
+     },
+     "all_by_group": {
+      "pres_speech": 102,
+      "pres_written": 5
+     },
+     "by_subject": {
+      "environmental_other": 85,
+      "climate": 22
+     },
+     "presidential_by_term": {
+      "trump_1": 58,
+      "obama": 21,
+      "trump_2": 17,
+      "biden": 6
+     },
+     "companies": 0,
+     "words": [
+      "air",
+      "clean",
+      "water",
+      "coal",
+      "environmental",
+      "cleanest",
+      "clean air",
+      "beautiful",
+      "environmentally",
+      "clean beautiful"
+     ]
+    },
+    "5": {
+     "map_passages": 109,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 108,
+      "pres_written": 1
+     },
+     "all_by_group": {
+      "pres_speech": 108,
+      "pres_written": 1
+     },
+     "by_subject": {
+      "environmental_other": 101,
+      "climate": 8
+     },
+     "presidential_by_term": {
+      "trump_1": 50,
+      "trump_2": 43,
+      "biden": 11,
+      "obama": 4
+     },
+     "companies": 0,
+     "words": [
+      "water",
+      "forest",
+      "california",
+      "fires",
+      "pacific",
+      "land",
+      "trees",
+      "dam",
+      "big",
+      "dry"
+     ]
+    },
+    "6": {
+     "map_passages": 46,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 44,
+      "pres_written": 2
+     },
+     "all_by_group": {
+      "pres_speech": 44,
+      "pres_written": 2
+     },
+     "by_subject": {
+      "climate": 42,
+      "environmental_other": 4
+     },
+     "presidential_by_term": {
+      "trump_2": 28,
+      "trump_1": 13,
+      "biden": 3
+     },
+     "companies": 0,
+     "words": [
+      "electric",
+      "mandate",
+      "car",
+      "paris",
+      "accord",
+      "scam",
+      "insane",
+      "green scam",
+      "vehicle mandate",
+      "electric vehicle"
+     ]
+    },
+    "7": {
+     "map_passages": 56,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 56
+     },
+     "all_by_group": {
+      "pres_speech": 56
+     },
+     "by_subject": {
+      "climate": 36,
+      "environmental_other": 20
+     },
+     "presidential_by_term": {
+      "trump_1": 23,
+      "trump_2": 22,
+      "biden": 11
+     },
+     "companies": 0,
+     "words": [
+      "windmills",
+      "wind",
+      "green deal",
+      "green",
+      "kill",
+      "deal",
+      "doesn",
+      "birds",
+      "kill birds",
+      "bad"
+     ]
+    },
+    "8": {
+     "map_passages": 497,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 474,
+      "pres_written": 23
+     },
+     "all_by_group": {
+      "pres_speech": 474,
+      "pres_written": 23
+     },
+     "by_subject": {
+      "climate": 473,
+      "environmental_other": 24
+     },
+     "presidential_by_term": {
+      "obama": 292,
+      "biden": 180,
+      "trump_1": 2
+     },
+     "companies": 0,
+     "words": [
+      "climate",
+      "energy",
+      "change",
+      "climate change",
+      "world",
+      "countries",
+      "carbon",
+      "clean energy",
+      "clean",
+      "power"
+     ]
+    },
+    "9": {
+     "map_passages": 123,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 123
+     },
+     "all_by_group": {
+      "pres_written": 123
+     },
+     "by_subject": {
+      "environmental_other": 115,
+      "climate": 8
+     },
+     "presidential_by_term": {},
+     "companies": 0,
+     "words": [
+      "area",
+      "canyon",
+      "species",
+      "mountains",
+      "including",
+      "landscape",
+      "desert",
+      "habitat",
+      "region",
+      "mountain"
+     ]
+    },
+    "10": {
+     "map_passages": 110,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 103,
+      "pres_written": 7
+     },
+     "all_by_group": {
+      "pres_speech": 103,
+      "pres_written": 7
+     },
+     "by_subject": {
+      "environmental_other": 85,
+      "climate": 25
+     },
+     "presidential_by_term": {
+      "biden": 71,
+      "obama": 20,
+      "trump_1": 11,
+      "trump_2": 1
+     },
+     "companies": 0,
+     "words": [
+      "national",
+      "protect",
+      "lands",
+      "today",
+      "parks",
+      "conservation",
+      "tribal",
+      "preserve",
+      "land",
+      "natural"
+     ]
+    },
+    "11": {
+     "map_passages": 63,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 37,
+      "pres_speech": 26
+     },
+     "all_by_group": {
+      "pres_written": 37,
+      "pres_speech": 26
+     },
+     "by_subject": {
+      "environmental_other": 35,
+      "climate": 28
+     },
+     "presidential_by_term": {
+      "biden": 19,
+      "trump_1": 4,
+      "obama": 3
+     },
+     "companies": 0,
+     "words": [
+      "forests",
+      "lands",
+      "trees",
+      "forest",
+      "national",
+      "america",
+      "nation",
+      "administration",
+      "conserve",
+      "natural"
+     ]
+    },
+    "12": {
+     "map_passages": 106,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 105,
+      "pres_speech": 1
+     },
+     "all_by_group": {
+      "pres_written": 105,
+      "pres_speech": 1
+     },
+     "by_subject": {
+      "environmental_other": 79,
+      "climate": 27
+     },
+     "presidential_by_term": {
+      "obama": 1
+     },
+     "companies": 0,
+     "words": [
+      "shall",
+      "agencies",
+      "invasive",
+      "invasive species",
+      "federal",
+      "resilience",
+      "council",
+      "species",
+      "order",
+      "bering"
+     ]
+    },
+    "13": {
+     "map_passages": 97,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 96,
+      "pres_speech": 1
+     },
+     "all_by_group": {
+      "pres_written": 96,
+      "pres_speech": 1
+     },
+     "by_subject": {
+      "environmental_other": 91,
+      "climate": 6
+     },
+     "presidential_by_term": {
+      "obama": 1
+     },
+     "companies": 0,
+     "words": [
+      "shall",
+      "secretary",
+      "administrator",
+      "fishing",
+      "agencies",
+      "section",
+      "iuu",
+      "iuu fishing",
+      "appropriate",
+      "law"
+     ]
+    },
+    "14": {
+     "map_passages": 101,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 100,
+      "pres_speech": 1
+     },
+     "all_by_group": {
+      "pres_written": 100,
+      "pres_speech": 1
+     },
+     "by_subject": {
+      "climate": 58,
+      "environmental_other": 43
+     },
+     "presidential_by_term": {
+      "biden": 1
+     },
+     "companies": 0,
+     "words": [
+      "environmental",
+      "justice",
+      "environmental justice",
+      "shall",
+      "federal",
+      "order",
+      "agency",
+      "council",
+      "agencies",
+      "chair"
+     ]
+    },
+    "15": {
+     "map_passages": 58,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 57,
+      "pres_speech": 1
+     },
+     "all_by_group": {
+      "pres_written": 57,
+      "pres_speech": 1
+     },
+     "by_subject": {
+      "environmental_other": 54,
+      "climate": 4
+     },
+     "presidential_by_term": {
+      "trump_1": 1
+     },
+     "companies": 0,
+     "words": [
+      "monument",
+      "proclamation",
+      "objects",
+      "marine",
+      "act",
+      "seamounts",
+      "canyons",
+      "species",
+      "scientific",
+      "historic"
+     ]
+    },
+    "16": {
+     "map_passages": 49,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 49
+     },
+     "all_by_group": {
+      "pres_written": 49
+     },
+     "by_subject": {
+      "environmental_other": 49
+     },
+     "presidential_by_term": {},
+     "companies": 0,
+     "words": [
+      "monument",
+      "management",
+      "shall",
+      "proclamation",
+      "secretary",
+      "management plan",
+      "secretary shall",
+      "secretaries",
+      "lands",
+      "plan"
+     ]
+    },
+    "17": {
+     "map_passages": 82,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 78,
+      "pres_written": 4
+     },
+     "all_by_group": {
+      "pres_speech": 78,
+      "pres_written": 4
+     },
+     "by_subject": {
+      "environmental_other": 70,
+      "climate": 12
+     },
+     "presidential_by_term": {
+      "biden": 55,
+      "obama": 20,
+      "trump_2": 2,
+      "trump_1": 1
+     },
+     "companies": 0,
+     "words": [
+      "lead",
+      "water",
+      "pipes",
+      "lead pipes",
+      "child",
+      "drinking",
+      "america",
+      "lakes",
+      "children",
+      "flint"
+     ]
+    },
+    "18": {
+     "map_passages": 120,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 119,
+      "pres_written": 1
+     },
+     "all_by_group": {
+      "pres_speech": 119,
+      "pres_written": 1
+     },
+     "by_subject": {
+      "climate": 97,
+      "environmental_other": 23
+     },
+     "presidential_by_term": {
+      "biden": 104,
+      "obama": 15
+     },
+     "companies": 0,
+     "words": [
+      "burned",
+      "state",
+      "climate",
+      "extreme",
+      "jersey",
+      "weather",
+      "ground",
+      "wildfires",
+      "communities",
+      "entire state"
+     ]
+    },
+    "19": {
+     "map_passages": 27,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 24,
+      "pres_written": 3
+     },
+     "all_by_group": {
+      "pres_speech": 24,
+      "pres_written": 3
+     },
+     "by_subject": {
+      "environmental_other": 27
+     },
+     "presidential_by_term": {
+      "biden": 23,
+      "obama": 1
+     },
+     "companies": 0,
+     "words": [
+      "pits",
+      "burn",
+      "burn pits",
+      "veterans",
+      "toxic",
+      "iraq",
+      "cancer",
+      "football",
+      "afghanistan",
+      "jet"
+     ]
+    },
+    "20": {
+     "map_passages": 26,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 26
+     },
+     "all_by_group": {
+      "pres_written": 26
+     },
+     "by_subject": {
+      "environmental_other": 24,
+      "climate": 2
+     },
+     "presidential_by_term": {},
+     "companies": 0,
+     "words": [
+      "iceland",
+      "trade",
+      "whaling",
+      "cites",
+      "convention",
+      "whale",
+      "totoaba",
+      "fin",
+      "mexico",
+      "vaquita"
+     ]
+    }
+   },
+   "map_passages_unassigned": 0,
+   "placement": {
+    "vote_size": 10,
+    "similarity_cutoff": 0.2565,
+    "placed": 0,
+    "unplaced_by_group": {
+     "pres_speech": 0,
+     "pres_written": 0
+    }
+   }
+  },
+  "islands": {
+   "clusters": {
+    "0": {
+     "map_passages": 63,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 59,
+      "pres_written": 4
+     },
+     "all_by_group": {
+      "pres_speech": 59,
+      "pres_written": 4
+     },
+     "by_subject": {
+      "environmental_other": 51,
+      "climate": 12
+     },
+     "presidential_by_term": {
+      "biden": 55,
+      "obama": 2,
+      "trump_1": 1,
+      "trump_2": 1
+     },
+     "companies": 0,
+     "words": [
+      "lead",
+      "pipes",
+      "lead pipes",
+      "water",
+      "america",
+      "lakes",
+      "drinking",
+      "internet",
+      "child",
+      "schools"
+     ]
+    },
+    "1": {
+     "map_passages": 111,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 111
+     },
+     "all_by_group": {
+      "pres_written": 111
+     },
+     "by_subject": {
+      "environmental_other": 105,
+      "climate": 6
+     },
+     "presidential_by_term": {},
+     "companies": 0,
+     "words": [
+      "area",
+      "canyon",
+      "species",
+      "mountains",
+      "including",
+      "desert",
+      "habitat",
+      "region",
+      "landscape",
+      "california"
+     ]
+    },
+    "2": {
+     "map_passages": 107,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 106,
+      "pres_speech": 1
+     },
+     "all_by_group": {
+      "pres_written": 106,
+      "pres_speech": 1
+     },
+     "by_subject": {
+      "environmental_other": 103,
+      "climate": 4
+     },
+     "presidential_by_term": {
+      "trump_1": 1
+     },
+     "companies": 0,
+     "words": [
+      "monument",
+      "proclamation",
+      "management",
+      "objects",
+      "shall",
+      "marine",
+      "act",
+      "lands",
+      "secretary",
+      "national"
+     ]
+    },
+    "3": {
+     "map_passages": 173,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 129,
+      "pres_written": 44
+     },
+     "all_by_group": {
+      "pres_speech": 129,
+      "pres_written": 44
+     },
+     "by_subject": {
+      "environmental_other": 120,
+      "climate": 53
+     },
+     "presidential_by_term": {
+      "biden": 90,
+      "obama": 23,
+      "trump_1": 15,
+      "trump_2": 1
+     },
+     "companies": 0,
+     "words": [
+      "national",
+      "lands",
+      "forests",
+      "protect",
+      "parks",
+      "today",
+      "conservation",
+      "nation",
+      "natural",
+      "america"
+     ]
+    },
+    "4": {
+     "map_passages": 497,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 474,
+      "pres_written": 23
+     },
+     "all_by_group": {
+      "pres_speech": 474,
+      "pres_written": 23
+     },
+     "by_subject": {
+      "climate": 473,
+      "environmental_other": 24
+     },
+     "presidential_by_term": {
+      "obama": 292,
+      "biden": 180,
+      "trump_1": 2
+     },
+     "companies": 0,
+     "words": [
+      "climate",
+      "energy",
+      "change",
+      "climate change",
+      "world",
+      "countries",
+      "carbon",
+      "clean",
+      "clean energy",
+      "states"
+     ]
+    },
+    "5": {
+     "map_passages": 120,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 119,
+      "pres_written": 1
+     },
+     "all_by_group": {
+      "pres_speech": 119,
+      "pres_written": 1
+     },
+     "by_subject": {
+      "climate": 97,
+      "environmental_other": 23
+     },
+     "presidential_by_term": {
+      "biden": 104,
+      "obama": 15
+     },
+     "companies": 0,
+     "words": [
+      "state",
+      "burned",
+      "climate",
+      "extreme",
+      "weather",
+      "jersey",
+      "ground",
+      "wildfires",
+      "communities",
+      "entire"
+     ]
+    },
+    "6": {
+     "map_passages": 46,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 43,
+      "pres_written": 3
+     },
+     "all_by_group": {
+      "pres_speech": 43,
+      "pres_written": 3
+     },
+     "by_subject": {
+      "climate": 45,
+      "environmental_other": 1
+     },
+     "presidential_by_term": {
+      "biden": 23,
+      "obama": 11,
+      "trump_2": 9
+     },
+     "companies": 0,
+     "words": [
+      "climate",
+      "change",
+      "climate change",
+      "drill",
+      "warming",
+      "global warming",
+      "global",
+      "drill drill",
+      "problem",
+      "remember"
+     ]
+    },
+    "7": {
+     "map_passages": 97,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 96,
+      "pres_speech": 1
+     },
+     "all_by_group": {
+      "pres_written": 96,
+      "pres_speech": 1
+     },
+     "by_subject": {
+      "environmental_other": 91,
+      "climate": 6
+     },
+     "presidential_by_term": {
+      "obama": 1
+     },
+     "companies": 0,
+     "words": [
+      "shall",
+      "secretary",
+      "administrator",
+      "fishing",
+      "agencies",
+      "section",
+      "iuu fishing",
+      "iuu",
+      "appropriate",
+      "law"
+     ]
+    },
+    "8": {
+     "map_passages": 46,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 44,
+      "pres_written": 2
+     },
+     "all_by_group": {
+      "pres_speech": 44,
+      "pres_written": 2
+     },
+     "by_subject": {
+      "climate": 42,
+      "environmental_other": 4
+     },
+     "presidential_by_term": {
+      "trump_2": 28,
+      "trump_1": 13,
+      "biden": 3
+     },
+     "companies": 0,
+     "words": [
+      "electric",
+      "mandate",
+      "car",
+      "paris",
+      "accord",
+      "scam",
+      "insane",
+      "green scam",
+      "electric vehicle",
+      "vehicle mandate"
+     ]
+    },
+    "9": {
+     "map_passages": 197,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 172,
+      "pres_speech": 25
+     },
+     "all_by_group": {
+      "pres_written": 172,
+      "pres_speech": 25
+     },
+     "by_subject": {
+      "climate": 139,
+      "environmental_other": 58
+     },
+     "presidential_by_term": {
+      "biden": 21,
+      "obama": 4
+     },
+     "companies": 0,
+     "words": [
+      "environmental",
+      "justice",
+      "environmental justice",
+      "federal",
+      "shall",
+      "order",
+      "climate",
+      "energy",
+      "communities",
+      "clean"
+     ]
+    },
+    "10": {
+     "map_passages": 106,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 105,
+      "pres_speech": 1
+     },
+     "all_by_group": {
+      "pres_written": 105,
+      "pres_speech": 1
+     },
+     "by_subject": {
+      "environmental_other": 79,
+      "climate": 27
+     },
+     "presidential_by_term": {
+      "obama": 1
+     },
+     "companies": 0,
+     "words": [
+      "shall",
+      "agencies",
+      "invasive",
+      "invasive species",
+      "federal",
+      "resilience",
+      "council",
+      "species",
+      "order",
+      "bering"
+     ]
+    },
+    "11": {
+     "map_passages": 43,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 43
+     },
+     "all_by_group": {
+      "pres_speech": 43
+     },
+     "by_subject": {
+      "climate": 42,
+      "environmental_other": 1
+     },
+     "presidential_by_term": {
+      "biden": 43
+     },
+     "companies": 0,
+     "words": [
+      "climate",
+      "history",
+      "investment",
+      "history world",
+      "significant",
+      "billion",
+      "world",
+      "energy",
+      "inflation",
+      "reduction act"
+     ]
+    },
+    "12": {
+     "map_passages": 163,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 158,
+      "pres_written": 5
+     },
+     "all_by_group": {
+      "pres_speech": 158,
+      "pres_written": 5
+     },
+     "by_subject": {
+      "environmental_other": 106,
+      "climate": 57
+     },
+     "presidential_by_term": {
+      "trump_1": 80,
+      "trump_2": 40,
+      "obama": 21,
+      "biden": 17
+     },
+     "companies": 0,
+     "words": [
+      "air",
+      "clean",
+      "coal",
+      "water",
+      "environmental",
+      "beautiful",
+      "cleanest",
+      "windmills",
+      "country",
+      "clean air"
+     ]
+    },
+    "13": {
+     "map_passages": 71,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 70,
+      "pres_written": 1
+     },
+     "all_by_group": {
+      "pres_speech": 70,
+      "pres_written": 1
+     },
+     "by_subject": {
+      "environmental_other": 69,
+      "climate": 2
+     },
+     "presidential_by_term": {
+      "trump_2": 37,
+      "trump_1": 27,
+      "obama": 3,
+      "biden": 3
+     },
+     "companies": 0,
+     "words": [
+      "water",
+      "pacific",
+      "california",
+      "dam",
+      "land",
+      "millions",
+      "beautiful",
+      "water water",
+      "nile",
+      "pacific ocean"
+     ]
+    },
+    "14": {
+     "map_passages": 84,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 83,
+      "pres_written": 1
+     },
+     "all_by_group": {
+      "pres_speech": 83,
+      "pres_written": 1
+     },
+     "by_subject": {
+      "climate": 75,
+      "environmental_other": 9
+     },
+     "presidential_by_term": {
+      "biden": 74,
+      "obama": 5,
+      "trump_1": 3,
+      "trump_2": 1
+     },
+     "companies": 0,
+     "words": [
+      "electric",
+      "vehicles",
+      "jobs",
+      "electric vehicles",
+      "workers",
+      "stations",
+      "charging",
+      "wells",
+      "charging stations",
+      "build"
+     ]
+    },
+    "15": {
+     "map_passages": 90,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 90
+     },
+     "all_by_group": {
+      "pres_speech": 90
+     },
+     "by_subject": {
+      "climate": 88,
+      "environmental_other": 2
+     },
+     "presidential_by_term": {
+      "biden": 85,
+      "obama": 4,
+      "trump_1": 1
+     },
+     "companies": 0,
+     "words": [
+      "energy",
+      "wind",
+      "clean",
+      "clean energy",
+      "tax",
+      "jobs",
+      "solar",
+      "billion",
+      "credits",
+      "america"
+     ]
+    }
+   },
+   "map_passages_unassigned": 160,
+   "placement": {
+    "vote_size": 10,
+    "similarity_cutoff": 0.2535,
+    "placed": 0,
+    "unplaced_by_group": {
+     "pres_speech": 0,
+     "pres_written": 0
+    }
+   }
+  },
+  "rule_now": {
+   "clusters": {
+    "0": {
+     "map_passages": 351,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 278,
+      "pres_written": 73
+     },
+     "all_by_group": {
+      "pres_speech": 278,
+      "pres_written": 73
+     },
+     "by_subject": {
+      "climate": 323,
+      "environmental_other": 28
+     },
+     "presidential_by_term": {
+      "biden": 260,
+      "obama": 13,
+      "trump_1": 4,
+      "trump_2": 1
+     },
+     "companies": 0,
+     "words": [
+      "energy",
+      "clean",
+      "electric",
+      "jobs",
+      "clean energy",
+      "climate",
+      "america",
+      "billion",
+      "vehicles",
+      "investment"
+     ]
+    },
+    "1": {
+     "map_passages": 364,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 353,
+      "pres_written": 11
+     },
+     "all_by_group": {
+      "pres_speech": 353,
+      "pres_written": 11
+     },
+     "by_subject": {
+      "environmental_other": 211,
+      "climate": 153
+     },
+     "presidential_by_term": {
+      "trump_1": 144,
+      "trump_2": 119,
+      "biden": 54,
+      "obama": 36
+     },
+     "companies": 0,
+     "words": [
+      "water",
+      "clean",
+      "air",
+      "environmental",
+      "beautiful",
+      "country",
+      "california",
+      "coal",
+      "green",
+      "environment"
+     ]
+    },
+    "2": {
+     "map_passages": 497,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 474,
+      "pres_written": 23
+     },
+     "all_by_group": {
+      "pres_speech": 474,
+      "pres_written": 23
+     },
+     "by_subject": {
+      "climate": 473,
+      "environmental_other": 24
+     },
+     "presidential_by_term": {
+      "obama": 292,
+      "biden": 180,
+      "trump_1": 2
+     },
+     "companies": 0,
+     "words": [
+      "climate",
+      "energy",
+      "change",
+      "climate change",
+      "world",
+      "countries",
+      "carbon",
+      "clean",
+      "clean energy",
+      "states"
+     ]
+    },
+    "3": {
+     "map_passages": 123,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 123
+     },
+     "all_by_group": {
+      "pres_written": 123
+     },
+     "by_subject": {
+      "environmental_other": 115,
+      "climate": 8
+     },
+     "presidential_by_term": {},
+     "companies": 0,
+     "words": [
+      "area",
+      "canyon",
+      "species",
+      "mountains",
+      "including",
+      "landscape",
+      "desert",
+      "habitat",
+      "region",
+      "mountain"
+     ]
+    },
+    "4": {
+     "map_passages": 173,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 129,
+      "pres_written": 44
+     },
+     "all_by_group": {
+      "pres_speech": 129,
+      "pres_written": 44
+     },
+     "by_subject": {
+      "environmental_other": 120,
+      "climate": 53
+     },
+     "presidential_by_term": {
+      "biden": 90,
+      "obama": 23,
+      "trump_1": 15,
+      "trump_2": 1
+     },
+     "companies": 0,
+     "words": [
+      "national",
+      "lands",
+      "forests",
+      "protect",
+      "parks",
+      "today",
+      "nation",
+      "natural",
+      "conservation",
+      "america"
+     ]
+    },
+    "5": {
+     "map_passages": 304,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 301,
+      "pres_speech": 3
+     },
+     "all_by_group": {
+      "pres_written": 301,
+      "pres_speech": 3
+     },
+     "by_subject": {
+      "environmental_other": 213,
+      "climate": 91
+     },
+     "presidential_by_term": {
+      "obama": 2,
+      "biden": 1
+     },
+     "companies": 0,
+     "words": [
+      "shall",
+      "environmental",
+      "agencies",
+      "order",
+      "federal",
+      "secretary",
+      "agency",
+      "section",
+      "appropriate",
+      "including"
+     ]
+    },
+    "6": {
+     "map_passages": 107,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 106,
+      "pres_speech": 1
+     },
+     "all_by_group": {
+      "pres_written": 106,
+      "pres_speech": 1
+     },
+     "by_subject": {
+      "environmental_other": 103,
+      "climate": 4
+     },
+     "presidential_by_term": {
+      "trump_1": 1
+     },
+     "companies": 0,
+     "words": [
+      "monument",
+      "proclamation",
+      "management",
+      "objects",
+      "shall",
+      "marine",
+      "act",
+      "lands",
+      "secretary",
+      "national"
+     ]
+    },
+    "7": {
+     "map_passages": 63,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 59,
+      "pres_written": 4
+     },
+     "all_by_group": {
+      "pres_speech": 59,
+      "pres_written": 4
+     },
+     "by_subject": {
+      "environmental_other": 51,
+      "climate": 12
+     },
+     "presidential_by_term": {
+      "biden": 55,
+      "obama": 2,
+      "trump_1": 1,
+      "trump_2": 1
+     },
+     "companies": 0,
+     "words": [
+      "lead",
+      "pipes",
+      "water",
+      "lead pipes",
+      "america",
+      "lakes",
+      "drinking",
+      "internet",
+      "child",
+      "schools"
+     ]
+    },
+    "8": {
+     "map_passages": 120,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 119,
+      "pres_written": 1
+     },
+     "all_by_group": {
+      "pres_speech": 119,
+      "pres_written": 1
+     },
+     "by_subject": {
+      "climate": 97,
+      "environmental_other": 23
+     },
+     "presidential_by_term": {
+      "biden": 104,
+      "obama": 15
+     },
+     "companies": 0,
+     "words": [
+      "climate",
+      "state",
+      "burned",
+      "extreme",
+      "weather",
+      "jersey",
+      "communities",
+      "wildfires",
+      "ground",
+      "change"
+     ]
+    },
+    "9": {
+     "map_passages": 27,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 24,
+      "pres_written": 3
+     },
+     "all_by_group": {
+      "pres_speech": 24,
+      "pres_written": 3
+     },
+     "by_subject": {
+      "environmental_other": 27
+     },
+     "presidential_by_term": {
+      "biden": 23,
+      "obama": 1
+     },
+     "companies": 0,
+     "words": [
+      "pits",
+      "burn",
+      "burn pits",
+      "veterans",
+      "toxic",
+      "iraq",
+      "cancer",
+      "football",
+      "afghanistan",
+      "jet"
+     ]
+    },
+    "10": {
+     "map_passages": 26,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 26
+     },
+     "all_by_group": {
+      "pres_written": 26
+     },
+     "by_subject": {
+      "environmental_other": 24,
+      "climate": 2
+     },
+     "presidential_by_term": {},
+     "companies": 0,
+     "words": [
+      "iceland",
+      "trade",
+      "whaling",
+      "cites",
+      "convention",
+      "whale",
+      "totoaba",
+      "fin",
+      "mexico",
+      "international"
+     ]
+    },
+    "11": {
+     "map_passages": 19,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 19
+     },
+     "all_by_group": {
+      "pres_speech": 19
+     },
+     "by_subject": {
+      "environmental_other": 19
+     },
+     "presidential_by_term": {
+      "obama": 18,
+      "trump_2": 1
+     },
+     "companies": 0,
+     "words": [
+      "water",
+      "flint",
+      "filter",
+      "lead",
+      "safe",
+      "need",
+      "child",
+      "paint",
+      "city",
+      "use"
+     ]
+    }
+   },
+   "map_passages_unassigned": 0,
+   "placement": {
+    "vote_size": 10,
+    "similarity_cutoff": 0.2565,
+    "placed": 0,
+    "unplaced_by_group": {
+     "pres_speech": 0,
+     "pres_written": 0
+    }
+   }
+  },
+  "islands_smaller": {
+   "clusters": {
+    "0": {
+     "map_passages": 27,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 24,
+      "pres_written": 3
+     },
+     "all_by_group": {
+      "pres_speech": 24,
+      "pres_written": 3
+     },
+     "by_subject": {
+      "environmental_other": 27
+     },
+     "presidential_by_term": {
+      "biden": 23,
+      "obama": 1
+     },
+     "companies": 0,
+     "words": [
+      "pits",
+      "burn",
+      "burn pits",
+      "veterans",
+      "toxic",
+      "iraq",
+      "cancer",
+      "football",
+      "afghanistan",
+      "jet"
+     ]
+    },
+    "1": {
+     "map_passages": 26,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 26
+     },
+     "all_by_group": {
+      "pres_written": 26
+     },
+     "by_subject": {
+      "environmental_other": 24,
+      "climate": 2
+     },
+     "presidential_by_term": {},
+     "companies": 0,
+     "words": [
+      "iceland",
+      "trade",
+      "whaling",
+      "cites",
+      "convention",
+      "whale",
+      "totoaba",
+      "fin",
+      "mexico",
+      "vaquita"
+     ]
+    },
+    "2": {
+     "map_passages": 63,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 59,
+      "pres_written": 4
+     },
+     "all_by_group": {
+      "pres_speech": 59,
+      "pres_written": 4
+     },
+     "by_subject": {
+      "environmental_other": 51,
+      "climate": 12
+     },
+     "presidential_by_term": {
+      "biden": 55,
+      "obama": 2,
+      "trump_1": 1,
+      "trump_2": 1
+     },
+     "companies": 0,
+     "words": [
+      "lead",
+      "pipes",
+      "lead pipes",
+      "water",
+      "lakes",
+      "drinking",
+      "america",
+      "child",
+      "internet",
+      "pipe"
+     ]
+    },
+    "3": {
+     "map_passages": 107,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 106,
+      "pres_speech": 1
+     },
+     "all_by_group": {
+      "pres_written": 106,
+      "pres_speech": 1
+     },
+     "by_subject": {
+      "environmental_other": 103,
+      "climate": 4
+     },
+     "presidential_by_term": {
+      "trump_1": 1
+     },
+     "companies": 0,
+     "words": [
+      "monument",
+      "proclamation",
+      "management",
+      "objects",
+      "shall",
+      "marine",
+      "lands",
+      "act",
+      "secretary",
+      "seamounts"
+     ]
+    },
+    "4": {
+     "map_passages": 173,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 129,
+      "pres_written": 44
+     },
+     "all_by_group": {
+      "pres_speech": 129,
+      "pres_written": 44
+     },
+     "by_subject": {
+      "environmental_other": 120,
+      "climate": 53
+     },
+     "presidential_by_term": {
+      "biden": 90,
+      "obama": 23,
+      "trump_1": 15,
+      "trump_2": 1
+     },
+     "companies": 0,
+     "words": [
+      "national",
+      "lands",
+      "forests",
+      "protect",
+      "parks",
+      "today",
+      "conservation",
+      "nation",
+      "natural",
+      "america"
+     ]
+    },
+    "5": {
+     "map_passages": 48,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 48
+     },
+     "all_by_group": {
+      "pres_written": 48
+     },
+     "by_subject": {
+      "environmental_other": 47,
+      "climate": 1
+     },
+     "presidential_by_term": {},
+     "companies": 0,
+     "words": [
+      "canyon",
+      "area",
+      "grand",
+      "grand canyon",
+      "landscape",
+      "region",
+      "plateau",
+      "bears ears",
+      "bears",
+      "ears"
+     ]
+    },
+    "6": {
+     "map_passages": 36,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 36
+     },
+     "all_by_group": {
+      "pres_speech": 36
+     },
+     "by_subject": {
+      "environmental_other": 30,
+      "climate": 6
+     },
+     "presidential_by_term": {
+      "trump_1": 23,
+      "biden": 7,
+      "trump_2": 5,
+      "obama": 1
+     },
+     "companies": 0,
+     "words": [
+      "forest",
+      "trees",
+      "forest management",
+      "forests",
+      "fires",
+      "leaves",
+      "management",
+      "talking",
+      "forest fires",
+      "tree"
+     ]
+    },
+    "7": {
+     "map_passages": 46,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 43,
+      "pres_written": 3
+     },
+     "all_by_group": {
+      "pres_speech": 43,
+      "pres_written": 3
+     },
+     "by_subject": {
+      "climate": 45,
+      "environmental_other": 1
+     },
+     "presidential_by_term": {
+      "biden": 23,
+      "obama": 11,
+      "trump_2": 9
+     },
+     "companies": 0,
+     "words": [
+      "change",
+      "climate",
+      "climate change",
+      "drill",
+      "warming",
+      "global warming",
+      "global",
+      "drill drill",
+      "problem",
+      "remember"
+     ]
+    },
+    "8": {
+     "map_passages": 33,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 33
+     },
+     "all_by_group": {
+      "pres_written": 33
+     },
+     "by_subject": {
+      "environmental_other": 29,
+      "climate": 4
+     },
+     "presidential_by_term": {},
+     "companies": 0,
+     "words": [
+      "area",
+      "desert",
+      "species",
+      "mountains",
+      "habitat",
+      "chuckwalla",
+      "mojave",
+      "mountain",
+      "range",
+      "southern"
+     ]
+    },
+    "9": {
+     "map_passages": 28,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 28
+     },
+     "all_by_group": {
+      "pres_written": 28
+     },
+     "by_subject": {
+      "environmental_other": 27,
+      "climate": 1
+     },
+     "presidential_by_term": {},
+     "companies": 0,
+     "words": [
+      "san",
+      "california",
+      "area",
+      "expansion area",
+      "molok",
+      "molok luyuk",
+      "luyuk",
+      "expansion",
+      "species",
+      "san gabriel"
+     ]
+    },
+    "10": {
+     "map_passages": 97,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 96,
+      "pres_speech": 1
+     },
+     "all_by_group": {
+      "pres_written": 96,
+      "pres_speech": 1
+     },
+     "by_subject": {
+      "environmental_other": 91,
+      "climate": 6
+     },
+     "presidential_by_term": {
+      "obama": 1
+     },
+     "companies": 0,
+     "words": [
+      "shall",
+      "secretary",
+      "administrator",
+      "fishing",
+      "agencies",
+      "iuu",
+      "iuu fishing",
+      "section",
+      "appropriate",
+      "consistent"
+     ]
+    },
+    "11": {
+     "map_passages": 33,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 32,
+      "pres_written": 1
+     },
+     "all_by_group": {
+      "pres_speech": 32,
+      "pres_written": 1
+     },
+     "by_subject": {
+      "climate": 33
+     },
+     "presidential_by_term": {
+      "obama": 31,
+      "biden": 1
+     },
+     "companies": 0,
+     "words": [
+      "energy",
+      "oil",
+      "power",
+      "solar",
+      "production",
+      "wind",
+      "doubled",
+      "solar power",
+      "foreign oil",
+      "times"
+     ]
+    },
+    "12": {
+     "map_passages": 90,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 89,
+      "pres_written": 1
+     },
+     "all_by_group": {
+      "pres_speech": 89,
+      "pres_written": 1
+     },
+     "by_subject": {
+      "climate": 79,
+      "environmental_other": 11
+     },
+     "presidential_by_term": {
+      "biden": 79,
+      "obama": 10
+     },
+     "companies": 0,
+     "words": [
+      "burned",
+      "extreme",
+      "jersey",
+      "state",
+      "weather",
+      "entire state",
+      "burned ground",
+      "ground",
+      "entire",
+      "state jersey"
+     ]
+    },
+    "13": {
+     "map_passages": 30,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 30
+     },
+     "all_by_group": {
+      "pres_speech": 30
+     },
+     "by_subject": {
+      "climate": 18,
+      "environmental_other": 12
+     },
+     "presidential_by_term": {
+      "biden": 25,
+      "obama": 5
+     },
+     "companies": 0,
+     "words": [
+      "communities",
+      "delaware",
+      "fenceline",
+      "slick",
+      "oil slick",
+      "cancer",
+      "infrastructure",
+      "window",
+      "grew",
+      "pennsylvania"
+     ]
+    },
+    "14": {
+     "map_passages": 46,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 44,
+      "pres_written": 2
+     },
+     "all_by_group": {
+      "pres_speech": 44,
+      "pres_written": 2
+     },
+     "by_subject": {
+      "climate": 42,
+      "environmental_other": 4
+     },
+     "presidential_by_term": {
+      "trump_2": 28,
+      "trump_1": 13,
+      "biden": 3
+     },
+     "companies": 0,
+     "words": [
+      "electric",
+      "mandate",
+      "car",
+      "paris",
+      "accord",
+      "scam",
+      "insane",
+      "green scam",
+      "vehicle mandate",
+      "electric car"
+     ]
+    },
+    "15": {
+     "map_passages": 106,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 105,
+      "pres_speech": 1
+     },
+     "all_by_group": {
+      "pres_written": 105,
+      "pres_speech": 1
+     },
+     "by_subject": {
+      "environmental_other": 79,
+      "climate": 27
+     },
+     "presidential_by_term": {
+      "obama": 1
+     },
+     "companies": 0,
+     "words": [
+      "shall",
+      "invasive species",
+      "invasive",
+      "agencies",
+      "federal",
+      "resilience",
+      "council",
+      "bering",
+      "order",
+      "species"
+     ]
+    },
+    "16": {
+     "map_passages": 43,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 43
+     },
+     "all_by_group": {
+      "pres_speech": 43
+     },
+     "by_subject": {
+      "climate": 42,
+      "environmental_other": 1
+     },
+     "presidential_by_term": {
+      "biden": 43
+     },
+     "companies": 0,
+     "words": [
+      "climate",
+      "history",
+      "history world",
+      "investment",
+      "significant",
+      "billion",
+      "world",
+      "inflation",
+      "inflation reduction",
+      "reduction act"
+     ]
+    },
+    "17": {
+     "map_passages": 22,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 22
+     },
+     "all_by_group": {
+      "pres_speech": 22
+     },
+     "by_subject": {
+      "climate": 21,
+      "environmental_other": 1
+     },
+     "presidential_by_term": {
+      "biden": 22
+     },
+     "companies": 0,
+     "words": [
+      "rail",
+      "buses",
+      "diesel",
+      "bus",
+      "electric",
+      "school",
+      "point",
+      "road",
+      "million",
+      "electric buses"
+     ]
+    },
+    "18": {
+     "map_passages": 38,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 38
+     },
+     "all_by_group": {
+      "pres_speech": 38
+     },
+     "by_subject": {
+      "climate": 36,
+      "environmental_other": 2
+     },
+     "presidential_by_term": {
+      "obama": 28,
+      "biden": 10
+     },
+     "companies": 0,
+     "words": [
+      "countries",
+      "change",
+      "climate change",
+      "climate",
+      "carbon",
+      "china",
+      "issue",
+      "development",
+      "india",
+      "doing"
+     ]
+    },
+    "19": {
+     "map_passages": 71,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 70,
+      "pres_written": 1
+     },
+     "all_by_group": {
+      "pres_speech": 70,
+      "pres_written": 1
+     },
+     "by_subject": {
+      "environmental_other": 69,
+      "climate": 2
+     },
+     "presidential_by_term": {
+      "trump_2": 37,
+      "trump_1": 27,
+      "obama": 3,
+      "biden": 3
+     },
+     "companies": 0,
+     "words": [
+      "water",
+      "pacific",
+      "dam",
+      "california",
+      "land",
+      "millions",
+      "nile",
+      "water water",
+      "beautiful",
+      "pacific ocean"
+     ]
+    },
+    "20": {
+     "map_passages": 84,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 83,
+      "pres_written": 1
+     },
+     "all_by_group": {
+      "pres_speech": 83,
+      "pres_written": 1
+     },
+     "by_subject": {
+      "climate": 75,
+      "environmental_other": 9
+     },
+     "presidential_by_term": {
+      "biden": 74,
+      "obama": 5,
+      "trump_1": 3,
+      "trump_2": 1
+     },
+     "companies": 0,
+     "words": [
+      "electric",
+      "vehicles",
+      "electric vehicles",
+      "jobs",
+      "workers",
+      "stations",
+      "charging",
+      "wells",
+      "charging stations",
+      "trucks"
+     ]
+    },
+    "21": {
+     "map_passages": 90,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 90
+     },
+     "all_by_group": {
+      "pres_speech": 90
+     },
+     "by_subject": {
+      "climate": 88,
+      "environmental_other": 2
+     },
+     "presidential_by_term": {
+      "biden": 85,
+      "obama": 4,
+      "trump_1": 1
+     },
+     "companies": 0,
+     "words": [
+      "energy",
+      "wind",
+      "tax",
+      "clean energy",
+      "solar",
+      "clean",
+      "jobs",
+      "credits",
+      "billion",
+      "manufacturing"
+     ]
+    },
+    "22": {
+     "map_passages": 94,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 94
+     },
+     "all_by_group": {
+      "pres_speech": 94
+     },
+     "by_subject": {
+      "climate": 92,
+      "environmental_other": 2
+     },
+     "presidential_by_term": {
+      "obama": 68,
+      "biden": 26
+     },
+     "companies": 0,
+     "words": [
+      "energy",
+      "jobs",
+      "carbon",
+      "power",
+      "clean energy",
+      "clean",
+      "economy",
+      "solar",
+      "future",
+      "carbon pollution"
+     ]
+    },
+    "23": {
+     "map_passages": 82,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 61,
+      "pres_speech": 21
+     },
+     "all_by_group": {
+      "pres_written": 61,
+      "pres_speech": 21
+     },
+     "by_subject": {
+      "climate": 70,
+      "environmental_other": 12
+     },
+     "presidential_by_term": {
+      "biden": 20,
+      "obama": 1
+     },
+     "companies": 0,
+     "words": [
+      "energy",
+      "clean",
+      "clean energy",
+      "jobs",
+      "communities",
+      "infrastructure",
+      "america",
+      "water",
+      "climate",
+      "crisis"
+     ]
+    },
+    "24": {
+     "map_passages": 31,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 30,
+      "pres_speech": 1
+     },
+     "all_by_group": {
+      "pres_written": 30,
+      "pres_speech": 1
+     },
+     "by_subject": {
+      "climate": 21,
+      "environmental_other": 10
+     },
+     "presidential_by_term": {
+      "biden": 1
+     },
+     "companies": 0,
+     "words": [
+      "federal",
+      "environmental",
+      "review",
+      "infrastructure",
+      "permitting",
+      "emissions",
+      "communities",
+      "greenhouse gas",
+      "pollution-free",
+      "carbon pollution-free"
+     ]
+    },
+    "25": {
+     "map_passages": 66,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 66
+     },
+     "all_by_group": {
+      "pres_speech": 66
+     },
+     "by_subject": {
+      "climate": 63,
+      "environmental_other": 3
+     },
+     "presidential_by_term": {
+      "obama": 36,
+      "biden": 30
+     },
+     "companies": 0,
+     "words": [
+      "climate",
+      "climate change",
+      "change",
+      "planet",
+      "energy",
+      "environment",
+      "science",
+      "clean energy",
+      "future",
+      "world"
+     ]
+    },
+    "26": {
+     "map_passages": 64,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 57,
+      "pres_written": 7
+     },
+     "all_by_group": {
+      "pres_speech": 57,
+      "pres_written": 7
+     },
+     "by_subject": {
+      "climate": 62,
+      "environmental_other": 2
+     },
+     "presidential_by_term": {
+      "obama": 43,
+      "biden": 14
+     },
+     "companies": 0,
+     "words": [
+      "change",
+      "climate change",
+      "climate",
+      "antarctic",
+      "arctic",
+      "threat",
+      "changing",
+      "sea",
+      "feet",
+      "rising"
+     ]
+    },
+    "27": {
+     "map_passages": 34,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 34
+     },
+     "all_by_group": {
+      "pres_speech": 34
+     },
+     "by_subject": {
+      "environmental_other": 22,
+      "climate": 12
+     },
+     "presidential_by_term": {
+      "trump_1": 18,
+      "obama": 13,
+      "trump_2": 2,
+      "biden": 1
+     },
+     "companies": 0,
+     "words": [
+      "cleanest",
+      "air",
+      "clean air",
+      "clean",
+      "water",
+      "cleanest air",
+      "clean water",
+      "air clean",
+      "cleanest water",
+      "earth"
+     ]
+    },
+    "28": {
+     "map_passages": 28,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 28
+     },
+     "all_by_group": {
+      "pres_written": 28
+     },
+     "by_subject": {
+      "climate": 26,
+      "environmental_other": 2
+     },
+     "presidential_by_term": {},
+     "companies": 0,
+     "words": [
+      "shall",
+      "sustainability",
+      "order",
+      "climate",
+      "federal",
+      "secretary",
+      "national climate",
+      "office",
+      "agencies",
+      "advisor"
+     ]
+    },
+    "29": {
+     "map_passages": 34,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_written": 34
+     },
+     "all_by_group": {
+      "pres_written": 34
+     },
+     "by_subject": {
+      "environmental_other": 28,
+      "climate": 6
+     },
+     "presidential_by_term": {},
+     "companies": 0,
+     "words": [
+      "justice",
+      "environmental justice",
+      "environmental",
+      "council",
+      "interagency council",
+      "order",
+      "agency",
+      "interagency",
+      "chair",
+      "shall"
+     ]
+    },
+    "30": {
+     "map_passages": 50,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 50
+     },
+     "all_by_group": {
+      "pres_speech": 50
+     },
+     "by_subject": {
+      "climate": 50
+     },
+     "presidential_by_term": {
+      "biden": 39,
+      "obama": 11
+     },
+     "companies": 0,
+     "words": [
+      "emissions",
+      "united",
+      "climate",
+      "united states",
+      "nations",
+      "states",
+      "world",
+      "countries",
+      "global",
+      "developing"
+     ]
+    },
+    "31": {
+     "map_passages": 55,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 54,
+      "pres_written": 1
+     },
+     "all_by_group": {
+      "pres_speech": 54,
+      "pres_written": 1
+     },
+     "by_subject": {
+      "climate": 53,
+      "environmental_other": 2
+     },
+     "presidential_by_term": {
+      "obama": 40,
+      "biden": 14
+     },
+     "companies": 0,
+     "words": [
+      "agreement",
+      "paris",
+      "world",
+      "climate",
+      "countries",
+      "global",
+      "work",
+      "paris agreement",
+      "vietnam",
+      "climate change"
+     ]
+    },
+    "32": {
+     "map_passages": 43,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 36,
+      "pres_written": 7
+     },
+     "all_by_group": {
+      "pres_speech": 36,
+      "pres_written": 7
+     },
+     "by_subject": {
+      "climate": 41,
+      "environmental_other": 2
+     },
+     "presidential_by_term": {
+      "biden": 28,
+      "obama": 6,
+      "trump_1": 2
+     },
+     "companies": 0,
+     "words": [
+      "africa",
+      "energy",
+      "countries",
+      "partnership",
+      "climate",
+      "infrastructure",
+      "global",
+      "power",
+      "transition",
+      "development"
+     ]
+    },
+    "33": {
+     "map_passages": 37,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 37
+     },
+     "all_by_group": {
+      "pres_speech": 37
+     },
+     "by_subject": {
+      "climate": 25,
+      "environmental_other": 12
+     },
+     "presidential_by_term": {
+      "trump_2": 22,
+      "biden": 9,
+      "trump_1": 6
+     },
+     "companies": 0,
+     "words": [
+      "windmills",
+      "wind",
+      "kill",
+      "kill birds",
+      "birds",
+      "doesn",
+      "windmill",
+      "bury",
+      "bad",
+      "watch"
+     ]
+    },
+    "34": {
+     "map_passages": 78,
+     "placed_passages": 0,
+     "map_by_group": {
+      "pres_speech": 73,
+      "pres_written": 5
+     },
+     "all_by_group": {
+      "pres_speech": 73,
+      "pres_written": 5
+     },
+     "by_subject": {
+      "environmental_other": 69,
+      "climate": 9
+     },
+     "presidential_by_term": {
+      "trump_1": 45,
+      "trump_2": 15,
+      "obama": 8,
+      "biden": 5
+     },
+     "companies": 0,
+     "words": [
+      "coal",
+      "environmental",
+      "beautiful",
+      "clean beautiful",
+      "environmentally",
+      "water",
+      "quickly",
+      "clean",
+      "environment",
+      "approved"
+     ]
+    }
+   },
+   "map_passages_unassigned": 141,
+   "placement": {
+    "vote_size": 10,
+    "similarity_cutoff": 0.2569,
+    "placed": 0,
+    "unplaced_by_group": {
+     "pres_speech": 0,
+     "pres_written": 0
+    }
+   }
+  }
+ },
+ "built_at_utc": "2026-11-24T19:01:17+00:00",
+ "code_commit": "9450c23b3db8adb18d2f4e039aec01030d4e47b1"
+}

@@ -1,0 +1,18 @@
+{
+ "company_id": "PPG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://assets-us-01.kc-usercontent.com/2a927e0d-6649-001d-033d-d488bdff5f23/1e4db6a4-5e58-4005-b85f-eb0c2647c0e9/PPG-2022-ESG-REPORT.pdf#page=160"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 75664,
+  "output_tokens": 1637,
+  "web_search_calls": 11
+ },
+ "seconds": 47.6,
+ "error": "",
+ "at": "2026-11-19T10:10:10+00:00"
+}

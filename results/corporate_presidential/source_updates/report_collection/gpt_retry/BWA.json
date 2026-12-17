@@ -1,0 +1,49 @@
+{
+ "company_id": "BWA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.borgwarner.com/company/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://borgwarner.canto.global/direct/document/9n46emg5f11c5fncqgchfn5t0t/bsO9szT6K4HajSxIFSEF9EvitlU/original?content-type=application%2Fpdf&name=2020-sustainability-report.pdf",
+    "title": "2020 Sustainability Report: Purpose Propelled"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://borgwarner.canto.global/direct/document/8vgca7ndkd1gnegd3dlt19qp6o/xZS5ObyQYDG41FnCEACCakrRiU4/original?content-type=application%2Fpdf&name=sustainability-report-2021.pdf",
+    "title": "2021 Sustainability Report: Evolving for All"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://borgwarner.canto.global/direct/document/g2vcsjo7f124favcpug2fg9g4m/S4MTKehKtpXdLqe3fMjEu4j-0WA/original?content-type=application%2Fpdf&name=2023+Sustainability+Report.pdf",
+    "title": "2023 Sustainability Report: Accelerating Action"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://borgwarner.canto.global/direct/document/d7oarv5ood07t96nslp2anim04/pZ8UM6IBeD26QKTyaWvHq4UpLuM/original?content-type=application%2Fpdf&name=2024+Sustainability+Report.pdf",
+    "title": "2024 Sustainability Report: Driving Progress"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://borgwarner.canto.global/direct/document/h2j6jnnjcd2b3a1dvqj9lve314/WdT7dKS5-hmg_e_Rw5VDKZcdP4U/original?content-type=application%2Fpdf&name=2025+BorgWarner+Sustainability+Report.pdf",
+    "title": "2025 Sustainability Report: Engineered for Resilience"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://borgwarner.canto.global/direct/document/1e017862c54cj9dmpenpt0uk4n/hJoBhcenbvSQ9MtvG9qBMNgeP0s/original?content-type=application%2Fpdf&name=BorgWarner+2026+Sustainability+Report+Powering+Tomorrow.pdf",
+    "title": "2026 Sustainability Report: Powering Tomorrow"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 56598,
+  "output_tokens": 2197,
+  "web_search_calls": 7
+ },
+ "seconds": 63.6,
+ "error": "",
+ "at": "2026-11-19T17:03:58+00:00"
+}

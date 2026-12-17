@@ -1,0 +1,49 @@
+{
+ "company_id": "FAST",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.fastenal.com/fast/esg"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/29988/2026/RNS/29988_rns_2026-09-16_295b7e05-f33e-46d5-bf3d-71a89e3798d1.pdf",
+    "title": "2026 Impact Report ([investor.fastenal.com](https://investor.fastenal.com/news/news-details/2026/Fastenal-Releases-its-2026-Impact-Report/default.aspx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://crafter.fastenal.com/static-assets/pdfs/fcom/2025/q3/wf_1015750_2025-esg-report_full.pdf",
+    "title": "2025 ESG Report ([crafter.fastenal.com](https://crafter.fastenal.com/static-assets/pdfs/fcom/2025/q3/wf_1015750_2025-esg-report_full.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://crafter.fastenal.com/static-assets/pdfs/fcom/2024/q1/2024-esg-report-full-res-final.pdf",
+    "title": "2024 ESG Report ([investor.fastenal.com](https://investor.fastenal.com/news-releases/news-details/2024/Fastenal-Releases-2024-Environmental-Social-and-Governance-ESG-Report/default.aspx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://crafter.fastenal.com/static-assets/pdfs/fcom/2023/q3/2023_ESG_Report_7.10_FINAL.pdf",
+    "title": "2023 ESG Report ([crafter.fastenal.com](https://crafter.fastenal.com/static-assets/pdfs/fcom/2023/q3/2023_ESG_Report_7.10_FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://crafter.fastenal.com/static-assets/pdfs/fcom/2022_ESG_Report.pdf",
+    "title": "2022 ESG Report ([crafter.fastenal.com](https://crafter.fastenal.com/static-assets/pdfs/fcom/2022_ESG_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://crafter.fastenal.com/static-assets/pdfs/annual_ehs_sustainability_report_2020.pdf",
+    "title": "Environmental, Health, Safety & Sustainability Annual Report 2020 ([crafter.fastenal.com](https://crafter.fastenal.com/static-assets/pdfs/annual_ehs_sustainability_report_2020.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50738,
+  "output_tokens": 1803,
+  "web_search_calls": 7
+ },
+ "seconds": 42.2,
+ "error": "",
+ "at": "2026-11-19T07:24:45+00:00"
+}

@@ -1,0 +1,59 @@
+{
+ "company_id": "WYNN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://wynnresorts.com/esg/reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.wynnresorts.com/image/upload/visitwynn_pdfs_files/2025_ESG_Report_Wynn_Resorts.pdf",
+    "title": "Wynn Resorts 2025 Environmental, Social, and Governance Report ([cdn.wynnresorts.com](https://cdn.wynnresorts.com/image/upload/visitwynn_pdfs_files/2025_ESG_Report_Wynn_Resorts.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.visitwynn.com/documents/2024_ESG_Report_Wynn_Resorts.pdf",
+    "title": "Wynn Resorts 2024 Environmental, Social, and Governance Report ([visitwynn.com](https://www.visitwynn.com/documents/2024_ESG_Report_Wynn_Resorts.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.visitwynn.com/documents/2023_ESG_Report_Wynn_Resorts.pdf",
+    "title": "Wynn Resorts 2023 Environmental, Social, and Governance Report ([visitwynn.com](https://www.visitwynn.com/documents/2023_ESG_Report_Wynn_Resorts.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://cdn.wynnresorts.com/image/upload/v1745872070/visitwynn_pdfs_files/2022_ESG_Report_Wynn_Resorts.pdf",
+    "title": "Wynn Resorts 2022 Environmental, Social, and Governance Report ([cdn.wynnresorts.com](https://cdn.wynnresorts.com/image/upload/v1745872070/visitwynn_pdfs_files/2022_ESG_Report_Wynn_Resorts.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.visitwynn.com/documents/2021_ESG_Report_Wynn_Resorts.pdf",
+    "title": "Wynn Resorts 2021 Environmental, Social, and Governance Report ([wynnresorts.com](https://wynnresorts.com/esg/reports))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.visitwynn.com/documents/2020_ESG_Report_Wynn_Resorts.pdf",
+    "title": "Wynn Resorts 2020 Environmental, Social, and Governance Report ([visitwynn.com](https://www.visitwynn.com/documents/2020_ESG_Report_Wynn_Resorts.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.visitwynn.com/documents/2019_ESG_Report_Wynn_Resorts.pdf",
+    "title": "Wynn Resorts 2019 Environmental, Social, and Governance Report ([visitwynn.com](https://www.visitwynn.com/documents/2019_ESG_Report_Wynn_Resorts.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://cdn.wynnresorts.com/image/upload/v1745933218/visitwynn_pdfs_files/Wynn-Resorts-Sustainability-Report-2018.pdf",
+    "title": "Wynn Resorts 2018 Environmental, Social, and Governance Report ([cdn.wynnresorts.com](https://cdn.wynnresorts.com/image/upload/v1745933218/visitwynn_pdfs_files/Wynn-Resorts-Sustainability-Report-2018.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 39669,
+  "output_tokens": 1811,
+  "web_search_calls": 6
+ },
+ "seconds": 36.1,
+ "error": "",
+ "at": "2026-11-19T05:55:17+00:00"
+}

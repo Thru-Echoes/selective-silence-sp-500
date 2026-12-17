@@ -1,0 +1,269 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "P0",
+  "run_id": "corporate_presidential/call_pilot/p0_registry",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "7967acbe37d10df1892843e2df50092d4d224545",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "sample_coverage",
+      "path": "results/corporate_presidential/source_updates/report_collection/coverage_sp500.csv",
+      "sha256": "88605e85515826872c47ed58fe85707fc745fd06335c59fd0e12dacc68c511df",
+      "n_rows": 630
+    },
+    {
+      "role": "reports_index",
+      "path": "results/corporate_presidential/source_updates/report_collection/reports_index_sp500.csv",
+      "sha256": "136e0e7c95ee50efd0cda637c332fff9426ac248ba509bb214c632acb9a81ad6",
+      "n_rows": 3378
+    },
+    {
+      "role": "calls_vs_reports",
+      "path": "results/corporate_presidential/source_updates/report_collection/review/calls_vs_reports_sp500.csv",
+      "sha256": "5cd318ff2fda2dde7da5a595c6ed47dd6ff711cda8dc25ff044d51cb953ac62d",
+      "n_rows": 6902
+    },
+    {
+      "role": "collection_review",
+      "path": "results/corporate_presidential/source_updates/report_collection/review/review_sp500.json",
+      "sha256": "aeb2642f4b510bb1f9aa33359a0fe91cf382b2a9ee491c535b0ef18990d6a5e5",
+      "n_rows": null
+    },
+    {
+      "role": "stage0_summary",
+      "path": "results/corporate_presidential/extraction/stage0/summary_gpt-6.1-sol.fx-blocks-v2.csv",
+      "sha256": "8c232e39e60cac61d94702428ad338e004be144b3ebf327fb108532807153f9e",
+      "n_rows": null
+    },
+    {
+      "role": "label_discovery_corporate_sources",
+      "path": "results/corporate_presidential/label_discovery/d0_passage_pool/corporate_sources.jsonl.gz",
+      "sha256": "1d1bb9fac3a3310ed90c3e5af20ac756e38fb12dc4f500bffd55d4eb4bc3e2a4",
+      "n_rows": null
+    },
+    {
+      "role": "existing_reserve_split",
+      "path": "results/corporate_presidential/label_exploration/e0_reserve/split.json",
+      "sha256": "c327e692e1170ba1d5b5e92790d6d28be2d90a74ff9005f0624d91bab1b12ec4",
+      "n_rows": null
+    },
+    {
+      "role": "call_metadata:sp500_call_turns",
+      "path": "external_datasets:zcyeee__sp500-earnings-call-turns/data/train-00000-of-00004.parquet",
+      "sha256": "2dd5c523907cf50b2f63bc6b82b17c48031f0ea90106f738bf6172fdc8f82b0d",
+      "n_rows": null
+    },
+    {
+      "role": "call_metadata:sp500_call_turns",
+      "path": "external_datasets:zcyeee__sp500-earnings-call-turns/data/train-00001-of-00004.parquet",
+      "sha256": "69ac7096a51dd37f66213245701a4d67c52459fe7bc4d3c5c39cb0b24acbf853",
+      "n_rows": null
+    },
+    {
+      "role": "call_metadata:sp500_call_turns",
+      "path": "external_datasets:zcyeee__sp500-earnings-call-turns/data/train-00002-of-00004.parquet",
+      "sha256": "24701da9e3bb74a80257ebd84301e05531fa4f2fb15d37333e793fc6cec55a88",
+      "n_rows": null
+    },
+    {
+      "role": "call_metadata:sp500_call_turns",
+      "path": "external_datasets:zcyeee__sp500-earnings-call-turns/data/train-00003-of-00004.parquet",
+      "sha256": "c0a1107eae8150c25e5dd416fe033e7202dfc20a1ea5930cc08ec98d86c1d27b",
+      "n_rows": null
+    },
+    {
+      "role": "call_metadata:sp500_transcripts",
+      "path": "external_datasets:glopardo__sp500-earnings-transcripts/data/train-00000-of-00003.parquet",
+      "sha256": "e668855e0379ad4de1d20243b5d94f007f7d36e01977600801ed9db8e76d268d",
+      "n_rows": null
+    },
+    {
+      "role": "call_metadata:sp500_transcripts",
+      "path": "external_datasets:glopardo__sp500-earnings-transcripts/data/train-00001-of-00003.parquet",
+      "sha256": "e39286b10f25cac408301ac482f44e4d681881901f4d7a2f24aca1a5a60be452",
+      "n_rows": null
+    },
+    {
+      "role": "call_metadata:sp500_transcripts",
+      "path": "external_datasets:glopardo__sp500-earnings-transcripts/data/train-00002-of-00003.parquet",
+      "sha256": "d5234c93575f08470c6d77d93f724f820b6dc8d5088e0dceac91cceda935119e",
+      "n_rows": null
+    },
+    {
+      "role": "call_metadata:fool_transcripts",
+      "path": "external_datasets:Rogersurf__earnings-call-transcripts/transcripts_clean.parquet",
+      "sha256": "1bb1353baaaea418e17d36ea5a31248bd1babfa8e7194d83d19b5cddfd405873",
+      "n_rows": null
+    }
+  ],
+  "outputs": [
+    {
+      "role": "registry",
+      "path": "results/corporate_presidential/call_pilot/p0_registry/registry.csv.gz",
+      "sha256": "6f8c4cac308182b41582815860c52a57b61d9d6cc39e8dd3c5d872e3a94102ae",
+      "n_rows": 55740
+    },
+    {
+      "role": "company_units",
+      "path": "results/corporate_presidential/call_pilot/p0_registry/company_units.csv",
+      "sha256": "9a47018de1c0a32ae5ce6fd11d0503f606e4aafe70f251a36c388e40f295a9a7",
+      "n_rows": 630
+    },
+    {
+      "role": "eligibility",
+      "path": "results/corporate_presidential/call_pilot/p0_registry/eligibility.csv",
+      "sha256": "45bf2c91776628b44e541e430a4a64414d4f1d096f3f15a75d5f57a1c23f0a18",
+      "n_rows": 622
+    },
+    {
+      "role": "reports",
+      "path": "results/corporate_presidential/call_pilot/p0_registry/reports.csv",
+      "sha256": "f4c906c742441e0291d68945c6c2f08ca431a1d882a1e93e6b48df186eefed5e",
+      "n_rows": 3078
+    },
+    {
+      "role": "sides_company_option",
+      "path": "results/corporate_presidential/call_pilot/p0_registry/sides_company_option.csv",
+      "sha256": "b197370997fe6aa4f24f7d2e1a43457607d09a33388e3e2ac7144b91aa4893a7",
+      "n_rows": 622
+    },
+    {
+      "role": "sides_event_option",
+      "path": "results/corporate_presidential/call_pilot/p0_registry/sides_event_option.csv",
+      "sha256": "735252f736090ebbc4bcbea2a238d165f49f1136d57c0db80dba014715f29bc3",
+      "n_rows": 37831
+    },
+    {
+      "role": "prior_exposure",
+      "path": "results/corporate_presidential/call_pilot/p0_registry/prior_exposure.json",
+      "sha256": "15393032e34a633402e6c049cfdc1b52c03498e701f2e7b71fc5bc3274ca418a",
+      "n_rows": null
+    },
+    {
+      "role": "summary",
+      "path": "results/corporate_presidential/call_pilot/p0_registry/summary.json",
+      "sha256": "62c9d51b921246196437968dd86db03a0f352192d958abec24112449839948a8",
+      "n_rows": null
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/p0_registry/README.md",
+      "sha256": "d2fc218f2e0f9688ed00c8d3c0bbc6345fd4ebfb6325dc00adef192e64c61304",
+      "n_rows": null
+    }
+  ],
+  "config": {
+    "window_days": 3,
+    "min_terms": 3,
+    "excluded_company_checks": [
+      "not_this_company"
+    ],
+    "excluded_flags": [
+      "tiny_content"
+    ],
+    "high_exposure_sectors": [
+      "Utilities",
+      "Energy",
+      "Basic Materials",
+      "Industrials"
+    ],
+    "split_rules": {
+      "company": {
+        "option": "company",
+        "rule_id": "cp-call-company-reserve-v1",
+        "reserve_fraction": 0.5
+      },
+      "event": {
+        "option": "event",
+        "rule_id": "cp-call-event-reserve-v1",
+        "reserve_fraction": 0.5
+      }
+    },
+    "call_sources": [
+      {
+        "label": "sp500_call_turns",
+        "folder": "zcyeee__sp500-earnings-call-turns",
+        "columns": {
+          "ticker": "symbol",
+          "date": "date",
+          "period_year": "fiscal_year",
+          "period_quarter": "fiscal_quarter",
+          "cik": "cik",
+          "sector": "sector",
+          "company_check": "company_check",
+          "flags": "flags"
+        },
+        "key_fields": [
+          "raw_ticker",
+          "period_year",
+          "period_quarter"
+        ]
+      },
+      {
+        "label": "sp500_transcripts",
+        "folder": "glopardo__sp500-earnings-transcripts",
+        "columns": {
+          "ticker": "ticker",
+          "date": "earnings_date",
+          "period_year": "year",
+          "period_quarter": "quarter",
+          "cik": "cik",
+          "sector": "sector"
+        },
+        "key_fields": [
+          "raw_ticker",
+          "period_year",
+          "period_quarter",
+          "date_text"
+        ]
+      },
+      {
+        "label": "fool_transcripts",
+        "folder": "Rogersurf__earnings-call-transcripts",
+        "columns": {
+          "ticker": "ticker",
+          "date": "call_date",
+          "period_year": "earnings_year",
+          "period_quarter": "quarter",
+          "native_id": "id"
+        },
+        "key_fields": [
+          "native_id"
+        ]
+      }
+    ],
+    "text_columns_never_read": [
+      "article_intro",
+      "content",
+      "glossary",
+      "summary",
+      "takeaways",
+      "title",
+      "transcript",
+      "transcript_clean",
+      "turns"
+    ]
+  },
+  "seeds": [],
+  "models": [],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T01:04:25.800632Z",
+  "finished_at": "2026-11-20T01:04:41.840645Z"
+}

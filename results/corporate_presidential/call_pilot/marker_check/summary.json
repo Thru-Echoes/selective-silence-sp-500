@@ -1,0 +1,136 @@
+{
+  "by_source": {
+    "call": {
+      "by_kind_notes": {
+        "editorial_correction": 0,
+        "inline_time_stamp": 23,
+        "room_description": 0,
+        "stage_direction": 1,
+        "transcription_note": 84
+      },
+      "by_kind_passages": {
+        "editorial_correction": 0,
+        "inline_time_stamp": 21,
+        "room_description": 0,
+        "stage_direction": 1,
+        "transcription_note": 77
+      },
+      "changed": 99,
+      "passages": 4347,
+      "share_changed": 0.0228
+    },
+    "presidential": {
+      "by_kind_notes": {
+        "editorial_correction": 13,
+        "inline_time_stamp": 2,
+        "room_description": 9,
+        "stage_direction": 103,
+        "transcription_note": 16
+      },
+      "by_kind_passages": {
+        "editorial_correction": 9,
+        "inline_time_stamp": 2,
+        "room_description": 9,
+        "stage_direction": 78,
+        "transcription_note": 13
+      },
+      "changed": 103,
+      "passages": 653,
+      "share_changed": 0.1577
+    }
+  },
+  "changed": 202,
+  "encoders": {
+    "e5": {
+      "all_passages_neighbour_overlap_with_snapshot": {
+        "as_is": 1.0,
+        "v2": 0.9866
+      },
+      "changed_passages": {
+        "call": {
+          "n": 99,
+          "neighbour_overlap_with_snapshot": {
+            "as_is": 1.0,
+            "v2": 0.8747
+          },
+          "same_source_share": {
+            "as_is": 0.997,
+            "snapshot": 0.997,
+            "v2": 0.997
+          }
+        },
+        "presidential": {
+          "n": 103,
+          "neighbour_overlap_with_snapshot": {
+            "as_is": 1.0,
+            "v2": 0.8359
+          },
+          "same_source_share": {
+            "as_is": 0.933,
+            "snapshot": 0.933,
+            "v2": 0.9301
+          }
+        }
+      },
+      "cosine_as_is_vs_v2": {
+        "max": 0.999627,
+        "median": 0.996921,
+        "min": 0.971184
+      },
+      "cosine_snapshot_vs_reembedded": {
+        "median": 1.0,
+        "min": 1.0
+      },
+      "model": "intfloat/e5-large-v2"
+    },
+    "openai": {
+      "all_passages_neighbour_overlap_with_snapshot": {
+        "as_is": 0.9998,
+        "v2": 0.9908
+      },
+      "changed_passages": {
+        "call": {
+          "n": 99,
+          "neighbour_overlap_with_snapshot": {
+            "as_is": 0.998,
+            "v2": 0.9384
+          },
+          "same_source_share": {
+            "as_is": 0.999,
+            "snapshot": 0.999,
+            "v2": 0.998
+          }
+        },
+        "presidential": {
+          "n": 103,
+          "neighbour_overlap_with_snapshot": {
+            "as_is": 0.9951,
+            "v2": 0.8864
+          },
+          "same_source_share": {
+            "as_is": 0.9786,
+            "snapshot": 0.9786,
+            "v2": 0.9718
+          }
+        }
+      },
+      "cosine_as_is_vs_v2": {
+        "max": 0.998968,
+        "median": 0.993607,
+        "min": 0.892278
+      },
+      "cosine_snapshot_vs_reembedded": {
+        "median": 1.0,
+        "min": 0.998409
+      },
+      "model": "text-embedding-3-large"
+    }
+  },
+  "k": 10,
+  "passages": 5000,
+  "rules": {
+    "after": "cp-clean-v2",
+    "before": "cp-clean-v1"
+  },
+  "snapshot_version": "2026-11-20"
+}

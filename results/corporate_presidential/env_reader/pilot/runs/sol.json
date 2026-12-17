@@ -1,0 +1,59 @@
+{
+ "reader": "sol",
+ "model": "gpt-6.2-sol",
+ "reasoning_effort": "high",
+ "codebook": "env-concepts-v1",
+ "codebook_sha256": "9e44f0d9039cdb439c363ed775891f6ec7a80098b75ba50594267f290a546603",
+ "passages": 96,
+ "batch_size": 30,
+ "tokens": {
+  "prompt": 27166,
+  "completion": 16608,
+  "reasoning": 9370
+ },
+ "seconds": 194.7,
+ "requests": [
+  {
+   "batch": 0,
+   "attempt": 1,
+   "errors": [],
+   "prompt": 8843,
+   "completion": 5999,
+   "reasoning": 4004,
+   "reported_model": "gpt-6.2-sol",
+   "finish_reason": "stop"
+  },
+  {
+   "batch": 1,
+   "attempt": 1,
+   "errors": [],
+   "prompt": 9602,
+   "completion": 4775,
+   "reasoning": 2184,
+   "reported_model": "gpt-6.2-sol",
+   "finish_reason": "stop"
+  },
+  {
+   "batch": 2,
+   "attempt": 1,
+   "errors": [],
+   "prompt": 6162,
+   "completion": 4392,
+   "reasoning": 2404,
+   "reported_model": "gpt-6.2-sol",
+   "finish_reason": "stop"
+  },
+  {
+   "batch": 3,
+   "attempt": 1,
+   "errors": [],
+   "prompt": 2559,
+   "completion": 1442,
+   "reasoning": 778,
+   "reported_model": "gpt-6.2-sol",
+   "finish_reason": "stop"
+  }
+ ],
+ "code_commit": "f22282b5667586f9b75789f41f888f1550edee40",
+ "finished_at_utc": "2026-11-22T23:49:28+00:00"
+}

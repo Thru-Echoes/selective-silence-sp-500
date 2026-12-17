@@ -1,0 +1,34 @@
+{
+ "company_id": "URBN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.urbn.com/impact"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.urbn.com/2022-URBN-Impact-Report.pdf",
+    "title": "2021–2022 Impact Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.urbn.com/2024-URBN-Impact-Report.pdf",
+    "title": "2023–2024 Impact Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.urbn.com/2026-URBN-Impact-Report.pdf",
+    "title": "2025–2026 Impact Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38675,
+  "output_tokens": 1260,
+  "web_search_calls": 5
+ },
+ "seconds": 32.4,
+ "error": "",
+ "at": "2026-11-19T16:42:07+00:00"
+}

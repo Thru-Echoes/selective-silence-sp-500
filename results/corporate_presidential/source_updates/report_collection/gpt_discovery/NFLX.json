@@ -1,0 +1,54 @@
+{
+ "company_id": "NFLX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.netflix.net/governance/ESG/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s22.q4cdn.com/959853165/files/doc_downloads/2026/6/2025-Netflix-Environmental-Social-Governance-Report.pdf",
+    "title": "2025 Environmental Social Governance Report ([d18rn0p25nwr6d.cloudfront.net](https://d18rn0p25nwr6d.cloudfront.net/CIK-0001065280/ed01a5fb-7d83-4b2d-8d8d-0f9addc5491d.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s22.q4cdn.com/959853165/files/doc_downloads/2025/6/2024-Netflix-Environmental-Social-Governance-Report.pdf",
+    "title": "2024 Environmental Social Governance Report ([s22.q4cdn.com](https://s22.q4cdn.com/959853165/files/doc_downloads/2025/6/2024-Netflix-Environmental-Social-Governance-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s22.q4cdn.com/959853165/files/doc_downloads/2024/6/2023-Netflix-Environmental-Social-Governance-Report.pdf",
+    "title": "2023 Environmental Social Governance Report ([ir.netflix.net](https://ir.netflix.net/search-results/default.aspx?PageNumber=342&SearchTerm=&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s22.q4cdn.com/959853165/files/doc_downloads/2023/06/29/Netflix_2022-ESG-Report-FINAL.pdf",
+    "title": "2022 Environmental Social Governance Report ([s22.q4cdn.com](https://s22.q4cdn.com/959853165/files/doc_downloads/2023/06/29/Netflix_2022-ESG-Report-FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s22.q4cdn.com/959853165/files/doc_downloads/2022/03/30/2021-SASB-Report-FINAL.pdf",
+    "title": "Environmental Social Governance Report 2021 ([s22.q4cdn.com](https://s22.q4cdn.com/959853165/files/doc_downloads/2022/03/30/2021-SASB-Report-FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s22.q4cdn.com/959853165/files/doc_downloads/2021/03/2020-SASB-Report_FINAL.pdf",
+    "title": "Environmental Social Governance 2020 ([s22.q4cdn.com](https://s22.q4cdn.com/959853165/files/doc_downloads/2021/03/2020-SASB-Report_FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://s22.q4cdn.com/959853165/files/doc_downloads/2020/02/0220_Netflix_EnvironmentalSocialGovernanceReport_FINAL.pdf",
+    "title": "Environmental Social Governance 2019 ([s22.q4cdn.com](https://s22.q4cdn.com/959853165/files/doc_downloads/2020/02/0220_Netflix_EnvironmentalSocialGovernanceReport_FINAL.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 31486,
+  "output_tokens": 1352,
+  "web_search_calls": 4
+ },
+ "seconds": 26.0,
+ "error": "",
+ "at": "2026-11-19T06:13:29+00:00"
+}

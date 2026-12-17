@@ -1,0 +1,65 @@
+{
+ "company_id": "PG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://us.pg.com/sustainability-reports/",
+   "https://us.pg.com/citizenship/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://downloads.ctfassets.net/oggad6svuzkv/7PrU3Jq8gGsPAUl7fgZiR/509f602424dc551f49200fda48c30d7f/P_G_2023_Citizenship_Report_PDF.pdf",
+    "title": "2023 P&G Citizenship Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://downloads.ctfassets.net/oggad6svuzkv/69o0QQzHdF7oyBFlihXZ6N/867d0cffd3fc6ae7810b3869b1a226f8/2022_Citizenship_Report__1_.pdf",
+    "title": "2022 P&G Citizenship Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://assets.ctfassets.net/oggad6svuzkv/3u1N8qHW6TMWWudT5KoIkK/c3dffd1e64bec7ed22dd8df1e31b690a/2021_Citizenship_Report.pdf",
+    "title": "2021 P&G Citizenship Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://downloads.ctfassets.net/oggad6svuzkv/6EZI43XPtL7w5kDKhmBZFS/4b7bd457ce7b3da92118fef521e133ca/citizenship_report_2020_full_FINAL_updated.pdf",
+    "title": "2020 P&G Citizenship Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://downloads.ctfassets.net/oggad6svuzkv/39PyNW41Qd5Ley01D6zzyh/00103fa494ab31a40157ee0d57ef084c/Citizenship_Report_2019_Full_Updated.pdf",
+    "title": "2019 P&G Citizenship Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://downloads.ctfassets.net/oggad6svuzkv/1LqUQKMqVOVK3yDQn1Mnu7/20a33f81b50ff191526ca0a6902c2e50/2018_Full_Citizenship_Report.pdf",
+    "title": "2018 P&G Citizenship Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://downloads.ctfassets.net/oggad6svuzkv/325tJmPxGEWQOgc6eGskKy/ac4a8f9e577c7da9acb0d5fc6c664492/2017_Full_Citizenship_Report.pdf",
+    "title": "2017 P&G Corporate Citizenship Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://downloads.ctfassets.net/oggad6svuzkv/4qBSVK0IkECSIOWCy42OEU/95cbff4e53d0dcd6cc63a5068fea710c/2016_Full_Citizenship_Report.pdf",
+    "title": "2016 P&G Corporate Citizenship Report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://assets.ctfassets.net/oggad6svuzkv/6vkIbcuYakYcIIuOMSQWI0/2f42ff92f81827c8ad0256aea0fcdb31/2015_Full_Sustainability_Report.pdf",
+    "title": "2015 P&G Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 48831,
+  "output_tokens": 1960,
+  "web_search_calls": 6
+ },
+ "seconds": 39.8,
+ "error": "",
+ "at": "2026-11-19T06:39:57+00:00"
+}

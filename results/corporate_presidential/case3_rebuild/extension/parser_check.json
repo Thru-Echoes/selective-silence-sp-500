@@ -1,0 +1,14 @@
+{
+ "schema_version": "1.0",
+ "what": "calls of first-build companies parsed again and compared with the turns the call pilot chose",
+ "companies": [
+  "A",
+  "AAL",
+  "ADI"
+ ],
+ "calls_here": 176,
+ "calls_in_call_pilot": 176,
+ "identical": true,
+ "built_at_utc": "2026-11-22T02:49:46+00:00",
+ "code_commit": "3e5484b609e5988d32da66c26a8323bbfe460083"
+}

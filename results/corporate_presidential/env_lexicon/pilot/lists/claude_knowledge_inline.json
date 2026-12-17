@@ -1,0 +1,5541 @@
+{
+ "families": [
+  {
+   "family": "climate change, core",
+   "concept": "Climate change named directly",
+   "polarity": "mixed",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "climate change",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate crisis",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "global warming",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate action",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate emergency",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "changing climate",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "warming planet",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "business climate, economic climate, political climate, investment climate"
+    },
+    {
+     "term": "climate-related",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate pollution",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "greenhouse gases",
+   "concept": "Greenhouse gas and carbon emissions and their measurement",
+   "polarity": "mixed",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "greenhouse gas*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon emission*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon dioxide",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "CO2",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "CO2 flood / enhanced oil recovery, CO2 for beverages"
+    },
+    {
+     "term": "GHG*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "methane",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "emission*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "conventional pollutants (SO2, NOx), light emissions, emission of securities"
+    },
+    {
+     "term": "carbon footprint",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon intensity",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "scope 1",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "scope 2",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "scope 3",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "nitrous oxide",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "HFC*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "hydrofluorocarbon*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "super pollutant*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon pollution",
+     "where": "presidential",
+     "eras": [
+      "obama",
+      "biden"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "flaring",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "venting",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "carbon steel, carbon black, carbon fiber, carbon copy, carbonated"
+    }
+   ]
+  },
+  {
+   "family": "emission targets",
+   "concept": "Targets and pledges to cut emissions",
+   "polarity": "pro_environmental",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "net zero",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon neutral*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon-free",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "decarboni*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "science-based target*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "SBTi",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "1.5 degree*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "2 degree*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "emission* reduction*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "low-carbon",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "zero emission*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "zero-emission*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate goal*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate pledge",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate commitment*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon negative",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "100% clean",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "100 percent clean",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "climate policy and agreements",
+   "concept": "Climate laws, rules, treaties, pricing and disclosure",
+   "polarity": "mixed",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "Paris agreement",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Paris accord",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Paris climate",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Kyoto",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "COP2*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "cop as police"
+    },
+    {
+     "term": "UNFCCC",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Clean Power Plan",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Climate Action Plan",
+     "where": "presidential",
+     "eras": [
+      "obama"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon tax",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon price*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon pricing",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "cap and trade",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "emissions trading",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon market*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon credit*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon offset*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "offset*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "offset by, offsetting costs"
+    },
+    {
+     "term": "social cost of carbon",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Inflation Reduction Act",
+     "where": "both",
+     "eras": [
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "IRA",
+     "where": "both",
+     "eras": [
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "individual retirement account"
+    },
+    {
+     "term": "45Q",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "45V",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "clean energy tax credit*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "production tax credit*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "investment tax credit*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "endangerment finding",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Green New Deal",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "methane rule",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "methane fee",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Kigali",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Montreal Protocol",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "tailpipe",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "CAFE standard*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "fuel economy standard*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate disclosure*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "TCFD",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "ISSB",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "CSRD",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "CDP",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "other acronym uses"
+    },
+    {
+     "term": "RGGI",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "low carbon fuel standard",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "LCFS",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "renewable fuel standard",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "RFS",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "renewable portfolio standard",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "RPS",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "emission* standard*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Affordable Clean Energy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "ACE rule",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "clean energy and transition",
+   "concept": "Clean energy, electrification and the transition framed as a response to emissions",
+   "polarity": "mixed",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "clean energy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "clean energy economy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "renewable*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "solar",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "wind power",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "wind energy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "wind farm*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "offshore wind",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "energy transition",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "transition",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "management transition, leadership transition"
+    },
+    {
+     "term": "electrification",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "electric vehicle*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "EV",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "enterprise value (EV/EBITDA)"
+    },
+    {
+     "term": "zero-emission vehicle*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon capture",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "CCS",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "CCUS",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "direct air capture",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "sequestration",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "green hydrogen",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "clean hydrogen",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "blue hydrogen",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "renewable natural gas",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "RNG",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "biofuel*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "renewable diesel",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "sustainable aviation fuel",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "clean power",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "clean electricity",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "clean economy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "green jobs",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "green economy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "clean energy jobs",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "energy storage",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "battery storage",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "clean tech*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "cleantech",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "green energy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "alternative energy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "climate risk and physical effects",
+   "concept": "Physical and transition risk; extreme weather, adaptation and resilience",
+   "polarity": "mixed",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "climate risk*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "physical risk*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "transition risk*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "stranded asset*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "extreme weather",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "severe weather",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "weather as reason for sales"
+    },
+    {
+     "term": "sea level*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "sea-level rise",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "rising seas",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "wildfire*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "drought*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "heat wave*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "extreme heat",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "flood*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "flood of orders"
+    },
+    {
+     "term": "hurricane*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "weather as reason for a quarter's sales"
+    },
+    {
+     "term": "storm*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "storm of criticism; sales weather"
+    },
+    {
+     "term": "resilien*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "financial resilience, resilient demand"
+    },
+    {
+     "term": "adaptation",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate resilience",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "natural disaster*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate scenario*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "environmental justice",
+   "concept": "Fair distribution of environmental harm and benefit",
+   "polarity": "pro_environmental",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "environmental justice",
+     "where": "both",
+     "eras": [
+      "obama",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Justice40",
+     "where": "both",
+     "eras": [
+      "biden"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "frontline communit*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "fenceline communit*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate justice",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "disadvantaged communities",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "overburdened communities",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "air pollution",
+   "concept": "Conventional air pollutants and the rules on them",
+   "polarity": "mixed",
+   "subtopic": "air",
+   "terms": [
+    {
+     "term": "air pollution",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "clean air",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Clean Air Act",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "smog",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "ozone",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "soot",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "particulate*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "PM2.5",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "sulfur dioxide",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "SO2",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "nitrogen oxide*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "NOx",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "mercury",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "the planet or the car brand"
+    },
+    {
+     "term": "air toxics",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "MATS",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1"
+     ],
+     "false_senses": "floor mats"
+    },
+    {
+     "term": "Mercury and Air Toxics",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Cross-State Air Pollution",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "CSAPR",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "regional haze",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "scrubber*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "SCR",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "other acronyms"
+    },
+    {
+     "term": "air quality",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "emission control*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Tier 4",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "diesel emission*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "emissions scandal",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "defeat device*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "air permit*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "NAAQS",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "asthma",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "good neighbor rule",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "water",
+   "concept": "Water quality, use and scarcity; oceans",
+   "polarity": "mixed",
+   "subtopic": "water",
+   "terms": [
+    {
+     "term": "clean water",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Clean Water Act",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "water quality",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "drinking water",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "lead pipe*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "lead service line*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Flint",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "water pollution",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "wastewater",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "stormwater",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "discharge*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "patient discharge, discharge of debt"
+    },
+    {
+     "term": "effluent",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "WOTUS",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Waters of the United States",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "water scarcity",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "water stress",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "water use",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "water consumption",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "water withdrawal*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "water recycling",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "water reuse",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "watershed*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "groundwater",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "aquifer*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "ocean*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "ocean freight"
+    },
+    {
+     "term": "coral reef*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "produced water",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "water rights",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "water conservation",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "waste, toxics and cleanup",
+   "concept": "Waste, spills, chemicals, contamination and remediation",
+   "polarity": "mixed",
+   "subtopic": "waste_toxics_cleanup",
+   "terms": [
+    {
+     "term": "coal ash",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "coal combustion residual*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "spill*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "spillover"
+    },
+    {
+     "term": "oil spill",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Deepwater Horizon",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "leak*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "leaked documents"
+    },
+    {
+     "term": "remediation",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "cleanup",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "balance sheet cleanup"
+    },
+    {
+     "term": "clean-up",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Superfund",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "brownfield*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "hazardous waste",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "toxic*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "toxic assets, toxic culture"
+    },
+    {
+     "term": "PFAS",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "forever chemical*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "PCB*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "asbestos",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "lead",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "verb lead, lead time"
+    },
+    {
+     "term": "contaminat*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "plastic*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "single-use",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "recycl*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "circular economy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "landfill*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "zero waste",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "waste reduction",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "packaging",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "ordinary packaging business"
+    },
+    {
+     "term": "e-waste",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "TSCA",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Toxic Substances Control Act",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "chemical safety",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "East Palestine",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental liabilit*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "asset retirement obligation*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "decommissioning",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "orphan well*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "abandoned mine*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "methane leak*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "pollution",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "land and nature",
+   "concept": "Conservation, public lands, wildlife, forests and biodiversity",
+   "polarity": "mixed",
+   "subtopic": "land_nature",
+   "terms": [
+    {
+     "term": "conservation",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "public lands",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "national park*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "national monument*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Antiquities Act",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "wilderness",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "wildlife",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "endangered species",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "habitat*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Habitat for Humanity"
+    },
+    {
+     "term": "biodiversity",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "deforestation",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "forest*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Forest as a place name"
+    },
+    {
+     "term": "reforestation",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "tree planting",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "trillion trees",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "biden"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "30x30",
+     "where": "both",
+     "eras": [
+      "biden"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "America the Beautiful",
+     "where": "presidential",
+     "eras": [
+      "biden"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Great American Outdoors",
+     "where": "presidential",
+     "eras": [
+      "trump_1"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Land and Water Conservation Fund",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "ANWR",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Arctic National Wildlife Refuge",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Bears Ears",
+     "where": "presidential",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Grand Staircase",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "sage grouse",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "pollinator*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "nature-based",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "ecosystem*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "ecosystem",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "business ecosystem, partner ecosystem"
+    },
+    {
+     "term": "wetland*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "land use",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "regenerative agriculture",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "sustainable agriculture",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "sustainable forestry",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "fisher*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "marine protected",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "marine monument*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Arctic drilling",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "offshore drilling",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "environmental regulation and compliance",
+   "concept": "Environmental agencies, rules, permits and compliance without a named pollutant",
+   "polarity": "neutral_descriptive",
+   "subtopic": "regulation_compliance",
+   "terms": [
+    {
+     "term": "EPA",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "earnings per share typo EPS"
+    },
+    {
+     "term": "Environmental Protection Agency",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental regulation*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental rule*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental compliance",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental permit*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "permitting",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "building permits"
+    },
+    {
+     "term": "NEPA",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "National Environmental Policy Act",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental review*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental impact statement*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental standard*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental protection*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental law*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "consent decree",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "non-environmental decrees"
+    },
+    {
+     "term": "environmental fine*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental remediation",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental capital",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental cost*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental expenditure*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Council on Environmental Quality",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "CEQ",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental quality",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "pricing environment / operating environment use 'environment', not 'environmental'"
+    }
+   ]
+  },
+  {
+   "family": "efficiency",
+   "concept": "Energy and resource efficiency",
+   "polarity": "mixed",
+   "subtopic": "efficiency",
+   "terms": [
+    {
+     "term": "energy efficiency",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "energy-efficient",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "energy efficient",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "efficiency program*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "demand response",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "LED*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "past tense led"
+    },
+    {
+     "term": "fuel efficien*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "fuel economy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "miles per gallon",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "ENERGY STAR",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "green building*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "LEED",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "weatherization",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "smart grid",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "resource efficiency",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "water efficiency",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "energy intensity",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "energy savings",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "energy conservation",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "conserve energy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "sustainability and ESG umbrella",
+   "concept": "Umbrella terms for corporate environmental performance and reporting",
+   "polarity": "mixed",
+   "subtopic": "sustainability_esg",
+   "terms": [
+    {
+     "term": "sustainab*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "ESG",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental, social and governance",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "corporate responsibility",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "corporate social responsibility",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "CSR",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "responsible invest*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "sustainable invest*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "impact invest*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "green bond*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "sustainability-linked",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental stewardship",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "stewardship",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "capital stewardship"
+    },
+    {
+     "term": "environmentally friendly",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "eco-friendly",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "green",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "green light, greenfield, Green Bay, color"
+    },
+    {
+     "term": "environment",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "pricing environment, macro environment, operating environment"
+    },
+    {
+     "term": "planet",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Planet Fitness"
+    },
+    {
+     "term": "footprint",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "store footprint, geographic footprint"
+    },
+    {
+     "term": "stakeholder capitalism",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "GRI",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "SASB",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Sustainable Development Goals",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "SDG*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "greenwashing",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "green hushing",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental performance",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental impact",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental goal*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental target*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "regulation as burden",
+   "concept": "Environmental rules cast as costly, job-killing or overreach; rollback and repeal",
+   "polarity": "anti_environmental",
+   "subtopic": "regulation_compliance",
+   "terms": [
+    {
+     "term": "job-killing",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "job killing",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "burdensome regulation*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "regulatory burden*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "overregulation",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "over-regulation",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "red tape",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "regulatory overreach",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "overreach",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "other overreach"
+    },
+    {
+     "term": "EPA overreach",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "unleash*",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "cut regulations",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "regulatory relief",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "deregulat*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "repeal*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "non-environmental repeals"
+    },
+    {
+     "term": "rollback*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "price rollbacks"
+    },
+    {
+     "term": "rolled back",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "two regulations",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "radical environmentalist*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "extreme environmentalist*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental extremist*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "war on coal",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "war on American energy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "war on energy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "war on fossil fuels",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "regulatory uncertainty",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "streamline permitting",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "permitting reform",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "bureaucrats",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "regulatory freeze",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "midnight regulations",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "climate science and action belittled",
+   "concept": "Climate change denied, minimised or mocked; climate action called a scam",
+   "polarity": "anti_environmental",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "hoax",
+     "where": "presidential",
+     "eras": [
+      "trump_1",
+      "trump_2"
+     ],
+     "false_senses": "other hoaxes"
+    },
+    {
+     "term": "climate hoax",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate alarmis*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "alarmist*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "junk science",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "so-called climate",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "global cooling",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate scam",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "green new scam",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "new green scam",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "green scam",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "windmill*",
+     "where": "presidential",
+     "eras": [
+      "trump_1",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "kill the birds",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "bird graveyard*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "unreliable",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "other unreliability"
+    },
+    {
+     "term": "intermittent",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "weather-dependent",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "wind doesn't blow",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "sun doesn't shine",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate cult",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate zealot*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "Paris withdrawal and treaty opposition",
+   "concept": "Leaving or attacking climate agreements",
+   "polarity": "anti_environmental",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "withdraw* from the Paris",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Paris withdrawal",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "exit the Paris",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "unfair to the United States",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "terrible deal",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "one-sided deal",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "anti-ESG",
+   "concept": "Backlash against ESG and corporate climate commitments",
+   "polarity": "anti_environmental",
+   "subtopic": "sustainability_esg",
+   "terms": [
+    {
+     "term": "woke",
+     "where": "both",
+     "eras": [
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "woke capitalism",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "anti-ESG",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "ESG backlash",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "politiciz*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "other politicisation"
+    },
+    {
+     "term": "political agenda",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "fiduciary duty",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "energy boycott*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "boycott",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "net zero alliance",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Net Zero Banking Alliance",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Climate Action 100",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "DEI and ESG",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "pulling back",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "pause* our target*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "energy dominance and fossil promotion",
+   "concept": "Fossil energy promoted as dominance, independence, jobs or security in place of environmental concern",
+   "polarity": "non_environmental_energy",
+   "subtopic": "energy",
+   "terms": [
+    {
+     "term": "clean coal",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "beautiful clean coal",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "drill baby drill",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "drill, baby, drill",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "liquid gold",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "energy dominance",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "American energy dominance",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "energy dominant",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "energy independence",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "energy independent",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "energy security",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "affordable energy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "affordable and reliable",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "reliable and affordable",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "all of the above",
+     "where": "both",
+     "eras": [
+      "obama"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "national energy emergency",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "energy emergency",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "baseload",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "dispatchable",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "grid reliability",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "keep the lights on",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "coal miner*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "coal jobs",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "bring back coal",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Keystone XL",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Dakota Access",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "lease sale*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "offshore leasing",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "LNG export*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "gas prices",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "price at the pump",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "EV mandate",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "electric vehicle mandate",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "gas stove*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "dishwasher*",
+     "where": "presidential",
+     "eras": [
+      "trump_1",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "shower head*",
+     "where": "presidential",
+     "eras": [
+      "trump_1",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "light bulb*",
+     "where": "presidential",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "paper straw*",
+     "where": "presidential",
+     "eras": [
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "toilet*",
+     "where": "presidential",
+     "eras": [
+      "trump_1",
+      "trump_2"
+     ],
+     "false_senses": "ordinary products"
+    },
+    {
+     "term": "beautiful coal",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "fracking",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "frack*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "oil and gas production",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "American energy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "energy production",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "drilling",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  }
+ ],
+ "notes": "Written by Claude inline before reading the pilot sample or any GPT output. Earlier in the same working session about 20 Obama-era call passages were read during a check of how old wording was labelled, so this pass is not fully naive about the corpus. Stance (pro or anti) often cannot be read from wording: 'energy independence', 'all of the above' and 'permitting reform' are used on both sides; the list finds candidates and the coder decides stance."
+}

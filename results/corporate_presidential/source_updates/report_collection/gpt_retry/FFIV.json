@@ -1,0 +1,24 @@
+{
+ "company_id": "FFIV",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.f5.com/ESG/environmental-and-social/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://s21.q4cdn.com/785172654/files/doc_financials/2023/ar/FY23-F5-ESG-Report_Final_04012024.pdf",
+    "title": "Fiscal Year 2023 Environmental, Social & Governance (ESG) Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 73304,
+  "output_tokens": 1543,
+  "web_search_calls": 9
+ },
+ "seconds": 50.4,
+ "error": "",
+ "at": "2026-11-19T16:52:33+00:00"
+}

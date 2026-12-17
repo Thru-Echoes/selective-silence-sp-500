@@ -1,0 +1,39 @@
+{
+ "company_id": "CHD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.churchdwight.de/verantwortung/sustainability-reports.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://churchdwight.com/pdf/Sustainability/2017-Sustainability-Report.pdf",
+    "title": "2017 Sustainability Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://churchdwight.com/pdf/Sustainability/2018-Sustainability-Report.pdf",
+    "title": "2018 Sustainability Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://churchdwight.com/pdf/Sustainability/2019-Sustainability-Report.pdf",
+    "title": "2019 Sustainability Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://churchdwight.com/pdf/Sustainability/2020-Sustainability-Report.pdf",
+    "title": "2020 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 39887,
+  "output_tokens": 2875,
+  "web_search_calls": 11
+ },
+ "seconds": 61.5,
+ "error": "",
+ "at": "2026-11-19T10:05:57+00:00"
+}

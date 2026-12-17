@@ -1,0 +1,52 @@
+{
+ "schema_version": "1.0",
+ "map": "env_pres_unit_core_centred",
+ "added_after_first_results": true,
+ "map_passages_by_subtopic_and_side": {
+  "climate": {
+   "trump": 103,
+   "other": 1113
+  },
+  "air": {
+   "trump": 55,
+   "other": 131
+  },
+  "water": {
+   "trump": 166,
+   "other": 304
+  },
+  "waste_toxics_cleanup": {
+   "trump": 38,
+   "other": 173
+  },
+  "land_nature": {
+   "trump": 199,
+   "other": 550
+  },
+  "environmental_justice": {
+   "trump": 1,
+   "other": 167
+  },
+  "regulation_compliance": {
+   "trump": 148,
+   "other": 107
+  },
+  "sustainability_esg": {
+   "trump": 11,
+   "other": 34
+  },
+  "energy": {
+   "trump": 141,
+   "other": 727
+  }
+ },
+ "min_map_passages_per_side_for_within_lean": 20,
+ "energy_only": "company passages coded energy and not environmental, not only naming an item, at least 25 words; not on the map's subject; centred with the company averages of the placement",
+ "passages": {
+  "out_of_sample": 44119,
+  "energy_only": 16962,
+  "validation": 1157
+ },
+ "built_at_utc": "2026-11-23T23:55:36+00:00",
+ "code_commit": "452aee93e2ad6ec82aaa9019811eeeb72d22bb8d"
+}

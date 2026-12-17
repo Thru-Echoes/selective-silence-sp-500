@@ -1,0 +1,65 @@
+{
+ "company_id": "SPGI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.spglobal.com/en/who-we-are/corporate-responsibility/reports-commitments",
+   "https://investor.spglobal.com/corporate-governance/Impact-and-TCFD-Reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s29.q4cdn.com/690959130/files/doc_downloads/2026/08/2025-Impact-Report.pdf",
+    "title": "Impact Report 2025 ([investor.spglobal.com](https://investor.spglobal.com/corporate-governance/Impact-and-TCFD-Reports/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/sp-global-impact-report-2024.pdf",
+    "title": "Impact Report 2024 ([spglobal.com](https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/sp-global-impact-report-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.spglobal.com/content/dam/events/ceraweek/documents/sp-global-impact-report-2023.pdf",
+    "title": "Impact Report 2023 ([spglobal.com](https://www.spglobal.com/content/dam/events/ceraweek/documents/sp-global-impact-report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/Impact-Report-2022.pdf",
+    "title": "Impact Report 2022 ([spglobal.com](https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/Impact-Report-2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.spglobal.com/en/who-we-are/corporate-responsibility/impact-report-2021.pdf",
+    "title": "Impact Report 2021 ([spglobal.com](https://www.spglobal.com/en/who-we-are/corporate-responsibility/impact-report-2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.spglobal.com/en/who-we-are/corporate-responsibility/spgi-environmental-social-governance-report-2019.pdf",
+    "title": "2019 Environmental, Social and Governance Report ([spglobal.com](https://www.spglobal.com/en/who-we-are/corporate-responsibility/spgi-environmental-social-governance-report-2019.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/sp-global-TCFD-Report-May-2019.pdf",
+    "title": "TCFD Report, May 2019 — climate-risk assessment conducted in 2018 ([spglobal.com](https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/sp-global-TCFD-Report-May-2019.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.spglobal.com/en/who-we-are/corporate-responsibility/spgi-environmental-social-governance-report-2017.pdf",
+    "title": "2017 Environmental, Social and Governance Report ([spglobal.com](https://www.spglobal.com/en/who-we-are/corporate-responsibility/spgi-environmental-social-governance-report-2017.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/SPGlobal_CR_Report_100417.pdf",
+    "title": "2016 Environmental, Social and Governance Report ([spglobal.com](https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/SPGlobal_CR_Report_100417.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 71620,
+  "output_tokens": 2435,
+  "web_search_calls": 9
+ },
+ "seconds": 54.5,
+ "error": "",
+ "at": "2026-11-19T06:46:27+00:00"
+}

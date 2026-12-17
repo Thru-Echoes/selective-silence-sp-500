@@ -1,0 +1,25 @@
+{
+ "company_id": "TGNA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.tegna.com/social-responsibility/",
+   "https://www.tegna.com/corporate-social-responsibility/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://www.tegna.com/wp-content/uploads/2021/10/TEGNA-2020-Social-Responsibility-Highlights.pdf",
+    "title": "TEGNA 2020 Social Responsibility Highlights ([tegna.com](https://www.tegna.com/wp-content/uploads/2021/10/TEGNA-2020-Social-Responsibility-Highlights.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 72983,
+  "output_tokens": 2485,
+  "web_search_calls": 12
+ },
+ "seconds": 63.3,
+ "error": "",
+ "at": "2026-11-19T10:19:28+00:00"
+}

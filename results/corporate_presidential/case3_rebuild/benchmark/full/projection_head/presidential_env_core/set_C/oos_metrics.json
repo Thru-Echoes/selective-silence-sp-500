@@ -1,0 +1,113 @@
+{
+  "corpus": "presidential_env_core",
+  "set": "C",
+  "git_commit": "c81e08406344cd99efe64ea1babcd77ba33ee82b",
+  "seed": 42,
+  "input_X_shape": [
+    2174,
+    1024
+  ],
+  "input_X_sha256": "9c0668b2963eadf983dec21475f25c93c1a0ff42dada725d7839e8ed545b1da3",
+  "input_Y_shape": [
+    2174,
+    18
+  ],
+  "input_Y_sha256_from_disk": "046762a6b36694bc5d6887862581a1ea95285d15c0aee19954c91ba4f62b7ac7",
+  "input_labels_shape": [
+    2174
+  ],
+  "input_labels_n_unique": 13,
+  "config": {
+    "input_dim": 1024,
+    "output_dim": 18,
+    "hidden_layers": [
+      128,
+      64
+    ],
+    "dropout": 0.3,
+    "alpha": 0.7,
+    "n_folds": 5,
+    "batch_size": 64,
+    "max_epochs": 500,
+    "patience": 50,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "seed": null
+  },
+  "per_fold": [
+    {
+      "mse": 1.3004120588302612,
+      "trustworthiness": 0.793848156827735,
+      "silhouette": 0.3080666661262512,
+      "ari": 0.5497123673442116,
+      "distance_correlation": 0.7336048485526835
+    },
+    {
+      "mse": 1.2775026559829712,
+      "trustworthiness": 0.7966179369861994,
+      "silhouette": 0.33323806524276733,
+      "ari": 0.5767301041046209,
+      "distance_correlation": 0.7656258658707542
+    },
+    {
+      "mse": 1.322709321975708,
+      "trustworthiness": 0.7992024699624298,
+      "silhouette": 0.30635544657707214,
+      "ari": 0.5087812694286711,
+      "distance_correlation": 0.7443750778894762
+    },
+    {
+      "mse": 1.4539436101913452,
+      "trustworthiness": 0.7817676598593907,
+      "silhouette": 0.2752242982387543,
+      "ari": 0.5372060070173679,
+      "distance_correlation": 0.7187452660062048
+    },
+    {
+      "mse": 1.2654354572296143,
+      "trustworthiness": 0.7982624523005969,
+      "silhouette": 0.32224133610725403,
+      "ari": 0.6077291595560406,
+      "distance_correlation": 0.7565825674556761
+    }
+  ],
+  "cv_summary": {
+    "mse": {
+      "mean": 1.32400062084198,
+      "std": 0.06787519033721344,
+      "min": 1.2654354572296143,
+      "max": 1.4539436101913452
+    },
+    "trustworthiness": {
+      "mean": 0.7939397351872703,
+      "std": 0.006351737239760762,
+      "min": 0.7817676598593907,
+      "max": 0.7992024699624298
+    },
+    "silhouette": {
+      "mean": 0.3090251624584198,
+      "std": 0.01955237288547132,
+      "min": 0.2752242982387543,
+      "max": 0.33323806524276733
+    },
+    "ari": {
+      "mean": 0.5560317814901824,
+      "std": 0.033846698886775495,
+      "min": 0.5087812694286711,
+      "max": 0.6077291595560406
+    },
+    "distance_correlation": {
+      "mean": 0.743786725154959,
+      "std": 0.016563653544867624,
+      "min": 0.7187452660062048,
+      "max": 0.7656258658707542
+    }
+  },
+  "final_metrics": {
+    "mse": 0.0713694840669632,
+    "trustworthiness": 0.9003288800727531,
+    "silhouette": 0.7767050266265869,
+    "ari": 0.9909598389490881,
+    "distance_correlation": 0.9955079715965605
+  }
+}

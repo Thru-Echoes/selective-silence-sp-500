@@ -1,0 +1,18 @@
+{
+ "company_id": "BLDR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.bldr.com/CSR/"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 21572,
+  "output_tokens": 706,
+  "web_search_calls": 2
+ },
+ "seconds": 21.4,
+ "error": "",
+ "at": "2026-11-19T16:59:07+00:00"
+}

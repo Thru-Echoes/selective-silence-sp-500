@@ -1,0 +1,64 @@
+{
+ "company_id": "PYPL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.pypl.com/how-we-work/reporting/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s205.q4cdn.com/210152132/files/doc_downloads/2026/05/PayPal-2025-Global-Impact-Report-FINAL-05-08-26.pdf",
+    "title": "2025 Global Impact Report — newest available ([about.pypl.com](https://about.pypl.com/our-impact/default.aspx))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s205.q4cdn.com/210152132/files/doc_downloads/2025/05/13/PayPal-2024-GIR-Report-FINAL-5-12-25.pdf",
+    "title": "2024 Global Impact Report ([s205.q4cdn.com](https://s205.q4cdn.com/210152132/files/doc_downloads/2025/05/13/PayPal-2024-GIR-Report-FINAL-5-12-25.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s205.q4cdn.com/210152132/files/doc_downloads/2024/05/2023-PayPal-Global-Impact-Report.pdf",
+    "title": "2023 Global Impact Report ([s205.q4cdn.com](https://s205.q4cdn.com/210152132/files/doc_downloads/2024/05/2023-PayPal-Global-Impact-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s205.q4cdn.com/210152132/files/doc_downloads/2023/05/2022-Global-Impact-Report_FINAL-73.pdf",
+    "title": "2022 Global Impact Report ([s205.q4cdn.com](https://s205.q4cdn.com/210152132/files/doc_downloads/2023/05/2022-Global-Impact-Report_FINAL-73.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s202.q4cdn.com/805890769/files/doc_downloads/global-impact/PayPal-2021-Global-Impact-Report.pdf",
+    "title": "2021 Global Impact Report ([s202.q4cdn.com](https://s202.q4cdn.com/805890769/files/doc_downloads/global-impact/PayPal-2021-Global-Impact-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://newsroom.es.paypal-corp.com/download/PayPal-2020-Global-Impact-Report.pdf",
+    "title": "2020 Global Impact Report ([newsroom.es.paypal-corp.com](https://newsroom.es.paypal-corp.com/download/PayPal-2020-Global-Impact-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.paypalobjects.com/marketing/web/us/globalimpact/PayPal_2019_Global_ImpactReport.pdf",
+    "title": "2019 Global Impact Report ([paypalobjects.com](https://www.paypalobjects.com/marketing/web/us/globalimpact/PayPal_2019_Global_ImpactReport.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.paypalobjects.com/digitalassets/c/website/marketing/na/us/corporate-responsibility/paypal-global-impact-report-2018.pdf",
+    "title": "2018 Global Impact Report ([paypalobjects.com](https://www.paypalobjects.com/digitalassets/c/website/marketing/na/us/corporate-responsibility/paypal-global-impact-report-2018.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.paypalobjects.com/digitalassets/c/website/marketing/global/about/responsible-practices/PYPLGlobalImpactReport2017.pdf",
+    "title": "2017 Global Impact Report — PayPal’s first comprehensive ESG report; no qualifying 2015 or 2016 reports found ([paypalobjects.com](https://www.paypalobjects.com/digitalassets/c/website/marketing/global/about/responsible-practices/PYPLGlobalImpactReport2017.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 62351,
+  "output_tokens": 1867,
+  "web_search_calls": 7
+ },
+ "seconds": 38.4,
+ "error": "",
+ "at": "2026-11-19T06:24:40+00:00"
+}

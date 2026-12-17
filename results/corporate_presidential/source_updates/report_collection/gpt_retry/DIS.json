@@ -1,0 +1,29 @@
+{
+ "company_id": "DIS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://impact.disney.com/esg-reporting/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://thewaltdisneycompany.com/app/uploads/2019/03/2018CSRReport.pdf",
+    "title": "2018 Corporate Social Responsibility Update ([thewaltdisneycompany.com](https://thewaltdisneycompany.com/app/uploads/2019/03/2018CSRReport.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://thewaltdisneycompany.com/app/uploads/2020/02/CSR2019_Report.pdf",
+    "title": "2019 Corporate Social Responsibility Update ([thewaltdisneycompany.com](https://thewaltdisneycompany.com/app/uploads/2020/02/CSR2019_Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 44649,
+  "output_tokens": 1239,
+  "web_search_calls": 5
+ },
+ "seconds": 30.4,
+ "error": "",
+ "at": "2026-11-19T05:42:32+00:00"
+}

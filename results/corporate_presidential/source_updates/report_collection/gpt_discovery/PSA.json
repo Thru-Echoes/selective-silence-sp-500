@@ -1,0 +1,55 @@
+{
+ "company_id": "PSA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.publicstorage.com/sustainability/default.aspx",
+   "https://www.publicstorage.com/solar-sustainability/solar-sustainability.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.publicstorage.com/on/demandware.static/-/Sites-publicstorage-Library/default/dw2d0ba1ce/ps-pdf/PublicStorage_SustainabilityReport_2026.pdf",
+    "title": "2026 Sustainability Report — newest available ([publicstorage.com](https://www.publicstorage.com/solar-sustainability/solar-sustainability.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s1.q4cdn.com/588671402/files/doc_downloads/2025/06/2025-Sustainability-Report-Public-Storage.pdf",
+    "title": "2025 Sustainability Report ([s1.q4cdn.com](https://s1.q4cdn.com/588671402/files/doc_downloads/2025/06/2025-Sustainability-Report-Public-Storage.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s1.q4cdn.com/588671402/files/doc_downloads/Sustainable-Moving-Supplies/2024/06/28/2024-Public-Storage-Sustainability-Report.pdf",
+    "title": "2024 Sustainability Report ([s1.q4cdn.com](https://s1.q4cdn.com/588671402/files/doc_downloads/Sustainable-Moving-Supplies/2024/06/28/2024-Public-Storage-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s1.q4cdn.com/588671402/files/doc_downloads/Sustainable-Moving-Supplies/2023/06/Public-Storage-Sustainability-Report-2023-vF-1.pdf",
+    "title": "2023 Sustainability Report ([s1.q4cdn.com](https://s1.q4cdn.com/588671402/files/doc_downloads/Sustainable-Moving-Supplies/2023/06/Public-Storage-Sustainability-Report-2023-vF-1.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s1.q4cdn.com/588671402/files/doc_downloads/2022/06/Public-Storage-2022-Sustainability-Report-vF-%281%29.pdf",
+    "title": "2022 Sustainability Report ([s1.q4cdn.com](https://s1.q4cdn.com/588671402/files/doc_downloads/2022/06/Public-Storage-2022-Sustainability-Report-vF-%281%29.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s1.q4cdn.com/588671402/files/doc_downloads/2021/06/2020-Sustainability-Report-vF2.pdf",
+    "title": "2021 Sustainability Report ([s1.q4cdn.com](https://s1.q4cdn.com/588671402/files/doc_downloads/2021/06/2020-Sustainability-Report-vF2.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://cdn.companiesmarketcap.com/sustainability-reports/337.sar.en.2019.pdf",
+    "title": "2019 Sustainability Report — inaugural report, released in 2020; no main reports found for 2015–2018 ([cdn.companiesmarketcap.com](https://cdn.companiesmarketcap.com/sustainability-reports/337.sar.en.2019.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50038,
+  "output_tokens": 1746,
+  "web_search_calls": 6
+ },
+ "seconds": 35.9,
+ "error": "",
+ "at": "2026-11-19T05:57:17+00:00"
+}

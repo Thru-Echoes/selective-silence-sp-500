@@ -1,0 +1,39 @@
+{
+ "company_id": "LW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.lambweston.com/about/sustainability/library.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.lambweston.com/content/dam/lamb-weston/website/general-content/pdf/sustainability/LambWeston_2022_ESG.pdf",
+    "title": "FY2022 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://esg.lambweston.com/lambweston-2023-esg.pdf",
+    "title": "2023 Global Sustainability Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.lambweston.com/content/dam/lamb-weston/website/general-content/pdf/sustainability/2024-Sustainability-Report.pdf",
+    "title": "2024 Global Sustainability Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.lambweston.com/content/dam/lamb-weston/website/general-content/pdf/sustainability/2025-Sustainability-Report.pdf",
+    "title": "2025 Global Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33677,
+  "output_tokens": 793,
+  "web_search_calls": 4
+ },
+ "seconds": 18.2,
+ "error": "",
+ "at": "2026-11-19T10:07:32+00:00"
+}

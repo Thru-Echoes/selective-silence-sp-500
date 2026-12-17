@@ -1,0 +1,49 @@
+{
+ "company_id": "PFE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.pfizer.com/about/responsibility/responsible-business"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.pfizer.com/pfizercom/Pfizer_2025_Impact_Report_02JUN2026.pdf",
+    "title": "2025 Impact Report ([cdn.pfizer.com](https://cdn.pfizer.com/pfizercom/Pfizer_2025_Impact_Report_02JUN2026.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://cdn.pfizer.com/pfizercom/Pfizer_2024_Impact_Report_02JUN2025.pdf",
+    "title": "2024 Impact Report ([cdn.pfizer.com](https://cdn.pfizer.com/pfizercom/Pfizer_2024_Impact_Report_02JUN2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://cdn.pfizer.com/pfizercom/Pfizer_2023_Impact_Report_11MAR2024.pdf",
+    "title": "2023 Impact Report ([cdn.pfizer.com](https://cdn.pfizer.com/pfizercom/Pfizer_2023_Impact_Report_11MAR2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.pfizer.com/sites/default/files/investors/financial_reports/annual_reports/2022/files/Pfizer_ESG_Report.pdf",
+    "title": "2022 Environmental, Social & Governance Report ([pfizer.com](https://www.pfizer.com/sites/default/files/investors/financial_reports/annual_reports/2022/files/Pfizer_ESG_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.pfizer.com/sites/default/files/investors/financial_reports/annual_reports/2021/files/Pfizer_ESG_Report.pdf",
+    "title": "2021 Environmental, Social & Governance Report ([pfizer.com](https://www.pfizer.com/sites/default/files/investors/financial_reports/annual_reports/2021/files/Pfizer_ESG_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s28.q4cdn.com/781576035/files/doc_financials/2020/AR/Pfizer-ESG-Report-2020_2021-03-10.pdf",
+    "title": "2020 Environmental, Social & Governance Report ([s28.q4cdn.com](https://s28.q4cdn.com/781576035/files/doc_financials/2020/AR/Pfizer-ESG-Report-2020_2021-03-10.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 79109,
+  "output_tokens": 2079,
+  "web_search_calls": 10
+ },
+ "seconds": 56.3,
+ "error": "",
+ "at": "2026-11-19T06:02:44+00:00"
+}

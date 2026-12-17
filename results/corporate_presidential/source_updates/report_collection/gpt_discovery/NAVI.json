@@ -1,0 +1,34 @@
+{
+ "company_id": "NAVI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.navient.com/about/social-responsibility/"
+  ],
+  "reports": [
+   {
+    "reporting_year": null,
+    "url": "https://images.navient.com/Navient/docs/CSR-Report-2026.pdf",
+    "title": "Corporate Social Responsibility at Navient — 2026 edition; reporting period not specified. Newest report linked from the company’s page. ([navient.com](https://www.navient.com/about/social-responsibility/))"
+   },
+   {
+    "reporting_year": null,
+    "url": "https://images.navient.com/Navient/docs/CSR-Report_March-2024_final.pdf",
+    "title": "Corporate Social Responsibility at Navient — March 2024 edition; reporting period not specified. ([images.navient.com](https://images.navient.com/Navient/docs/CSR-Report_March-2024_final.pdf))"
+   },
+   {
+    "reporting_year": null,
+    "url": "https://images.navient.com/Navient/web/CSR-Report-5-10-22-FINAL.pdf",
+    "title": "Corporate Social Responsibility at Navient — May 2022 edition; reporting period not specified. ([images.navient.com](https://images.navient.com/Navient/web/CSR-Report-5-10-22-FINAL.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42194,
+  "output_tokens": 1108,
+  "web_search_calls": 5
+ },
+ "seconds": 28.7,
+ "error": "",
+ "at": "2026-11-19T06:38:47+00:00"
+}

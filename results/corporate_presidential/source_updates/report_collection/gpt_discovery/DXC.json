@@ -1,0 +1,54 @@
+{
+ "company_id": "DXC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://dxc.com/about-us/sustainability/disclosures"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://dxc.com/content/dam/dxc/projects/dxc-com/us/pdfs/about-us/sustainability/DXC-Sustainability-Report.pdf",
+    "title": "FY2026 Sustainability Report — newest available ([dxc.com](https://dxc.com/content/dam/dxc/projects/dxc-com/us/pdfs/about-us/sustainability/DXC-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/31525/2026/RNS/31525_rns_2026-01-14_e538fb4b-9f91-4996-9244-c58d433fd8b9.pdf",
+    "title": "FY2025 Sustainability Report — third-party copy ([financialfilings.com](https://financialfilings.com/filings/dxc-technology-co/environmental-social-information/2026/74201255/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://dxc.com/content/dam/dxc/projects/dxc-com/us/pdfs/about-us/esg/DXC-Technology-GRI-Report.pdf",
+    "title": "FY2024 Global Reporting Initiative Report ([dxc.com](https://dxc.com/content/dam/dxc/projects/dxc-com/us/pdfs/about-us/esg/DXC-Technology-GRI-Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://cdn.companiesmarketcap.com/esg-reports/180.esg.en.2022-2023.pdf",
+    "title": "FY2023 Global Reporting Initiative Report — third-party copy ([cdn.companiesmarketcap.com](https://cdn.companiesmarketcap.com/esg-reports/180.esg.en.2022-2023.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://cdn.companiesmarketcap.com/esg-reports/180.esg.en.2021-2022.pdf",
+    "title": "FY2022 Global Reporting Initiative Report — third-party copy ([cdn.companiesmarketcap.com](https://cdn.companiesmarketcap.com/esg-reports/180.esg.en.2021-2022.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://dxc.com/content/dam/dxc/projects/dxc-com/us/pdfs/about-us/esg/2020_DXC_Technology_GRI_Report.pdf",
+    "title": "FY2021 Global Reporting Initiative Report ([dxc.com](https://dxc.com/content/dam/dxc/projects/dxc-com/us/pdfs/about-us/esg/2020_DXC_Technology_GRI_Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://cdn.companiesmarketcap.com/esg-reports/180.esg.en.2019-2020.pdf",
+    "title": "FY2020 Global Reporting Initiative Report — third-party copy ([cdn.companiesmarketcap.com](https://cdn.companiesmarketcap.com/esg-reports/180.esg.en.2019-2020.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 71762,
+  "output_tokens": 2606,
+  "web_search_calls": 11
+ },
+ "seconds": 63.8,
+ "error": "",
+ "at": "2026-11-19T06:36:18+00:00"
+}

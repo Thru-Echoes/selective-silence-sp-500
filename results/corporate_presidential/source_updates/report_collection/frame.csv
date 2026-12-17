@@ -1,0 +1,1382 @@
+company_id,name,sector,frame,indexed_years,last_call_year
+A,"Agilent Technologies, Inc.",Healthcare,sp500_report_index,2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2011 2012 2013 2014 2015 2017 2018 2019 2020 2021 2022,2025
+AA,Alcoa Corp,Basic Materials,sp500_calls,,2016
+AAL,American Airlines Group Inc.,Industrials,sp500_report_index,2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018,2024
+AAP,ADVANCE AUTO PARTS INC,Consumer Cyclical,sp500_calls,,2023
+AAPL,Apple Inc.,Technology,sp500_report_index,2014 2015 2016 2017 2018 2023,2025
+ABBV,AbbVie Inc.,Healthcare,sp500_report_index,2018 2019 2020 2021 2022,2025
+ABMD,ABIOMED INC,,sp500_calls,,2022
+ABNB,"Airbnb, Inc.",Consumer Cyclical,sp500_report_index,2021 2022 2023,2025
+ABT,Abbott Laboratories,Healthcare,sp500_report_index,2012 2013 2015 2016 2017 2018 2019 2020 2021,2025
+ACGL,Arch Capital Group Ltd.,Financial Services,sp500_report_index,2019 2020 2021 2022 2023,2025
+ACN,Accenture plc,Technology,sp500_report_index,2014 2018 2020,2025
+ADBE,Adobe Inc.,Technology,sp500_report_index,2013 2014 2015 2016 2017 2018 2019 2020 2021 2022,2025
+ADCT,ADC TELECOMMUNICATIONS INC,,sp500_calls,,2007
+ADI,"Analog Devices, Inc.",Technology,sp500_report_index,2013 2015 2019 2020 2021 2022,2025
+ADM,Archer-Daniels-Midland Company,Consumer Defensive,sp500_report_index,2014 2015 2019 2020 2021 2022,2025
+ADP,"Automatic Data Processing, Inc.",Technology,sp500_report_index,2017 2019 2020 2021,2025
+ADS,"BREAD FINANCIAL HOLDINGS, INC.",,sp500_calls,,2020
+ADSK,"Autodesk, Inc.",Technology,sp500_report_index,2010 2011 2012 2013 2014 2015 2017 2018 2019 2020 2021 2022 2023,2025
+ADT,Adt Corp,Industrials,sp500_calls,,2016
+AEE,Ameren Corporation,Utilities,sp500_report_index,2020 2022 2023,2025
+AEP,"American Electric Power Company, Inc.",Utilities,sp500_report_index,2006 2009 2010 2011 2012 2013 2014 2015 2017 2018 2019 2020 2021 2022,2025
+AES,The AES Corporation,Utilities,sp500_report_index,2013 2014 2015 2018 2019,2025
+AFL,Aflac Incorporated,Financial Services,sp500_report_index,2015 2016 2017 2018 2022 2023,2025
+AIG,"American International Group, Inc.",Financial Services,sp500_report_index,2016 2017 2018 2019 2020 2021 2022,2025
+AIV,APARTMENT INVESTMENT & MANAGEMENT CO,Real Estate,sp500_calls,,2020
+AIZ,"Assurant, Inc.",Financial Services,sp500_report_index,2020 2021 2022 2023,2025
+AJG,Arthur J. Gallagher & Co.,Financial Services,sp500_report_index,2018 2019 2020 2021 2023,2025
+AKAM,"Akamai Technologies, Inc.",Technology,sp500_report_index,2021 2022 2023,2025
+AKS,Cleveland-Cliffs Steel Holding Corp,,sp500_calls,,2011
+ALB,Albemarle Corporation,Basic Materials,sp500_report_index,2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022,2025
+ALGN,"Align Technology, Inc.",Healthcare,sp500_calls,,2025
+ALK,"ALASKA AIR GROUP, INC.",Industrials,sp500_calls,,2023
+ALL,The Allstate Corporation,Financial Services,sp500_report_index,2003 2004 2006 2007 2009 2010 2012 2013 2015 2016 2017 2019 2020 2021 2022 2023,2025
+ALLE,Allegion plc,Industrials,sp500_report_index,2016 2018,2025
+ALTR,ALTERA CORP,,sp500_calls,,2015
+ALXN,"ALEXION PHARMACEUTICALS, INC.",,sp500_calls,,2020
+AMAT,"Applied Materials, Inc.",Technology,sp500_report_index,2013 2014 2015 2016 2017 2018 2019 2021 2022,2025
+AMBC,OCTAVE SPECIALTY GROUP INC,,sp500_calls,,2008
+AMCR,Amcor plc,Consumer Cyclical,sp500_calls,,2025
+AMD,"Advanced Micro Devices, Inc.",Technology,sp500_report_index,2010 2011 2012 2013 2014 2015 2017 2019 2021 2022 2023,2025
+AME,"AMETEK, Inc.",Industrials,sp500_report_index,2019 2021 2023,2025
+AMG,"AFFILIATED MANAGERS GROUP, INC.",Financial Services,sp500_calls,,2019
+AMGN,Amgen Inc.,Healthcare,sp500_report_index,2010 2011 2012 2013 2014 2015 2016 2017 2018 2020 2021 2022,2025
+AMP,"Ameriprise Financial, Inc.",Financial Services,sp500_report_index,2017 2018 2019 2020 2021 2022 2023,2025
+AMT,American Tower Corporation,Real Estate,sp500_report_index,2017 2018 2019 2020 2021 2022,2025
+AMTM,"Amentum Holdings, Inc.",Industrials,sp500_calls,,2024
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,sp500_report_index,2021,2025
+AN,"AUTONATION, INC.",Consumer Cyclical,sp500_calls,,2017
+ANET,Arista Networks Inc,Technology,sp500_report_index,2018 2019 2020 2021 2022,2025
+ANF,ABERCROMBIE & FITCH CO /DE/,Consumer Cyclical,sp500_calls,,2013
+ANSS,"ANSYS, Inc.",,sp500_report_index,2019 2020 2021 2022,2023
+AON,Aon plc,Financial Services,sp500_report_index,2021 2022 2023,2025
+AOS,A. O. Smith Corporation,Industrials,sp500_report_index,2018 2022,2025
+APA,APA Corporation,Energy,sp500_report_index,2021 2022 2023,2025
+APD,"Air Products and Chemicals, Inc.",Basic Materials,sp500_report_index,2022 2023,2025
+APH,Amphenol Corporation,Technology,sp500_report_index,2016 2018 2019 2020 2021 2022,2025
+APO,"Apollo Global Management, Inc.",Financial Services,sp500_calls,,2025
+APTV,Aptiv PLC,Consumer Cyclical,sp500_report_index,2019 2022 2023,2025
+ARE,"Alexandria Real Estate Equities, Inc.",Real Estate,sp500_report_index,2017 2019 2020 2021 2022,2025
+ASH,ASHLAND LLC,Basic Materials,sp500_calls,,2008
+AT,ALLTEL CORP,,sp500_calls,,2007
+ATGE,Covista Inc.,Consumer Defensive,sp500_calls,,2012
+ATI,ATI INC,Industrials,sp500_calls,,2015
+ATO,Atmos Energy Corporation,Utilities,sp500_report_index,2019 2020 2021 2022,2025
+ATVI,"Activision Blizzard, Inc.",,sp500_calls,,2021
+AVB,"AvalonBay Communities, Inc.",Real Estate,sp500_report_index,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022,2025
+AVGO,Broadcom Inc.,Technology,sp500_calls,,2025
+AVY,Avery Dennison Corporation,Consumer Cyclical,sp500_report_index,2019 2020 2021 2022 2023,2025
+AWK,"American Water Works Company, Inc.",Utilities,sp500_report_index,2016 2018 2021,2025
+AXON,"Axon Enterprise, Inc.",Industrials,sp500_calls,,2025
+AXP,American Express Company,Financial Services,sp500_report_index,2015 2017 2018 2019 2020 2022,2025
+AYI,ACUITY INC. (DE),Industrials,sp500_calls,,2018
+AZO,"AutoZone, Inc.",Consumer Cyclical,sp500_report_index,2019 2021 2022 2023,2025
+BA,The Boeing Company,Industrials,sp500_report_index,2008 2009 2010 2011 2012 2014 2015 2021 2022,2025
+BAC,Bank of America Corporation,Financial Services,sp500_calls,,2025
+BALL,Ball Corporation,Consumer Cyclical,sp500_report_index,2007 2010 2011 2014 2016 2018 2020 2021 2022,2025
+BAX,Baxter International Inc.,Healthcare,sp500_report_index,2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022,2025
+BBBY,"20230930-DK-Butterfly-1, Inc.",,sp500_calls,,2017
+BBWI,"Bath & Body Works, Inc.",Consumer Cyclical,sp500_calls,,2024
+BBY,"Best Buy Co., Inc.",Consumer Cyclical,sp500_report_index,2013 2014 2015 2016 2017 2018 2019 2020 2021,2025
+BC,BRUNSWICK CORP,Consumer Cyclical,sp500_calls,,2008
+BDX,"Becton, Dickinson and Company",Healthcare,sp500_report_index,2008 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021,2025
+BEAM,Beam Suntory Inc.,,sp500_calls,,2013
+BEN,"Franklin Resources, Inc.",Financial Services,sp500_report_index,2020 2021,2025
+BF.B,Brown-Forman Corporation,,sp500_calls,,2025
+BG,Bunge Global SA,Consumer Defensive,sp500_calls,,2025
+BHF,"Brighthouse Financial, Inc.",Financial Services,sp500_calls,,2019
+BIG,FORMER BL STORES INC,,sp500_calls,,2013
+BIIB,Biogen Inc.,Healthcare,sp500_report_index,2013 2014 2015 2016 2017 2018 2019 2020 2021,2025
+BIO,"BIO-RAD LABORATORIES, INC.",Healthcare,sp500_report_index,2020 2021 2022,2024
+BK,The Bank of New York Mellon Corporation,Financial Services,sp500_report_index,2007 2008 2009 2010 2011 2013 2014 2018 2019 2020 2021 2022,2025
+BKNG,Booking Holdings Inc.,Consumer Cyclical,sp500_report_index,2018 2019 2020 2021 2022 2023,2025
+BKR,Baker Hughes Company,Energy,sp500_report_index,2019 2020 2021,2025
+BLDR,"Builders FirstSource, Inc.",Industrials,sp500_report_index,2022 2023,2025
+BLK,"BlackRock, Inc.",Financial Services,sp500_calls,,2025
+BMY,Bristol-Myers Squibb Company,Healthcare,sp500_report_index,2014 2016 2020 2021 2022 2023,2025
+BR,"Broadridge Financial Solutions, Inc.",Technology,sp500_report_index,2021,2025
+BRO,"Brown & Brown, Inc.",Financial Services,sp500_calls,,2025
+BSX,Boston Scientific Corporation,Healthcare,sp500_report_index,2014 2015 2018 2021 2022,2025
+BTU,PEABODY ENERGY CORP,Energy,sp500_calls,,2014
+BWA,BORGWARNER INC,Consumer Cyclical,sp500_report_index,2019 2020 2021 2022 2023,2025
+BX,Blackstone Inc.,Financial Services,sp500_calls,,2025
+BXP,"BXP, Inc.",Real Estate,sp500_report_index,2013 2014 2015 2016 2017 2018 2019 2020 2021 2023,2025
+C,Citigroup Inc.,Financial Services,sp500_report_index,2020 2021 2022,2025
+CAG,"Conagra Brands, Inc.",Consumer Defensive,sp500_report_index,2017 2018 2019 2020 2021 2022 2023,2025
+CAH,"Cardinal Health, Inc.",Healthcare,sp500_report_index,2017 2018 2019 2020 2021 2022 2023,2025
+CAR,"AVIS BUDGET GROUP, INC.",Industrials,sp500_calls,,2006
+CARR,Carrier Global Corporation,Industrials,sp500_report_index,2020 2021 2022 2023,2025
+CAT,Caterpillar Inc.,Industrials,sp500_report_index,2011 2012 2013 2014 2016 2018 2021,2025
+CB,Chubb Limited,Financial Services,sp500_report_index,2019 2020 2021 2022 2023,2025
+CBH,COMMERCE BANCORP INC /NJ/,,sp500_calls,,2007
+CBOE,"Cboe Global Markets, Inc.",Financial Services,sp500_report_index,2019 2020 2021 2022 2023,2025
+CBRE,"CBRE Group, Inc.",Real Estate,sp500_report_index,2009 2010 2012 2013 2014 2016 2017 2018 2019 2020 2022,2025
+CCI,Crown Castle Inc.,Real Estate,sp500_report_index,2018 2019 2020 2021 2022,2025
+CCL,Carnival Corporation & plc,Consumer Cyclical,sp500_report_index,2010 2011 2012 2013 2014 2015 2017 2018 2019 2020 2021 2022,2025
+CDNS,"Cadence Design Systems, Inc.",Technology,sp500_report_index,2018 2019 2020 2021 2022 2023,2025
+CDW,CDW Corporation,Technology,sp500_calls,,2025
+CE,Celanese Corp,Basic Materials,sp500_report_index,2020 2021 2022,2025
+CEG,Constellation Energy Corporation,Utilities,sp500_report_index,2020 2023,2025
+CERN,CERNER Corp,,sp500_calls,,2021
+CF,"CF Industries Holdings, Inc.",Basic Materials,sp500_report_index,2012 2022 2023,2025
+CFG,"Citizens Financial Group, Inc.",Financial Services,sp500_report_index,2017 2020 2021 2022,2025
+CHD,"Church & Dwight Co., Inc.",Consumer Defensive,sp500_report_index,2015 2016 2017 2018 2019 2020 2021 2022 2023,2025
+CHIR,CHIRON CORP,,sp500_calls,,2005
+CHRW,"C.H. Robinson Worldwide, Inc.",Industrials,sp500_report_index,2019 2020 2021 2022,2025
+CHTR,"Charter Communications, Inc.",Communication Services,sp500_calls,,2025
+CI,The Cigna Group,Healthcare,sp500_calls,,2025
+CIEN,CIENA CORP,Technology,sp500_calls,,2009
+CINF,Cincinnati Financial Corporation,Financial Services,sp500_report_index,2018 2019 2020 2021 2022,2024
+CIT,CIT GROUP INC,,sp500_calls,,2009
+CL,Colgate-Palmolive Company,Consumer Defensive,sp500_report_index,2014 2015 2016 2017 2018 2019 2020,2025
+CLF,CLEVELAND-CLIFFS INC.,Basic Materials,sp500_calls,,2014
+CLX,The Clorox Company,Consumer Defensive,sp500_report_index,2011 2012 2015,2025
+CMA,COMERICA INC,,sp500_calls,,2024
+CMCSA,Comcast Corporation,Communication Services,sp500_report_index,2016 2018 2019 2021 2022 2023,2025
+CME,CME Group Inc.,Financial Services,sp500_report_index,2019 2020 2021 2022,2025
+CMG,"Chipotle Mexican Grill, Inc.",Consumer Cyclical,sp500_report_index,2016 2017 2018 2019 2020 2021 2022,2025
+CMI,Cummins Inc.,Industrials,sp500_report_index,2003 2004 2007 2008 2009 2010 2011 2013 2017 2018 2020 2021 2022,2025
+CMS,CMS Energy Corporation,Utilities,sp500_report_index,2018 2019 2021 2022 2023,2025
+CNC,Centene Corporation,Healthcare,sp500_report_index,2021 2022 2023,2025
+CNP,"CenterPoint Energy, Inc.",Utilities,sp500_report_index,2017 2018 2020 2021 2022 2023,2025
+CNX,CNX Resources Corp,Energy,sp500_calls,,2016
+COF,Capital One Financial Corporation,Financial Services,sp500_report_index,2017 2018 2019 2021,2025
+COO,"The Cooper Companies, Inc.",Healthcare,sp500_report_index,2020 2022,2025
+COOP,"Maverick Merger Sub 2, LLC",,sp500_calls,,2008
+COP,ConocoPhillips,Energy,sp500_report_index,2006 2008 2012 2013 2014 2017 2018 2019 2020,2025
+COR,"Cencora, Inc.",Healthcare,sp500_report_index,2016 2017 2018 2019 2020 2021 2022 2023,2025
+COST,Costco Wholesale Corporation,Consumer Defensive,sp500_report_index,2018 2019 2021 2022,2025
+COTY,COTY INC.,Consumer Defensive,sp500_calls,,2020
+CPAY,"Corpay, Inc.",Technology,sp500_report_index,2020,2025
+CPB,The Campbell's Company,Consumer Defensive,sp500_report_index,2012 2013 2014 2015 2016 2017 2022,2025
+CPRI,Capri Holdings Ltd,Consumer Cyclical,sp500_calls,,2020
+CPRT,"Copart, Inc.",Industrials,sp500_calls,,2025
+CPT,Camden Property Trust,Real Estate,sp500_report_index,2018 2019 2020 2021 2022,2025
+CRL,"Charles River Laboratories International, Inc.",Healthcare,sp500_report_index,2019 2021 2023,2025
+CRM,"Salesforce, Inc.",Technology,sp500_report_index,2012 2014 2016 2017 2018 2019 2020 2021 2022 2023 2024,2025
+CRWD,"CrowdStrike Holdings, Inc.",Technology,sp500_calls,,2025
+CSCO,"Cisco Systems, Inc.",Technology,sp500_report_index,2005 2006 2007 2008 2010 2011 2017 2018 2019 2020 2022 2023,2025
+CSGP,"CoStar Group, Inc.",Real Estate,sp500_report_index,2022 2023,2025
+CSX,CSX Corporation,Industrials,sp500_report_index,2011 2014 2015 2016 2017 2018 2019 2020 2021 2022,2025
+CTAS,Cintas Corporation,Industrials,sp500_report_index,2020 2021 2022,2025
+CTLT,"Catalent, Inc.",,sp500_report_index,2019 2020 2021 2022 2023,2024
+CTRA,Coterra Energy Inc.,Energy,sp500_report_index,2022,2025
+CTSH,Cognizant Technology Solutions Corporation,Technology,sp500_report_index,2020 2022,2025
+CTVA,"Corteva, Inc.",Basic Materials,sp500_report_index,2021 2022 2023,2025
+CVS,CVS Health Corporation,Healthcare,sp500_report_index,2007 2008 2009 2010 2017 2018 2019 2020 2021 2022 2023,2025
+CVX,Chevron Corporation,Energy,sp500_report_index,2002 2003 2005 2006 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020,2025
+CXO,CONCHO RESOURCES INC,,sp500_calls,,2020
+CZR,"Caesars Entertainment, Inc.",Consumer Cyclical,sp500_report_index,2014 2016 2017 2018 2019 2020 2022,2025
+D,"Dominion Energy, Inc.",Utilities,sp500_report_index,2018 2019 2020 2021,2025
+DAL,"Delta Air Lines, Inc.",Industrials,sp500_report_index,2018 2019 2020,2025
+DASH,"DoorDash, Inc.",Consumer Cyclical,sp500_calls,,2025
+DAY,Dayforce Inc.,,sp500_calls,,2025
+DD,"DuPont de Nemours, Inc.",Basic Materials,sp500_report_index,2018 2020 2022 2023,2025
+DE,Deere & Company,Industrials,sp500_report_index,2019 2020 2021 2022 2023,2025
+DECK,Deckers Outdoor Corporation,Consumer Cyclical,sp500_report_index,2014 2016 2019 2021 2022,2025
+DELL,Dell Technologies Inc.,Technology,sp500_calls,,2025
+DFS,Discover Financial Services,,sp500_report_index,2017 2019 2020 2022,2025
+DG,Dollar General Corporation,Consumer Defensive,sp500_calls,,2024
+DGX,Quest Diagnostics Incorporated,Healthcare,sp500_report_index,2016 2017 2018 2019 2020 2021 2022,2025
+DHI,"D.R. Horton, Inc.",Consumer Cyclical,sp500_report_index,2022 2023,2025
+DHR,Danaher Corporation,Healthcare,sp500_report_index,2014 2018 2020 2021 2022 2023,2025
+DIS,The Walt Disney Company,Communication Services,sp500_report_index,2008 2012 2013 2014 2016 2017 2018 2019 2021 2022 2023,2025
+DISCK,"Warner Bros. Discovery, Inc.",,sp500_calls,,2022
+DISH,DISH Network CORP,,sp500_calls,,2023
+DLR,"Digital Realty Trust, Inc.",Real Estate,sp500_report_index,2019 2020 2021 2022,2025
+DLTR,"Dollar Tree, Inc.",Consumer Defensive,sp500_report_index,2018 2020 2021 2022 2023,2024
+DNB,DUN & BRADSTREET CORP/NW,,sp500_calls,,2017
+DO,"DIAMOND OFFSHORE DRILLING, INC.",,sp500_calls,,2016
+DOC,"Healthpeak Properties, Inc.",Real Estate,sp500_report_index,2022,2025
+DOV,Dover Corporation,Industrials,sp500_calls,,2025
+DOW,Dow Inc.,Basic Materials,sp500_calls,,2025
+DPZ,"Domino's Pizza, Inc.",Consumer Cyclical,sp500_report_index,2019 2021 2022,2025
+DRE,DUKE REALTY CORP,,sp500_calls,,2022
+DRI,"Darden Restaurants, Inc.",Consumer Cyclical,sp500_calls,,2025
+DTE,DTE Energy Company,Utilities,sp500_report_index,2013 2014 2015 2016 2017 2018 2019 2020 2021,2025
+DUK,Duke Energy Corporation,Utilities,sp500_report_index,2006 2008 2009 2010 2016 2017 2018 2019 2020 2021 2022 2023,2025
+DVA,DaVita Inc.,Healthcare,sp500_calls,,2025
+DVN,Devon Energy Corporation,Energy,sp500_report_index,2019 2020 2023,2025
+DXC,DXC Technology Co,Technology,sp500_calls,,2023
+DXCM,"DexCom, Inc.",Healthcare,sp500_report_index,2019 2020 2021 2022 2023,2025
+DYN,DYNEGY INC.,,sp500_calls,,2009
+EA,Electronic Arts Inc.,Communication Services,sp500_report_index,2022,2025
+EBAY,eBay Inc.,Consumer Cyclical,sp500_report_index,2016 2017 2018 2019 2020 2021 2022,2025
+ECL,Ecolab Inc.,Basic Materials,sp500_report_index,2004 2006 2007 2008 2009 2011 2014 2015 2016 2017 2018 2019 2022,2025
+ED,ED,,sp500_report_index,2009 2010 2011 2012 2013 2014 2015 2016 2018 2019 2020 2021 2022 2023,
+EFX,Equifax Inc.,Industrials,sp500_calls,,2025
+EG,"Everest Group, Ltd.",Financial Services,sp500_calls,,2025
+EIX,Edison International,Utilities,sp500_report_index,2016 2017 2018,2025
+EL,The Estée Lauder Companies Inc.,Consumer Defensive,sp500_report_index,2012 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,2025
+ELV,"Elevance Health, Inc.",Healthcare,sp500_report_index,2020 2021 2022,2025
+EMN,Eastman Chemical Company,Basic Materials,sp500_report_index,2011 2013 2014 2015 2016 2017 2018 2019 2020 2022 2023,2025
+EMR,Emerson Electric Co.,Industrials,sp500_calls,,2025
+ENDP,Endo International plc,,sp500_calls,,2017
+ENPH,"Enphase Energy, Inc.",Technology,sp500_report_index,2020 2021 2022,2025
+EOG,"EOG Resources, Inc.",Energy,sp500_report_index,2017 2018 2020,2025
+EPAM,"EPAM Systems, Inc.",Technology,sp500_calls,,2025
+EQ,Embarq CORP,,sp500_calls,,2009
+EQIX,"Equinix, Inc.",Real Estate,sp500_report_index,2017 2021 2022,2025
+EQR,Equity Residential,Real Estate,sp500_report_index,2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,2025
+EQT,EQT Corporation,Energy,sp500_report_index,2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022,2025
+ERIE,Erie Indemnity Company,Financial Services,sp500_calls,,2025
+ES,Eversource Energy,Utilities,sp500_report_index,2014 2015 2016 2017 2018 2019 2021 2022,2025
+ESS,"Essex Property Trust, Inc.",Real Estate,sp500_report_index,2018 2019 2020 2021 2022,2025
+ETFC,E TRADE FINANCIAL CORP,,sp500_calls,,2019
+ETN,Eaton Corporation plc,Industrials,sp500_report_index,2018 2019 2020 2021 2022,2025
+ETR,Entergy Corporation,Utilities,sp500_report_index,2022 2023,2025
+ETSY,ETSY INC,Consumer Cyclical,sp500_report_index,2017 2018 2019 2020 2021 2022 2023,2024
+EVRG,"Evergy, Inc.",Utilities,sp500_report_index,2018 2019 2020 2021 2022,2025
+EW,Edwards Lifesciences Corporation,Healthcare,sp500_report_index,2014 2015 2016 2017 2018 2019 2020 2021 2022,2025
+EXC,Exelon Corporation,Utilities,sp500_report_index,2015 2016 2017 2019 2020 2021 2022,2025
+EXE,Expand Energy Corporation,Energy,sp500_calls,,2025
+EXPD,EXPD,,sp500_report_index,2018 2019 2020 2023,
+EXPE,"Expedia Group, Inc.",Consumer Cyclical,sp500_calls,,2025
+EXR,Extra Space Storage Inc.,Real Estate,sp500_report_index,2019 2020 2021 2022,2025
+F,Ford Motor Company,Consumer Cyclical,sp500_report_index,2016 2017 2018 2020 2022,2025
+FANG,"Diamondback Energy, Inc.",Energy,sp500_report_index,2022 2023,2025
+FAST,Fastenal Company,Industrials,sp500_report_index,2022 2023 2024,2025
+FBIN,"Fortune Brands Innovations, Inc.",Industrials,sp500_calls,,2022
+FCX,Freeport-McMoRan Inc.,Basic Materials,sp500_report_index,2012 2013 2018 2019 2020 2021 2022 2023,2025
+FDS,FactSet Research Systems Inc.,Financial Services,sp500_report_index,2017 2018 2019 2020 2021 2022 2023,2025
+FDX,FedEx Corporation,Industrials,sp500_report_index,2008 2009 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,2025
+FE,FirstEnergy Corp.,Utilities,sp500_report_index,2021,2025
+FFIV,"F5, Inc.",Technology,sp500_report_index,2021 2022 2023,2025
+FHI,"FEDERATED HERMES, INC.",Financial Services,sp500_calls,,2013
+FHN,FIRST HORIZON CORP,Financial Services,sp500_calls,,2013
+FI,"Fiserv, Inc.",,sp500_report_index,2020,2025
+FICO,Fair Isaac Corporation,Technology,sp500_calls,,2025
+FIS,"Fidelity National Information Services, Inc.",Technology,sp500_report_index,2021 2022,2025
+FITB,Fifth Third Bancorp,Financial Services,sp500_report_index,2017 2018 2019 2020 2021,2025
+FL,"FOOT LOCKER, INC.",,sp500_calls,,2019
+FLIR,"Teledyne FLIR, LLC",,sp500_calls,,2020
+FLR,FLUOR CORP,Industrials,sp500_calls,,2019
+FLS,FLOWSERVE CORP,Industrials,sp500_calls,,2021
+FMC,FMC CORP,Basic Materials,sp500_report_index,2011 2012 2013 2014 2016 2017 2018 2019 2020,2025
+FMCC,FEDERAL HOME LOAN MORTGAGE CORP,Financial Services,sp500_calls,,2008
+FNMA,FEDERAL NATIONAL MORTGAGE ASSOCIATION FANNIE MAE,Financial Services,sp500_calls,,2008
+FOSL,"Fossil Group, Inc.",Consumer Cyclical,sp500_calls,,2016
+FOX,FOX,,sp500_report_index,2020 2021 2022 2023,
+FOXA,Fox Corporation,Communication Services,sp500_report_index,2020 2021 2022,2025
+FRT,Federal Realty Investment Trust,Real Estate,sp500_report_index,2021 2022,2025
+FSLR,"First Solar, Inc.",Technology,sp500_report_index,2016 2017 2019 2020 2021 2022 2023,2025
+FTI,TechnipFMC plc,Energy,sp500_calls,,2021
+FTNT,"Fortinet, Inc.",Technology,sp500_report_index,2021 2022,2025
+FTV,Fortive Corporation,Technology,sp500_report_index,2020 2021 2022 2023,2025
+GD,General Dynamics Corporation,Industrials,sp500_report_index,2018 2020 2021 2022 2023,2025
+GDDY,GoDaddy Inc.,Technology,sp500_report_index,2020 2021 2022 2023,2025
+GE,General Electric Company,Industrials,sp500_report_index,2019 2020 2021,2025
+GEHC,GE HealthCare Technologies Inc.,Healthcare,sp500_report_index,2020 2021 2022,2025
+GEN,Gen Digital Inc.,Technology,sp500_report_index,2008 2011 2012 2013 2015 2016 2018 2019 2021 2023 2024,2025
+GEV,GE Vernova Inc.,Industrials,sp500_report_index,2020 2021,2025
+GILD,"Gilead Sciences, Inc.",Healthcare,sp500_report_index,2016 2017 2018 2019 2020 2021 2022 2023,2025
+GIS,"General Mills, Inc.",Consumer Defensive,sp500_report_index,2009 2010 2011 2013 2015 2016 2017 2019 2021,2025
+GL,Globe Life Inc.,Financial Services,sp500_report_index,2018 2020 2021 2022 2023,2025
+GLW,Corning Incorporated,Technology,sp500_report_index,2021 2022,2025
+GM,General Motors Company,Consumer Cyclical,sp500_report_index,2016 2017 2018 2019,2025
+GME,GameStop Corp.,Consumer Cyclical,sp500_calls,,2016
+GNRC,Generac Holdings Inc.,Industrials,sp500_report_index,2021 2022 2023,2025
+GNW,GENWORTH FINANCIAL INC,Financial Services,sp500_calls,,2015
+GOOG,Alphabet Inc.,Communication Services,sp500_calls,,2025
+GOOGL,Alphabet Inc.,Communication Services,sp500_calls,,2025
+GPC,Genuine Parts Company,Consumer Cyclical,sp500_report_index,2018 2019 2021 2022 2023,2025
+GPN,Global Payments Inc.,Industrials,sp500_report_index,2019 2020 2021 2022,2025
+GRMN,Garmin Ltd.,Technology,sp500_report_index,2014 2016 2019 2020 2021 2022 2023,2025
+GS,"The Goldman Sachs Group, Inc.",Financial Services,sp500_report_index,2006 2007 2011 2013 2014 2018 2019 2020 2023,2025
+GT,GOODYEAR TIRE & RUBBER CO /OH/,Consumer Cyclical,sp500_calls,,2019
+GWW,"W.W. Grainger, Inc.",Industrials,sp500_report_index,2013 2017 2018 2019 2020 2021 2022,2025
+HAL,Halliburton Company,Energy,sp500_report_index,2015 2016 2017 2018 2019 2020 2021 2023,2025
+HAS,"Hasbro, Inc.",Consumer Cyclical,sp500_report_index,2010 2013 2016 2019 2020 2022,2025
+HBAN,Huntington Bancshares Incorporated,Financial Services,sp500_report_index,2012 2013 2014 2016 2017,2025
+HBI,Hanesbrands Inc.,,sp500_calls,,2021
+HCA,"HCA Healthcare, Inc.",Healthcare,sp500_report_index,2019 2021 2023,2025
+HD,"The Home Depot, Inc.",Consumer Cyclical,sp500_report_index,2015 2016 2017 2018 2023,2024
+HES,Hess Corporation,,sp500_report_index,2002 2003 2005 2007 2008 2009 2010 2011 2014 2015 2016 2017 2018 2019 2021 2022,2023
+HFC,HollyFrontier Corp,,sp500_calls,,2021
+HIG,"The Hartford Insurance Group, Inc.",Financial Services,sp500_report_index,2014 2015 2016 2017 2018 2019 2020 2021,2025
+HII,"Huntington Ingalls Industries, Inc.",Industrials,sp500_report_index,2022 2023,2025
+HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,sp500_report_index,2013 2015 2016 2017 2018 2019 2020 2021 2022,2025
+HOG,"HARLEY-DAVIDSON, INC.",Consumer Cyclical,sp500_calls,,2020
+HOLX,"Hologic, Inc.",Healthcare,sp500_report_index,2019 2020 2021 2022 2023,2025
+HON,Honeywell International Inc.,Industrials,sp500_report_index,2020 2021 2022 2023,2025
+HP,"Helmerich & Payne, Inc.",Energy,sp500_calls,,2020
+HPE,Hewlett Packard Enterprise Company,Technology,sp500_report_index,2018 2021,2025
+HPQ,HP Inc.,Technology,sp500_report_index,2001 2002 2003 2004 2005 2007 2009 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020,2025
+HRB,H&R BLOCK INC,Consumer Cyclical,sp500_calls,,2020
+HRL,Hormel Foods Corporation,Consumer Defensive,sp500_report_index,2006 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022,2025
+HSIC,"Henry Schein, Inc.",Healthcare,sp500_report_index,2013 2014 2015 2018 2019 2020 2021 2022,2025
+HST,"Host Hotels & Resorts, Inc.",Real Estate,sp500_report_index,2019 2020,2025
+HSY,The Hershey Company,Consumer Defensive,sp500_report_index,2014 2015 2017 2018 2020 2021,2025
+HUBB,Hubbell Incorporated,Industrials,sp500_report_index,2019 2020 2021 2022,2025
+HUM,Humana Inc.,Healthcare,sp500_report_index,2015 2017 2021 2022 2023,2025
+HWM,Howmet Aerospace Inc.,Industrials,sp500_report_index,2019 2020 2021 2022,2025
+IAC,"Match Group, Inc.",Communication Services,sp500_calls,,2008
+IBM,International Business Machines Corporation,Technology,sp500_report_index,2002 2004 2008 2011 2012 2013 2018 2019 2020 2021 2023,2025
+ICE,"Intercontinental Exchange, Inc.",Financial Services,sp500_report_index,2016 2017 2018 2019 2020 2021 2022,2025
+IDXX,"IDEXX Laboratories, Inc.",Healthcare,sp500_report_index,2018 2021 2022,2025
+IEX,IDEX Corporation,Industrials,sp500_report_index,2020 2022,2025
+IFF,International Flavors & Fragrances Inc.,Basic Materials,sp500_report_index,2010 2011 2012 2013 2015 2017 2018 2019 2020 2021 2022,2025
+IGT,INTERNATIONAL GAME TECHNOLOGY,,sp500_calls,,2014
+ILMN,"ILLUMINA, INC.",Healthcare,sp500_calls,,2024
+INCY,Incyte Corporation,Healthcare,sp500_report_index,2021 2022,2025
+INFO,IHS Markit Ltd.,,sp500_calls,,2021
+INTC,Intel Corporation,Technology,sp500_report_index,2006 2007 2009 2010 2011 2015 2016 2017 2018 2019 2020 2021,2025
+INTU,Intuit Inc.,Technology,sp500_report_index,2018 2019 2021 2022 2023,2025
+INVH,Invitation Homes Inc.,Real Estate,sp500_calls,,2025
+IP,International Paper Company,Consumer Cyclical,sp500_report_index,2015 2017 2018 2021 2022,2025
+IPG,"The Interpublic Group of Companies, Inc.",,sp500_report_index,2015 2016 2017 2018 2019 2020 2021 2022,2025
+IPGP,IPG PHOTONICS CORP,Technology,sp500_calls,,2022
+IQV,IQVIA Holdings Inc.,Healthcare,sp500_report_index,2013 2014 2015 2016 2018 2019 2020 2021 2022 2023,2025
+IR,Ingersoll Rand Inc.,Industrials,sp500_report_index,2019 2020,2025
+IRM,Iron Mountain Incorporated,Real Estate,sp500_report_index,2013 2014 2016 2017 2018 2019 2020 2021 2022,2025
+ISRG,"Intuitive Surgical, Inc.",Healthcare,sp500_report_index,2019 2020 2021 2022 2023,2025
+IT,"Gartner, Inc.",Technology,sp500_report_index,2020 2021 2022 2023,2025
+ITT,ITT INC.,Industrials,sp500_calls,,2011
+ITW,Illinois Tool Works Inc.,Industrials,sp500_report_index,2010 2012 2013 2014 2015 2019,2025
+IVZ,Invesco Ltd.,Financial Services,sp500_report_index,2017 2018 2019 2021 2022,2025
+J,Jacobs Solutions Inc.,Industrials,sp500_calls,,2025
+JBHT,"J.B. Hunt Transport Services, Inc.",Industrials,sp500_report_index,2020 2021 2022,2025
+JBL,Jabil Inc.,Technology,sp500_report_index,2017 2019 2021 2022 2023,2025
+JCI,Johnson Controls International plc,Industrials,sp500_report_index,2017 2018 2019 2020 2021 2022 2023,2025
+JKHY,"Jack Henry & Associates, Inc.",Technology,sp500_report_index,2020 2022 2023 2024,2025
+JNJ,Johnson & Johnson,Healthcare,sp500_report_index,2010 2011 2012 2014 2015 2016 2017 2018 2019 2020,2025
+JNPR,"Juniper Networks, Inc.",,sp500_report_index,2019 2021 2022 2023,2023
+JPM,JPMorgan Chase & Co.,Financial Services,sp500_calls,,2025
+JWN,NORDSTROM INC,,sp500_calls,,2020
+K,Kellanova,,sp500_report_index,2008 2009 2010 2011 2012 2013 2015 2016 2017 2018 2019,2024
+KBH,KB HOME,Consumer Cyclical,sp500_calls,,2009
+KDP,Keurig Dr Pepper Inc.,Consumer Defensive,sp500_report_index,2019 2021,2025
+KEY,KeyCorp,Financial Services,sp500_calls,,2025
+KEYS,"Keysight Technologies, Inc.",Technology,sp500_report_index,2016 2017 2018 2019 2020 2022,2025
+KHC,The Kraft Heinz Company,Consumer Defensive,sp500_report_index,2017 2020 2021 2022 2023,2025
+KIM,Kimco Realty Corporation,Real Estate,sp500_report_index,2014 2015 2016 2017 2019 2020 2021 2022,2025
+KKR,KKR & Co. Inc.,Financial Services,sp500_report_index,2018 2019 2020 2021 2022,2025
+KLAC,KLA Corporation,Technology,sp500_report_index,2017 2018 2020 2022,2025
+KMB,Kimberly-Clark Corporation,Consumer Defensive,sp500_report_index,2004 2005 2006 2007 2008 2009 2011 2012 2013 2014 2015 2018 2019 2020 2021,2025
+KMI,"Kinder Morgan, Inc.",Energy,sp500_report_index,2017 2018 2019 2020 2021 2022,2025
+KMX,"CarMax, Inc.",Consumer Cyclical,sp500_report_index,2019 2021 2022 2023,2025
+KO,The Coca-Cola Company,Consumer Defensive,sp500_report_index,2016 2019 2020,2025
+KODK,EASTMAN KODAK CO,Industrials,sp500_calls,,2010
+KR,The Kroger Co.,Consumer Defensive,sp500_report_index,2017 2020 2021 2022 2023,2024
+KSS,KOHLS Corp,Consumer Cyclical,sp500_calls,,2020
+KSU,KANSAS CITY SOUTHERN,,sp500_calls,,2021
+KVUE,Kenvue Inc.,Consumer Defensive,sp500_calls,,2025
+L,Loews Corporation,Financial Services,sp500_calls,,2024
+LDOS,"Leidos Holdings, Inc.",Technology,sp500_report_index,2018 2019 2020 2021 2022,2025
+LEG,LEGGETT & PLATT INC,Consumer Cyclical,sp500_calls,,2021
+LEN,Lennar Corporation,Consumer Cyclical,sp500_report_index,2022 2023,2025
+LH,Labcorp Holdings Inc.,Healthcare,sp500_report_index,2018 2020 2021 2022 2023,2025
+LHX,"L3Harris Technologies, Inc.",Industrials,sp500_report_index,2020 2021 2022 2023,2025
+LIFE,Life Technologies Corp,,sp500_calls,,2012
+LII,Lennox International Inc.,Industrials,sp500_calls,,2025
+LIN,Linde plc,Basic Materials,sp500_report_index,2017 2019 2020 2021 2022,2025
+LKQ,LKQ Corporation,Consumer Cyclical,sp500_report_index,2020 2021 2022,2025
+LLY,Eli Lilly and Company,Healthcare,sp500_report_index,2010 2011 2012 2015 2016 2018 2019 2021,2025
+LM,"LEGG MASON, INC.",,sp500_calls,,2016
+LMT,Lockheed Martin Corporation,Industrials,sp500_report_index,2011 2012 2013 2014 2015 2016 2017 2018 2019 2021 2022,2025
+LNC,LINCOLN NATIONAL CORP,Financial Services,sp500_calls,,2023
+LNT,Alliant Energy Corporation,Utilities,sp500_calls,,2025
+LOW,"Lowe's Companies, Inc.",Consumer Cyclical,sp500_report_index,2003 2004 2008 2009 2010 2011 2012 2013 2017 2018 2019 2020 2021 2022,2024
+LRCX,Lam Research Corporation,Technology,sp500_report_index,2018 2019 2020,2025
+LSI,LSI CORP,,sp500_calls,,2014
+LULU,lululemon athletica inc.,Consumer Cyclical,sp500_report_index,2020 2022,2024
+LUMN,"Lumen Technologies, Inc.",Communication Services,sp500_calls,,2023
+LUV,Southwest Airlines Co.,Industrials,sp500_report_index,2009 2011 2013 2016 2017 2018 2019 2020 2021 2022,2025
+LVS,Las Vegas Sands Corp.,Consumer Cyclical,sp500_report_index,2012 2014 2016 2017 2018 2019 2021 2022,2024
+LW,"Lamb Weston Holdings, Inc.",Consumer Defensive,sp500_report_index,2020 2021 2022,2025
+LYB,LyondellBasell Industries N.V.,Basic Materials,sp500_report_index,2017 2018 2019 2020 2021 2022 2023,2025
+LYV,"Live Nation Entertainment, Inc.",Communication Services,sp500_calls,,2025
+M,"Macy's, Inc.",Consumer Cyclical,sp500_calls,,2020
+MA,Mastercard Incorporated,Financial Services,sp500_calls,,2025
+MAA,"Mid-America Apartment Communities, Inc.",Real Estate,sp500_report_index,2019 2020 2022,2025
+MAC,MACERICH CO,Real Estate,sp500_calls,,2019
+MAR,"Marriott International, Inc.",Consumer Cyclical,sp500_report_index,2010 2011 2013 2015 2016 2018 2022 2023,2025
+MAS,Masco Corporation,Industrials,sp500_report_index,2015 2016 2017 2018 2020 2021 2022,2025
+MAT,MATTEL INC /DE/,Consumer Cyclical,sp500_calls,,2019
+MBC,"MasterBrand, Inc.",Consumer Cyclical,sp500_calls,,2022
+MBI,MBIA INC,Financial Services,sp500_calls,,2009
+MCD,McDonald's Corporation,Consumer Cyclical,sp500_report_index,2019 2020 2021,2025
+MCHP,Microchip Technology Incorporated,Technology,sp500_report_index,2018 2019 2020 2021 2022,2025
+MCK,McKesson Corporation,Healthcare,sp500_report_index,2017 2018 2019 2020 2021 2022,2025
+MCO,Moody's Corporation,Financial Services,sp500_report_index,2013 2014 2016 2017 2021 2022,2025
+MDLZ,"Mondelez International, Inc.",Consumer Defensive,sp500_report_index,2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,2025
+MDP,"Hawkeye Acquisition, Inc.",,sp500_calls,,2011
+MDT,Medtronic plc,Healthcare,sp500_report_index,2014 2016 2017 2019 2020 2021 2022 2023,2025
+MET,"MetLife, Inc.",Financial Services,sp500_report_index,2015 2016 2017 2018,2025
+META,"Meta Platforms, Inc.",Communication Services,sp500_report_index,2021 2023,2025
+MGM,MGM Resorts International,Consumer Cyclical,sp500_report_index,2021 2022 2023,2025
+MHK,"Mohawk Industries, Inc.",Consumer Cyclical,sp500_report_index,2017,2025
+MKC,"McCormick & Company, Incorporated",Consumer Defensive,sp500_report_index,2017 2019 2021 2022,2025
+MKTX,MarketAxess Holdings Inc.,Financial Services,sp500_report_index,2019 2020 2022,2025
+MLM,"Martin Marietta Materials, Inc.",Basic Materials,sp500_report_index,2016 2017 2018 2019 2020 2021 2022,2025
+MMC,"Marsh & McLennan Companies, Inc.",,sp500_report_index,2014 2019 2020 2022 2023,2025
+MMM,3M Company,Industrials,sp500_report_index,2011 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,2025
+MNK,Keenova Therapeutics plc,,sp500_calls,,2017
+MNST,Monster Beverage Corporation,Consumer Defensive,sp500_calls,,2025
+MO,"Altria Group, Inc.",Consumer Defensive,sp500_report_index,2010 2011 2012 2013 2014 2019 2020 2022,2025
+MOH,"Molina Healthcare, Inc.",Healthcare,sp500_report_index,2021 2022 2023,2025
+MOS,The Mosaic Company,Basic Materials,sp500_report_index,2009 2012 2013 2014 2015 2017 2018 2019 2020 2021 2022,2025
+MPC,Marathon Petroleum Corporation,Energy,sp500_report_index,2011 2012 2013 2015 2016 2018 2019 2020 2021 2022,2025
+MPWR,"Monolithic Power Systems, Inc.",Technology,sp500_calls,,2025
+MRK,"Merck & Co., Inc.",Healthcare,sp500_report_index,2018 2019,2025
+MRNA,"Moderna, Inc.",Healthcare,sp500_report_index,2021 2022,2025
+MRO,MARATHON OIL CORP,,sp500_report_index,2012 2013 2014 2015 2016 2017 2018 2019 2020 2021,2024
+MS,Morgan Stanley,Financial Services,sp500_report_index,2009 2012 2014 2015 2016 2017 2018 2019 2020 2021 2022,2025
+MSCI,MSCI Inc.,Financial Services,sp500_report_index,2019 2021 2022,2025
+MSFT,Microsoft Corporation,Technology,sp500_report_index,2003 2005 2006 2007 2010 2011 2012 2013 2015 2016 2017 2018 2019 2021,2025
+MSI,"Motorola Solutions, Inc.",Technology,sp500_report_index,2014 2015 2016 2017 2018 2019 2020 2021 2022,2025
+MTB,M&T Bank Corporation,Financial Services,sp500_report_index,2020 2022,2025
+MTCH,"Match Group, Inc.",Communication Services,sp500_report_index,2021 2022 2023 2024,2025
+MTD,Mettler-Toledo International Inc.,Healthcare,sp500_report_index,2014 2015 2016 2017 2018 2019 2021 2022 2023,2025
+MTG,MGIC INVESTMENT CORP,Financial Services,sp500_calls,,2008
+MTW,MANITOWOC CO INC,Industrials,sp500_calls,,2009
+MU,"Micron Technology, Inc.",Technology,sp500_report_index,2016 2017 2018 2019 2020 2021 2022 2023,2025
+MUR,MURPHY OIL CORP,Energy,sp500_calls,,2017
+MXIM,MAXIM INTEGRATED PRODUCTS INC,,sp500_calls,,2020
+NAVI,NAVIENT CORP,Financial Services,sp500_calls,,2018
+NBL,NOBLE ENERGY INC,,sp500_calls,,2020
+NBR,NABORS INDUSTRIES LTD,Energy,sp500_calls,,2015
+NCLH,Norwegian Cruise Line Holdings Ltd.,Consumer Cyclical,sp500_report_index,2016 2017 2018 2019 2020 2021 2022,2025
+NDAQ,"Nasdaq, Inc.",Financial Services,sp500_report_index,2017 2018 2019 2020 2022,2025
+NDSN,Nordson Corporation,Industrials,sp500_calls,,2025
+NE,Noble Corp,Energy,sp500_calls,,2015
+NEE,"NextEra Energy, Inc.",Utilities,sp500_report_index,2020 2021 2022 2023,2025
+NEM,Newmont Corporation,Basic Materials,sp500_report_index,2020,2025
+NFLX,"Netflix, Inc.",Communication Services,sp500_report_index,2019 2020 2021 2022,2025
+NI,NiSource Inc.,Utilities,sp500_report_index,2015 2016 2017 2018 2019 2020 2021 2022,2025
+NKE,"NIKE, Inc.",Consumer Cyclical,sp500_report_index,2001 2004 2006 2009 2011 2018 2019 2020 2021 2022 2023,2025
+NKTR,NEKTAR THERAPEUTICS,Healthcare,sp500_calls,,2019
+NLSN,Nielsen Holdings plc,,sp500_calls,,2021
+NOC,Northrop Grumman Corporation,Industrials,sp500_report_index,2007 2008 2010 2011 2012 2014 2016 2017 2019 2020 2021 2022 2023,2025
+NOV,NOV Inc.,Energy,sp500_calls,,2021
+NOW,"ServiceNow, Inc.",Technology,sp500_report_index,2022 2024,2025
+NRG,"NRG Energy, Inc.",Utilities,sp500_report_index,2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2022,2025
+NSC,Norfolk Southern Corporation,Industrials,sp500_report_index,2008 2010 2011 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,2025
+NTAP,"NetApp, Inc.",Technology,sp500_report_index,2020 2021 2022 2023,2025
+NTRS,Northern Trust Corporation,Financial Services,sp500_report_index,2017 2018 2019 2020 2021 2022,2025
+NUE,Nucor Corporation,Basic Materials,sp500_report_index,2021 2022,2025
+NVDA,NVIDIA Corporation,Technology,sp500_calls,,2025
+NWL,NEWELL BRANDS INC.,Consumer Defensive,sp500_calls,,2023
+NWS,NEWS CORP,Communication Services,sp500_report_index,2021 2022,2025
+NWSA,News Corporation,Communication Services,sp500_report_index,2021 2022,2025
+NXPI,NXP Semiconductors N.V.,Technology,sp500_report_index,2017 2018 2019 2022 2023,2025
+NYT,NEW YORK TIMES CO,Communication Services,sp500_calls,,2010
+O,Realty Income Corporation,Real Estate,sp500_report_index,2020 2021 2022,2025
+ODFL,"Old Dominion Freight Line, Inc.",Industrials,sp500_report_index,2020 2021 2022,2025
+ODP,ODP Corp,,sp500_calls,,2010
+OGN,Organon & Co.,Healthcare,sp500_calls,,2023
+OI,"O-I Glass, Inc. /DE/",Consumer Cyclical,sp500_calls,,2016
+OKE,"ONEOK, Inc.",Energy,sp500_report_index,2014 2015 2016 2018 2019 2020,2025
+OMC,Omnicom Group Inc.,Communication Services,sp500_report_index,2016 2017 2018 2019 2020 2021 2022,2025
+ON,ON Semiconductor Corporation,Technology,sp500_report_index,2020 2021 2022,2025
+ORCL,Oracle Corporation,Technology,sp500_report_index,2008 2010 2012 2014 2016 2018 2020,2025
+ORLY,"O'Reilly Automotive, Inc.",Consumer Cyclical,sp500_calls,,2025
+OTIS,Otis Worldwide Corporation,Industrials,sp500_report_index,2022,2025
+OXY,Occidental Petroleum Corporation,Energy,sp500_report_index,2021 2023,2025
+PANW,"Palo Alto Networks, Inc.",Technology,sp500_report_index,2021 2022 2023,2025
+PARA,Paramount Global,,sp500_report_index,2018 2021,2025
+PAYC,"Paycom Software, Inc.",Technology,sp500_report_index,2021 2022 2023,2025
+PAYX,"Paychex, Inc.",Technology,sp500_report_index,2019 2020 2021 2022 2023,2025
+PBCT,"People's United Financial, Inc.",,sp500_calls,,2020
+PBI,PITNEY BOWES INC /DE/,Industrials,sp500_calls,,2017
+PCAR,PACCAR Inc,Industrials,sp500_calls,,2025
+PCG,PG&E Corporation,Utilities,sp500_report_index,2004 2005 2006 2011 2012 2014 2015 2016 2017 2018 2019 2020 2021 2022,2025
+PD,PHELPS DODGE CORP,,sp500_calls,,2006
+PDCO,"PATTERSON COMPANIES, INC.",,sp500_calls,,2018
+PEG,Public Service Enterprise Group Incorporated,Utilities,sp500_report_index,2013 2015 2017 2018 2019 2020,2025
+PENN,"PENN Entertainment, Inc.",Consumer Cyclical,sp500_calls,,2022
+PEP,"PepsiCo, Inc.",Consumer Defensive,sp500_report_index,2010 2019 2020 2021 2022,2025
+PFE,Pfizer Inc.,Healthcare,sp500_report_index,2021 2022 2023,2025
+PFG,"Principal Financial Group, Inc.",Financial Services,sp500_calls,,2025
+PG,The Procter & Gamble Company,Consumer Defensive,sp500_calls,,2025
+PGR,The Progressive Corporation,Financial Services,sp500_report_index,2019 2020 2021 2022,2025
+PH,Parker-Hannifin Corporation,Industrials,sp500_calls,,2025
+PHM,"PulteGroup, Inc.",Consumer Cyclical,sp500_report_index,2015 2016,2025
+PKG,Packaging Corporation of America,Consumer Cyclical,sp500_report_index,2018 2019 2020 2021,2025
+PLD,"Prologis, Inc.",Real Estate,sp500_report_index,2006 2007 2008 2009 2010 2011 2012 2013 2015 2016 2017 2018 2020 2021 2022,2025
+PLL,PALL CORP,,sp500_calls,,2015
+PLTR,Palantir Technologies Inc.,Technology,sp500_calls,,2025
+PM,Philip Morris International Inc.,Consumer Defensive,sp500_report_index,2017 2018 2021 2022 2023,2025
+PNC,"The PNC Financial Services Group, Inc.",Financial Services,sp500_report_index,2015 2016 2017 2018 2019 2020 2021 2022,2025
+PNR,Pentair plc,Industrials,sp500_report_index,2016 2017 2018 2019 2020 2021,2025
+PNW,Pinnacle West Capital Corporation,Utilities,sp500_report_index,2019 2020 2022,2025
+PODD,Insulet Corporation,Healthcare,sp500_report_index,2019 2020 2021 2022,2025
+POM,Exelon Corp,,sp500_calls,,2016
+POOL,Pool Corporation,Industrials,sp500_report_index,2021 2022,2025
+PPG,"PPG Industries, Inc.",Basic Materials,sp500_report_index,2008 2009 2021 2022,2025
+PPL,PPL Corporation,Utilities,sp500_report_index,2015 2016 2017 2018 2019 2020,2025
+PRGO,PERRIGO Co plc,Healthcare,sp500_calls,,2021
+PRU,"Prudential Financial, Inc.",Financial Services,sp500_report_index,2020 2021 2022,2025
+PSA,Public Storage,Real Estate,sp500_report_index,2019 2021 2022 2023,2025
+PSX,Phillips 66,Energy,sp500_report_index,2017 2019 2020 2023,2025
+PTC,PTC Inc.,Technology,sp500_report_index,2018 2019 2022 2023,2025
+PVH,PVH CORP. /DE/,Consumer Cyclical,sp500_calls,,2022
+PWR,"Quanta Services, Inc.",Industrials,sp500_report_index,2019 2020 2021 2022,2025
+PXD,PIONEER NATURAL RESOURCES CO,,sp500_calls,,2023
+PYPL,"PayPal Holdings, Inc.",Financial Services,sp500_report_index,2017 2018 2021 2022 2023,2025
+QCOM,QUALCOMM Incorporated,Technology,sp500_report_index,2006 2007 2009 2010 2011 2012 2013 2014 2015 2016 2019 2020 2022 2023,2025
+QEP,"QEP RESOURCES, INC.",,sp500_calls,,2015
+QRVO,"Qorvo, Inc.",Technology,sp500_report_index,2019 2021 2022 2023,2024
+R,RYDER SYSTEM INC,Industrials,sp500_calls,,2017
+RCL,Royal Caribbean Cruises Ltd.,Consumer Cyclical,sp500_report_index,2008 2009 2010 2011 2013 2014 2016 2017 2018 2019 2020 2021 2022,2025
+REG,Regency Centers Corporation,Real Estate,sp500_report_index,2017 2018 2019 2020 2021 2022 2023,2025
+REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,sp500_report_index,2017 2018 2019 2020 2021 2022 2023,2025
+RF,Regions Financial Corporation,Financial Services,sp500_report_index,2016 2017 2018 2019 2020 2021,2025
+RHI,ROBERT HALF INC.,Industrials,sp500_calls,,2024
+RIG,Transocean Ltd.,Energy,sp500_calls,,2017
+RJF,"Raymond James Financial, Inc.",Financial Services,sp500_report_index,2020 2021 2022 2023,2025
+RL,Ralph Lauren Corporation,Consumer Cyclical,sp500_report_index,2020 2021 2022,2025
+RMD,ResMed Inc.,Healthcare,sp500_report_index,2017 2019 2020 2021 2022 2023,2025
+ROK,"Rockwell Automation, Inc.",Industrials,sp500_report_index,2017 2018 2019,2025
+ROL,"Rollins, Inc.",Consumer Cyclical,sp500_report_index,2019 2020 2022,2025
+ROP,"Roper Technologies, Inc.",Technology,sp500_report_index,2020 2021 2022,2025
+ROST,"Ross Stores, Inc.",Consumer Cyclical,sp500_report_index,2019 2021,2024
+RRC,RANGE RESOURCES CORP,Energy,sp500_calls,,2018
+RRD,RR Donnelley & Sons Co,,sp500_calls,,2012
+RSG,"Republic Services, Inc.",Industrials,sp500_report_index,2016 2018 2019 2020 2021,2025
+RTX,RTX Corporation,Industrials,sp500_report_index,2016 2018 2021 2022 2023,2025
+RVTY,"Revvity, Inc.",Healthcare,sp500_calls,,2025
+SAF,SAFECO CORP,,sp500_calls,,2008
+SANM,SANMINA CORP,Technology,sp500_calls,,2007
+SBAC,SBA Communications Corporation,Real Estate,sp500_report_index,2019 2021 2022,2025
+SBUX,Starbucks Corporation,Consumer Cyclical,sp500_report_index,2001 2002 2003 2004 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,2025
+SCHW,The Charles Schwab Corporation,Financial Services,sp500_report_index,2021 2022 2023,2025
+SE,Sea Ltd,,sp500_calls,,2017
+SEDG,"SOLAREDGE TECHNOLOGIES, INC.",Technology,sp500_calls,,2023
+SEE,SEALED AIR CORP/DE,Consumer Cyclical,sp500_calls,,2023
+SHW,The Sherwin-Williams Company,Basic Materials,sp500_report_index,2018 2019,2025
+SIG,SIGNET JEWELERS LTD,Consumer Cyclical,sp500_calls,,2018
+SITC,SITE Centers Corp.,Real Estate,sp500_calls,,2009
+SIVB,SVB FINANCIAL GROUP,,sp500_calls,,2022
+SJM,The J. M. Smucker Company,Consumer Defensive,sp500_report_index,2015 2017 2018 2019 2020 2021 2022 2023,2025
+SLB,Schlumberger Limited,Energy,sp500_report_index,2014 2022 2023,2025
+SLG,SL GREEN REALTY CORP,Real Estate,sp500_calls,,2021
+SLM,SLM Corp,Financial Services,sp500_calls,,2014
+SMCI,"Super Micro Computer, Inc.",Technology,sp500_calls,,2025
+SNA,Snap-on Incorporated,Industrials,sp500_calls,,2025
+SNPS,"Synopsys, Inc.",Technology,sp500_report_index,2019 2020 2021 2022,2025
+SNV,SYNOVUS FINANCIAL CORP,,sp500_calls,,2007
+SO,The Southern Company,Utilities,sp500_report_index,2017 2020 2021 2022,2025
+SOLV,Solventum Corporation,Healthcare,sp500_calls,,2025
+SPG,"Simon Property Group, Inc.",Real Estate,sp500_report_index,2014 2015 2016 2017 2018 2019 2020 2021 2022,2025
+SPGI,S&P Global Inc.,Financial Services,sp500_report_index,2015 2016 2017 2019 2020 2021 2022,2025
+SRCL,STERICYCLE INC,,sp500_calls,,2018
+SRE,Sempra,Utilities,sp500_report_index,2021,2025
+SSP,E.W. SCRIPPS Co,Communication Services,sp500_calls,,2008
+STE,STERIS plc,Healthcare,sp500_report_index,2017 2018,2025
+STI,SUNTRUST BANKS INC,,sp500_calls,,2019
+STLD,"Steel Dynamics, Inc.",Basic Materials,sp500_report_index,2018 2019 2020 2021 2022 2023,2025
+STT,State Street Corporation,Financial Services,sp500_report_index,2009 2011 2014 2015 2016 2017 2018 2019 2022,2025
+STX,Seagate Technology Holdings plc,Technology,sp500_report_index,2006 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,2025
+STZ,"Constellation Brands, Inc.",Consumer Defensive,sp500_report_index,2015 2016 2017 2018 2019 2020 2021 2022 2023,2025
+SUN,Sunoco LP,,sp500_calls,,2012
+SW,Smurfit Westrock Plc,Consumer Cyclical,sp500_calls,,2025
+SWK,"Stanley Black & Decker, Inc.",Industrials,sp500_report_index,2016 2019 2020,2025
+SWKS,"Skyworks Solutions, Inc.",Technology,sp500_report_index,2018 2019 2020 2021 2022 2023,2025
+SYF,Synchrony Financial,Financial Services,sp500_report_index,2018 2022 2023,2025
+SYK,Stryker Corporation,Healthcare,sp500_report_index,2019 2020 2022,2025
+SYY,Sysco Corporation,Consumer Defensive,sp500_report_index,2007 2008 2009 2010 2011 2013 2014 2021,2025
+T,AT&T Inc.,Communication Services,sp500_report_index,2007 2008 2010 2013 2014 2015 2016 2018 2019 2021 2022,2025
+TAP,Molson Coors Beverage Company,Consumer Defensive,sp500_calls,,2025
+TDC,TERADATA CORP /DE/,Technology,sp500_calls,,2017
+TDG,TransDigm Group Incorporated,Industrials,sp500_report_index,2022,2025
+TDY,Teledyne Technologies Incorporated,Technology,sp500_report_index,2021 2022,2025
+TECH,Bio-Techne Corporation,Healthcare,sp500_report_index,2020 2022 2023,2025
+TEL,TE Connectivity plc,Technology,sp500_report_index,2018 2019 2020 2021 2023,2025
+TER,"Teradyne, Inc.",Technology,sp500_report_index,2019 2020 2021 2022,2025
+TEX,TEREX CORP,Industrials,sp500_calls,,2008
+TFC,Truist Financial Corporation,Financial Services,sp500_report_index,2020 2021 2022 2023,2025
+TFX,TELEFLEX INC,Healthcare,sp500_report_index,2019 2020 2021 2022 2023,2025
+TGNA,TEGNA INC,Communication Services,sp500_calls,,2017
+TGT,Target Corporation,Consumer Defensive,sp500_report_index,2019 2021 2022,2024
+THC,TENET HEALTHCARE CORP,Healthcare,sp500_calls,,2016
+TIF,TIFFANY & CO,,sp500_calls,,2019
+TJX,"The TJX Companies, Inc.",Consumer Cyclical,sp500_report_index,2013 2015 2016 2017 2018 2019 2020 2021 2022 2023,2025
+TKO,"TKO Group Holdings, Inc.",Communication Services,sp500_calls,,2025
+TMO,Thermo Fisher Scientific Inc.,Healthcare,sp500_report_index,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022,2025
+TMUS,"T-Mobile US, Inc.",Communication Services,sp500_report_index,2020 2021 2022,2025
+TPL,Texas Pacific Land Corporation,Energy,sp500_calls,,2025
+TPR,"Tapestry, Inc.",Consumer Cyclical,sp500_report_index,2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,2025
+TRGP,Targa Resources Corp.,Energy,sp500_report_index,2018 2021,2025
+TRIP,"TripAdvisor, Inc.",Consumer Cyclical,sp500_calls,,2019
+TRMB,Trimble Inc.,Technology,sp500_report_index,2017 2019 2021 2022,2025
+TROW,"T. Rowe Price Group, Inc.",Financial Services,sp500_report_index,2014 2016 2017 2018 2020 2021 2022,2025
+TRV,"The Travelers Companies, Inc.",Financial Services,sp500_report_index,2018 2019 2020 2021,2025
+TSCO,Tractor Supply Company,Consumer Cyclical,sp500_report_index,2013 2014 2015,2025
+TSLA,"Tesla, Inc.",Consumer Cyclical,sp500_calls,,2025
+TSN,"Tyson Foods, Inc.",Consumer Defensive,sp500_report_index,2007 2009 2012 2014 2017 2018 2019 2022,2025
+TSS,TOTAL SYSTEM SERVICES INC,,sp500_calls,,2019
+TT,Trane Technologies plc,Industrials,sp500_report_index,2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,2025
+TTWO,"Take-Two Interactive Software, Inc.",Communication Services,sp500_report_index,2021 2023,2025
+TWTR,"TWITTER, INC.",,sp500_calls,,2021
+TXN,Texas Instruments Incorporated,Technology,sp500_report_index,2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023,2025
+TXT,Textron Inc.,Industrials,sp500_report_index,2018 2019 2020 2021 2022,2025
+TYL,"Tyler Technologies, Inc.",Technology,sp500_report_index,2019 2020 2021 2022,2025
+UA,"Under Armour, Inc.",Consumer Cyclical,sp500_calls,,2022
+UAL,"United Airlines Holdings, Inc.",Industrials,sp500_calls,,2025
+UBER,"Uber Technologies, Inc.",Technology,sp500_report_index,2021 2022 2023,2025
+UDR,"UDR, Inc.",Real Estate,sp500_report_index,2018 2019 2020 2021 2022 2023,2025
+UHS,"Universal Health Services, Inc.",Healthcare,sp500_report_index,2021 2022,2025
+UIS,UNISYS CORP,Technology,sp500_calls,,2008
+ULTA,"Ulta Beauty, Inc.",Consumer Cyclical,sp500_report_index,2020,2024
+UNH,UnitedHealth Group Incorporated,Healthcare,sp500_calls,,2025
+UNM,Unum Group,Financial Services,sp500_calls,,2021
+UNP,Union Pacific Corporation,Industrials,sp500_report_index,2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022,2025
+UPS,"United Parcel Service, Inc.",Industrials,sp500_report_index,2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2014 2016 2019 2020 2021 2022,2025
+URBN,URBAN OUTFITTERS INC,Consumer Cyclical,sp500_calls,,2017
+URI,"United Rentals, Inc.",Industrials,sp500_report_index,2016 2017 2018 2019 2020 2022,2025
+USB,U.S. Bancorp,Financial Services,sp500_report_index,2020 2022,2025
+UST,UST INC,,sp500_calls,,2008
+V,Visa Inc.,Financial Services,sp500_calls,,2025
+VAL,Valaris Ltd,Energy,sp500_calls,,2016
+VAR,VARIAN MEDICAL SYSTEMS INC,,sp500_calls,,2020
+VFC,V F CORP,Consumer Cyclical,sp500_calls,,2024
+VIAB,Viacom Inc.,,sp500_calls,,2019
+VIAV,VIAVI SOLUTIONS INC.,Technology,sp500_calls,,2013
+VICI,VICI Properties Inc.,Real Estate,sp500_report_index,2019 2020 2021 2022,2025
+VLO,Valero Energy Corporation,Energy,sp500_report_index,2019 2020 2022 2023,2025
+VLTO,Veralto Corporation,Industrials,sp500_calls,,2025
+VMC,Vulcan Materials Company,Basic Materials,sp500_report_index,2000 2019 2020 2021 2022,2025
+VNO,VORNADO REALTY TRUST,Real Estate,sp500_calls,,2023
+VNT,Vontier Corp,Technology,sp500_calls,,2021
+VRSK,"Verisk Analytics, Inc.",Industrials,sp500_report_index,2014 2015 2016 2017 2018 2019 2020 2022 2023,2025
+VRSN,"VeriSign, Inc.",Technology,sp500_calls,,2025
+VRTX,Vertex Pharmaceuticals Incorporated,Healthcare,sp500_report_index,2019 2021,2025
+VST,Vistra Corp.,Utilities,sp500_report_index,2020 2021 2022,2025
+VTR,"Ventas, Inc.",Real Estate,sp500_report_index,2018 2019 2020 2021 2022,2025
+VTRS,Viatris Inc.,Healthcare,sp500_report_index,2020 2021 2022 2023,2025
+VZ,Verizon Communications Inc.,Communication Services,sp500_report_index,2005 2009 2017 2018 2021 2022 2023,2025
+WAB,Westinghouse Air Brake Technologies Corporation,Industrials,sp500_report_index,2020 2021 2022 2023,2025
+WAT,Waters Corporation,Healthcare,sp500_report_index,2009 2012 2014 2017 2019 2020 2021 2022,2025
+WBA,"Walgreens Boots Alliance, Inc.",,sp500_report_index,2015 2016 2019 2020 2021 2022 2023,2025
+WBD,"Warner Bros. Discovery, Inc.",Communication Services,sp500_calls,,2025
+WCG,"WELLCARE HEALTH PLANS, INC.",,sp500_calls,,2019
+WDAY,"Workday, Inc.",Technology,sp500_calls,,2025
+WDC,Western Digital Corporation,Technology,sp500_report_index,2019 2022,2025
+WEC,"WEC Energy Group, Inc.",Utilities,sp500_report_index,2016 2017 2018 2019 2020 2021 2022,2025
+WELL,Welltower Inc.,Real Estate,sp500_report_index,2012 2013 2014 2015 2016 2017 2018 2022,2025
+WEN,Wendy's Co,Consumer Cyclical,sp500_calls,,2008
+WFC,Wells Fargo & Company,Financial Services,sp500_report_index,2014 2015 2017 2018 2019 2020 2021 2022,2025
+WHR,WHIRLPOOL CORP /DE/,Consumer Cyclical,sp500_calls,,2024
+WM,"Waste Management, Inc.",Industrials,sp500_report_index,2011 2013 2014 2015 2016 2020 2021 2022 2023,2025
+WMB,"The Williams Companies, Inc.",Energy,sp500_report_index,2018 2019 2020 2021 2022,2025
+WMT,Walmart Inc.,Consumer Defensive,sp500_report_index,2012 2013 2019 2021 2022,2025
+WPX,"WPX ENERGY, INC.",,sp500_calls,,2014
+WRB,W. R. Berkley Corporation,Financial Services,sp500_report_index,2019 2021 2023,2025
+WRK,WestRock Co,,sp500_calls,,2023
+WSM,"Williams-Sonoma, Inc.",Consumer Cyclical,sp500_calls,,2024
+WST,"West Pharmaceutical Services, Inc.",Healthcare,sp500_report_index,2016 2017 2018 2019 2021 2022,2025
+WTW,Willis Towers Watson Public Limited Company,Financial Services,sp500_calls,,2025
+WU,Western Union CO,Financial Services,sp500_calls,,2021
+WY,Weyerhaeuser Company,Real Estate,sp500_calls,,2025
+WYND,Travel & Leisure Co.,,sp500_calls,,2018
+WYNN,"Wynn Resorts, Limited",Consumer Cyclical,sp500_report_index,2017 2018 2019 2021 2022 2023,2025
+X,UNITED STATES STEEL CORP,,sp500_calls,,2014
+XEC,CIMAREX ENERGY CO,,sp500_calls,,2020
+XEL,Xcel Energy Inc.,Utilities,sp500_report_index,2007 2008 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022,2025
+XLNX,XILINX INC,,sp500_calls,,2021
+XOM,Exxon Mobil Corporation,Energy,sp500_calls,,2025
+XRAY,DENTSPLY SIRONA Inc.,Healthcare,sp500_calls,,2024
+XRX,Xerox Holdings Corp,Industrials,sp500_calls,,2021
+XYL,Xylem Inc.,Industrials,sp500_report_index,2018 2019 2020 2021 2022 2023,2025
+YUM,"Yum! Brands, Inc.",Consumer Cyclical,sp500_report_index,2008 2014 2018 2019 2020 2021 2022,2025
+ZBH,"Zimmer Biomet Holdings, Inc.",Healthcare,sp500_report_index,2015 2016 2017 2018 2019 2023,2025
+ZBRA,Zebra Technologies Corporation,Technology,sp500_calls,,2025
+ZION,"ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/",Financial Services,sp500_calls,,2024
+ZTS,Zoetis Inc.,Healthcare,sp500_report_index,2020 2021 2022,2025
+coherent,Coherent,Technology,trellis_2025,,
+northern_arc,Northern Arc,Financial Services,trellis_2025,,
+post_holdings,Post Holdings,Agriculture & Food,trellis_2025,,
+norbrook_holdings,Norbrook Holdings,Healthcare,trellis_2025,,
+rockwell_automation,Rockwell Automation,Technology,trellis_2025,,
+nn_inc.,"NN, Inc.",Manufacturing,trellis_2025,,
+mitsubishi_corporation,Mitsubishi Corporation,Financial Services,trellis_2025,,
+unifirst_corporation,UniFirst Corporation,Professional Services,trellis_2025,,
+transition_industries,Transition Industries,Manufacturing,trellis_2025,,
+centerpoint_energy,CenterPoint Energy,Utilities,trellis_2025,,
+blackstone_energy_services,Blackstone Energy Services,Professional Services,trellis_2025,,
+valicor,Valicor,Professional Services,trellis_2025,,
+n-ix,N-iX,Technology,trellis_2025,,
+ikea,IKEA,Consumer & Retail,trellis_2025,,
+adams_street,Adams Street,Financial Services,trellis_2025,,
+mlc,MLC,Manufacturing,trellis_2025,,
+millerknoll,MillerKnoll,Manufacturing,trellis_2025,,
+dexerials_corporation,Dexerials Corporation,Manufacturing,trellis_2025,,
+kemira,Kemira,Manufacturing,trellis_2025,,
+warrior_met_coal,Warrior Met Coal,Materials & Mining,trellis_2025,,
+colnago,Colnago,Manufacturing,trellis_2025,,
+southern_glazers_wine__spirits,Southern Glazer’s Wine & Spirits,Agriculture & Food,trellis_2025,,
+rockwool,ROCKWOOL,Manufacturing,trellis_2025,,
+fuelcell_energy,FuelCell Energy,Energy,trellis_2025,,
+kone_corporation,KONE Corporation,Manufacturing,trellis_2025,,
+nestl,Nestlé,Agriculture & Food,trellis_2025,,
+stora_enso,Stora Enso,Materials & Mining,trellis_2025,,
+zoutman,ZOUTMAN,Manufacturing,trellis_2025,,
+siegfried_holding_ag,Siegfried Holding AG,Healthcare,trellis_2025,,
+sas,SAS,Technology,trellis_2025,,
+swedbank,Swedbank,Financial Services,trellis_2025,,
+iqvia,IQVIA,Healthcare,trellis_2025,,
+sbm_offshore,SBM Offshore,Energy,trellis_2025,,
+svenska_handelsbanken,Svenska Handelsbanken,Financial Services,trellis_2025,,
+avanza_bank_holding,Avanza Bank Holding,Financial Services,trellis_2025,,
+fabrinet,Fabrinet,Manufacturing,trellis_2025,,
+techem,Techem,Technology,trellis_2025,,
+abb,ABB,Manufacturing,trellis_2025,,
+leonteq,Leonteq,Financial Services,trellis_2025,,
+mccain_foods,McCain Foods,Agriculture & Food,trellis_2025,,
+benchmark,Benchmark,Manufacturing,trellis_2025,,
+the_volvo_group,The Volvo Group,Manufacturing,trellis_2025,,
+conduit_holdings,Conduit Holdings,Financial Services,trellis_2025,,
+alliance_resource_partners,Alliance Resource Partners,Materials & Mining,trellis_2025,,
+aviation_capital_group,Aviation Capital Group,Financial Services,trellis_2025,,
+bloomberg,Bloomberg,Financial Services,trellis_2025,,
+elevate_services,Elevate Services,Professional Services,trellis_2025,,
+mazda_motor_of_america,Mazda Motor of America,Manufacturing,trellis_2025,,
+sunstone_hotel_investors,Sunstone Hotel Investors,Real Estate,trellis_2025,,
+toyota,Toyota,Manufacturing,trellis_2025,,
+jabil,Jabil,Manufacturing,trellis_2025,,
+nokian_tyres,Nokian Tyres,Manufacturing,trellis_2025,,
+saab,Saab,Manufacturing,trellis_2025,,
+gategroup,gategroup,Transportation & Logistics,trellis_2025,,
+constellium,Constellium,Manufacturing,trellis_2025,,
+lindt__sprngli,Lindt & Sprüngli,Manufacturing,trellis_2025,,
+martinrea_international,Martinrea International,Manufacturing,trellis_2025,,
+methanex,Methanex,Manufacturing,trellis_2025,,
+asetek,Asetek,Manufacturing,trellis_2025,,
+skf,SKF,Manufacturing,trellis_2025,,
+scania,Scania,Manufacturing,trellis_2025,,
+intertek,Intertek,Professional Services,trellis_2025,,
+silicon_labs,Silicon Labs,Technology,trellis_2025,,
+swiss_re,Swiss Re,Financial Services,trellis_2025,,
+nutrien,Nutrien,Agriculture & Food,trellis_2025,,
+heimar,Heimar,Real Estate,trellis_2025,,
+sato,SATO,Real Estate,trellis_2025,,
+ubs_group,UBS Group,Financial Services,trellis_2025,,
+grnges,Gränges,Manufacturing,trellis_2025,,
+berry_global_group,Berry Global Group,Manufacturing,trellis_2025,,
+spartannash,SpartanNash,Agriculture & Food,trellis_2025,,
+marimekko,Marimekko,Consumer & Retail,trellis_2025,,
+heidelberg_materials,Heidelberg Materials,Manufacturing,trellis_2025,,
+skanska,Skanska,Professional Services,trellis_2025,,
+bwx_technologies,BWX Technologies,Manufacturing,trellis_2025,,
+sterling_infrastructure,Sterling Infrastructure,Professional Services,trellis_2025,,
+peckham_industries,Peckham Industries,Professional Services,trellis_2025,,
+teck,Teck,Materials & Mining,trellis_2025,,
+hansa_biopharma,Hansa Biopharma,Healthcare,trellis_2025,,
+eckert__ziegler,Eckert & Ziegler,Healthcare,trellis_2025,,
+elanders,Elanders,Transportation & Logistics,trellis_2025,,
+azenta,Azenta,Healthcare,trellis_2025,,
+vattenfall,Vattenfall,Utilities,trellis_2025,,
+gentherm,Gentherm,Manufacturing,trellis_2025,,
+ping_an_health,Ping An Health,Healthcare,trellis_2025,,
+anglogold,AngloGold,Materials & Mining,trellis_2025,,
+international_public_partnerships,International Public Partnerships,Financial Services,trellis_2025,,
+vicom_limited,VICOM Limited,Professional Services,trellis_2025,,
+hm_group,H&M Group,Consumer & Retail,trellis_2025,,
+totalenergies,TotalEnergies,Energy,trellis_2025,,
+idorsia,Idorsia,Healthcare,trellis_2025,,
+billerud,Billerud,Materials & Mining,trellis_2025,,
+ahlstrom,Ahlstrom,Materials & Mining,trellis_2025,,
+getinge,Getinge,Manufacturing,trellis_2025,,
+hexagon_composites,Hexagon Composites,Manufacturing,trellis_2025,,
+elis,Elis,Professional Services,trellis_2025,,
+innofactor,Innofactor,Technology,trellis_2025,,
+sweco,Sweco,Professional Services,trellis_2025,,
+kimball_electronics,Kimball Electronics,Manufacturing,trellis_2025,,
+geo40,Geo40,Materials & Mining,trellis_2025,,
+ses,SES,Technology,trellis_2025,,
+sleep_number,Sleep Number,Consumer & Retail,trellis_2025,,
+alfa_laval,Alfa Laval,Manufacturing,trellis_2025,,
+solenis,Solenis,Manufacturing,trellis_2025,,
+atnorth,atNorth,Technology,trellis_2025,,
+diversified_energy,Diversified Energy,Energy,trellis_2025,,
+aker_solutions,Aker Solutions,Energy,trellis_2025,,
+ping_an,Ping An,Financial Services,trellis_2025,,
+yum_china_holdings,Yum China Holdings,Consumer & Retail,trellis_2025,,
+altus_group,Altus Group,Real Estate,trellis_2025,,
+akva_group,AKVA Group,Agriculture & Food,trellis_2025,,
+genscript,GenScript,Healthcare,trellis_2025,,
+bona,Bona,Manufacturing,trellis_2025,,
+lubrizol,Lubrizol,Manufacturing,trellis_2025,,
+pathward,Pathward,Financial Services,trellis_2025,,
+te_connectivity,TE Connectivity,Technology,trellis_2025,,
+rak_ceramics,RAK Ceramics,Manufacturing,trellis_2025,,
+kilroy_realty,Kilroy Realty,Real Estate,trellis_2025,,
+labcorp,Labcorp,Healthcare,trellis_2025,,
+duni_group,Duni Group,Manufacturing,trellis_2025,,
+lyondellbasell,LyondellBasell,Manufacturing,trellis_2025,,
+energy_vault,Energy Vault,Energy,trellis_2025,,
+salesforce,Salesforce,Technology,trellis_2025,,
+polestar,Polestar,Manufacturing,trellis_2025,,
+mondelz_international,Mondelēz International,Agriculture & Food,trellis_2025,,
+irhythm_technologies,iRhythm Technologies,Healthcare,trellis_2025,,
+ring_container_technologies,Ring Container Technologies,Manufacturing,trellis_2025,,
+henlius,Henlius,Healthcare,trellis_2025,,
+fortinet,Fortinet,Technology,trellis_2025,,
+pentair,Pentair,Manufacturing,trellis_2025,,
+tyler_technologies,Tyler Technologies,Technology,trellis_2025,,
+osisko,Osisko,Materials & Mining,trellis_2025,,
+banyan_group,Banyan Group,Consumer & Retail,trellis_2025,,
+bxp,BXP,Real Estate,trellis_2025,,
+elevate_textiles,Elevate Textiles,Manufacturing,trellis_2025,,
+hitachi_vantara,Hitachi Vantara,Technology,trellis_2025,,
+fluence_energy,Fluence Energy,Energy,trellis_2025,,
+balchem_corporation,Balchem Corporation,Agriculture & Food,trellis_2025,,
+owens_corning,Owens Corning,Manufacturing,trellis_2025,,
+keilhauer,Keilhauer,Manufacturing,trellis_2025,,
+donaldson_company,Donaldson Company,Manufacturing,trellis_2025,,
+clearesult,CLEAResult,Utilities,trellis_2025,,
+hologic,Hologic,Healthcare,trellis_2025,,
+assent,Assent,Professional Services,trellis_2025,,
+grant_thornton,Grant Thornton,Professional Services,trellis_2025,,
+veeam,Veeam,Technology,trellis_2025,,
+tencent_music_entertainment_group,Tencent Music Entertainment Group,Media & Communications,trellis_2025,,
+northern_oil_and_gas,Northern Oil and Gas,Energy,trellis_2025,,
+baozun,Baozun,Professional Services,trellis_2025,,
+aercap,AerCap,Transportation & Logistics,trellis_2025,,
+stag_industrial,STAG Industrial,Real Estate,trellis_2025,,
+universal_display_corporation,Universal Display Corporation,Manufacturing,trellis_2025,,
+shangri-la_group,Shangri-La Group,Consumer & Retail,trellis_2025,,
+canon,Canon,Manufacturing,trellis_2025,,
+baker_hughes,Baker Hughes,Energy,trellis_2025,,
+lundin_gold,Lundin Gold,Materials & Mining,trellis_2025,,
+agnico_eagle,Agnico Eagle,Materials & Mining,trellis_2025,,
+europi_property_group,Europi Property Group,Real Estate,trellis_2025,,
+fosun_international,Fosun International,Financial Services,trellis_2025,,
+hikvision,Hikvision,Technology,trellis_2025,,
+digital_edge,Digital Edge,Technology,trellis_2025,,
+nnn_reit,NNN REIT,Real Estate,trellis_2025,,
+wuxi_biologics,WuXi Biologics,Healthcare,trellis_2025,,
+westrock_coffee,Westrock Coffee,Agriculture & Food,trellis_2025,,
+terrepower,TERREPOWER,Manufacturing,trellis_2025,,
+hni_corporation,HNI Corporation,Manufacturing,trellis_2025,,
+3r,3R,Professional Services,trellis_2025,,
+united_imaging_healthcare,United Imaging Healthcare,Healthcare,trellis_2025,,
+miniso,MINISO,Consumer & Retail,trellis_2025,,
+yangtze_optical_fibre_and_cable,Yangtze Optical Fibre and Cable,Manufacturing,trellis_2025,,
+granite,Granite,Professional Services,trellis_2025,,
+exxon_mobil,Exxon Mobil,Energy,trellis_2025,,
+builders_firstsource,Builders FirstSource,Manufacturing,trellis_2025,,
+pricesmart,PriceSmart,Consumer & Retail,trellis_2025,,
+johnson_controls,Johnson Controls,Manufacturing,trellis_2025,,
+basin_electric_power_cooperative,Basin Electric Power Cooperative,Utilities,trellis_2025,,
+franklin_energy,Franklin Energy,Professional Services,trellis_2025,,
+yonderland,Yonderland,Consumer & Retail,trellis_2025,,
+everbridge,Everbridge,Technology,trellis_2025,,
+paccar,Paccar,Manufacturing,trellis_2025,,
+data_communications_management_corp.,Data Communications Management Corp.,Professional Services,trellis_2025,,
+sunopta,SunOpta,Agriculture & Food,trellis_2025,,
+simtra_biopharma_solutions,Simtra BioPharma Solutions,Healthcare,trellis_2025,,
+oxylabs,Oxylabs,Technology,trellis_2025,,
+domtar,Domtar,Materials & Mining,trellis_2025,,
+vetter,Vetter,Healthcare,trellis_2025,,
+emergent_biosolutions,Emergent BioSolutions,Healthcare,trellis_2025,,
+navigator_gas,Navigator Gas,Transportation & Logistics,trellis_2025,,
+flowserve_corporation,Flowserve Corporation,Manufacturing,trellis_2025,,
+grove_collaborative,Grove Collaborative,Consumer & Retail,trellis_2025,,
+coeur,Coeur,Materials & Mining,trellis_2025,,
+amer_sports,Amer Sports,Consumer & Retail,trellis_2025,,
+usana,USANA,Healthcare,trellis_2025,,
+glencore,Glencore,Materials & Mining,trellis_2025,,
+mizuho_financial_group,Mizuho Financial Group,Financial Services,trellis_2025,,
+cnh,CNH,Manufacturing,trellis_2025,,
+boston_consulting_group,Boston Consulting Group,Professional Services,trellis_2025,,
+california_water_service_group,California Water Service Group,Utilities,trellis_2025,,
+ziff_davis,Ziff Davis,Technology,trellis_2025,,
+choice_hotels_international,Choice Hotels International,Consumer & Retail,trellis_2025,,
+galiano_gold,Galiano Gold,Materials & Mining,trellis_2025,,
+umh_properties_inc.,"UMH Properties, Inc.",Real Estate,trellis_2025,,
+brunswick_corporation,Brunswick Corporation,Manufacturing,trellis_2025,,
+liberty_tire_recycling,Liberty Tire Recycling,Professional Services,trellis_2025,,
+insulet,Insulet,Healthcare,trellis_2025,,
+sonova,Sonova,Healthcare,trellis_2025,,
+cooper_standard,Cooper Standard,Manufacturing,trellis_2025,,
+xcmg_machinery,XCMG Machinery,Manufacturing,trellis_2025,,
+3i_group,3i Group,Financial Services,trellis_2025,,
+nouveau_monde_graphite_inc.,Nouveau Monde Graphite Inc.,Materials & Mining,trellis_2025,,
+star7,STAR7,Professional Services,trellis_2025,,
+primo_brands,Primo Brands,Agriculture & Food,trellis_2025,,
+potlatchdeltic,PotlatchDeltic,Materials & Mining,trellis_2025,,
+first_quantum,First Quantum,Materials & Mining,trellis_2025,,
+bic,BIC,Manufacturing,trellis_2025,,
+interroll,Interroll,Manufacturing,trellis_2025,,
+vontier_corporation,Vontier Corporation,Technology,trellis_2025,,
+hydro_one,Hydro One,Utilities,trellis_2025,,
+serko,Serko,Technology,trellis_2025,,
+caledonia_mining_corporation,Caledonia Mining Corporation,Materials & Mining,trellis_2025,,
+pangea,Pangea,Manufacturing,trellis_2025,,
+coopercompanies,CooperCompanies,Healthcare,trellis_2025,,
+alnylam,Alnylam,Healthcare,trellis_2025,,
+apotex,Apotex,Healthcare,trellis_2025,,
+cbre,CBRE,Real Estate,trellis_2025,,
+gildan,Gildan,Manufacturing,trellis_2025,,
+bristow,Bristow,Transportation & Logistics,trellis_2025,,
+fortuna,Fortuna,Materials & Mining,trellis_2025,,
+viatris,Viatris,Healthcare,trellis_2025,,
+flix,Flix,Transportation & Logistics,trellis_2025,,
+hecla_mining_company,Hecla Mining Company,Materials & Mining,trellis_2025,,
+sany_heavy_industry,SANY Heavy Industry,Manufacturing,trellis_2025,,
+phibro_animal_health_corporation,Phibro Animal Health Corporation,Healthcare,trellis_2025,,
+oceanagold,OceanaGold,Materials & Mining,trellis_2025,,
+fmc_corporation,FMC Corporation,Agriculture & Food,trellis_2025,,
+maravai_lifesciences,Maravai LifeSciences,Healthcare,trellis_2025,,
+core_molding_technologies,Core Molding Technologies,Manufacturing,trellis_2025,,
+boardwalk_reit,Boardwalk REIT,Real Estate,trellis_2025,,
+belden,Belden,Technology,trellis_2025,,
+ppg,PPG,Manufacturing,trellis_2025,,
+atlas_air_worldwide,Atlas Air Worldwide,Transportation & Logistics,trellis_2025,,
+wheaton_precious_metals,Wheaton Precious Metals,Materials & Mining,trellis_2025,,
+matrix_renewables,Matrix Renewables,Energy,trellis_2025,,
+west_fraser,West Fraser,Materials & Mining,trellis_2025,,
+armstrong_world_industries,Armstrong World Industries,Manufacturing,trellis_2025,,
+nouryon,Nouryon,Manufacturing,trellis_2025,,
+grandbridge_energy,GrandBridge Energy,Utilities,trellis_2025,,
+kinross,Kinross,Materials & Mining,trellis_2025,,
+mercer_international_inc.,Mercer International Inc.,Materials & Mining,trellis_2025,,
+solaredge,SolarEdge,Energy,trellis_2025,,
+afyren,AFYREN,Healthcare,trellis_2025,,
+repligen,Repligen,Healthcare,trellis_2025,,
+sd_worx,SD Worx,Professional Services,trellis_2025,,
+lkq,LKQ,Professional Services,trellis_2025,,
+c.h._robinson,C.H. Robinson,Transportation & Logistics,trellis_2025,,
+veralto,Veralto,Professional Services,trellis_2025,,
+albemarle,Albemarle,Manufacturing,trellis_2025,,
+enbridge,Enbridge,Energy,trellis_2025,,
+us_foods,US Foods,Agriculture & Food,trellis_2025,,
+paine_schwartz_partners,Paine Schwartz Partners,Financial Services,trellis_2025,,
+element_fleet_management_corp.,Element Fleet Management Corp.,Professional Services,trellis_2025,,
+kaiser_aluminum_corporation,Kaiser Aluminum Corporation,Manufacturing,trellis_2025,,
+pan_american_silver,Pan American Silver,Materials & Mining,trellis_2025,,
+capreit,CAPREIT,Real Estate,trellis_2025,,
+black_diamond_group,Black Diamond Group,Professional Services,trellis_2025,,
+samsung_sdi,Samsung SDI,Manufacturing,trellis_2025,,
+wormald,Wormald,Professional Services,trellis_2025,,
+adare_sec,Adare SEC,Technology,trellis_2025,,
+qube_research__technologies,Qube Research & Technologies,Financial Services,trellis_2025,,
+extendicare,Extendicare,Healthcare,trellis_2025,,
+cmc_corporation,CMC Corporation,Professional Services,trellis_2025,,
+om_seating,OM Seating,Manufacturing,trellis_2025,,
+empark_group,Empark Group,Transportation & Logistics,trellis_2025,,
+tesco,Tesco,Consumer & Retail,trellis_2025,,
+tricon,Tricon,Transportation & Logistics,trellis_2025,,
+getty_realty_corp.,Getty Realty Corp.,Real Estate,trellis_2025,,
+plexus,Plexus,Manufacturing,trellis_2025,,
+orion,Orion,Manufacturing,trellis_2025,,
+ag_growth_international,Ag Growth International,Manufacturing,trellis_2025,,
+alcoa_corporation,Alcoa Corporation,Materials & Mining,trellis_2025,,
+safe_bulkers_inc.,"Safe Bulkers, Inc.",Transportation & Logistics,trellis_2025,,
+montrose_environmental_group,Montrose Environmental Group,Professional Services,trellis_2025,,
+vodafone_group,Vodafone Group,Technology,trellis_2025,,
+the_vita_group,The Vita Group,Manufacturing,trellis_2025,,
+new_gold,New Gold,Materials & Mining,trellis_2025,,
+k92_mining,K92 Mining,Materials & Mining,trellis_2025,,
+centerra_gold,Centerra Gold,Materials & Mining,trellis_2025,,
+aura,Aura,Materials & Mining,trellis_2025,,
+trinasolar,Trinasolar,Energy,trellis_2025,,
+nvidia,NVIDIA,Technology,trellis_2025,,
+teekay,Teekay,Transportation & Logistics,trellis_2025,,
+zte_corporation,ZTE Corporation,Technology,trellis_2025,,
+gold_royalty,Gold Royalty,Materials & Mining,trellis_2025,,
+allied,Allied,Real Estate,trellis_2025,,
+finning,Finning,Professional Services,trellis_2025,,
+fulton_bank,Fulton Bank,Financial Services,trellis_2025,,
+torex_gold,Torex Gold,Materials & Mining,trellis_2025,,
+gntner,Güntner,Manufacturing,trellis_2025,,
+suntory_beverage__food_europe,Suntory Beverage & Food Europe,Agriculture & Food,trellis_2025,,
+the_carlyle_group,The Carlyle Group,Financial Services,trellis_2025,,
+reworld,Reworld,Professional Services,trellis_2025,,
+brixmor_property_group,Brixmor Property Group,Real Estate,trellis_2025,,
+grupo_bimbo,Grupo Bimbo,Agriculture & Food,trellis_2025,,
+kao,Kao,Manufacturing,trellis_2025,,
+ameren,Ameren,Utilities,trellis_2025,,
+alectra,Alectra,Utilities,trellis_2025,,
+here_technologies,HERE Technologies,Technology,trellis_2025,,
+novagold,NOVAGOLD,Materials & Mining,trellis_2025,,
+simpson_manufacturing_co._inc.,"Simpson Manufacturing Co., Inc.",Manufacturing,trellis_2025,,
+luxshare_precision_industry_company,Luxshare Precision Industry Company,Manufacturing,trellis_2025,,
+monro_inc.,"Monro, Inc.",Professional Services,trellis_2025,,
+modivcare,Modivcare,Healthcare,trellis_2025,,
+covia_holdings,Covia Holdings,Materials & Mining,trellis_2025,,
+w._p._carey,W. P. Carey,Real Estate,trellis_2025,,
+soundthinking,SoundThinking,Technology,trellis_2025,,
+arevon,Arevon,Energy,trellis_2025,,
+mag_silver,MAG Silver,Materials & Mining,trellis_2025,,
+abbott,Abbott,Healthcare,trellis_2025,,
+lifezone_metals,Lifezone Metals,Materials & Mining,trellis_2025,,
+risen_energy,Risen Energy,Energy,trellis_2025,,
+taseko_mines_limited,Taseko Mines Limited,Materials & Mining,trellis_2025,,
+lg_chem,LG Chem,Manufacturing,trellis_2025,,
+goodyear_tire__rubber,Goodyear Tire & Rubber,Manufacturing,trellis_2025,,
+penn_entertainment,PENN Entertainment,Consumer & Retail,trellis_2025,,
+caesars_entertainment,Caesars Entertainment,Consumer & Retail,trellis_2025,,
+spectrum_brands_holdings,Spectrum Brands Holdings,Manufacturing,trellis_2025,,
+persistent_systems_limited,Persistent Systems Limited,Technology,trellis_2025,,
+h.b._fuller,H.B. Fuller,Manufacturing,trellis_2025,,
+pivot_energy,Pivot Energy,Energy,trellis_2025,,
+domo_chemicals,DOMO Chemicals,Manufacturing,trellis_2025,,
+tokyo_tatemono_group,Tokyo Tatemono Group,Real Estate,trellis_2025,,
+baxter_international,Baxter International,Healthcare,trellis_2025,,
+micron_technology,Micron Technology,Technology,trellis_2025,,
+interface,Interface,Manufacturing,trellis_2025,,
+kite_realty_group,Kite Realty Group,Real Estate,trellis_2025,,
+quest_diagnostics,Quest Diagnostics,Healthcare,trellis_2025,,
+koppers_holdings,Koppers Holdings,Manufacturing,trellis_2025,,
+pqe_group,PQE Group,Professional Services,trellis_2025,,
+lenovo,Lenovo,Technology,trellis_2025,,
+mapletree_industrial_trust,Mapletree Industrial Trust,Real Estate,trellis_2025,,
+pan_ocean,Pan Ocean,Transportation & Logistics,trellis_2025,,
+hanwha_aerospace,Hanwha Aerospace,Manufacturing,trellis_2025,,
+urban_edge_properties,Urban Edge Properties,Real Estate,trellis_2025,,
+perpetua_resources,Perpetua Resources,Materials & Mining,trellis_2025,,
+range_resources,Range Resources,Energy,trellis_2025,,
+monday.com,monday.com,Technology,trellis_2025,,
+cameco,Cameco,Materials & Mining,trellis_2025,,
+rs_group,RS Group,Professional Services,trellis_2025,,
+kraton_corporation,Kraton Corporation,Manufacturing,trellis_2025,,
+cornish_metals,Cornish Metals,Materials & Mining,trellis_2025,,
+black_hills_corp.,Black Hills Corp.,Utilities,trellis_2025,,
+google,Google,Technology,trellis_2025,,
+samsung_electronics,Samsung Electronics,Technology,trellis_2025,,
+crown_holdings,Crown Holdings,Manufacturing,trellis_2025,,
+tennant_company,Tennant Company,Manufacturing,trellis_2025,,
+ugi_corporation,UGI Corporation,Utilities,trellis_2025,,
+white_cap,White Cap,Manufacturing,trellis_2025,,
+the_csl_group,The CSL Group,Transportation & Logistics,trellis_2025,,
+thor_explorations,Thor Explorations,Materials & Mining,trellis_2025,,
+salto_systems,Salto Systems,Technology,trellis_2025,,
+aes_corporation,AES Corporation,Utilities,trellis_2025,,
+amdocs,Amdocs,Technology,trellis_2025,,
+cirrus_logic,Cirrus Logic,Technology,trellis_2025,,
+dkk-toa_corporation,DKK-TOA Corporation,Manufacturing,trellis_2025,,
+fuji_chemical_industries,Fuji Chemical Industries,Manufacturing,trellis_2025,,
+hanwha_vision,Hanwha Vision,Manufacturing,trellis_2025,,
+hi3g_denmark,Hi3G Denmark,Technology,trellis_2025,,
+johnson_service_group,Johnson Service Group,Professional Services,trellis_2025,,
+lunit,Lunit,Healthcare,trellis_2025,,
+solva,Solva,Financial Services,trellis_2025,,
+pets_at_home_group,Pets at Home Group,Consumer & Retail,trellis_2025,,
+atrenew,ATRenew,Consumer & Retail,trellis_2025,,
+hanon_systems,Hanon Systems,Manufacturing,trellis_2025,,
+stg_logistics,STG Logistics,Transportation & Logistics,trellis_2025,,
+ecovyst,Ecovyst,Manufacturing,trellis_2025,,
+global_foundries,Global Foundries,Manufacturing,trellis_2025,,
+agc,AGC,Manufacturing,trellis_2025,,
+ant_group,Ant Group,Technology,trellis_2025,,
+advanced_inhalation_rituals,Advanced Inhalation Rituals,Manufacturing,trellis_2025,,
+ls_cable__system,LS Cable & System,Manufacturing,trellis_2025,,
+graftech,GrafTech,Manufacturing,trellis_2025,,
+kia,Kia,Manufacturing,trellis_2025,,
+nippon_express_holdings,Nippon Express Holdings,Transportation & Logistics,trellis_2025,,
+sagard_sas,Sagard SAS,Financial Services,trellis_2025,,
+samsung_display,Samsung Display,Technology,trellis_2025,,
+concentrix_corporation,Concentrix Corporation,Professional Services,trellis_2025,,
+noul,Noul,Healthcare,trellis_2025,,
+banner_bank,Banner Bank,Financial Services,trellis_2025,,
+atlas_corp.,Atlas Corp.,Transportation & Logistics,trellis_2025,,
+trip.com_group,Trip.com Group,Consumer & Retail,trellis_2025,,
+plastipak,Plastipak,Manufacturing,trellis_2025,,
+intrepid_potash,Intrepid Potash,Materials & Mining,trellis_2025,,
+emerson,Emerson,Manufacturing,trellis_2025,,
+multichoice_group,MultiChoice Group,Media & Communications,trellis_2025,,
+bell_partners,Bell Partners,Real Estate,trellis_2025,,
+intel,Intel,Technology,trellis_2025,,
+j.d._irving,J.D. Irving,Materials & Mining,trellis_2025,,
+guess,GUESS,Consumer & Retail,trellis_2025,,
+saba,SABA,Manufacturing,trellis_2025,,
+cleanair,CleanAir,Manufacturing,trellis_2025,,
+hyundai_motor,Hyundai Motor,Manufacturing,trellis_2025,,
+branofilter,BRANOfilter,Manufacturing,trellis_2025,,
+honda_motor_co.,Honda Motor Co.,Manufacturing,trellis_2025,,
+silicius_real_estate,SILICIUS Real Estate,Real Estate,trellis_2025,,
+sepro,SePRO,Manufacturing,trellis_2025,,
+liberty_mutual,Liberty Mutual,Financial Services,trellis_2025,,
+innospec,Innospec,Manufacturing,trellis_2025,,
+barilla_group,Barilla Group,Agriculture & Food,trellis_2025,,
+fastenal,Fastenal,Transportation & Logistics,trellis_2025,,
+matson,Matson,Transportation & Logistics,trellis_2025,,
+one_gas,ONE Gas,Utilities,trellis_2025,,
+ingersoll_rand,Ingersoll Rand,Manufacturing,trellis_2025,,
+assurant,Assurant,Financial Services,trellis_2025,,
+angel_yeast,Angel Yeast,Agriculture & Food,trellis_2025,,
+wayfair,Wayfair,Consumer & Retail,trellis_2025,,
+tsui_wah_holdings,Tsui Wah Holdings,Consumer & Retail,trellis_2025,,
+boldyn_networks,Boldyn Networks,Technology,trellis_2025,,
+lg_electronics,LG Electronics,Technology,trellis_2025,,
+flexential,Flexential,Technology,trellis_2025,,
+equinox_gold,Equinox Gold,Materials & Mining,trellis_2025,,
+full_truck_alliance_co.,Full Truck Alliance Co.,Transportation & Logistics,trellis_2025,,
+citigroup,Citigroup,Financial Services,trellis_2025,,
+carlisle_companies,Carlisle Companies,Manufacturing,trellis_2025,,
+glp_j-reit,GLP J-REIT,Real Estate,trellis_2025,,
+isoenergy,IsoEnergy,Materials & Mining,trellis_2025,,
+cornerstone_relocation_group,Cornerstone Relocation Group,Professional Services,trellis_2025,,
+mary_kay,Mary Kay,Manufacturing,trellis_2025,,
+amazon,Amazon,Consumer & Retail,trellis_2025,,
+iss_international_spa,ISS International SpA,Professional Services,trellis_2025,,
+smartcentres,SmartCentres,Real Estate,trellis_2025,,
+kinder_morgan,Kinder Morgan,Energy,trellis_2025,,
+engie,ENGIE,Energy,trellis_2025,,
+cal-maine_foods,Cal-Maine Foods,Agriculture & Food,trellis_2025,,
+ballard_power_systems,Ballard Power Systems,Energy,trellis_2025,,
+minerals_technologies,Minerals Technologies,Manufacturing,trellis_2025,,
+diodes_incorporated,Diodes Incorporated,Technology,trellis_2025,,
+valeo_foods,Valeo Foods,Agriculture & Food,trellis_2025,,
+dupont,DuPont,Manufacturing,trellis_2025,,
+ascent_resources,Ascent Resources,Energy,trellis_2025,,
+genesys,Genesys,Technology,trellis_2025,,
+cyrusone,CyrusOne,Technology,trellis_2025,,
+secure_waste_infrastructure_corp.,SECURE Waste Infrastructure Corp.,Professional Services,trellis_2025,,
+collective_mining,Collective Mining,Materials & Mining,trellis_2025,,
+avalonbay_communities,AvalonBay Communities,Real Estate,trellis_2025,,
+ferrero,Ferrero,Agriculture & Food,trellis_2025,,
+surfshark,Surfshark,Technology,trellis_2025,,
+amh,AMH,Real Estate,trellis_2025,,
+southwire,Southwire,Manufacturing,trellis_2025,,
+baker_mckenzie,Baker McKenzie,Professional Services,trellis_2025,,
+modine,Modine,Manufacturing,trellis_2025,,
+republic_services,Republic Services,Professional Services,trellis_2025,,
+american_water,American Water,Utilities,trellis_2025,,
+gds_holdings,GDS Holdings,Technology,trellis_2025,,
+enviri_corporation,Enviri Corporation,Professional Services,trellis_2025,,
+chevron_phillips_chemical,Chevron Phillips Chemical,Manufacturing,trellis_2025,,
+braze,Braze,Technology,trellis_2025,,
+select_water_solutions,Select Water Solutions,Energy,trellis_2025,,
+hd_hyundai_marine_solution,HD Hyundai Marine Solution,Transportation & Logistics,trellis_2025,,
+yanfeng,Yanfeng,Manufacturing,trellis_2025,,
+idexx_laboratories,IDEXX Laboratories,Healthcare,trellis_2025,,
+cologix,Cologix,Technology,trellis_2025,,
+national_vision,National Vision,Consumer & Retail,trellis_2025,,
+sabra_health_care_reit,Sabra Health Care REIT,Real Estate,trellis_2025,,
+civitas_resources,Civitas Resources,Energy,trellis_2025,,
+g_mining_ventures,G Mining Ventures,Materials & Mining,trellis_2025,,
+crown_castle,Crown Castle,Technology,trellis_2025,,
+valeura_energy,Valeura Energy,Energy,trellis_2025,,
+williams,Williams,Energy,trellis_2025,,
+kinetik_holdings,Kinetik Holdings,Energy,trellis_2025,,
+tc_energy,TC Energy,Energy,trellis_2025,,
+firstenergy,FirstEnergy,Utilities,trellis_2025,,
+nipsea_group,NIPSEA Group,Manufacturing,trellis_2025,,
+billion_electric,Billion Electric,Technology,trellis_2025,,
+hankook_tire__technology,Hankook Tire & Technology,Manufacturing,trellis_2025,,
+fortis_inc.,Fortis Inc.,Utilities,trellis_2025,,
+ipg,IPG,Manufacturing,trellis_2025,,
+pinnacle_investment_management,Pinnacle Investment Management,Financial Services,trellis_2025,,
+beach_energy,Beach Energy,Energy,trellis_2025,,
+treehouse_foods_inc.,"TreeHouse Foods, Inc.",Agriculture & Food,trellis_2025,,
+mueller_water_products,Mueller Water Products,Manufacturing,trellis_2025,,
+jaggaer,JAGGAER,Technology,trellis_2025,,
+canada_nickel,Canada Nickel,Materials & Mining,trellis_2025,,
+performance_shipping,Performance Shipping,Transportation & Logistics,trellis_2025,,
+excelerate_energy,Excelerate Energy,Energy,trellis_2025,,
+systemair,Systemair,Manufacturing,trellis_2025,,
+gates,Gates,Manufacturing,trellis_2025,,
+host_hotels__resorts,Host Hotels & Resorts,Real Estate,trellis_2025,,
+wec_energy_group,WEC Energy Group,Utilities,trellis_2025,,
+aris_mining,Aris Mining,Materials & Mining,trellis_2025,,
+oneok,ONEOK,Energy,trellis_2025,,
+sherritt,Sherritt,Materials & Mining,trellis_2025,,
+phinia,PHINIA,Manufacturing,trellis_2025,,
+eco_material_technologies,Eco Material Technologies,Manufacturing,trellis_2025,,
+specialized_packaging_group,Specialized Packaging Group,Manufacturing,trellis_2025,,
+centerspace,Centerspace,Real Estate,trellis_2025,,
+tcl_technology,TCL Technology,Technology,trellis_2025,,
+cheniere,Cheniere,Energy,trellis_2025,,
+baby_bunting,Baby Bunting,Consumer & Retail,trellis_2025,,
+sunstar_group,Sunstar Group,Manufacturing,trellis_2025,,
+synagro,Synagro,Professional Services,trellis_2025,,
+atmus_filtration_technologies,Atmus Filtration Technologies,Manufacturing,trellis_2025,,
+cornerstone_building_brands,Cornerstone Building Brands,Manufacturing,trellis_2025,,
+lightspeed,Lightspeed,Technology,trellis_2025,,
+perenti,Perenti,Materials & Mining,trellis_2025,,
+endeavor_group,Endeavor Group,Media & Communications,trellis_2025,,
+meritage_home,Meritage Home,Real Estate,trellis_2025,,
+dystar,DyStar,Manufacturing,trellis_2025,,
+jumbo_interactive,Jumbo Interactive,Technology,trellis_2025,,
+coles_group,Coles Group,Consumer & Retail,trellis_2025,,
+talos_energy,Talos Energy,Energy,trellis_2025,,
+piramal_pharma,Piramal Pharma,Healthcare,trellis_2025,,
+coway,Coway,Consumer & Retail,trellis_2025,,
+vermillion_energy,Vermillion Energy,Energy,trellis_2025,,
+link_logistics,Link Logistics,Real Estate,trellis_2025,,
+chemours,Chemours,Manufacturing,trellis_2025,,
+nielsen,Nielsen,Technology,trellis_2025,,
+woolworths_group,Woolworths Group,Consumer & Retail,trellis_2025,,
+naas_technology_inc.,NaaS Technology Inc.,Technology,trellis_2025,,
+ennoconn,Ennoconn,Technology,trellis_2025,,
+nisource,NiSource,Utilities,trellis_2025,,
+igo,IGO,Materials & Mining,trellis_2025,,
+bellevue_gold,Bellevue Gold,Materials & Mining,trellis_2025,,
+alpha_hpa,Alpha HPA,Manufacturing,trellis_2025,,
+knowles_corporation,Knowles Corporation,Manufacturing,trellis_2025,,
+antaisolar,Antaisolar,Manufacturing,trellis_2025,,
+boeing,Boeing,Manufacturing,trellis_2025,,
+atpi,ATPI,Professional Services,trellis_2025,,
+epr_properties,EPR Properties,Real Estate,trellis_2025,,
+coupa,Coupa,Technology,trellis_2025,,
+james_hardie,James Hardie,Manufacturing,trellis_2025,,
+freudenberg_performance_materials,Freudenberg Performance Materials,Manufacturing,trellis_2025,,
+endava,Endava,Technology,trellis_2025,,
+healthpeak,Healthpeak,Real Estate,trellis_2025,,
+regal_rexnord,Regal Rexnord,Manufacturing,trellis_2025,,
+vici_properties,VICI Properties,Real Estate,trellis_2025,,
+ventas,Ventas,Real Estate,trellis_2025,,
+global_payments,Global Payments,Financial Services,trellis_2025,,
+national_fuel,National Fuel,Energy,trellis_2025,,
+ardent_mills,Ardent Mills,Agriculture & Food,trellis_2025,,
+exl,EXL,Professional Services,trellis_2025,,
+spl_labs,SPL Labs,Professional Services,trellis_2025,,
+american_healthcare_reit,American Healthcare REIT,Real Estate,trellis_2025,,
+silvercorp_metals,Silvercorp Metals,Materials & Mining,trellis_2025,,
+brambles,Brambles,Transportation & Logistics,trellis_2025,,
+wns,WNS,Professional Services,trellis_2025,,
+mks_inc.,MKS Inc.,Technology,trellis_2025,,
+meta,Meta,Technology,trellis_2025,,
+philip_morris_international,Philip Morris International,Manufacturing,trellis_2025,,
+amp,AMP,Financial Services,trellis_2025,,
+ardagh_group,Ardagh Group,Manufacturing,trellis_2025,,
+worthington_enterprises_inc.,"Worthington Enterprises, Inc.",Manufacturing,trellis_2025,,
+bluescope,BlueScope,Manufacturing,trellis_2025,,
+clean_harbors,Clean Harbors,Professional Services,trellis_2025,,
+kyndryl,Kyndryl,Technology,trellis_2025,,
+stratasys,Stratasys,Manufacturing,trellis_2025,,
+lactalis_canada,Lactalis Canada,Agriculture & Food,trellis_2025,,
+polyconcept_north_america_pcna,Polyconcept North America (PCNA),Manufacturing,trellis_2025,,
+advanced_drainage_systems,Advanced Drainage Systems,Manufacturing,trellis_2025,,
+clarivate,Clarivate,Technology,trellis_2025,,
+birla_carbon,Birla Carbon,Manufacturing,trellis_2025,,
+bkv,BKV,Energy,trellis_2025,,
+veris_residential,Veris Residential,Real Estate,trellis_2025,,
+yprime,YPrime,Technology,trellis_2025,,
+goldmining,GoldMining,Materials & Mining,trellis_2025,,
+novelis,Novelis,Manufacturing,trellis_2025,,
+advancion_corporation,Advancion Corporation,Manufacturing,trellis_2025,,
+arq,Arq,Manufacturing,trellis_2025,,
+waterdrop_inc.,Waterdrop Inc.,Technology,trellis_2025,,
+movado_group,Movado Group,Manufacturing,trellis_2025,,
+jupiter_mines,Jupiter Mines,Materials & Mining,trellis_2025,,
+vizsla_silver,Vizsla Silver,Materials & Mining,trellis_2025,,
+caretrust,CareTrust,Real Estate,trellis_2025,,
+vici_energy,Vici Energy,Energy,trellis_2025,,
+travel__leisure_co.,Travel + Leisure Co.,Consumer & Retail,trellis_2025,,
+target,Target,Consumer & Retail,trellis_2025,,
+ey,EY,Professional Services,trellis_2025,,
+vf_corporation,VF Corporation,Consumer & Retail,trellis_2025,,
+acco_brands,ACCO Brands,Manufacturing,trellis_2025,,
+domtar,Domtar,Manufacturing,trellis_2025,,
+healthcare_realty_trust,Healthcare Realty Trust,Real Estate,trellis_2025,,
+medtronic,Medtronic,Healthcare,trellis_2025,,
+installed_building_products,Installed Building Products,Professional Services,trellis_2025,,
+dte_energy_co.,DTE Energy Co.,Utilities,trellis_2025,,
+capstone_copper,Capstone Copper,Materials & Mining,trellis_2025,,
+samsara_inc.,Samsara Inc.,Technology,trellis_2025,,
+integra_resources_corp.,Integra Resources Corp.,Materials & Mining,trellis_2025,,
+mezzacorona_group,Mezzacorona Group,Agriculture & Food,trellis_2025,,
+essential_utilities_inc.,Essential Utilities Inc.,Utilities,trellis_2025,,
+old_dominion_freight_line,Old Dominion Freight Line,Transportation & Logistics,trellis_2025,,
+cht_group,CHT Group,Manufacturing,trellis_2025,,
+sinbon,SINBON,Manufacturing,trellis_2025,,
+frontier_real_estate_investment_corporation,Frontier Real Estate Investment Corporation,Real Estate,trellis_2025,,
+smg_swiss_marketplace_group,SMG Swiss Marketplace Group,Technology,trellis_2025,,
+equity_group,Equity Group,Financial Services,trellis_2025,,
+fibra_macquarie_mxico,FIBRA Macquarie México,Real Estate,trellis_2025,,
+enersys,EnerSys,Manufacturing,trellis_2025,,
+united_commercial_bank,United Commercial Bank,Financial Services,trellis_2025,,
+niq,NIQ,Technology,trellis_2025,,
+harmony_gold_mining_company,Harmony Gold Mining Company,Materials & Mining,trellis_2025,,
+amcor,Amcor,Manufacturing,trellis_2025,,
+curia_global_inc.,"Curia Global, Inc.",Healthcare,trellis_2025,,
+logicalis,Logicalis,Technology,trellis_2025,,
+rubicon_organics,Rubicon Organics,Manufacturing,trellis_2025,,
+star_bulk_carriers,Star Bulk Carriers,Transportation & Logistics,trellis_2025,,
+worthington_steel,Worthington Steel,Materials & Mining,trellis_2025,,
+trupanion,Trupanion,Financial Services,trellis_2025,,
+genesis_energy,Genesis Energy,Energy,trellis_2025,,
+grosvenor,Grosvenor,Real Estate,trellis_2025,,
+kilroy,Kilroy,Real Estate,trellis_2025,,
+aisin_corporation,Aisin Corporation,Manufacturing,trellis_2025,,
+yokogawa_electric_corporation,Yokogawa Electric Corporation,Manufacturing,trellis_2025,,
+fuji_oil_co.,Fuji Oil Co.,Agriculture & Food,trellis_2025,,
+caribbean_utilities_company,Caribbean Utilities Company,Utilities,trellis_2025,,
+onespaworld_holdings,OneSpaWorld Holdings,Consumer & Retail,trellis_2025,,
+astec_industries,Astec Industries,Manufacturing,trellis_2025,,
+eib_group,EIB Group,Financial Services,trellis_2025,,
+sovos,Sovos,Technology,trellis_2025,,
+ecopetrol_s.a.,Ecopetrol S.A.,Energy,trellis_2025,,
+valicor_environmental_services,Valicor Environmental Services,Professional Services,trellis_2025,,
+summit_hotel_properties,Summit Hotel Properties,Real Estate,trellis_2025,,
+bancfirst_corporation,BancFirst Corporation,Financial Services,trellis_2025,,
+ifm_investors,IFM Investors,Financial Services,trellis_2025,,
+toyoda_gosei,Toyoda Gosei,Manufacturing,trellis_2025,,
+the_greenbrier_companies_inc.,The Greenbrier Companies Inc.,Manufacturing,trellis_2025,,
+kodiak_gas_services,Kodiak Gas Services,Energy,trellis_2025,,
+united_natural_foods,United Natural Foods,Agriculture & Food,trellis_2025,,
+innovation_center_for_u.s._dairy,Innovation Center for U.S. Dairy,Agriculture & Food,trellis_2025,,
+greencore_group,Greencore Group,Agriculture & Food,trellis_2025,,
+novo_resources_corp,Novo Resources Corp,Materials & Mining,trellis_2025,,
+skistar,SkiStar,Consumer & Retail,trellis_2025,,
+clicks_group_limited,Clicks Group Limited,Consumer & Retail,trellis_2025,,
+goose_live_events,Goose Live Events,Media & Communications,trellis_2025,,
+manitoba_hydro,Manitoba Hydro,Utilities,trellis_2025,,
+rhea_vendors_group,Rhea Vendors Group,Manufacturing,trellis_2025,,
+kyocera_corporation,Kyocera Corporation,Manufacturing,trellis_2025,,
+colebrook_bosson_saunders,Colebrook Bosson Saunders,Professional Services,trellis_2025,,
+freedom_holding_corp,Freedom Holding Corp,Financial Services,trellis_2025,,
+piper_sandler,Piper Sandler,Financial Services,trellis_2025,,
+westlake_corporation,Westlake Corporation,Manufacturing,trellis_2025,,
+oppy,Oppy,Agriculture & Food,trellis_2025,,
+infrabuild,InfraBuild,Manufacturing,trellis_2025,,
+fastly,Fastly,Technology,trellis_2025,,
+technology_one,Technology One,Technology,trellis_2025,,
+csquare,Csquare,Technology,trellis_2025,,
+hitachi_rail,Hitachi Rail,Transportation & Logistics,trellis_2025,,
+abralatas,Abralatas,Manufacturing,trellis_2025,,
+kawasaki_heavy_industries,Kawasaki Heavy Industries,Manufacturing,trellis_2025,,
+daisue_construction_co.,Daisue Construction Co.,Professional Services,trellis_2025,,
+furukawa_electric_group,Furukawa Electric Group,Manufacturing,trellis_2025,,
+casio_computer_co.,Casio Computer Co.,Manufacturing,trellis_2025,,
+s.t._corporation,S.T. CORPORATION,Manufacturing,trellis_2025,,
+sumitomo_metal_mining_co.,Sumitomo Metal Mining Co.,Materials & Mining,trellis_2025,,
+interloop,Interloop,Manufacturing,trellis_2025,,
+xerox,Xerox,Technology,trellis_2025,,
+bit.bio,bit.bio,Healthcare,trellis_2025,,
+mazda,Mazda,Manufacturing,trellis_2025,,
+ey_canada,EY Canada,Professional Services,trellis_2025,,
+n.e._chemcat,N.E. CHEMCAT,Manufacturing,trellis_2025,,
+nyk,NYK,Transportation & Logistics,trellis_2025,,
+pebblebrook_hotel_trust,Pebblebrook Hotel Trust,Real Estate,trellis_2025,,
+nice,NiCE,Technology,trellis_2025,,
+port_of_melbourne,Port of Melbourne,Transportation & Logistics,trellis_2025,,
+seanergy_maritime_holdings_corp.,Seanergy Maritime Holdings Corp.,Transportation & Logistics,trellis_2025,,
+naughtone,NaughtOne,Manufacturing,trellis_2025,,
+japan_pulp__paper,Japan Pulp & Paper,Materials & Mining,trellis_2025,,
+pyxus,Pyxus,Agriculture & Food,trellis_2025,,
+tosca,Tosca,Professional Services,trellis_2025,,
+sun_chemical,Sun Chemical,Manufacturing,trellis_2025,,
+hanwa,Hanwa,Professional Services,trellis_2025,,
+mp_evans,MP Evans,Agriculture & Food,trellis_2025,,
+semtech_corporation,Semtech Corporation,Technology,trellis_2025,,
+kraft_heinz,Kraft Heinz,Agriculture & Food,trellis_2025,,
+essex_solutions,Essex Solutions,Manufacturing,trellis_2025,,
+centuri,Centuri,Professional Services,trellis_2025,,
+hbx_group,HBX Group,Technology,trellis_2025,,
+cirion_technologies,Cirion Technologies,Technology,trellis_2025,,
+taikisha,Taikisha,Professional Services,trellis_2025,,
+asda,Asda,Consumer & Retail,trellis_2025,,
+illuminate_usa,Illuminate USA,Energy,trellis_2025,,
+aji,AJi,Professional Services,trellis_2025,,
+nabaltec_ag,Nabaltec AG,Manufacturing,trellis_2025,,
+commercial_metals_company,Commercial Metals Company,Manufacturing,trellis_2025,,
+axalta_coating_systems,Axalta Coating Systems,Manufacturing,trellis_2025,,
+primaris,Primaris,Real Estate,trellis_2025,,
+agree_realty,Agree Realty,Real Estate,trellis_2025,,
+marti,Marti,Technology,trellis_2025,,
+the_lovesac_company,The Lovesac Company,Consumer & Retail,trellis_2025,,
+apple_hospitality_reit,Apple Hospitality REIT,Real Estate,trellis_2025,,
+rsb_group,RSB Group,Manufacturing,trellis_2025,,
+nok_corporation,NOK Corporation,Manufacturing,trellis_2025,,
+valens_semiconductor,Valens Semiconductor,Technology,trellis_2025,,
+credo,Credo,Technology,trellis_2025,,
+mitsui__co.,Mitsui & Co.,Financial Services,trellis_2025,,
+alektum_group,Alektum Group,Financial Services,trellis_2025,,
+apple_inc,Apple Inc,Technology,trellis_2025,,

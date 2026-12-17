@@ -1,0 +1,37 @@
+{
+ "company_id": "BEN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.franklintempleton.com/forms-literature/download/FT_CSR22_Final%2005012023",
+    "title": "FY 2022 Corporate Social Responsibility Report ([franklintempleton.com](https://www.franklintempleton.com/forms-literature/download/FT_CSR22_Final%2005012023?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.franklintempleton.com/forms-literature/download/Franklin-Templeton-Corporate-TCFD-report%202023",
+    "title": "Franklin Templeton’s TCFD Corporate Report, Fiscal Year 2023 ([franklintempleton.com](https://www.franklintempleton.com/forms-literature/download/Franklin-Templeton-Corporate-TCFD-report%202023?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.franklintempleton.com/forms-literature/download/Franklin-Templeton-CSR-Report",
+    "title": "FY2024 Corporate Social Responsibility Report ([franklintempleton.com](https://www.franklintempleton.com/forms-literature/download/Franklin-Templeton-CSR-Report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://franklintempletonprod.widen.net/content/mxmjoqwvny/pdf/Franklin-Templeton-Corporate-TCFD-report.pdf",
+    "title": "Franklin Templeton’s Corporate TCFD Report, Fiscal Year 2025 ([franklintempletonprod.widen.net](https://franklintempletonprod.widen.net/content/mxmjoqwvny/pdf/Franklin-Templeton-Corporate-TCFD-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 58579,
+  "output_tokens": 1661,
+  "web_search_calls": 8
+ },
+ "seconds": 49.0,
+ "error": "",
+ "at": "2026-11-19T16:59:34+00:00"
+}

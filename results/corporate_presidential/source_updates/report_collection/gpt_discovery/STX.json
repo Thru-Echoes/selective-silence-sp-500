@@ -1,0 +1,76 @@
+{
+ "company_id": "STX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.seagate.com/sustainability/resources/",
+   "https://www.seagate.com/sustainability/resources/annul-reports-archive/",
+   "https://www.seagate.com/es/es/global-citizenship/annual-reports-archive/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.seagate.com/content/dam/seagate/assets/sustainability/files/seagate-fy2025-sustainability-report.pdf",
+    "title": "FY2025 Sustainability Report — newest available ([seagate.com](https://www.seagate.com/content/dam/seagate/assets/sustainability/files/seagate-fy2025-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.seagate.com/content/dam/seagate/assets/esg/resources/files/seagate_fy2024_esg_performance_report_pages_521.pdf",
+    "title": "Sustainable Datasphere: FY2024 ESG Performance Report ([seagate.com](https://www.seagate.com/content/dam/seagate/assets/esg/resources/files/seagate_fy2024_esg_performance_report_pages_521.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.seagate.com/content/dam/seagate/assets/esg/resources/files/seagate-fy2023-esg-performance-report.pdf",
+    "title": "FY2023 ESG Performance Report ([seagate.com](https://www.seagate.com/sustainability/resources/annul-reports-archive/))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.seagate.com/content/dam/seagate/assets/esg/resources/annual-reports-archive/seagate-fy2022-esg-performance-report.pdf",
+    "title": "Sustainable Datasphere: FY2022 ESG Performance Report ([device.report](https://device.report/m/b8a6f75f6676d1747d20b503344e1a67ac0bfdd3ae7452290b84139e8a2a73b2?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.seagate.com/content/dam/seagate/assets/esg/resources/annual-reports-archive/fy2021-gcar-final.pdf",
+    "title": "Sustainable Datasphere: FY2021 Global Citizenship Annual Report ([seagate.com](https://www.seagate.com/sustainability/resources/annul-reports-archive/))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/global-citizenship/en-us/docs/fy-2020-gc-annual-report-1.pdf",
+    "title": "FY2020 Global Citizenship Annual Report ([seagate.com](https://www.seagate.com/sustainability/resources/annul-reports-archive/))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/global-citizenship/en-us/docs/fy-2019-gc-annual-report.pdf",
+    "title": "Sustainable Datasphere: FY2019 Global Citizenship Annual Report ([seagate.com](https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/global-citizenship/en-us/docs/fy-2019-gc-annual-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/global-citizenship/en-us/docs/fy-2018-gc-annual-report.pdf",
+    "title": "FY2018 Global Citizenship Annual Report ([seagate.com](https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/global-citizenship/en-us/docs/fy-2018-gc-annual-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/global-citizenship/en-us/docs/fy17-gc-annual-report.pdf",
+    "title": "FY2017 Global Citizenship Annual Report ([seagate.com](https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/global-citizenship/en-us/docs/fy17-gc-annual-report.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/global-citizenship/en-us/docs/fy16-gc-annual-report.pdf",
+    "title": "FY2016 Global Citizenship Annual Report ([seagate.com](https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/global-citizenship/en-us/docs/fy16-gc-annual-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/global-citizenship/en-us/docs/2015-gc-annual-report.pdf",
+    "title": "FY2015 Global Citizenship Annual Report ([seagate.com](https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/global-citizenship/en-us/docs/2015-gc-annual-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 45768,
+  "output_tokens": 1906,
+  "web_search_calls": 7
+ },
+ "seconds": 33.7,
+ "error": "",
+ "at": "2026-11-19T04:22:41+00:00"
+}

@@ -1,0 +1,18 @@
+{
+ "company_id": "LKQ",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://lkqcorp.com/sustainability/"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 25701,
+  "output_tokens": 827,
+  "web_search_calls": 3
+ },
+ "seconds": 20.5,
+ "error": "",
+ "at": "2026-11-19T10:29:09+00:00"
+}

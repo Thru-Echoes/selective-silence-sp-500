@@ -1,0 +1,74 @@
+{
+ "company_id": "ACN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.accenture.com/en/about/company/resource-library"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.accenture.com/content/dam/accenture/final/accenture-com/document-4/accenture-360-value-report-2025.pdf",
+    "title": "360° Value Report 2025 — newest available ([accenture.com](https://www.accenture.com/en/about/company/resource-library))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.accenture.com/content/dam/accenture/final/corporate/company-information/document/Accenture-360-Value-Report-2024.pdf",
+    "title": "360° Value Report 2024"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.accenture.com/content/dam/accenture/final/corporate/corporate-initiatives/sustainability/document/360-Value-Report-2023.pdf",
+    "title": "360° Value Report 2023"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.accenture.com/content/dam/accenture/final/corporate/corporate-initiatives/sustainability/document/360-Value-Report-2022.pdf",
+    "title": "360° Value Report 2022 ([accenture.com](https://www.accenture.com/en/about/company/resource-library))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.accenture.com/content/dam/accenture/final/a-com-migration/pdf/pdf-168/Accenture-United-Nations-Global-Compact-Communication-on-Progress-2021.pdf",
+    "title": "United Nations Global Compact: Communication on Progress 2021"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.accenture.com/content/dam/accenture/final/a-com-migration/pdf/pdf-149/Accenture-United-Nations-Global-Compact-Communication-Progress-2020.pdf",
+    "title": "United Nations Global Compact: Communication on Progress 2020 ([accenture.com](https://www.accenture.com/content/dam/accenture/final/a-com-migration/pdf/pdf-168/Accenture-United-Nations-Global-Compact-Communication-on-Progress-2021.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.accenture.com/content/dam/accenture/final/a-com-migration/pdf/pdf-120/Accenture-Corporate-Citizenship-Report-2019.pdf",
+    "title": "Corporate Citizenship Report 2019"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.accenture.com/content/dam/accenture/final/a-com-migration/pdf/accenture/redesign-assets/dotcom/documents/global/1/Accenture-Corporate-Citizenship-Report-2018.pdf",
+    "title": "Corporate Citizenship Report 2018"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.accenture.com/content/dam/accenture/final/a-com-migration/pdf/pdf-75/Accenture-2017-Corporate-Citizenship-Report.pdf",
+    "title": "Corporate Citizenship Report 2017"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.accenture.com/content/dam/accenture/final/a-com-migration/pdf/pdf-48/Accenture-2016-Corporate-Citizenship-Report.pdf",
+    "title": "Corporate Citizenship Report 2016 ([accenture.com](https://www.accenture.com/en/about/company/resource-library))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://d306pr3pise04h.cloudfront.net/attachments/cop_2016/272371/original/Accenture_2015_Corporate_Citizenship_Report_3.28.16.pdf?1459190930=",
+    "title": "Corporate Citizenship Report 2015 — UN Global Compact copy ([unglobalcompact.org](https://unglobalcompact.org/participation/report/cop/advanced/224821))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54912,
+  "output_tokens": 1941,
+  "web_search_calls": 8
+ },
+ "seconds": 36.8,
+ "error": "",
+ "at": "2026-11-19T07:24:40+00:00"
+}

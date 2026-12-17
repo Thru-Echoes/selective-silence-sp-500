@@ -1,0 +1,28 @@
+{
+ "schema_version": "1.0",
+ "name": "speech_centred",
+ "source_map": "speech",
+ "rule": "each source group's average vector over the map sample is removed from every passage of that group, map-forming or placed, and the result is rescaled to unit length",
+ "groups": [
+  "calls_answers",
+  "calls_prepared",
+  "calls_questions",
+  "pres_speech"
+ ],
+ "length_of_average": {
+  "calls_answers": 0.9074,
+  "calls_prepared": 0.9129,
+  "calls_questions": 0.9063,
+  "pres_speech": 0.9073
+ },
+ "cosine_between_averages": {
+  "calls_answers|calls_prepared": 0.9814,
+  "calls_answers|calls_questions": 0.9774,
+  "calls_answers|pres_speech": 0.973,
+  "calls_prepared|calls_questions": 0.9629,
+  "calls_prepared|pres_speech": 0.9602,
+  "calls_questions|pres_speech": 0.9499
+ },
+ "built_at_utc": "2026-11-21T22:28:18+00:00",
+ "code_commit": "0a64e9bb3e140ca9ae34b3beb99356f36554a008"
+}

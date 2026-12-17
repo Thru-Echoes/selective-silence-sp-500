@@ -1,0 +1,39 @@
+{
+ "company_id": "FOSL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.fossilgroup.com/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://www.fossilgroup.com/wp-content/uploads/2025/09/FOSSIL-Group-ESG-2024-Highlights.pdf",
+    "title": "2024 Corporate Sustainability Highlights ([fossilgroup.com](https://www.fossilgroup.com/wp-content/uploads/2025/09/FOSSIL-Group-ESG-2024-Highlights.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.fossilgroup.com/wp-content/uploads/2024/09/Fossil-Group-ESG-2023-Highlights.pdf",
+    "title": "2023 Corporate Sustainability Highlights ([fossilgroup.com](https://www.fossilgroup.com/wp-content/uploads/2024/09/Fossil-Group-ESG-2023-Highlights.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.fossilgroup.com/wp-content/uploads/2023/11/Fossil-Group-ESG-2023-Highlights.pdf",
+    "title": "2022 Corporate Sustainability Highlights ([fossilgroup.com](https://www.fossilgroup.com/wp-content/uploads/2023/11/Fossil-Group-ESG-2023-Highlights.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.fossilgroup.com/wp-content/uploads/2022/08/FG_2021SustainabilityReport_FINAL.pdf",
+    "title": "2021 Corporate Sustainability Report ([fossilgroup.com](https://www.fossilgroup.com/wp-content/uploads/2022/08/FG_2021SustainabilityReport_FINAL.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 31720,
+  "output_tokens": 1334,
+  "web_search_calls": 4
+ },
+ "seconds": 25.2,
+ "error": "",
+ "at": "2026-11-19T06:36:34+00:00"
+}

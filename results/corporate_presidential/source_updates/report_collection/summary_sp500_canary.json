@@ -1,0 +1,91 @@
+{
+  "companies": 10,
+  "companies_with_at_least": {
+    "1": 8,
+    "3": 8,
+    "6": 4,
+    "8": 3,
+    "10": 1
+  },
+  "company_years_covered": 50,
+  "accepted_reports_in_range": 55,
+  "by_reporting_year": {
+    "2015": 2,
+    "2016": 3,
+    "2017": 5,
+    "2018": 3,
+    "2019": 3,
+    "2020": 5,
+    "2021": 5,
+    "2022": 6,
+    "2023": 7,
+    "2024": 5,
+    "2025": 6
+  },
+  "by_method": {
+    "gpt_search": {
+      "pdf_links": 66,
+      "fetched": 56,
+      "accepted": 45
+    },
+    "page_harvest": {
+      "pdf_links": 115,
+      "fetched": 73,
+      "accepted": 32
+    },
+    "gpt_retry": {
+      "pdf_links": 19,
+      "fetched": 14,
+      "accepted": 2
+    }
+  },
+  "company_years_by_method": {
+    "gpt_retry": 2,
+    "gpt_search": 44,
+    "page_harvest": 26
+  },
+  "company_years_only_this_method": {
+    "gpt_retry": 2,
+    "gpt_search": 22,
+    "page_harvest": 4
+  },
+  "model_calls": {
+    "discover": {
+      "calls": 10,
+      "failed": 0,
+      "input_tokens": 535073,
+      "output_tokens": 19760,
+      "web_search_calls": 70,
+      "seconds": 436.2,
+      "token_cost_usd": 0.63
+    },
+    "retry": {
+      "calls": 9,
+      "failed": 0,
+      "input_tokens": 484482,
+      "output_tokens": 15305,
+      "web_search_calls": 66,
+      "seconds": 346.7,
+      "token_cost_usd": 0.56
+    },
+    "verify": {
+      "calls": 100,
+      "failed": 0,
+      "input_tokens": 293636,
+      "output_tokens": 13062,
+      "web_search_calls": 0,
+      "seconds": 279.8,
+      "token_cost_usd": 0.36
+    }
+  },
+  "estimated_token_cost_usd": 1.55,
+  "price_note": "token cost at listed prices per million tokens (gpt-6.1-terra 1 in / 5 out; gpt-6.1-sol and gpt-6.2-sol 2 in / 10 out, the latter assumed); web-search fees excluded",
+  "fetch_status": {
+    "ok": 108,
+    "blocked_by_robots": 53
+  },
+  "fetch_via": {
+    "live": 103,
+    "wayback": 5
+  }
+}

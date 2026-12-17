@@ -1,0 +1,29 @@
+{
+ "company_id": "CB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.chubb.com/citizenship/reports.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/us-en/global/business-practices/documents/pdf/chubb-2017-un-global-compact-communications-on-progress.pdf",
+    "title": "2018 Communication on Progress: United Nations Global Compact"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.chubb.com/content/dam/annual-corporate-governance/Chubb%202020%20Environmental%20Report.pdf",
+    "title": "Chubb 2020 Environmental Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 61361,
+  "output_tokens": 1475,
+  "web_search_calls": 8
+ },
+ "seconds": 50.4,
+ "error": "",
+ "at": "2026-11-19T16:41:56+00:00"
+}

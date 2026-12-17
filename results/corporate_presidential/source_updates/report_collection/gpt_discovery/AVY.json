@@ -1,0 +1,71 @@
+{
+ "company_id": "AVY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://esg.averydennison.com/en/home/reports-and-downloads.html",
+   "https://www.averydennison.com/en/home/company/reports.html",
+   "https://cwp.averydennison.com/en/home/company/avery-dennison-foundation/corporate-social-responsibility-report.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/2025-sustainability-report-final-sept-2026.pdf",
+    "title": "2025 Sustainability Report, September 2026 — newest available; company PDF link timed out during retrieval. ([financialfilings.com](https://financialfilings.com/filings/avery-dennison-corp/environmental-social-information/2026/74201200/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://cwp.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/about/avery-dennison-foundation/CSR-Report-2025-Publication.pdf",
+    "title": "2024 Corporate Social Responsibility Report. ([cwp.averydennison.com](https://cwp.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/about/avery-dennison-foundation/CSR-Report-2025-Publication.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://cwp.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/about/avery-dennison-foundation/CSR-Report-2024-Publication.pdf",
+    "title": "2023 Corporate Social Responsibility & Avery Dennison Foundation Report. ([cwp.averydennison.com](https://cwp.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/about/avery-dennison-foundation/CSR-Report-2024-Publication.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/Avery-Dennison-2023-CDP-Climate-Change.pdf",
+    "title": "CDP Climate Change 2023 response — reports 2022 data. ([averydennison.com](https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/Avery-Dennison-2023-CDP-Climate-Change.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/Carbon-Disclosure-Project-Score-Report-2022-Climate.pdf",
+    "title": "CDP Climate Change 2022 response — reports 2021 data. ([averydennison.com](https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/Carbon-Disclosure-Project-Score-Report-2022-Climate.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/2021_AveryDennison_ReportPDF_v4.pdf",
+    "title": "2020 Sustainability Report. ([averydennison.com](https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/2021_AveryDennison_ReportPDF_v4.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/Avery_Dennison_CDP%20Climate_Change_Response_2020.pdf",
+    "title": "CDP Climate Change 2020 response — reports 2019 data. ([averydennison.com](https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/Avery_Dennison_CDP%20Climate_Change_Response_2020.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/Avery_Dennison_2019_CDP_Climate_Change_Response.pdf",
+    "title": "CDP Climate Change 2019 response — reports 2018 data. ([averydennison.com](https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/Avery_Dennison_2019_CDP_Climate_Change_Response.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/Avery_Dennison_CDP_Climate_Change_Response_2018.pdf",
+    "title": "CDP Climate Change 2018 response — reports 2017 data. ([averydennison.com](https://www.averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/Avery_Dennison_CDP_Climate_Change_Response_2018.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://label.averydennison.com/content/dam/avery_dennison/corporate/global/english/documents/sustainability/AveryDennison_SustainabilityReport_2017_f.pdf",
+    "title": "2014–2016 Sustainability Report — also covers 2015; listed once rather than duplicated. Its stated data period runs from June 30, 2014 through June 30, 2016. ([label.averydennison.com](https://label.averydennison.com/content/dam/avery_dennison/corporate/global/english/documents/sustainability/AveryDennison_SustainabilityReport_2017_f.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 63668,
+  "output_tokens": 3063,
+  "web_search_calls": 9
+ },
+ "seconds": 60.2,
+ "error": "",
+ "at": "2026-11-19T07:33:06+00:00"
+}

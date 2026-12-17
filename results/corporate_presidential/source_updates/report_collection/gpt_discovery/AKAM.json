@@ -1,0 +1,60 @@
+{
+ "company_id": "AKAM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://akamaisustainability.com/governance/disclosures/",
+   "https://www.akamai.com/company/corporate-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.akamai.com/content/dam/site/en/documents/research-paper/2026/2025-impact-report.pdf",
+    "title": "2025 Impact Report ([akamai.com](https://www.akamai.com/resources/research-paper/2025-impact-report))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.akamai.com/site/en/documents/corporate/2025/akamai-2024-esg-impact-report.pdf",
+    "title": "2024 Impact Report ([akamai.com](https://www.akamai.com/site/en/documents/corporate/2025/akamai-2024-esg-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.akamai.com/content/dam/site/en/documents/corporate/2024/akamai-2023-esg-impact-report.pdf",
+    "title": "2023 ESG Impact Report ([akamai.com](https://www.akamai.com/resources/research-paper/akamai-2023-environmental-social-governance-report))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.akamai.com/content/dam/site/en/documents/corporate/2023/akamai-2022-esg-impact-report.pdf",
+    "title": "2022 ESG Impact Report ([akamai.com](https://www.akamai.com/resources/research-paper/akamai-2022-environmental-social-governance-report))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.akamai.com/content/dam/site/en/documents/corporate/2022/esg-annual-report-2021.pdf",
+    "title": "2021 ESG Impact Report ([akamai.com](https://www.akamai.com/content/dam/site/en/documents/corporate/2022/esg-annual-report-2021.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.akamai.com/site/pt/documents/corporate/2020-akamai-sustainability-report.pdf",
+    "title": "Sustainability Report 2020 ([akamai.com](https://www.akamai.com/site/pt/documents/corporate/2020-akamai-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.akamai.com/content/dam/sdl-content/us/en/multimedia/documents/sustainability/2019-akamai-sustainability-report.pdf",
+    "title": "2019 Akamai Sustainability Report ([akamai.com](https://www.akamai.com/content/dam/sdl-content/us/en/multimedia/documents/sustainability/2019-akamai-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.akamai.com/content/dam/sdl-content/us/en/multimedia/documents/sustainability/environmental-sustainability-at-akamai.pdf",
+    "title": "Sustainability at Akamai — 2016 performance with 2017 updates ([akamai.com](https://www.akamai.com/content/dam/sdl-content/us/en/multimedia/documents/sustainability/environmental-sustainability-at-akamai.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 53353,
+  "output_tokens": 1870,
+  "web_search_calls": 7
+ },
+ "seconds": 37.5,
+ "error": "",
+ "at": "2026-11-19T06:41:18+00:00"
+}

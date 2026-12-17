@@ -1,0 +1,29 @@
+{
+ "company_id": "M",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://macysinc.com/purpose/sustainability/esg-resources-reports/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://s202.q4cdn.com/285121676/files/doc_downloads/esg-reports/cdp/CDP_Climate_Change_Report_2020.pdf",
+    "title": "Macy's, Inc. – Climate Change 2020 (reporting period February 2019–January 2020) ([s202.q4cdn.com](https://s202.q4cdn.com/285121676/files/doc_downloads/esg-reports/cdp/CDP_Climate_Change_Report_2020.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s202.q4cdn.com/285121676/files/doc_downloads/esg-reports/cdp/CDP_Climate_Change_Report_2022.pdf",
+    "title": "Macy's, Inc. – Climate Change 2022 (reporting period February 2021–January 2022) ([s202.q4cdn.com](https://s202.q4cdn.com/285121676/files/doc_downloads/esg-reports/cdp/CDP_Climate_Change_Report_2022.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 79942,
+  "output_tokens": 1830,
+  "web_search_calls": 11
+ },
+ "seconds": 54.7,
+ "error": "",
+ "at": "2026-11-19T17:02:33+00:00"
+}

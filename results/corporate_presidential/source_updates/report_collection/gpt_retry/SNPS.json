@@ -1,0 +1,24 @@
+{
+ "company_id": "SNPS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.synopsys.com/company/responsible-business/reporting.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://www.synopsys.com/content/dam/synopsys/company/company-pdfs/Synopsys-2019-CSR-Report.pdf",
+    "title": "2019 Corporate Social Responsibility Report — original company link; access could not be verified. ([investor.synopsys.com](https://investor.synopsys.com/news/news-details/2020/News-Release-Synopsys-Sets-Target-for-25-Percent-Greenhouse-Gas-Emissions-Reduction-by-2024-06-23-2020/default.aspx))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 48066,
+  "output_tokens": 1903,
+  "web_search_calls": 9
+ },
+ "seconds": 44.2,
+ "error": "",
+ "at": "2026-11-19T10:04:42+00:00"
+}

@@ -1,0 +1,54 @@
+{
+ "company_id": "AJG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.ajg.com/esg/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s28.q4cdn.com/872121257/files/doc_downloads/2026/09/CORP-2026-ESG-Impact-Report-2025-UPDATE_COL_RPT_FINAL.pdf",
+    "title": "2025 Impact Report; published September 29, 2026 ([investor.ajg.com](https://investor.ajg.com/esg/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s28.q4cdn.com/872121257/files/doc_downloads/2026/106661-CRP-US-2025-TCFD-Sustainability_RPT_FINAL.pdf",
+    "title": "Task Force on Climate-Related Financial Disclosures Report ([s28.q4cdn.com](https://s28.q4cdn.com/872121257/files/doc_downloads/2026/106661-CRP-US-2025-TCFD-Sustainability_RPT_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s28.q4cdn.com/872121257/files/doc_downloads/sustainability_reports/2024/102624-CRP-GLOB-2024-Impact_RPT_FINAL_12-31-2024.pdf",
+    "title": "2024 Impact Report; covers fiscal 2023 ([s28.q4cdn.com](https://s28.q4cdn.com/872121257/files/doc_downloads/sustainability_reports/2024/102624-CRP-GLOB-2024-Impact_RPT_FINAL_12-31-2024.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s28.q4cdn.com/872121257/files/doc_downloads/sustainability_reports/2023/12/2023-impact-ajg_rpt_final.pdf",
+    "title": "2023 Impact Report; covers fiscal 2022 ([s28.q4cdn.com](https://s28.q4cdn.com/872121257/files/doc_downloads/sustainability_reports/2023/12/2023-impact-ajg_rpt_final.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.ajg.com/us/-/media/files/gallagher/us/about-us/gallagher-2021-2022-lasting-impact-sustainability-report.pdf",
+    "title": "2021/2022 Lasting Impact Sustainability Report; published in 2021 ([ajg.com](https://www.ajg.com/us/-/media/files/gallagher/us/about-us/gallagher-2021-2022-lasting-impact-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://d306pr3pise04h.cloudfront.net/attachments/cop_2019/473506/original/Arthur_J_Gallagher_UNGC_COP_2019.pdf",
+    "title": "Global Sustainability Report; covers April 2018–April 2019 ([unglobalcompact.org](https://unglobalcompact.org/participation/report/cop/active/427685))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.ajg.com/-/media/files/us/corporate-social-responsibility/csr-report-2018.pdf",
+    "title": "2018–2019 Corporate Social Responsibility Report ([ajg.com](https://www.ajg.com/-/media/files/us/corporate-social-responsibility/csr-report-2018.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 69050,
+  "output_tokens": 2191,
+  "web_search_calls": 8
+ },
+ "seconds": 46.8,
+ "error": "",
+ "at": "2026-11-19T06:18:15+00:00"
+}

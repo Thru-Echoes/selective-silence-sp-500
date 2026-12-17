@@ -1,0 +1,70 @@
+{
+ "company_id": "LLY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://sustainability.lilly.com/transparency/reports-policies",
+   "https://sustainability.lilly.com/transparency/reports-policies/reporting-archives"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://sustainability.lilly.com/impactareas",
+    "title": "Sustainability Impact Areas Index — online reporting, not a PDF; Lilly says its current sustainability data generally covers 2025. ([sustainability.lilly.com](https://sustainability.lilly.com/impactareas/about))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://downloads.ctfassets.net/1o78rkhl3da6/3km4fS1J3iTsntg1efrbYm/8eb4d7daf0e940753d043a3f79fe5a7a/2024_SustainabilityReport-20251020_FINAL.pdf",
+    "title": "2024 Sustainability Report ([sustainability.lilly.com](https://sustainability.lilly.com/transparency/reports-policies/reporting-archives))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://downloads.ctfassets.net/1o78rkhl3da6/sOlTh4owsO65U8AIdlXFF/84a595385f83cccb79743f69cc694e65/2023ESGReport-PDF_C_20241101.pdf",
+    "title": "2023 Sustainability Report ([sustainability.lilly.com](https://sustainability.lilly.com/transparency/reports-policies/reporting-archives))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://downloads.ctfassets.net/1o78rkhl3da6/k6wZLi1Govh68ESHtjaoR/052d2ea8d5313ea6ceccc019e89dca50/2022ESGReport-PDF_A_20240417.pdf",
+    "title": "2022 ESG Report ([sustainability.lilly.com](https://sustainability.lilly.com/transparency/reports-policies/reporting-archives))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://downloads.ctfassets.net/1o78rkhl3da6/16OS52lgJpgDrwEkPYsU7N/42769d4a34c81529bef518440683a792/LIL0003_05122023_2021ESGReport_R3.2.pdf",
+    "title": "2021 ESG Report ([sustainability.lilly.com](https://sustainability.lilly.com/transparency/reports-policies/reporting-archives))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://assets.ctfassets.net/1o78rkhl3da6/7aRAU9MdXERCqghxoRvpb8/1284589e45b2d9cbbf9e84d7bb26cebd/Lilly_2021_CDP_Climate_Change_Report.pdf",
+    "title": "2021 CDP Climate Change Questionnaire — a climate-specific report covering 2020. ([assets.ctfassets.net](https://assets.ctfassets.net/1o78rkhl3da6/7aRAU9MdXERCqghxoRvpb8/1284589e45b2d9cbbf9e84d7bb26cebd/Lilly_2021_CDP_Climate_Change_Report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://assets.ctfassets.net/srys4ukjcerm/1NNksnwvNZGqMMXOO4wcsl/3754b6ecf7ddf7b140ef2b8744fff7c5/United_Nations_Global_Compact_Communication_on_Progress_Report.pdf",
+    "title": "2019 UN Global Compact Communication on Progress ([assets.ctfassets.net](https://assets.ctfassets.net/srys4ukjcerm/1NNksnwvNZGqMMXOO4wcsl/3754b6ecf7ddf7b140ef2b8744fff7c5/United_Nations_Global_Compact_Communication_on_Progress_Report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://assets.ctfassets.net/srys4ukjcerm/5lPZvzVSQwTdph8mK17C24/8921cd76726893bdbd034ac8de62c23d/Lilly_2018_United_Nations_Global_Compact_Communication_on_Progress_Report.pdf",
+    "title": "2018 UN Global Compact Communication on Progress ([assets.ctfassets.net](https://assets.ctfassets.net/srys4ukjcerm/5lPZvzVSQwTdph8mK17C24/8921cd76726893bdbd034ac8de62c23d/Lilly_2018_United_Nations_Global_Compact_Communication_on_Progress_Report.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://assets.ctfassets.net/srys4ukjcerm/3tsKMGOCH3jNIUjDoxmcdN/a46914927edc30eca4c31f5d98f4fa0b/Lilly_2017_United_Nations_Global_Compact_-_Communication_on_Progress.pdf",
+    "title": "2017 UN Global Compact Communication on Progress ([assets.ctfassets.net](https://assets.ctfassets.net/srys4ukjcerm/3tsKMGOCH3jNIUjDoxmcdN/a46914927edc30eca4c31f5d98f4fa0b/Lilly_2017_United_Nations_Global_Compact_-_Communication_on_Progress.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://assets.ctfassets.net/srys4ukjcerm/6ITuI02csGbgs9QlHbNJ8X/d4875baea503d54a86d72c3c516bff4a/Lilly_2016_United_Nations_Communication_on_Progress.pdf",
+    "title": "2016 UN Global Compact Communication on Progress ([e.lilly](https://e.lilly/3sahNpQ))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 63558,
+  "output_tokens": 3053,
+  "web_search_calls": 9
+ },
+ "seconds": 63.2,
+ "error": "",
+ "at": "2026-11-19T06:37:22+00:00"
+}

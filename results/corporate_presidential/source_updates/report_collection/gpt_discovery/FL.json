@@ -1,0 +1,34 @@
+{
+ "company_id": "FL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.footlocker-inc.com/impactreport"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/19857391/49356268.pdf",
+    "title": "FY2023 Impact Report: Lacing Up With Purpose — newest report found; PDF mirror ([wikirate-production-storage.fra1.cdn.digitaloceanspaces.com](https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/19857391/49356268.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://dq06ugkuram52.cloudfront.net/files/18082587/47011632.pdf",
+    "title": "FY2022 Impact Report: Delivering on Our Purpose Responsibly — PDF mirror ([dq06ugkuram52.cloudfront.net](https://dq06ugkuram52.cloudfront.net/files/18082587/47011632.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://relayto.com/explore/footlocker-impact-report-o2up29t813quo/",
+    "title": "Fiscal Year 2021 Impact Report: Delivering on Our Purpose — full report online ([relayto.com](https://relayto.com/explore/footlocker-impact-report-o2up29t813quo/?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 72924,
+  "output_tokens": 1758,
+  "web_search_calls": 9
+ },
+ "seconds": 44.6,
+ "error": "",
+ "at": "2026-11-19T06:04:39+00:00"
+}

@@ -1,0 +1,60 @@
+{
+ "company_id": "FTI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.technipfmc.com/en/investors/presentations/agm/",
+   "https://www.technipfmc.com/en/about-us/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.technipfmc.com/media/cdjlsa1i/2019-03-17-2018-u-k-annual-report.pdf",
+    "title": "2018 U.K. Annual Report and Accounts — integrated sustainability and social commitments disclosures ([technipfmc.com](https://www.technipfmc.com/media/cdjlsa1i/2019-03-17-2018-u-k-annual-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.technipfmc.com/media/zbtfgbex/technipfmc-uk-annual-report-2019-final.pdf",
+    "title": "2019 U.K. Annual Report — Corporate Responsibility and Sustainability section ([technipfmc.com](https://www.technipfmc.com/media/zbtfgbex/technipfmc-uk-annual-report-2019-final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.technipfmc.com/media/ltcplyvk/technipfmc-uk-annual-report-2020.pdf",
+    "title": "2020 U.K. Annual Report and Accounts — Corporate Responsibility and Sustainability section ([technipfmc.com](https://www.technipfmc.com/media/ltcplyvk/technipfmc-uk-annual-report-2020.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.technipfmc.com/media/a5jfaew0/technipfmc-uk-annual-report-2021.pdf",
+    "title": "2021 U.K. Annual Report and Accounts — Environmental, Social, and Governance section ([technipfmc.com](https://www.technipfmc.com/media/a5jfaew0/technipfmc-uk-annual-report-2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.technipfmc.com/media/b3ybfdnp/technipfmc-uk-annual-report-2022.pdf",
+    "title": "2022 U.K. Annual Report and Accounts — integrated ESG disclosures ([technipfmc.com](https://www.technipfmc.com/media/b3ybfdnp/technipfmc-uk-annual-report-2022.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.technipfmc.com/media/ewmhhnbq/2023-uk-annual-report-technipfmc.pdf",
+    "title": "2023 U.K. Annual Report and Accounts — Environmental, Social, and Governance section ([technipfmc.com](https://www.technipfmc.com/media/ewmhhnbq/2023-uk-annual-report-technipfmc.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.technipfmc.com/media/t24jxzg4/2024-uk-annual-report-technipfmc.pdf",
+    "title": "2024 U.K. Annual Report and Accounts — Corporate Sustainability section ([technipfmc.com](https://www.technipfmc.com/media/t24jxzg4/2024-uk-annual-report-technipfmc.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.technipfmc.com/media/3v5ivuht/2025-uk-annual-report-and-accounts.pdf",
+    "title": "2025 U.K. Annual Report and Accounts — Corporate Sustainability section ([technipfmc.com](https://www.technipfmc.com/media/3v5ivuht/2025-uk-annual-report-and-accounts.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 61813,
+  "output_tokens": 2381,
+  "web_search_calls": 8
+ },
+ "seconds": 58.6,
+ "error": "",
+ "at": "2026-11-19T10:10:49+00:00"
+}

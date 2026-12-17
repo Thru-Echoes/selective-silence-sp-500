@@ -1,0 +1,57 @@
+{
+ "company_id": "HOG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://s201.q4cdn.com/697889289/files/doc_downloads/2022/2022-H-D-ISM-Report_FINAL.pdf",
+    "title": "2022 Inclusive Stakeholder Management Report ([s201.q4cdn.com](https://s201.q4cdn.com/697889289/files/doc_downloads/2022/2022-H-D-ISM-Report_FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s201.q4cdn.com/697889289/files/doc_downloads/sustainability/Interactive/files/H-D%202021%20ISM%20Report_040122.pdf",
+    "title": "2021 Inclusive Stakeholder Management Report ([s201.q4cdn.com](https://s201.q4cdn.com/697889289/files/doc_downloads/sustainability/Interactive/files/H-D%202021%20ISM%20Report_040122.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s201.q4cdn.com/697889289/files/doc_downloads/sustainability/2020/2020-Stakeholder-Impact-Report-Final.pdf",
+    "title": "2020 Inclusive Stakeholder Management Impact Report ([s201.q4cdn.com](https://s201.q4cdn.com/697889289/files/doc_downloads/sustainability/2020/2020-Stakeholder-Impact-Report-Final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://manuals.plus/m/28d60212754361c3963af8965219e78cb592fd93a1833bfc75d6fa80ff8d6c2f.pdf",
+    "title": "2019 Sustainability Report: United by Two Wheels ([manuals.plus](https://manuals.plus/m/28d60212754361c3963af8965219e78cb592fd93a1833bfc75d6fa80ff8d6c2f.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://s201.q4cdn.com/697889289/files/doc_downloads/sustainability/2018/2018-Sustainability-Report.pdf",
+    "title": "2018 Sustainability Report ([s201.q4cdn.com](https://s201.q4cdn.com/697889289/files/doc_downloads/sustainability/2018/2018-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://s201.q4cdn.com/697889289/files/doc_downloads/sustainability/2017/sustainability-report-2017-en.pdf",
+    "title": "2017 Sustainability Report ([s201.q4cdn.com](https://s201.q4cdn.com/697889289/files/doc_downloads/sustainability/2017/sustainability-report-2017-en.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sustainabilityreports.com/harley-davidson/2016/sustainability-report",
+    "title": "2016 Sustainability Report — download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/harley-davidson/2016/sustainability-report))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sustainabilityreports.com/harley-davidson/2015/sustainability-report",
+    "title": "2015 Sustainability Report — download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/harley-davidson/2015/sustainability-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 69697,
+  "output_tokens": 2435,
+  "web_search_calls": 11
+ },
+ "seconds": 59.7,
+ "error": "",
+ "at": "2026-11-19T06:07:43+00:00"
+}

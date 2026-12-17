@@ -1,0 +1,74 @@
+{
+ "company_id": "ALL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.allstatesustainability.com/reporting"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.allstatesustainability.com/reporting",
+    "title": "2025 TCFD report — available through the archive; a direct PDF link could not be verified. Allstate does not list a 2025 main sustainability report. ([allstatesustainability.com](https://www.allstatesustainability.com/reporting?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.allstatesustainability.com/2024SR",
+    "title": "2024 Allstate Sustainability Report ([allstatesustainability.com](https://www.allstatesustainability.com/2024SR))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://delivery.contenthub.allstate.com/api/public/content/2023-sustainability-report?v=67b36ebf",
+    "title": "2023 Sustainability Report ([delivery.contenthub.allstate.com](https://delivery.contenthub.allstate.com/api/public/content/2023-sustainability-report?v=67b36ebf&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://delivery.contenthub.allstate.com/api/public/content/2eda6586d01b4b3bb0605047eacdc4e7?v=19494efc",
+    "title": "2022 Sustainability Report ([delivery.contenthub.allstate.com](https://delivery.contenthub.allstate.com/api/public/content/2eda6586d01b4b3bb0605047eacdc4e7?v=19494efc))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/84.sar.en.2021.pdf",
+    "title": "2021 Sustainability Report — third-party PDF mirror ([companiesmarketcap.com](https://www.companiesmarketcap.com/sustainability-reports/84.sar.en.2021.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/84.sar.en.2020.pdf",
+    "title": "2020 Sustainability Report — third-party PDF mirror; the link timed out during verification. ([companiesmarketcap.com](https://www.companiesmarketcap.com/allstate/sustainability-reports/))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://delivery.contenthub.allstate.com/api/public/content/890f12894c6548f58ab2f8c410c6ab7a?v=685c19cf",
+    "title": "2019 Sustainability Report ([delivery.contenthub.allstate.com](https://delivery.contenthub.allstate.com/api/public/content/890f12894c6548f58ab2f8c410c6ab7a?v=685c19cf&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/84.sar.en.2018.pdf",
+    "title": "2018 Sustainability Report — third-party PDF mirror; the link timed out during verification. ([companiesmarketcap.com](https://www.companiesmarketcap.com/allstate/sustainability-reports/))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/84.sar.en.2017.pdf",
+    "title": "2017 Sustainability Report — third-party PDF mirror; the link timed out during verification. ([companiesmarketcap.com](https://www.companiesmarketcap.com/allstate/sustainability-reports/))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/84.sar.en.2016-2017.pdf",
+    "title": "2016/2017 Sustainability Report — primarily reporting 2016; third-party PDF mirror. ([companiesmarketcap.com](https://www.companiesmarketcap.com/sustainability-reports/84.sar.en.2016-2017.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://delivery.contenthub.allstate.com/api/public/content/afc94a0755b141b9afc0bc27ce1c8bca?v=f58fbe52",
+    "title": "2015/2016 Corporate Responsibility Report — primarily reporting 2015. ([delivery.contenthub.allstate.com](https://delivery.contenthub.allstate.com/api/public/content/afc94a0755b141b9afc0bc27ce1c8bca?v=f58fbe52&utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 78525,
+  "output_tokens": 2917,
+  "web_search_calls": 14
+ },
+ "seconds": 63.1,
+ "error": "",
+ "at": "2026-11-19T04:20:24+00:00"
+}

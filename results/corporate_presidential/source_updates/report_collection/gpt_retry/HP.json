@@ -1,0 +1,18 @@
+{
+ "company_id": "HP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.hpinc.com/resources/sustainability"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 21670,
+  "output_tokens": 736,
+  "web_search_calls": 2
+ },
+ "seconds": 19.7,
+ "error": "",
+ "at": "2026-11-19T10:13:22+00:00"
+}

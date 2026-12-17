@@ -1,0 +1,20 @@
+[
+ {
+  "missing": [
+   "no counterpart to 'energy' for the waste and water industries: ordinary waste-collection or water-utility business (prices, volumes) is neither environmental nor energy (c047)",
+   "resource efficiency without emissions framing (materials, water, energy conservation as resource saving) lost its home when efficiency was dropped (c112)",
+   "refrigerant transitions (low-GWP refrigerants, HFC phase-down) appear as product news with the climate link unstated (c059)"
+  ],
+  "remove_or_merge": [
+   "regulation_compliance was rarely needed after the narrowing; it could become a flag rather than a subtopic"
+  ],
+  "unclear": [
+   "stance for statements supporting clean energy with no environmental framing (c001, c037): the rule makes them energy-only and neutral, though they take a policy position",
+   "a list of revoked orders inside a revocation (c040): bare names, or a statement of rescinding climate action?",
+   "data tables in reports (c121): a statement of reported performance, or boilerplate?",
+   "report photo captions and taglines (c118): statement or boilerplate?",
+   "food-waste programs framed mainly as hunger relief (c110)",
+   "the disaster flag versus weather as a sales factor when a passage excludes hurricanes from a growth figure (c091)"
+  ]
+ }
+]

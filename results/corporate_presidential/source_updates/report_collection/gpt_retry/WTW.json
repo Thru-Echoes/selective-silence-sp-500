@@ -1,0 +1,45 @@
+{
+ "company_id": "WTW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.wtwco.com/en-us/about-us/sustainability",
+   "https://www.wtwco.com/en-us/about-us/sustainability-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.wtwco.com/-/media/wtw/about-us/tcfd-disclosure-2022final.pdf?modified=20220603172637",
+    "title": "2022 Taskforce on Climate-related Financial Disclosures (TCFD) Statement (link found on WTW's site; could not verify current availability) ([wtwco.com](https://www.wtwco.com/-/media/wtw/solutions/services/2022-wtw-investments-response-to-cdps-climate-change-questionnaire-for-the-financial-sector.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.wtwco.com/-/media/wtw/about-us/2022-wtw-esg-report-v2.pdf?modified=20240304173750",
+    "title": "2022 WTW ESG Report: Taking action to create sustainable value ([wtwco.com](https://www.wtwco.com/-/media/wtw/about-us/2022-wtw-esg-report-v2.pdf?modified=20240304173750&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.wtwco.com/-/media/wtw/about-us/wtw-2023-sustainability-report.pdf?modified=20240627225049",
+    "title": "2023 WTW Sustainability Report: Taking action to create sustainable value ([wtwco.com](https://www.wtwco.com/-/media/wtw/about-us/wtw-2023-sustainability-report.pdf?modified=20240627225049&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.wtwco.com/-/media/wtw/about-us/2024-wtw-sustainability-report.pdf?modified=20250922132054",
+    "title": "2024 WTW Sustainability Report: Taking action to create sustainable value ([wtwco.com](https://www.wtwco.com/-/media/wtw/about-us/2024-wtw-sustainability-report.pdf?modified=20250922132054&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.wtwco.com/-/media/wtw/about-us/2025-wtw-sustainability-report.pdf",
+    "title": "2025 WTW Sustainability Report: Taking action to create sustainable value ([wtwco.com](https://www.wtwco.com/en-ca/about-us/sustainability-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 56579,
+  "output_tokens": 1573,
+  "web_search_calls": 7
+ },
+ "seconds": 47.5,
+ "error": "",
+ "at": "2026-11-19T16:54:41+00:00"
+}

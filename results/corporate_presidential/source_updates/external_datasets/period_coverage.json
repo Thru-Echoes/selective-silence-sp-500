@@ -1,0 +1,64 @@
+{
+  "companies_with_calls_in_all_three_periods": 427,
+  "mean_climate_core_passages_per_company_year": 2.09,
+  "usable_at_1_per_period": {
+    "companies": 257,
+    "by_sector": {
+      "(none)": 11,
+      "Basic Materials": 17,
+      "Communication Services": 8,
+      "Consumer Cyclical": 30,
+      "Consumer Defensive": 18,
+      "Energy": 19,
+      "Financial Services": 37,
+      "Healthcare": 15,
+      "Industrials": 36,
+      "Real Estate": 16,
+      "Technology": 25,
+      "Utilities": 25
+    }
+  },
+  "usable_at_5_per_period": {
+    "companies": 93,
+    "by_sector": {
+      "(none)": 2,
+      "Basic Materials": 9,
+      "Consumer Cyclical": 10,
+      "Consumer Defensive": 5,
+      "Energy": 13,
+      "Financial Services": 8,
+      "Industrials": 15,
+      "Real Estate": 3,
+      "Technology": 3,
+      "Utilities": 25
+    }
+  },
+  "usable_at_10_per_period": {
+    "companies": 53,
+    "by_sector": {
+      "Basic Materials": 8,
+      "Consumer Cyclical": 1,
+      "Consumer Defensive": 2,
+      "Energy": 7,
+      "Financial Services": 1,
+      "Industrials": 8,
+      "Real Estate": 1,
+      "Technology": 1,
+      "Utilities": 24
+    }
+  },
+  "companies_in_all_periods_by_sector": {
+    "(none)": 23,
+    "Basic Materials": 18,
+    "Communication Services": 16,
+    "Consumer Cyclical": 48,
+    "Consumer Defensive": 33,
+    "Energy": 19,
+    "Financial Services": 60,
+    "Healthcare": 50,
+    "Industrials": 57,
+    "Real Estate": 26,
+    "Technology": 51,
+    "Utilities": 26
+  }
+}

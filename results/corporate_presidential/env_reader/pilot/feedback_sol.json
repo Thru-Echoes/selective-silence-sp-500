@@ -1,0 +1,63 @@
+[
+ {
+  "missing": [
+   "Energy geopolitics: oil access and revenues linked to military intervention or sanctions (p015, p016, p029).",
+   "Household and community consequences of local energy-industry decline (p012).",
+   "Equity and Indigenous participation in climate decisions (p008)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Distinguish defending a project against environmental concerns from opposing environmental protection itself (p002).",
+   "Clarify whether emergency water deliveries count without a stated access, quality, or infrastructure problem (p005).",
+   "Clarify whether toxic exposure and aid count without a stated environmental pathway, cleanup, or prevention measure (p011).",
+   "Distinguish substantive advisory membership criteria from bare sector mentions (p017).",
+   "Clarify when natural history in a conservation document qualifies and when marine ecology takes both water and land_nature (p022, p030).",
+   "Clarify when to add regulation_compliance to a specific land protection action or project approval (p002, p024).",
+   "Clarify whether an energy-related emissions trend alone also counts as an energy-system statement (p027)."
+  ]
+ },
+ {
+  "missing": [
+   "Energy-system disruptions and resilience without climate attribution, including storms and pandemics (p008, p010).",
+   "Energy-only subtopics to distinguish supply and demand, infrastructure investment, and utility rates and cost recovery."
+  ],
+  "remove_or_merge": [
+   "Limit regulation_compliance to distinct legal or compliance content; otherwise it can duplicate resource- or pollutant-specific codes (p002, p028)."
+  ],
+  "unclear": [
+   "Clarify when renewable fuel mandates or renewable energy tax credits count as climate policy without an explicit emissions rationale (p020, p024).",
+   "Clarify when a short answer that only narrows the scope of a contextual claim inherits its topic (p027).",
+   "Clarify when reporting pollution-control equipment in an operational forecast is neutral versus pro_environmental (p028)."
+  ]
+ },
+ {
+  "missing": [
+   "Energy subtopics for prices, procurement, upstream investment, and infrastructure reliability.",
+   "Equitable access to clean energy and its financing (p026).",
+   "Integrated environmental and occupational safety management, distinct from safety-only reporting (p022, p030)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Specify when generic volume forecasts inherit a waste-management referent from context (p002).",
+   "Clarify when industry acronyms or named businesses alone establish an energy referent (p005, p009, p012).",
+   "Clarify how to separate environmental management claims from nearby occupational safety reporting (p022).",
+   "Clarify when safety-driven gas pipe replacement counts as environmental without an explicit leak or emissions claim (p024).",
+   "Clarify whether product listings for water treatment or energy metering count without an explicit performance claim (p025).",
+   "Clarify whether clean or new energy language triggers climate coding without explicit emissions or transition framing (p019, p026).",
+   "Clarify when disclosure-index entries are substantive and when to apply both climate and sustainability_esg (p027)."
+  ]
+ },
+ {
+  "missing": [
+   "Energy access and equity, including electricity provision to underserved communities.",
+   "Ownership and allocation of renewable energy attributes distinct from carbon credits."
+  ],
+  "remove_or_merge": [
+   "Climate and sustainability_esg overlap on emissions reporting (p001, p005); clarify when both apply rather than merging them."
+  ],
+  "unclear": [
+   "p003: Clarify whether broad stewardship and sustainable development language warrants sustainability_esg without formal reporting.",
+   "p005: Clarify when a reporting-scope footnote inherits the environmental topic of its surrounding disclosure."
+  ]
+ }
+]

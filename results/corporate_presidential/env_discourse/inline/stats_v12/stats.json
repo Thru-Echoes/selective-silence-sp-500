@@ -1,0 +1,33 @@
+{
+ "status": "EXPLORATORY; eight fields re-coded under codebook env-discourse-v1.2 in one random order by a separate blind session (codes_recode.csv); other fields from the first pass; no second coder yet",
+ "coding_pass": "v12",
+ "passages_coded": 2313,
+ "passages_in_term_tables": 2217,
+ "companies": 294,
+ "excluded_strata": [
+  "passing_cluster",
+  "passing_cluster_by_term",
+  "substantive_cluster"
+ ],
+ "bootstrap": {
+  "unit": "company",
+  "replicates": 2000,
+  "seed": 20261124,
+  "interval": "percentile 95%"
+ },
+ "p_values": "two-sided company-bootstrap p, Holm-adjusted across outcomes within each source family and contrast",
+ "calls_pooling": "mean of the per-source shares of prepared remarks, answers and questions",
+ "census_stratum": "company_panel_census holds every uncoded Trump II call passage and Biden call passages matched by company; it is pooled in the term tables and left out in term_contrasts_without_census.csv",
+ "outcomes": {
+  "central": "environment is central",
+  "passing_or_boilerplate": "environment only in passing or boilerplate",
+  "label": "uses the ESG or sustainability label",
+  "climate_or_carbon": "explicit climate or technical carbon words",
+  "explicit_climate": "explicit climate words",
+  "policy_reference": "refers to a policy, law or administration",
+  "any_anchor": "cites an external standard, assurance or own metric",
+  "promotional": "promotional tone",
+  "claim_cue": "a leadership, award, vague or offset claim",
+  "recast_as_efficiency": "recast as efficiency or cost (unreliable)"
+ }
+}

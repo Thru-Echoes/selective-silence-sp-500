@@ -1,0 +1,45 @@
+{
+ "company_id": "PNW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.pinnaclewest.com/corporate-responsibility/default.aspx",
+   "https://www.pinnaclewest.com/corporate-responsibility/Metrics-and-Reporting/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/30576/2026/RNS/30576_rns_2026-07-30_ea3587cd-71b3-4cfb-8639-d0bc7c3ba859.pdf",
+    "title": "2026 Corporate Responsibility Report — newest available; third-party PDF copy ([financialfilings.com](https://financialfilings.com/filings/pinnacle-west-capital-corp/environmental-social-information/2026/74240626/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s22.q4cdn.com/464697698/files/doc_downloads/2025/09/2410017-2025-CRR_WebSecure.pdf",
+    "title": "2025 Corporate Responsibility Report ([s22.q4cdn.com](https://s22.q4cdn.com/464697698/files/doc_downloads/2025/09/2410017-2025-CRR_WebSecure.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s22.q4cdn.com/464697698/files/doc_downloads/2024/06/17/2404706-CRR-Interactive_SECURED.pdf",
+    "title": "2024 Corporate Responsibility Report ([s22.q4cdn.com](https://s22.q4cdn.com/464697698/files/doc_downloads/2024/06/17/2404706-CRR-Interactive_SECURED.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://s2.q4cdn.com/279778296/files/doc_financials/annual/2016/2016_CRR_Web.pdf",
+    "title": "2016 Corporate Responsibility Report ([s2.q4cdn.com](https://s2.q4cdn.com/279778296/files/doc_financials/annual/2016/2016_CRR_Web.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://s22.q4cdn.com/464697698/files/doc_financials/annual/2015/CRR-2015.pdf",
+    "title": "2015 Corporate Responsibility Report ([s22.q4cdn.com](https://s22.q4cdn.com/464697698/files/doc_financials/annual/2015/CRR-2015.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 63125,
+  "output_tokens": 1858,
+  "web_search_calls": 7
+ },
+ "seconds": 39.1,
+ "error": "",
+ "at": "2026-11-19T06:18:55+00:00"
+}

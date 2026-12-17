@@ -1,0 +1,15 @@
+{
+ "schema_version": "1.0",
+ "codebook": "env-unit-v1",
+ "sentence_rule": "unit-split-v1",
+ "model": "gpt-6.1-terra",
+ "reasoning_effort": "low",
+ "batch_id": "batch_6b04b6f9bd108190aab5b66e9883b453",
+ "requests": 821,
+ "passages": 20502,
+ "carried_from_pilot": 150,
+ "request_file_sha256": "014b9d480c685b3c50ff89790ce59eec0e6030e7ec1e986a663d21fa660bf4f5",
+ "built_at_utc": "2026-11-23T21:58:18+00:00",
+ "code_commit": "7a1c729367f46b270d824429a4977750ed4b1bd2",
+ "cancelled": "cancelled before any request ran (0 completed), at the researcher's instruction: the plan was to be finished first"
+}

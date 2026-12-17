@@ -1,0 +1,39 @@
+{
+ "company_id": "CPRT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.copart.com/content/us/en/landing-page/community-environmental-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.copart.com/content/copart-esg-report-2025.pdf",
+    "title": "Driving Toward a More Resilient Future: Fiscal Year 2025 Sustainability Report ([copart.com](https://www.copart.com/content/copart-esg-report-2025.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.copart.com/content/copart-esg-report-2024.pdf",
+    "title": "Driving Toward a More Resilient Future: Environmental, Social and Governance Report ([copart.com](https://www.copart.com/content/copart-esg-report-2024.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.copart.com/content/copart-esg-report-2023.pdf",
+    "title": "Moving Forward Responsibly & Sustainably: Environmental, Social & Governance Interim Report ([copart.com](https://www.copart.com/content/copart-esg-report-2023.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.copart.com/content/copart-esg-report-2022.pdf",
+    "title": "Leading with Sustainable Growth: Environmental, Social, and Governance Report ([copart.com](https://www.copart.com/content/copart-esg-report-2022.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42393,
+  "output_tokens": 1185,
+  "web_search_calls": 5
+ },
+ "seconds": 30.0,
+ "error": "",
+ "at": "2026-11-19T07:30:02+00:00"
+}

@@ -1,0 +1,245 @@
+id,environmental,subtopics,energy,stance,concept,outside_codebook,uses_context,reader
+dcpd-DCPD-201300090|u0|s22,False,,False,none,,,False,terra
+dcpd-DCPD-201300553|u12|s13,False,,False,none,,,False,terra
+dcpd-DCPD-201300451|u0|s2,False,,False,none,,,False,terra
+dcpd-DCPD-201300168|u10|s24,False,,False,none,,,False,terra
+dcpd-DCPD-201400076|u1|s16,False,,False,none,,,False,terra
+dcpd-DCPD-201400159|u0|s3,False,,False,none,,,False,terra
+dcpd-DCPD-201500894|u9|s21,False,,False,none,,,False,terra
+dcpd-DCPD-201500530|u0|s1,False,,False,none,,,False,terra
+dcpd-DCPD-201500291|u0|s2,False,,False,none,,,False,terra
+dcpd-DCPD-201500423|u0|s1,False,,False,none,,,False,terra
+dcpd-DCPD-201600484|u2|s6,False,,False,none,,,False,terra
+dcpd-DCPD-201600373|u0|s3,False,,False,none,,,False,terra
+dcpd-DCPD-201700125|u19|s44,False,,False,none,,,False,terra
+dcpd-DCPD-201700542|u3|s16,True,water,True,non_environmental_framing,Pipeline approval and dismissal of water concerns,,False,terra
+dcpd-DCPD-201700636|u8|s11,False,,False,none,,,False,terra
+dcpd-DCPD-201700125|u5|s26,False,,False,none,,,False,terra
+dcpd-DCPD-201800275|u7|s15,False,,False,none,,,False,terra
+dcpd-DCPD-201800451|u20|s29,False,,False,none,,,False,terra
+dcpd-DCPD-201900778|u16|s19,False,,False,none,,,False,terra
+dcpd-DCPD-201900150|u0|s2,False,,False,none,,,False,terra
+dcpd-DCPD-201900729|u15|s32,False,,False,none,,,False,terra
+dcpd-DCPD-201900719|u5|s30,False,,False,none,,,False,terra
+dcpd-DCPD-202000594|u0|s0,False,,False,none,,,False,terra
+dcpd-DCPD-202000254|u129|s190,False,,False,none,,,False,terra
+dcpd-DCPD-202100850|u1|s14,False,,False,none,,,False,terra
+dcpd-DCPD-202100530|u0|s7,False,,False,none,,,False,terra
+dcpd-DCPD-202100343|u0|s5,False,,False,none,,,False,terra
+dcpd-DCPD-202100717|u9|s14,False,,False,none,,,False,terra
+dcpd-DCPD-202201033|u0|s19,True,climate,True,pro_environmental,Climate action and clean energy for a preserved planet,,True,terra
+dcpd-DCPD-202200258|u4|s7,False,,False,none,,,False,terra
+dcpd-DCPD-202300172|u0|s10,False,,False,none,,,False,terra
+dcpd-DCPD-202300576|u0|s17,False,,False,none,,,False,terra
+dcpd-DCPD-202300785|u2|s44,False,,False,none,,,False,terra
+dcpd-DCPD-202300490|u4|s33,False,,False,none,,,False,terra
+dcpd-DCPD-202400078|u2|s20,True,climate,True,pro_environmental,Climate investment and clean energy,,False,terra
+dcpd-DCPD-202400469|u0|s1,False,,False,none,,,False,terra
+dcpd-DCPD-202500008|u0|s3,False,,False,none,,,False,terra
+dcpd-DCPD-202500276|u13|s20,False,,False,none,,,False,terra
+dcpd-DCPD-202500610|u118|s119,False,,False,none,,,False,terra
+dcpd-DCPD-202500841|u0|s9,False,,False,none,,,False,terra
+dcpd-DCPD-202600446|u9|s14,False,,True,neutral,Venezuelan oil and revenues,,False,terra
+dcpd-DCPD-202600197|u42|s43,False,,False,none,,,False,terra
+dcpd-DCPD-201300681|s11,True,climate,True,neutral,Energy and climate resilience expertise on infrastructure council,,False,terra
+dcpd-DCPD-201300148|s0,False,,False,none,,,False,terra
+dcpd-DCPD-201300872|s5,False,,False,none,,,False,terra
+dcpd-DCPD-201300858|s0,False,,False,none,,,False,terra
+dcpd-DCPD-201400453|s3,False,,False,none,,,False,terra
+dcpd-DCPD-201400920|s12,False,,False,none,,,False,terra
+dcpd-DCPD-201500015|s0,True,air;water;land_nature,False,pro_environmental,Clean air and water and public land protection,,False,terra
+dcpd-DCPD-201500081|s0,False,,False,none,,,False,terra
+dcpd-DCPD-201500068|s14,False,,False,none,,,False,terra
+dcpd-DCPD-201500903|s0,False,,False,none,,,False,terra
+dcpd-DCPD-201600875|s18,True,land_nature,False,pro_environmental,Tribal engagement and land exchange for monument protection,,False,terra
+dcpd-DCPD-201600350|s1,False,,False,none,,,False,terra
+dcpd-DCPD-201700773|s0,False,,False,none,,,False,terra
+dcpd-DCPD-201700015|s13,True,land_nature,True,pro_environmental,Monument land withdrawal from mining and geothermal leasing,,False,terra
+dcpd-DCPD-201700481|s1,False,,False,none,,,False,terra
+dcpd-DCPD-201700327|s21,False,,False,none,,,False,terra
+dcpd-DCPD-201800232|s2,False,,False,none,,,False,terra
+dcpd-DCPD-201800852|s3,False,,False,none,,,False,terra
+dcpd-DCPD-201900118|s1,False,,False,none,,,False,terra
+dcpd-DCPD-201900288|s1,False,,False,none,,,False,terra
+dcpd-DCPD-201900008|s3,False,,False,none,,,False,terra
+dcpd-DCPD-201900403|s4,False,,False,none,,,False,terra
+dcpd-DCPD-202000722|s2,False,,False,none,,,False,terra
+dcpd-DCPD-202000515|s10,False,,False,none,,,False,terra
+dcpd-DCPD-202100401|s11,False,,False,none,,,False,terra
+dcpd-DCPD-202100578|s2,False,,False,none,,,False,terra
+dcpd-DCPD-202100414|s0,False,,False,none,,,False,terra
+dcpd-DCPD-202100706|s1,False,,False,none,,,False,terra
+dcpd-DCPD-202200567|s1,False,,True,neutral,Ban on Russian fossil fuel imports,,False,terra
+dcpd-DCPD-202200444|s0,False,,False,none,,,False,terra
+dcpd-DCPD-202300195|s2,False,,False,none,,,False,terra
+dcpd-DCPD-202300319|s14,True,regulation_compliance,False,pro_environmental,Environmental justice and public access to environmental information,Environmental justice and nondiscrimination in federally assisted programs,False,terra
+dcpd-DCPD-202301063|s1,False,,False,none,,,False,terra
+dcpd-DCPD-202300671|s0,False,,False,none,,,False,terra
+dcpd-DCPD-202400945|s10,False,,True,neutral,Electricity requirements for AI computing,,False,terra
+dcpd-DCPD-202400146|s2,False,,False,none,,,False,terra
+dcpd-DCPD-202500425|s11,False,,False,none,,,False,terra
+dcpd-DCPD-202500896|s3,False,,False,none,,,False,terra
+dcpd-DCPD-202500425|s27,False,,False,none,,,False,terra
+dcpd-DCPD-202500374|s6,False,,False,none,,,False,terra
+dcpd-DCPD-202600251|s0,False,,False,none,,,False,terra
+dcpd-DCPD-202600328|s0,False,,False,none,,,False,terra
+sp500_call_turns|VAL|2013|2.0|t5|s10,False,,True,neutral,Oil drilling rigs and Brazilian lease sales,,False,terra
+sp500_call_turns|HAL|2013|1.0|t4|s1,False,,True,neutral,Oilfield services results and drilling activity,,False,terra
+sp500_call_turns|GL|2013|2.0|t8|s14,False,,False,none,,,False,terra
+sp500_call_turns|STX|2013|4.0|t3|s1,False,,False,none,,,False,terra
+sp500_call_turns|MNST|2014|1.0|t3|s17,False,,False,none,,,False,terra
+sp500_call_turns|TRV|2014|2.0|t6|s12,False,,False,none,,,False,terra
+sp500_call_turns|ALLE|2015|1.0|t5|s8,False,,False,none,,,False,terra
+sp500_call_turns|WU|2015|2.0|t4|s2,False,,False,none,,,False,terra
+sp500_call_turns|LRCX|2016|1.0|t3|s7,False,,False,none,,,False,terra
+sp500_call_turns|WRK|2015|3.0|t3|s15,False,,False,none,,,False,terra
+sp500_call_turns|PNC|2016|1.0|t5|s11,False,,True,neutral,"Oil, gas and coal lending portfolio",,False,terra
+sp500_call_turns|VTR|2016|2.0|t4|s7,False,,False,none,,,False,terra
+sp500_call_turns|CPRI|2017|4.0|t4|s2,False,,False,none,,,False,terra
+sp500_call_turns|ELV|2017|2.0|t4|s3,False,,False,none,,,False,terra
+sp500_call_turns|UHS|2017|1.0|t3|s1,False,,False,none,,,False,terra
+sp500_call_turns|COO|2017|2.0|t4|s5,False,,False,none,,,False,terra
+sp500_call_turns|XYL|2018|1.0|t7|s22,False,,False,none,,,False,terra
+sp500_call_turns|LNC|2017|4.0|t6|s16,False,,False,none,,,False,terra
+sp500_call_turns|APA|2019|1.0|t4|s13,False,,True,neutral,Gas production and upstream investment,,False,terra
+sp500_call_turns|ORLY|2019|3.0|t3|s7,False,,False,none,,,False,terra
+sp500_call_turns|DLTR|2019|4.0|t1|s2,False,,False,none,,,False,terra
+sp500_call_turns|CRM|2020|3.0|t4|s12,False,,False,none,,,False,terra
+sp500_call_turns|FE|2020|1.0|t2|s1,False,,True,neutral,Electricity system operations during the pandemic,,False,terra
+sp500_call_turns|EXPE|2019|4.0|t3|s8,False,,False,none,,,False,terra
+sp500_call_turns|MRNA|2021|2.0|t4|s13,False,,False,none,,,False,terra
+sp500_call_turns|WRB|2021|2.0|t2|s1,False,,False,none,,,False,terra
+sp500_call_turns|AAL|2020|4.0|t2|s4,False,,False,none,,,False,terra
+sp500_call_turns|AMGN|2021|1.0|t2|s2,False,,False,none,,,False,terra
+sp500_call_turns|PH|2023|1.0|t1|s0,False,,False,none,,,False,terra
+sp500_call_turns|EPAM|2022|1.0|t2|s3,False,,False,none,,,False,terra
+sp500_call_turns|MHK|2023|3.0|t3|s4,False,,True,neutral,Lower energy costs improve margins,,False,terra
+sp500_call_turns|ALLE|2022|4.0|t3|s6,False,,False,none,,,False,terra
+sp500_call_turns|KEYS|2023|3.0|t3|s7,False,,False,none,,,False,terra
+sp500_call_turns|ORCL|2024|1.0|t3|s11,False,,False,none,,,False,terra
+sp500_call_turns|AES|2024|3.0|t2|s4,False,,True,neutral,Renewable power contracts and utility investment,,False,terra
+sp500_call_turns|PCG|2024|3.0|t3|s8,False,,True,neutral,Investment to meet electricity customer demand,,True,terra
+sp500_call_turns|WAT|2025|1.0|t4|s14,False,,False,none,,,False,terra
+fool_transcripts|3900|t1|s12,False,,False,none,,,False,terra
+sp500_call_turns|NOW|2025|1.0|t2|s2,False,,False,none,,,False,terra
+sp500_call_turns|PRU|2025|1.0|t2|s5,False,,False,none,,,False,terra
+fool_transcripts|4738|t0|s2,False,,False,none,,,False,terra
+fool_transcripts|8869|t0|s5,False,,False,none,,,False,terra
+sp500_call_turns|BR|2014|1.0|t12|s19,False,,False,none,,,False,terra
+sp500_call_turns|CCL|2013|3.0|t68|s71,False,,False,none,,,False,terra
+sp500_call_turns|NDAQ|2012|4.0|t14|s21,False,,False,none,,,False,terra
+sp500_call_turns|UNM|2013|3.0|t25|s32,False,,False,none,,,False,terra
+sp500_call_turns|KR|2015|1.0|t62|s65,False,,True,neutral,Fuel margins and volatility,,False,terra
+sp500_call_turns|HBAN|2014|3.0|t73|s74,False,,False,none,,,False,terra
+sp500_call_turns|VLO|2014|4.0|t44|s40,True,regulation_compliance,True,neutral,EPA renewable fuel standard and market uncertainty,,True,terra
+sp500_call_turns|CLX|2016|1.0|t14|s20,False,,False,none,,,False,terra
+sp500_transcripts|FTNT|2015.0|1.0|2015-01-29|t43|s52,False,,False,none,,,False,terra
+sp500_call_turns|CPB|2015|2.0|t70|s73,False,,False,none,,,False,terra
+sp500_call_turns|EOG|2015|4.0|t82|s82,False,,True,neutral,Oil drilling and expanding well inventory,,False,terra
+sp500_call_turns|INTU|2016|4.0|t15|s16,False,,False,none,,,False,terra
+sp500_call_turns|CDNS|2017|2.0|t8|s9,False,,False,none,,,False,terra
+sp500_call_turns|D|2016|4.0|t88|s88,False,,True,neutral,Solar investment tax credit outlook,,True,terra
+sp500_call_turns|V|2017|3.0|t83|s82,False,,False,none,,,False,terra
+sp500_call_turns|SPG|2017|1.0|t203|s191,False,,False,none,,,False,terra
+sp500_call_turns|ES|2018|2.0|t13|s19,False,,True,neutral,Electric grid modernization plans,,False,terra
+sp500_call_turns|JNJ|2018|2.0|t68|s84,False,,False,none,,,False,terra
+sp500_call_turns|WFC|2019|3.0|t96|s101,False,,False,none,,,False,terra
+sp500_call_turns|EOG|2019|2.0|t69|s75,False,,False,none,,,False,terra
+sp500_call_turns|USB|2019|1.0|t45|s45,False,,False,none,,,False,terra
+sp500_call_turns|CDNS|2019|2.0|t16|s18,False,,False,none,,,False,terra
+sp500_call_turns|ETR|2020|1.0|t38|s50,False,,False,none,,,False,terra
+sp500_call_turns|CVS|2020|3.0|t38|s39,False,,False,none,,,False,terra
+sp500_call_turns|PH|2021|4.0|t59|s72,False,,False,none,,,False,terra
+sp500_call_turns|DOW|2021|3.0|t63|s59,False,,False,none,,,False,terra
+sp500_call_turns|AWK|2021|1.0|t45|s43,False,,False,none,,,False,terra
+sp500_call_turns|FCX|2021|1.0|t93|s102,False,,False,none,,,False,terra
+sp500_call_turns|LYV|2022|2.0|t26|s34,False,,False,none,,,False,terra
+sp500_call_turns|BSX|2022|3.0|t50|s57,False,,False,none,,,False,terra
+sp500_call_turns|AEP|2023|3.0|t17|s31,False,,True,neutral,Electric utility load forecasts and rate relief,,True,terra
+sp500_call_turns|WM|2023|3.0|t9|s17,True,waste_toxics_cleanup,False,neutral,Landfill waste volume outlook,,True,terra
+sp500_call_turns|SCHW|2022|4.0|t7|s27,False,,False,none,,,False,terra
+sp500_call_turns|BBY|2024|3.0|t19|s37,False,,False,none,,,False,terra
+sp500_call_turns|ILMN|2023|4.0|t65|s62,False,,False,none,,,False,terra
+sp500_call_turns|VTR|2024|2.0|t130|s125,False,,False,none,,,False,terra
+sp500_call_turns|NSC|2025|1.0|t30|s33,False,,False,none,,,False,terra
+sp500_call_turns|CMI|2024|4.0|t12|s23,True,climate,True,pro_environmental,Investment in zero-emission vehicles and related technologies,,False,terra
+sp500_call_turns|PEP|2024|4.0|t17|s15,False,,False,none,,,False,terra
+fool_transcripts|2321|t41|s59,False,,False,none,,,False,terra
+fool_transcripts|7538|t26|s32,False,,True,neutral,Sale and financial performance of coal gasification assets,,False,terra
+fool_transcripts|4480|t49|s52,False,,False,none,,,False,terra
+sp500_call_turns|VLO|2013|2.0|t68|s71,False,,True,neutral,Louisiana Light Sweet crude in the Gulf Coast market,,False,terra
+sp500_call_turns|ORCL|2014|1.0|t25|s24,False,,False,none,,,False,terra
+sp500_call_turns|OXY|2013|3.0|t35|s57,False,,False,none,,,False,terra
+sp500_call_turns|THC|2013|2.0|t36|s46,False,,False,none,,,False,terra
+sp500_call_turns|ARE|2014|1.0|t44|s51,False,,False,none,,,False,terra
+sp500_call_turns|AVB|2014|1.0|t89|s86,False,,False,none,,,False,terra
+sp500_call_turns|FOSL|2015|3.0|t16|s33,False,,False,none,,,False,terra
+sp500_call_turns|R|2015|3.0|t45|s52,False,,False,none,,,False,terra
+sp500_call_turns|FE|2015|1.0|t7|s13,False,,False,none,,,False,terra
+sp500_call_turns|C|2014|4.0|t19|s31,False,,False,none,,,False,terra
+sp500_call_turns|UAL|2016|1.0|t68|s68,False,,False,none,,,False,terra
+sp500_call_turns|BBY|2017|1.0|t39|s45,False,,False,none,,,False,terra
+sp500_call_turns|SLB|2016|4.0|t45|s50,False,,False,none,,,False,terra
+sp500_call_turns|MDLZ|2017|1.0|t72|s74,False,,False,none,,,False,terra
+sp500_call_turns|TMO|2017|1.0|t47|s55,False,,False,none,,,False,terra
+sp500_call_turns|MCK|2018|1.0|t7|s15,False,,False,none,,,False,terra
+sp500_transcripts|VST|2018.0|3.0|2018-08-06|t67|s87,False,,False,none,,,False,terra
+sp500_call_turns|ROK|2018|4.0|t87|s88,False,,False,none,,,False,terra
+sp500_call_turns|VMC|2018|4.0|t28|s32,False,,True,neutral,Diesel cost increases,,False,terra
+sp500_call_turns|CMS|2018|4.0|t113|s120,False,,True,neutral,Power purchase agreements in resource planning,,False,terra
+sp500_call_turns|PCAR|2019|1.0|t29|s28,False,,False,none,,,False,terra
+sp500_call_turns|MAR|2019|2.0|t102|s105,False,,False,none,,,False,terra
+sp500_call_turns|INCY|2020|1.0|t44|s53,False,,False,none,,,False,terra
+sp500_call_turns|IRM|2020|1.0|t23|s37,False,,False,none,,,False,terra
+sp500_call_turns|SLB|2021|3.0|t44|s49,False,,True,neutral,Upstream exploration capital spending,,False,terra
+sp500_call_turns|HUM|2021|3.0|t87|s95,False,,False,none,,,False,terra
+sp500_call_turns|XRX|2021|1.0|t18|s27,False,,False,none,,,False,terra
+sp500_call_turns|CBRE|2021|1.0|t39|s45,False,,False,none,,,False,terra
+sp500_call_turns|VLO|2021|4.0|t20|s26,False,,True,neutral,Gulf Coast refining margins,,False,terra
+sp500_call_turns|NSC|2022|1.0|t102|s103,False,,False,none,,,False,terra
+sp500_call_turns|J|2023|2.0|t54|s57,False,,False,none,,,False,terra
+sp500_call_turns|NSC|2023|1.0|t64|s69,False,,True,neutral,Electric vehicle plant and railroad business opportunities,,False,terra
+sp500_call_turns|AON|2023|1.0|t62|s62,False,,False,none,,,False,terra
+sp500_call_turns|HSY|2023|3.0|t10|s9,False,,False,none,,,False,terra
+sp500_call_turns|JNJ|2024|2.0|t25|s37,False,,False,none,,,False,terra
+sp500_call_turns|WAT|2024|1.0|t43|s55,False,,False,none,,,False,terra
+sp500_call_turns|ETN|2025|1.0|t67|s66,False,,True,neutral,Electrical transformer lead times,,False,terra
+sp500_call_turns|GD|2025|1.0|t63|s61,False,,False,none,,,False,terra
+sp500_call_turns|SO|2024|4.0|t15|s21,False,,False,none,,,False,terra
+sp500_call_turns|SWKS|2025|2.0|t57|s54,False,,False,none,,,False,terra
+fool_transcripts|4562|t48|s57,False,,False,none,,,False,terra
+fool_transcripts|8709|t13|s15,False,,False,none,,,False,terra
+rep-c7f4feee65|pg20|s35,False,,False,none,,,False,terra
+rep-0f5588e959|pg93|s214,True,regulation_compliance,False,neutral,Environmental and safety staff training and strategy implementation,,True,terra
+rep-8646aca6ff|pg101|s160,False,,False,none,,,False,terra
+rep-dc8e560100|pg102|s186,False,,False,none,,,False,terra
+rep-9d3c57cef7|pg67|s112,True,sustainability_esg,False,neutral,Assurance procedures for sustainability reporting,,False,terra
+rep-81fe70afbf|pg4|s7,True,waste_toxics_cleanup;regulation_compliance,False,neutral,Compliance with product component disposal regulations,,False,terra
+rep-40a2bfda40|pg32|s105,True,air;water;waste_toxics_cleanup;regulation_compliance;efficiency;sustainability_esg,True,pro_environmental,Environmental compliance and voluntary impact reduction programs,,False,terra
+rep-f192da7ace|pg24|s60,True,climate;water;waste_toxics_cleanup;sustainability_esg,True,pro_environmental,"Reducing manufacturing emissions, water use and waste",,False,terra
+rep-6b529721d1|pg5|s9,False,,False,none,,,False,terra
+rep-18f6d0c50b|pg38|s81,False,,False,none,,,False,terra
+rep-d3e9021f9c|pg48|s126,False,,True,neutral,Indirect energy use per test requisition,,False,terra
+rep-91252fe412|pg24|s48,False,,False,none,,,False,terra
+rep-a9e172632e|pg72|s201,True,climate;efficiency,True,pro_environmental,Climate risk adaptation and energy and emissions reduction,,False,terra
+rep-ac28caf6bc|pg26|s84,False,,False,none,,,False,terra
+rep-0b649f427d|pg105|s323,False,,False,none,,,False,terra
+rep-1e0a315587|pg15|s44,False,,False,none,,,False,terra
+rep-9b09b804c5|pg66|s178,False,,False,none,,,False,terra
+rep-719bd81a70|pg57|s101,False,,False,none,,,False,terra
+rep-2fdffe32a0|pg45|s135,True,water;efficiency,False,pro_environmental,"Water conservation, reuse, discharge quality and risk",,False,terra
+rep-e215c64939|pg70|s126,True,sustainability_esg,False,neutral,Environmental and social reporting under GRI standards,,True,terra
+rep-10147426db|pg76|s153,False,,False,none,,,False,terra
+rep-828a2121af|pg100|s191,False,,False,none,,,False,terra
+rep-6ff8741829|pg112|s334,False,,False,none,,,False,terra
+rep-8937ea6ad1|pg20|s33,False,,False,none,,,False,terra
+rep-419da4ef18|pg30|s129,True,climate;sustainability_esg,True,neutral,Financed emissions reporting and renewable energy investment,,False,terra
+rep-297334e6da|pg93|s214,False,,False,none,,,False,terra
+rep-11818bac01|pg73|s149,False,,False,none,,,False,terra
+rep-da54f2fa84|pg49|s199,False,,False,none,,,False,terra
+rep-55f9bdbfbe|pg31|s93,True,climate;regulation_compliance;efficiency,True,pro_environmental,"Building decarbonization, emissions compliance and energy performance",,False,terra
+rep-a326df170c|pg25|s69,False,,False,none,,,False,terra
+rep-a5317c2f7a|pg32|s98,False,,False,none,,,False,terra
+rep-7d08a39804|pg30|s73,True,climate,True,neutral,Emissions reporting scope and electricity consumption,,True,terra
+rep-a367fc4e45|pg13|s28,False,,False,none,,,False,terra
+rep-53f340ca9b|pg145|s492,False,,False,none,,,False,terra

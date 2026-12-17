@@ -1,0 +1,14 @@
+START discover-gpt --sample small40 --workers 4 2026-11-19T04:15:56Z
+END discover-gpt --sample small40 --workers 4 467s
+START harvest 2026-11-19T04:23:43Z
+END harvest 45s
+START fetch 2026-11-19T04:24:28Z
+END fetch 698s
+START verify --workers 8 2026-11-19T04:36:06Z
+END verify --workers 8 119s
+START summary --sample small40 2026-11-19T04:38:05Z
+END summary --sample small40 1s
+START verify (verify-v2, all GPT-run PDFs) 2026-11-19T04:41:27Z
+END verify (verify-v2) 35s
+START verify (verify-v2 retry after schema fix) 2026-11-19T04:42:46Z
+END verify (verify-v2 retry) 224s

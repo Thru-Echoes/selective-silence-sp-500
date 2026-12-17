@@ -1,0 +1,56 @@
+sector,period_kind,period,companies,calls,with_statement,with_climate
+Basic Materials,all,all,16,700,649,252
+Basic Materials,term,biden,15,239,225,159
+Basic Materials,term,obama,14,181,172,10
+Basic Materials,term,trump_1,16,206,184,54
+Basic Materials,term,trump_2,16,74,68,29
+Communication Services,all,all,14,637,112,24
+Communication Services,term,biden,13,203,48,15
+Communication Services,term,obama,14,178,22,3
+Communication Services,term,trump_1,14,203,30,6
+Communication Services,term,trump_2,13,53,12,0
+Consumer Cyclical,all,all,64,2646,1272,319
+Consumer Cyclical,term,biden,55,779,459,197
+Consumer Cyclical,term,obama,60,786,351,19
+Consumer Cyclical,term,trump_1,64,855,352,85
+Consumer Cyclical,term,trump_2,63,226,110,18
+Consumer Defensive,all,all,27,1261,611,123
+Consumer Defensive,term,biden,27,398,212,91
+Consumer Defensive,term,obama,26,372,192,3
+Consumer Defensive,term,trump_1,27,399,170,19
+Consumer Defensive,term,trump_2,27,92,37,10
+Energy,all,all,21,902,902,340
+Energy,term,biden,17,235,235,198
+Energy,term,obama,20,310,310,16
+Energy,term,trump_1,21,276,276,86
+Energy,term,trump_2,21,81,81,40
+Financial Services,all,all,60,2787,1218,311
+Financial Services,term,biden,58,882,404,211
+Financial Services,term,obama,60,812,385,16
+Financial Services,term,trump_1,59,870,325,55
+Financial Services,term,trump_2,58,223,104,29
+Healthcare,all,all,46,2087,315,78
+Healthcare,term,biden,45,690,156,67
+Healthcare,term,obama,44,562,69,1
+Healthcare,term,trump_1,46,654,63,5
+Healthcare,term,trump_2,46,181,27,5
+Industrials,all,all,67,2911,2301,632
+Industrials,term,biden,63,969,788,444
+Industrials,term,obama,60,776,616,39
+Industrials,term,trump_1,67,886,690,95
+Industrials,term,trump_2,67,280,207,54
+Real Estate,all,all,30,1393,601,149
+Real Estate,term,biden,30,451,230,101
+Real Estate,term,obama,28,360,140,5
+Real Estate,term,trump_1,30,460,170,32
+Real Estate,term,trump_2,30,122,61,11
+Technology,all,all,62,2753,1341,236
+Technology,term,biden,61,942,578,182
+Technology,term,obama,57,694,273,6
+Technology,term,trump_1,62,884,352,35
+Technology,term,trump_2,62,233,138,13
+Utilities,all,all,23,1107,1097,765
+Utilities,term,biden,23,360,357,325
+Utilities,term,obama,21,314,313,170
+Utilities,term,trump_1,23,339,334,231
+Utilities,term,trump_2,23,94,93,39

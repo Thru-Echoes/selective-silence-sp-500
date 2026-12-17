@@ -1,0 +1,497 @@
+id,environmental,subtopics,energy,stance,disaster_weather,concept,outside_codebook,uses_context,reference_only,reader
+dcpd-DCPD-201500477|u3|s13,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000397|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201700246|u0|s3,False,,False,none,False,,,False,False,claude
+rep-10147426db|pg69|s140,True,waste_toxics_cleanup;climate,True,pro_environmental,False,"products cutting plastic waste, recycled packaging, renewable-powered zero-waste plant",,False,False,claude
+rep-8bfbf70b36|pg6|s16,True,climate;sustainability_esg,True,pro_environmental,False,investment in renewable energy and ESG awards in a private equity portfolio,,False,False,claude
+sp500_call_turns|RVTY|2022|4.0|t24|s35,False,,False,none,False,,,False,False,claude
+rep-bd9f8693c5|pg6|s16,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202101091|s9,False,,False,none,False,,,False,False,claude
+rep-687649b1c3|pg31|s50,False,,False,none,False,,"conflict-minerals due diligence (human rights, not environmental)",False,False,claude
+sp500_call_turns|FIS|2015|4.0|t23|s32,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202200379|u9|s31,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201400555|u15|s34,False,,False,none,False,,,False,False,claude
+rep-719bd81a70|pg5|s7,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201900073|s8,False,,False,none,False,,,False,False,claude
+sp500_call_turns|MDLZ|2015|1.0|t64|s65,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202300298|u0|s13,False,,False,none,False,,,False,False,claude
+rep-dee0cf1a9c|pg78|s194,True,waste_toxics_cleanup;air;climate,False,pro_environmental,False,"waste recycling, VOC emissions and GHG cut against goals",,False,False,claude
+dcpd-DCPD-202200787|s6,True,climate,True,pro_environmental,False,office to implement clean energy and climate investments,,False,False,claude
+rep-202d7767eb|pg28|s87,True,climate;sustainability_esg,False,pro_environmental,False,green IT framework to cut the carbon footprint of IT services,,False,False,claude
+dcpd-DCPD-201600282|s0,False,,False,none,False,,,False,False,claude
+rep-0fcec0267e|pg16|s65,False,,False,none,False,,,False,False,claude
+rep-03dbf3a90a|pg59|s176,True,air;water,True,neutral,False,"cruise fleet air emissions, fuel and water consumption data",,True,False,claude
+dcpd-DCPD-202100342|s11,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000034|s4,False,,False,none,False,,,False,False,claude
+rep-1684b68580|pg23|s48,False,,False,none,False,,,False,False,claude
+rep-40c3a03285|pg107|s294,True,sustainability_esg,True,pro_environmental,False,sustainability goals delivering energy reduction,,False,False,claude
+rep-fb4b8fa003|pg4|s5,False,,False,none,False,,,False,False,claude
+sp500_transcripts|TEL|2019.0|4.0|2019-10-30|t40|s50,False,,False,none,False,,,False,False,claude
+rep-0b12b1fb02|pg30|s79,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600656|s3,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500291|u8|s13,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600071|u51|s63,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202501018|u0|s1,False,,False,none,False,,,False,False,claude
+sp500_call_turns|IVZ|2025|1.0|t23|s36,False,,False,none,False,,,False,False,claude
+sp500_call_turns|AES|2022|3.0|t2|s1,False,,True,neutral,False,redirecting LNG cargoes to high-priced European markets,,False,False,claude
+rep-50fad9efe6|pg58|s207,True,land_nature,False,pro_environmental,False,growing organic sourcing and promoting organic farming,,False,False,claude
+dcpd-DCPD-202600617|s7,True,land_nature;water,True,pro_environmental,False,fast-tracking reefs made from decommissioned offshore oil and gas structures,"stance unclear: habitat creation framing, offshore wind excluded, removal duties eased",False,False,claude
+dcpd-DCPD-202400111|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201700403|s2,False,,False,none,False,,,False,False,claude
+rep-aadf704873|pg28|s104,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201900622|u10|s11,False,,True,non_environmental_framing,False,"US as top energy producer, independent of oil shocks",,True,False,claude
+rep-2c99876536|pg29|s99,False,,False,none,False,,,False,False,claude
+rep-1fabc696f5|pg38|s77,True,sustainability_esg,False,pro_environmental,False,membership in industry sustainability networks,,False,False,claude
+rep-fe0a083dcc|pg29|s82,True,sustainability_esg,False,pro_environmental,False,LEED-certified real estate and green lending programs,,False,False,claude
+sp500_call_turns|BBWI|2013|4.0|t58|s73,False,,False,none,False,,,False,False,claude
+rep-648d4d1bec|pg4|s14,True,sustainability_esg,False,pro_environmental,False,expanding sustainability engagement and disclosure,,False,False,claude
+rep-8c6c807ebd|pg88|s228,False,,False,none,False,,,False,False,claude
+rep-178f87e741|pg92|s187,False,,False,none,False,,"SASB index listing GHG, air, water and waste metrics: index line under the rule, though every topic is environmental",False,False,claude
+rep-22e2f4d065|pg8|s16,False,,False,none,False,,,False,False,claude
+rep-ea186d954e|pg18|s71,True,waste_toxics_cleanup,False,pro_environmental,False,zero discharge of hazardous chemicals in the supply chain,,False,False,claude
+dcpd-DCPD-202200088|u0|s21,False,,False,none,False,,,False,False,claude
+rep-8c6c807ebd|pg80|s194,False,,False,none,False,,,False,False,claude
+rep-b351eecce0|pg18|s39,True,water;sustainability_esg,False,pro_environmental,False,water impact reduction and restoration goals,,False,False,claude
+dcpd-DCPD-201700054|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600353|u17|s19,False,,False,none,False,,,False,False,claude
+rep-8937ea6ad1|pg39|s65,True,land_nature;water;waste_toxics_cleanup,False,pro_environmental,False,"store on a former landfill with green roof, pollinator hives and recycled water",,False,False,claude
+sp500_call_turns|TSCO|2015|1.0|t33|s33,False,,False,none,False,,,False,False,claude
+rep-abd3343b5a|pg33|s64,True,climate,True,pro_environmental,False,renewable electricity share and energy-efficiency savings,,False,False,claude
+rep-d2f08c52ab|pg37|s111,True,waste_toxics_cleanup,True,pro_environmental,False,carpet recycling and more fuel-efficient aircraft,,False,False,claude
+sp500_call_turns|META|2020|1.0|t7|s26,False,,False,none,False,,,False,False,claude
+rep-4e28cf7715|pg45|s122,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202200028|u0|s0,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202200459|u0|s21,False,,False,none,False,,,False,False,claude
+rep-adbd333a68|pg17|s36,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201400649|s0,False,,False,none,False,,,False,False,claude
+rep-b9923fc538|pg22|s49,False,,False,none,False,,,False,False,claude
+rep-6bc164c1c4|pg60|s188,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201500894|u5|s14,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201500647|u4|s19,False,,False,none,False,,,False,False,claude
+rep-db7350c1fb|pg45|s66,False,,False,none,False,,,False,False,claude
+rep-f25b2224db|pg31|s75,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500515|s0,False,,False,none,False,,"order ending disparate-impact liability (bears on environmental justice enforcement, not stated)",False,False,claude
+sp500_transcripts|WRB|2017.0|4.0|2017-10-24|t0|s6,False,,False,none,False,,,False,False,claude
+rep-f5fc302d33|pg46|s79,False,,False,none,False,,,False,False,claude
+sp500_call_turns|FIS|2024|4.0|t30|s43,False,,False,none,False,,,False,False,claude
+rep-dbd38537ee|pg61|s181,False,,False,none,False,,,False,False,claude
+rep-2ab1c7099e|pg16|s42,False,,False,none,False,,,False,False,claude
+rep-3c46b0580a|pg34|s83,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201700605|s0,False,,False,none,False,,,False,False,claude
+rep-806328f85c|pg21|s51,True,climate,True,pro_environmental,False,replacing gas pipes to cut methane leakage,,False,False,claude
+rep-cdebf7a448|pg41|s99,False,,False,none,False,,,False,False,claude
+rep-b7abc62158|pg28|s97,True,water,False,pro_environmental,False,recycling and reusing all process water,,False,False,claude
+rep-59e536d792|pg96|s173,False,,False,none,False,,,False,False,claude
+sp500_call_turns|C|2022|1.0|t49|s60,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600614|u8|s24,False,,False,none,False,,,False,False,claude
+rep-55dc634a7e|pg68|s203,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202100647|u5|s7,False,,False,none,False,,,False,False,claude
+sp500_call_turns|NSC|2021|3.0|t52|s54,False,,False,none,False,,,False,False,claude
+rep-615bc1b6cf|pg89|s294,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201400233|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000688|u11|s27,False,,False,none,False,,,False,False,claude
+rep-8c4a60f870|pg45|s134,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202501154|u0|s1,False,,False,none,False,,,False,False,claude
+sp500_call_turns|AMGN|2020|4.0|t71|s69,False,,False,none,False,,,False,False,claude
+rep-7cdd735bf5|pg21|s28,True,waste_toxics_cleanup,False,pro_environmental,False,pest-control certification in integrated pest management and stewardship,,True,False,claude
+sp500_call_turns|OXY|2015|2.0|t79|s84,False,,True,neutral,False,Permian well inventory and recovery,,False,False,claude
+dcpd-DCPD-201300539|s0,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201900663|u5|s24,False,,False,none,False,,,False,False,claude
+rep-9924bfc3cc|pg79|s229,False,,False,none,False,,,False,False,claude
+rep-64849c6585|pg182|s359,False,,False,none,True,,,False,False,claude
+dcpd-DCPD-202000176|u85|s101,False,,False,none,False,,,False,False,claude
+rep-fb48471edf|pg15|s22,True,climate,True,pro_environmental,False,onsite solar cutting the carbon footprint,,False,False,claude
+rep-97aa3119d5|pg13|s35,True,sustainability_esg,False,neutral,False,impact investment table including green investments,,False,False,claude
+rep-1b5f9bac42|pg20|s48,True,water,False,pro_environmental,False,water management plans and water reduction at stressed sites,,False,False,claude
+dcpd-DCPD-201400425|u0|s2,False,,False,none,False,,,False,False,claude
+rep-d754d43a60|pg1|s0,False,,False,none,False,,,False,False,claude
+rep-a6da2d9441|pg59|s132,True,land_nature,False,pro_environmental,False,certified sustainable soy for chicken feed,,False,False,claude
+dcpd-DCPD-202500001|u4|s4,False,,False,none,False,,,False,False,claude
+sp500_call_turns|WRK|2021|4.0|t59|s70,False,,False,none,False,,,False,False,claude
+sp500_call_turns|CDNS|2018|2.0|t23|s25,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201700439|s2,False,,False,none,False,,,False,False,claude
+rep-4e28cf7715|pg23|s57,True,climate,True,pro_environmental,False,measuring and cutting GHG footprint with renewable electricity,,False,False,claude
+dcpd-DCPD-201800423|u16|s21,False,,False,none,False,,,False,False,claude
+rep-e63e2b9c0d|pg46|s109,False,,False,none,False,,,False,False,claude
+rep-57a5b714a6|pg37|s97,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202300593|s0,False,,False,none,False,,,False,False,claude
+sp500_call_turns|BALL|2025|1.0|t23|s24,False,,False,none,False,,,False,False,claude
+rep-f598bb3db7|pg47|s128,True,water,False,neutral,False,water risk assessment of facilities,,False,False,claude
+dcpd-DCPD-201600618|u1|s9,False,,False,none,False,,,False,False,claude
+sp500_transcripts|WST|2016.0|1.0|2016-02-18|t1|s5,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600042|s5,False,,False,none,False,,,False,False,claude
+rep-c4e443a6a6|pg42|s81,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201400301|u1|s17,False,,False,none,False,,,False,False,claude
+fool_transcripts|2478|t4|s17,False,,False,none,False,,,False,False,claude
+rep-d2f08c52ab|pg44|s150,False,,False,none,False,,,False,False,claude
+rep-fb4b8fa003|pg41|s151,False,,False,none,False,,,False,False,claude
+sp500_call_turns|T|2014|4.0|t15|s28,False,,False,none,False,,,False,False,claude
+rep-11892f1ba8|pg169|s438,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600376|s6,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201700569|u2|s7,False,,False,none,False,,,False,False,claude
+rep-bc9d8ac251|pg28|s58,True,sustainability_esg,False,pro_environmental,False,on-site nitrogen generator replacing truck-delivered gas bottles as environmentally friendly,,False,False,claude
+rep-dbd38537ee|pg37|s89,False,,False,none,False,,,False,False,claude
+rep-ef95f177df|pg77|s186,False,,False,none,False,,,False,False,claude
+rep-05e7a2ab03|pg76|s211,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600360|s2,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202300215|s1,True,land_nature,False,pro_environmental,False,monument protecting a sacred desert landscape,,True,False,claude
+rep-1fd59adde6|pg44|s116,False,,False,none,False,,,False,False,claude
+fool_transcripts|7683|t27|s36,False,,False,none,False,,,False,False,claude
+rep-984377bbd4|pg46|s104,True,waste_toxics_cleanup,False,pro_environmental,False,circular reuse and recycling of drill bits and packaging,,False,False,claude
+rep-615bc1b6cf|pg83|s273,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000125|s3,False,,False,none,False,,,False,False,claude
+rep-c273520292|pg2|s3,True,sustainability_esg,False,neutral,False,reporting boundary for building sustainability measures,,True,False,claude
+rep-a7e496c38f|pg25|s58,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000505|u3|s4,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201400304|u3|s11,False,,False,none,False,,,False,False,claude
+rep-91c4a25890|pg68|s124,True,waste_toxics_cleanup;climate;sustainability_esg,False,pro_environmental,False,sustainability forum with an EPA waste emissions model,,False,False,claude
+sp500_call_turns|STZ|2015|4.0|t9|s26,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201700868|u0|s0,False,,False,none,True,,,False,False,claude
+dcpd-DCPD-202500139|s6,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600836|s14,False,,False,none,False,,,False,False,claude
+fool_transcripts|4352|t53|s57,False,,False,none,False,,,False,False,claude
+sp500_call_turns|TFC|2020|2.0|t83|s96,False,,False,none,False,,,False,False,claude
+sp500_transcripts|BLDR|2019.0|2.0|2019-05-03|t15|s21,False,,False,none,False,,,False,False,claude
+rep-e8c1b56cd3|pg70|s140,False,,False,none,False,,,False,False,claude
+rep-7443aef3ff|pg68|s295,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201800619|u5|s12,False,,False,none,True,,disaster preparedness (flood and storm barriers) rather than a disaster event,False,False,claude
+dcpd-DCPD-202100289|s1,False,,False,none,False,,,False,False,claude
+rep-14bb74b4b4|pg14|s32,True,climate,True,pro_environmental,False,hydro plant upgrade for more renewable output; EV charging strategy,,False,False,claude
+rep-52fc1585cc|pg21|s52,True,sustainability_esg,False,neutral,False,board oversight of ESG and the sustainability program,,False,False,claude
+rep-14bb74b4b4|pg63|s206,False,,False,none,False,,,False,False,claude
+sp500_call_turns|CMI|2021|3.0|t76|s83,False,,False,none,False,,,False,False,claude
+rep-19678f0191|pg185|s557,False,,False,none,False,,,False,False,claude
+rep-89aee6d33b|pg45|s128,False,,False,none,False,,,False,False,claude
+rep-d8b656d8a3|pg74|s214,False,,False,none,False,,,False,False,claude
+sp500_call_turns|NOC|2019|4.0|t2|s3,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202300455|u0|s2,False,,False,none,False,,,False,False,claude
+rep-28d806ee5c|pg50|s99,False,,False,none,False,,,False,False,claude
+rep-ca80b95e78|pg16|s43,False,,False,none,True,,"airline operational measures for extreme heat and winter storms, no climate link stated",False,False,claude
+rep-04476b4c37|pg4|s8,False,,False,none,False,,,False,False,claude
+rep-eb100f6968|pg108|s307,True,water,False,pro_environmental,False,"wastewater treatment, discharge monitoring and watershed work",,False,False,claude
+dcpd-DCPD-201400593|u0|s4,True,climate;water,True,pro_environmental,False,US company deals in African clean energy and clean water,,False,False,claude
+rep-fe95a36e99|pg68|s232,True,climate;land_nature,False,pro_environmental,False,climate-smart sustainable cocoa farm facing climate change,,False,False,claude
+rep-8553b6db39|pg13|s43,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600160|u0|s23,True,climate,True,anti_environmental,False,regulation cuts ending the 'green new scam'; clean beautiful coal,,False,False,claude
+rep-8bf6dde53a|pg22|s44,False,,False,none,False,,,False,False,claude
+rep-e129105934|pg140|s296,False,,False,none,False,,,False,False,claude
+rep-26746d27f4|pg76|s177,False,,False,none,False,,,False,False,claude
+rep-ed6c186700|pg8|s27,False,,False,none,False,,,False,False,claude
+rep-dc47854c7d|pg18|s72,False,,False,none,False,,,False,False,claude
+rep-b5bdcf890b|pg49|s100,True,sustainability_esg,False,pro_environmental,False,design-for-environment program using an environmental product rating,,False,False,claude
+rep-494f1f705d|pg22|s44,True,sustainability_esg,False,pro_environmental,False,product impact-analysis tool for sustainability,,False,False,claude
+rep-4c40261ccb|pg21|s58,False,,False,none,False,,,False,False,claude
+rep-66c3f41c5b|pg138|s273,False,,False,none,False,,,False,False,claude
+rep-96df94dca8|pg37|s84,True,climate,False,pro_environmental,False,carbon-neutral operations through retired carbon credits,,False,False,claude
+rep-3d6387c54c|pg82|s151,True,water,False,neutral,False,manufacturing water consumption figure,,True,False,claude
+rep-7583f2d727|pg41|s80,True,land_nature,True,pro_environmental,False,coal and gas company land reclamation and tree planting,,False,False,claude
+rep-4031853862|pg38|s65,True,waste_toxics_cleanup;regulation_compliance,False,neutral,False,environmental management system and hazardous-substance compliance for suppliers,,False,False,claude
+rep-27443b732a|pg20|s52,True,water;land_nature,False,pro_environmental,False,water risk mitigation and habitat protection along rail corridors,,False,False,claude
+rep-a1e36516bb|pg28|s60,True,climate,False,neutral,False,carbon intensity of transport modes,,False,False,claude
+rep-a78fee2c6b|pg41|s106,True,climate,True,pro_environmental,False,efficient code and clean energy procurement cutting cloud emissions,,False,False,claude
+rep-904a2fdc78|pg28|s98,True,sustainability_esg,False,neutral,False,tracking EHS investments and environmental savings,,False,False,claude
+rep-3e228c180f|pg53|s113,True,climate,False,neutral,False,scope 3 emissions inventory table,,False,False,claude
+rep-4031853862|pg166|s444,False,,False,none,False,,,False,False,claude
+rep-42f218e112|pg19|s44,True,climate,False,neutral,False,climate change risks to agriculture and food systems,,False,False,claude
+rep-0923c58126|pg15|s41,True,climate,False,neutral,True,climate-driven storms and floods as operational risk; climate resilience,,False,False,claude
+rep-a71c968c80|pg12|s24,False,,False,none,False,,,False,False,claude
+rep-134e7b1916|pg22|s71,True,waste_toxics_cleanup;climate,False,pro_environmental,False,recycled plastic casings and low-emission steel procurement,,False,False,claude
+rep-dc47854c7d|pg20|s80,False,,False,none,False,,,False,False,claude
+rep-785a955c02|pg124|s403,False,,False,none,False,,,False,False,claude
+rep-b351eecce0|pg46|s114,False,,False,none,False,,,False,False,claude
+rep-50fad9efe6|pg4|s6,True,climate;water,False,neutral,False,company carbon and water footprint breakdown,,False,False,claude
+dcpd-DCPD-202100622|s2,False,,False,none,False,,,False,False,claude
+rep-13481b527e|pg42|s86,True,water,False,pro_environmental,False,water conservation at a headquarters campus,,False,False,claude
+rep-74a99bc294|pg33|s78,False,,False,none,False,,,False,False,claude
+sp500_call_turns|CRM|2021|1.0|t2|s15,False,,False,none,False,,,False,False,claude
+rep-8cefd4ad05|pg102|s225,True,climate,True,pro_environmental,False,utility rooftop solar and community renewables programs,,False,False,claude
+rep-73ffaf3e06|pg55|s170,True,regulation_compliance;sustainability_esg,False,neutral,False,certified environmental management system,,False,False,claude
+dcpd-DCPD-202100811|u0|s25,True,climate,True,pro_environmental,False,halving emissions by 2030 and net zero by 2050 with clean energy jobs,,False,False,claude
+dcpd-DCPD-202500153|u175|s187,False,,True,non_environmental_framing,False,energy as the main inflation driver; drilling to make money,,False,False,claude
+dcpd-DCPD-202200243|s0,False,,False,none,False,,,False,False,claude
+rep-6747ce4e99|pg3|s6,True,sustainability_esg;climate,False,pro_environmental,False,ESG integration in private investing with climate ambitions,,False,False,claude
+rep-d2f08c52ab|pg46|s160,False,,False,none,False,,,False,False,claude
+rep-2c5926fdf6|pg23|s70,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201700703|s0,False,,False,none,False,,,False,False,claude
+sp500_call_turns|BK|2022|3.0|t2|s4,False,,False,none,False,,,False,False,claude
+rep-64849c6585|pg6|s7,True,climate;waste_toxics_cleanup;sustainability_esg,True,pro_environmental,False,"retailer cutting emissions, waste to landfill and adding renewables",,False,False,claude
+rep-8cefd4ad05|pg102|s226,True,climate,True,pro_environmental,False,"utility programs for community solar, storage and distributed resources",,True,False,claude
+rep-39d26d3db7|pg142|s320,False,,False,none,False,,,False,False,claude
+rep-94fd56d8d4|pg52|s114,True,climate,False,pro_environmental,False,supporting coffee farmers facing a changing climate,,False,False,claude
+rep-e39439300b|pg8|s17,False,,True,neutral,True,"grid security against attacks, earthquakes and severe weather",,False,False,claude
+dcpd-DCPD-202600491|u0|s47,False,,False,none,False,,,False,False,claude
+sp500_call_turns|ROST|2024|3.0|t1|s0,False,,False,none,False,,,False,False,claude
+sp500_call_turns|MMM|2024|4.0|t3|s7,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600410|u0|s2,False,,True,neutral,False,oil prices falling after a deal reopening Hormuz,,False,False,claude
+fool_transcripts|2414|t1|s5,False,,False,none,False,,,False,False,claude
+sp500_call_turns|CRM|2023|1.0|t2|s9,False,,False,none,False,,,False,False,claude
+sp500_call_turns|EIX|2014|1.0|t13|s16,False,,True,neutral,False,bonus depreciation as cash for a utility's capital budget,,True,False,claude
+dcpd-DCPD-202100868|s2,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201400643|s0,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600118|s0,False,,False,none,False,,,False,False,claude
+sp500_call_turns|CAT|2016|1.0|t52|s59,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202400485|s18,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202100571|s0,False,,False,none,False,,,False,False,claude
+sp500_call_turns|OXY|2015|2.0|t4|s4,False,,True,neutral,False,oil producer spending at $60 oil,,False,False,claude
+sp500_call_turns|HAL|2015|4.0|t5|s8,False,,True,neutral,False,oilfield services revenue decline on lower US land activity,,False,False,claude
+dcpd-DCPD-202101037|s1,False,,True,neutral,False,largest strategic petroleum reserve release against prices,,False,False,claude
+dcpd-DCPD-201600807|s11,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202400365|s15,True,land_nature,True,pro_environmental,False,monument lands withdrawn from mining and energy leasing,,False,False,claude
+sp500_call_turns|F|2021|1.0|t3|s10,False,,False,none,False,,,False,False,claude
+sp500_call_turns|F|2018|3.0|t28|s40,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500507|u108|s119,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600045|s12,False,,False,none,True,,disaster-assistance exceptions in an order (construction after declared disasters),True,False,claude
+dcpd-DCPD-201900010|u0|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500722|u60|s86,False,,False,none,False,,,False,False,claude
+fool_transcripts|2893|t2|s7,False,,True,neutral,False,app helping find the most energy-efficient appliances,,False,False,claude
+dcpd-DCPD-202600233|u24|s54,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600010|s3,True,climate,True,anti_environmental,False,withdrawing from carbon-free energy and environmental cooperation bodies,,True,True,claude
+dcpd-DCPD-202200826|u1|s27,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201500039|s2,False,,False,none,False,,"Arctic change and policy coordination: climate link implied, not stated",False,False,claude
+dcpd-DCPD-202600415|u0|s0,False,,False,none,False,,,False,False,claude
+sp500_call_turns|AVGO|2024|2.0|t2|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201500549|u0|s19,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201900601|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600779|u0|s5,False,,False,none,False,,,False,False,claude
+sp500_call_turns|EMR|2025|2.0|t21|s28,False,,True,neutral,False,demand from coal and nuclear power generation in China,,False,False,claude
+dcpd-DCPD-201300185|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202300319|s31,True,environmental_justice,False,pro_environmental,False,amending membership of the Environmental Justice Interagency Council,,True,True,claude
+sp500_call_turns|URI|2015|3.0|t22|s28,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202401081|s1,True,water;environmental_justice,False,pro_environmental,False,investments for clean drinking water for every community,,True,False,claude
+dcpd-DCPD-201600693|u6|s15,False,,False,none,False,,,False,False,claude
+sp500_call_turns|AXON|2025|1.0|t63|s73,False,,False,none,False,,,False,False,claude
+sp500_call_turns|ADM|2024|2.0|t38|s42,False,,True,neutral,False,ethanol margins and exports,,False,False,claude
+dcpd-DCPD-201500089|u4|s15,False,,False,none,False,,,False,False,claude
+sp500_call_turns|DRI|2021|3.0|t100|s99,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000888|s2,False,,False,none,False,,,False,False,claude
+sp500_call_turns|RSG|2014|4.0|t52|s57,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600596|s17,True,land_nature;water,False,pro_environmental,False,exceptions in a marine monument proclamation for emergencies and the military,,True,False,claude
+dcpd-DCPD-202600526|u35|s50,False,,False,none,False,,,False,False,claude
+sp500_call_turns|AOS|2014|1.0|t103|s102,False,,False,none,False,,acquisitions of water-technology companies: ordinary water business,False,False,claude
+dcpd-DCPD-202000795|u13|s18,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202101092|s3,True,climate,False,pro_environmental,False,steel and aluminum arrangement to cut carbon intensity,,False,False,claude
+dcpd-DCPD-202100016|s11,False,,True,neutral,False,roadmap for advanced nuclear reactors and space nuclear power,,False,False,claude
+dcpd-DCPD-201700558|s1,False,,False,none,False,,,False,False,claude
+fool_transcripts|8235|t48|s52,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600622|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201400755|u7|s20,False,,False,none,False,,,False,False,claude
+sp500_call_turns|EIX|2021|1.0|t53|s64,False,,False,none,False,,,False,False,claude
+fool_transcripts|2767|t35|s40,False,,True,neutral,False,midstream pipeline expansion backed by dedicated acreage,,True,False,claude
+dcpd-DCPD-202500425|s19,False,,True,neutral,False,lower tariff on Canadian energy imports,,False,False,claude
+sp500_call_turns|AOS|2014|1.0|t80|s80,True,climate,True,pro_environmental,False,water-heater maker growing in renewable energy products,,False,False,claude
+dcpd-DCPD-202400830|u6|s27,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600350|s0,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500805|u82|s84,True,climate;land_nature,True,anti_environmental,False,"windmills as ugly, bird-killing, subsidized bad energy; drilling blocked",,True,False,claude
+dcpd-DCPD-201900700|u24|s29,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201400212|u5|s10,False,,True,neutral,False,possible sanctions on the Russian energy sector,,True,False,claude
+dcpd-DCPD-201400513|s0,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600418|s8,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500440|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201500549|u0|s13,False,,False,none,False,,,False,False,claude
+sp500_call_turns|LH|2018|4.0|t27|s37,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201500664|u0|s3,False,,False,none,False,,,False,False,claude
+sp500_call_turns|TEL|2025|2.0|t16|s23,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201700916|u0|s3,False,,True,non_environmental_framing,False,predecessors put American energy under lock and key,,False,False,claude
+dcpd-DCPD-202000569|u0|s4,True,air;water;waste_toxics_cleanup,False,pro_environmental,False,claims of cleanest air and water while protecting businesses; other nations pollute,stance mixes a pro claim with framing against regulatory cost,False,False,claude
+dcpd-DCPD-202100806|s3,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600443|s2,False,,False,none,False,,,False,False,claude
+sp500_call_turns|CNX|2013|1.0|t37|s37,False,,True,neutral,False,metallurgical coal pricing for new customers,,False,False,claude
+dcpd-DCPD-202400228|u0|s3,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600704|u1|s5,False,,False,none,False,,,False,False,claude
+fool_transcripts|6554|t38|s42,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000826|s10,False,,True,non_environmental_framing,False,requiring statements of energy effects for regulations that affect energy supply,,False,False,claude
+dcpd-DCPD-202200429|u0|s5,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500301|s5,False,,False,none,False,,,False,False,claude
+sp500_call_turns|AA|2016|3.0|t46|s63,False,,False,none,False,,,False,False,claude
+sp500_call_turns|TXN|2015|3.0|t34|s33,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500026|u1|s6,True,climate,True,pro_environmental,False,record including climate change and clean energy,,False,False,claude
+dcpd-DCPD-202100909|u0|s3,True,climate;land_nature;environmental_justice,False,pro_environmental,False,forests and carbon sinks for climate goals with Indigenous partnership,,False,False,claude
+dcpd-DCPD-201500549|u0|s8,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500617|u3|s34,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600141|u0|s1,False,,False,none,False,,,False,False,claude
+fool_transcripts|361|t16|s31,False,,True,neutral,False,offshore rig contracts and dayrates,,False,False,claude
+dcpd-DCPD-201800317|s0,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500121|s11,True,regulation_compliance,True,anti_environmental,False,revoking the order on environmental quality for energy-dominance permitting,,False,True,claude
+dcpd-DCPD-201900063|u8|s35,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202300784|u1|s21,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500151|s21,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202100954|u0|s6,True,land_nature;climate;environmental_justice,True,pro_environmental,False,revoking Keystone XL permit and protecting tribal lands; tribal knowledge for climate,,False,False,claude
+dcpd-DCPD-202600280|u51|s81,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600778|u3|s5,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201500881|u0|s1,False,,False,none,False,,,False,False,claude
+sp500_call_turns|SWK|2013|3.0|t5|s10,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201900507|u0|s5,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500179|s4,True,water;land_nature,False,non_environmental_framing,True,reviewing California water and land policies for reliable supply and disaster prevention,,True,False,claude
+dcpd-DCPD-202300682|u4|s24,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202400031|u3|s31,False,,False,none,False,,,False,False,claude
+sp500_call_turns|C|2022|1.0|t2|s6,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201400464|s6,True,land_nature;water,False,pro_environmental,False,task force against illegal fishing and seafood fraud,,False,False,claude
+dcpd-DCPD-201500089|u4|s13,False,,False,none,False,,,False,False,claude
+sp500_call_turns|MCD|2019|2.0|t4|s12,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202200031|u0|s20,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600656|s1,False,,False,none,False,,,False,False,claude
+sp500_transcripts|SMCI|2015.0|4.0|2015-10-23|t0.3|s8,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201300641|s1,False,,False,none,False,,,False,False,claude
+sp500_call_turns|EPAM|2022|2.0|t2|s8,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500140|s2,True,climate,True,anti_environmental,False,eliminating coercive climate policies blamed for food and fuel costs,,False,False,claude
+sp500_call_turns|PNC|2025|1.0|t2|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202100016|s9,False,,True,neutral,False,domestic nuclear fuel supply for advanced reactors,,False,False,claude
+dcpd-DCPD-202400238|u14|s21,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201800436|s1,True,water;land_nature,False,neutral,False,"ocean policy coordination for economic, security and environmental benefits",,False,False,claude
+sp500_call_turns|NTAP|2018|2.0|t5|s9,False,,False,none,False,,,False,False,claude
+sp500_call_turns|NVDA|2016|3.0|t28|s33,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500054|s13,True,land_nature,False,pro_environmental,False,monument protecting desert habitat and rare species,,False,False,claude
+sp500_call_turns|EMR|2020|1.0|t65|s76,False,,False,none,False,,,False,False,claude
+sp500_call_turns|IRM|2022|1.0|t2|s3,True,waste_toxics_cleanup,False,pro_environmental,False,IT asset recycling for a circular economy,,False,False,claude
+sp500_call_turns|CME|2021|2.0|t27|s27,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500336|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202200770|u2|s2,True,climate,False,pro_environmental,False,the survival of the planet on the ballot,,False,False,claude
+dcpd-DCPD-201300185|s6,False,,False,none,False,,,False,False,claude
+sp500_call_turns|IPGP|2022|3.0|t2|s1,True,climate,True,neutral,False,"laser sales growing with e-mobility, sustainability and renewable energy trends",,False,False,claude
+dcpd-DCPD-202000212|s3,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202200146|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201800547|u4|s34,False,,False,none,False,,,False,False,claude
+sp500_call_turns|FE|2024|4.0|t27|s36,False,,True,neutral,False,utility rate case adjudication,,True,False,claude
+fool_transcripts|361|t33|s46,False,,True,neutral,False,offshore drilling rig blowout-preventer repair,,False,False,claude
+dcpd-DCPD-201500297|u0|s4,False,,False,none,False,,,False,False,claude
+sp500_call_turns|CARR|2025|1.0|t29|s34,True,climate,True,pro_environmental,False,heat pump demand with Europe's move to electrification,,False,False,claude
+dcpd-DCPD-201600049|s0,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202400429|s3,True,land_nature,False,pro_environmental,False,managing Antarctic activity for protection and conservation,,False,False,claude
+fool_transcripts|5243|t57|s56,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201800780|s2,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201800423|u89|s110,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202100151|u0|s3,False,,False,none,False,,,False,False,claude
+sp500_call_turns|MTCH|2023|1.0|t53|s64,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201700027|s4,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600421|s4,False,,False,none,False,,,False,False,claude
+sp500_call_turns|MTB|2024|2.0|t24|s32,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202100361|s7,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201500894|u0|s3,True,regulation_compliance,False,pro_environmental,False,budget deal without riders weakening rules on big polluters,,False,False,claude
+dcpd-DCPD-201900794|u0|s12,False,,False,none,False,,,False,False,claude
+sp500_call_turns|VLO|2018|2.0|t11|s12,False,,True,neutral,True,gasoline and crude supply outlook after hurricane disruptions,,True,False,claude
+dcpd-DCPD-201300518|u0|s4,False,,False,none,False,,,False,False,claude
+sp500_call_turns|PAYC|2021|2.0|t2|s4,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500563|u18|s23,True,land_nature,True,non_environmental_framing,False,abundant US energy and the reopening of ANWR,,False,False,claude
+dcpd-DCPD-202300520|s2,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500231|u1|s6,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202400801|u2|s21,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202200818|u1|s10,True,water;waste_toxics_cleanup,False,pro_environmental,False,infrastructure law replacing lead pipes in schools and daycares,,False,False,claude
+fool_transcripts|820|t2|s2,False,,False,none,False,,,False,False,claude
+sp500_call_turns|OXY|2015|2.0|t76|s81,False,,True,neutral,False,Permian well spacing and inventory,,False,False,claude
+dcpd-DCPD-202600410|u1|s50,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202400403|u2|s4,False,,False,none,False,,,False,False,claude
+sp500_call_turns|LHX|2020|1.0|t2|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201700264|s0,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500810|s10,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202100016|s7,False,,True,neutral,False,requirements for nuclear energy systems in space missions,,False,False,claude
+dcpd-DCPD-201300031|u3|s6,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600836|s4,True,climate;land_nature;water,False,pro_environmental,False,task force for a Northern Bering Sea climate resilience area,,True,False,claude
+dcpd-DCPD-201800436|s7,False,,False,none,False,,,False,False,claude
+sp500_call_turns|EIX|2018|2.0|t59|s65,False,,True,neutral,True,utility's incremental wildfire-related costs,,True,False,claude
+dcpd-DCPD-201300402|s0,True,climate,True,pro_environmental,False,modernizing the grid for clean renewable energy,,False,False,claude
+sp500_call_turns|HAL|2015|4.0|t62|s64,False,,True,neutral,False,drilling and completion efficiencies and pricing,,True,False,claude
+dcpd-DCPD-202500348|u28|s34,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201900834|u4|s7,False,,True,neutral,False,keeping Syrian oil after withdrawal,,False,False,claude
+dcpd-DCPD-201300281|u0|s11,True,climate;water,True,pro_environmental,False,student science projects on sustainable biofuels and water purification,,False,False,claude
+sp500_call_turns|LMT|2022|1.0|t44|s49,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201300402|s9,False,,True,neutral,False,assessments of Western energy corridors,,False,False,claude
+dcpd-DCPD-201400439|u0|s16,False,,False,none,False,,,False,False,claude
+sp500_call_turns|FDX|2014|4.0|t16|s19,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600387|s13,False,,False,none,False,,,False,False,claude
+sp500_call_turns|VMC|2019|1.0|t111|s107,False,,False,none,False,,,False,False,claude
+fool_transcripts|5155|t17|s40,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201800757|s0,False,,True,neutral,False,determination of sufficient petroleum supply for sanctions,,False,False,claude
+sp500_call_turns|EXC|2015|4.0|t54|s57,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600495|s1,False,,False,none,False,,,False,False,claude
+sp500_call_turns|FE|2016|2.0|t102|s98,False,,True,neutral,False,"utility new capacity: wind, combined cycle or an existing coal unit",,False,False,claude
+dcpd-DCPD-202300917|u0|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600781|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201800244|u6|s12,True,air;water;regulation_compliance,False,non_environmental_framing,False,cutting approval times while claiming environmental safeguards,,False,False,claude
+dcpd-DCPD-201800146|u0|s4,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202200027|u0|s5,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201500839|u2|s11,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600387|s8,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500179|s6,True,waste_toxics_cleanup,False,neutral,True,expediting removal of contaminated wildfire debris,,False,False,claude
+sp500_call_turns|KDP|2020|1.0|t4|s17,False,,False,none,False,,,False,False,claude
+sp500_call_turns|RSG|2018|4.0|t42|s46,True,waste_toxics_cleanup,False,neutral,False,recycling handled ethically after export changes,,False,False,claude
+dcpd-DCPD-202400191|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600746|u17|s27,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000602|s0,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201400506|u4|s9,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201900629|s0,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000275|u53|s87,False,,False,none,False,,,False,False,claude
+fool_transcripts|5010|t30|s35,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000364|u1|s8,False,,True,neutral,False,refilling the strategic petroleum reserve at low prices,,False,False,claude
+sp500_call_turns|PLD|2020|1.0|t3|s7,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201800490|u15|s22,False,,False,none,False,,,False,False,claude
+sp500_call_turns|RSG|2018|4.0|t24|s28,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202300505|u0|s8,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202100025|s21,False,,False,none,False,,,False,False,claude
+sp500_call_turns|PLD|2025|1.0|t2|s7,False,,False,none,False,,,False,False,claude
+sp500_call_turns|OXY|2017|3.0|t4|s2,False,,True,neutral,False,Permian well results and a CO2 flood unit,,False,False,claude
+dcpd-DCPD-201400464|s1,True,land_nature,False,pro_environmental,False,sustainable fishing and combating illegal fishing,,False,False,claude
+dcpd-DCPD-202500296|u0|s3,False,,False,none,False,,,False,False,claude
+sp500_call_turns|ADM|2024|2.0|t3|s9,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500896|s6,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202301087|s10,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201400476|s0,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500829|s4,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202400571|u25|s38,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600836|s6,True,climate;land_nature;environmental_justice,False,pro_environmental,False,Bering Sea climate resilience task force consulting tribes,,True,False,claude
+dcpd-DCPD-201600015|u42|s71,True,waste_toxics_cleanup;water,False,pro_environmental,False,local action to clean up sites and keep water clean,,False,False,claude
+sp500_call_turns|EMR|2025|2.0|t31|s36,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201700695|u0|s8,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000577|u1|s38,True,climate,True,anti_environmental,False,opponents would ban fracking and rejoin the 'disastrous' Paris accord,,False,False,claude
+sp500_call_turns|NRG|2019|1.0|t2|s3,False,,True,neutral,False,Texas reserve margins and wind and solar build-out,,False,False,claude
+sp500_call_turns|ILMN|2023|4.0|t53|s52,False,,False,none,False,,,False,False,claude
+sp500_call_turns|DRI|2018|4.0|t109|s103,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000583|s15,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000156|s0,False,,False,none,False,,,False,False,claude
+sp500_call_turns|NSC|2015|1.0|t79|s81,False,,True,neutral,False,railroad coal volumes and gas substitution at power plants,,True,False,claude
+sp500_call_turns|DLTR|2018|4.0|t4|s27,False,,False,none,False,,,False,False,claude
+sp500_call_turns|MCK|2025|3.0|t2|s8,False,,False,none,False,,,False,False,claude
+sp500_call_turns|BK|2017|4.0|t2|s5,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500816|s8,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202501109|u9|s12,False,,True,neutral,False,ambassador to increase American energy exports,,False,False,claude
+dcpd-DCPD-201800547|u0|s0,False,,False,none,False,,,False,False,claude
+sp500_call_turns|CPAY|2024|4.0|t2|s4,False,,False,none,False,,,False,False,claude
+sp500_call_turns|ROK|2020|2.0|t66|s74,False,,False,none,False,,,False,False,claude
+sp500_call_turns|DE|2019|3.0|t31|s36,False,,False,none,False,,,False,False,claude
+sp500_call_turns|APO|2019|4.0|t61|s62,False,,False,none,False,,,False,False,claude
+sp500_call_turns|RL|2023|1.0|t13|s29,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202100037|s7,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600874|s0,True,land_nature;environmental_justice,False,pro_environmental,False,designating desert monuments with tribal co-management,,False,False,claude
+dcpd-DCPD-202500353|u0|s44,False,,True,neutral,False,Iranian oil sales after sanctions eased,,False,False,claude
+sp500_call_turns|SWK|2025|1.0|t2|s3,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201800661|u1|s2,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600752|s12,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202100022|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202200797|u0|s10,False,,False,none,False,,,False,False,claude
+sp500_call_turns|UBER|2024|2.0|t14|s17,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201700418|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202300479|s0,False,,False,none,False,,,False,False,claude
+fool_transcripts|3827|t1|s11,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500177|u141|s166,False,,False,none,True,,,True,False,claude
+dcpd-DCPD-202600410|u15|s74,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600441|s1,False,,False,none,False,,,False,False,claude
+sp500_call_turns|RSG|2018|4.0|t28|s32,False,,False,none,False,,,False,False,claude
+fool_transcripts|5818|t79|s77,False,,False,none,False,,,False,False,claude
+fool_transcripts|7033|t1|s10,False,,True,neutral,False,energy costs in focus for a data-center landlord during a Middle East conflict,,False,False,claude
+sp500_call_turns|CAG|2020|1.0|t3|s15,False,,False,none,False,,,False,False,claude
+sp500_call_turns|XEC|2016|1.0|t4|s14,False,,True,neutral,False,lower operating costs freeing capital for drilling,,False,False,claude
+dcpd-DCPD-202600548|s3,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000424|s10,True,land_nature;regulation_compliance,False,non_environmental_framing,False,using emergency Endangered Species Act consultations for economic recovery,,True,False,claude
+dcpd-DCPD-202200615|s2,False,,True,neutral,False,legislation to cut utility bills among household costs,,True,False,claude
+dcpd-DCPD-202100095|s13,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000339|u33|s41,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500668|s5,False,,False,none,False,,,False,False,claude
+sp500_call_turns|MDLZ|2015|1.0|t88|s86,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202400358|s35,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500865|u31|s51,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600578|s3,True,land_nature,False,anti_environmental,False,loosening rules for lethal removal of protected wolves,,False,False,claude
+sp500_call_turns|KMX|2025|4.0|t3|s5,False,,False,none,False,,,False,False,claude
+sp500_call_turns|TSCO|2015|1.0|t28|s29,False,,True,neutral,False,lower fuel prices offsetting transport costs,,False,False,claude
+dcpd-DCPD-202200399|s1,False,,False,none,False,,,False,False,claude
+fool_transcripts|3442|t16|s24,False,,False,none,False,,data-center power capacity (megawatts energizing) as a business measure: energy or not?,False,False,claude
+dcpd-DCPD-202201003|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202501129|u0|s28,False,,False,none,False,,,False,False,claude

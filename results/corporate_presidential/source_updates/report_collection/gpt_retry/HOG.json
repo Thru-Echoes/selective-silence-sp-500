@@ -1,0 +1,29 @@
+{
+ "company_id": "HOG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.harley-davidson.com/governance/sustainability/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "http://www.harley-davidson.com/content/dam/h-d/images/company/sustainability/2015_Sustainability_Report.pdf",
+    "title": "2015 Sustainability Report — historical company URL; current availability could not be verified. ([files.worldwildlife.org](https://files.worldwildlife.org/wwfcmsprod/files/Publication/file/9458htftwl_Power_Forward_3.0___April_2017___Digital_Second_Final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://s201.q4cdn.com/697889289/files/doc_downloads/sustainability/2019/2019_Sustainability-Report2.pdf",
+    "title": "2019 Harley-Davidson Sustainability Report. ([s201.q4cdn.com](https://s201.q4cdn.com/697889289/files/doc_downloads/sustainability/2019/2019_Sustainability-Report2.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46747,
+  "output_tokens": 1527,
+  "web_search_calls": 7
+ },
+ "seconds": 39.7,
+ "error": "",
+ "at": "2026-11-19T10:13:42+00:00"
+}

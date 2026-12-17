@@ -1,0 +1,65 @@
+{
+ "company_id": "OXY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.oxy.com/news/publications/",
+   "https://www.oxy.com/news/publications/publications-archive/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.oxy.com/siteassets/documents/publications/2026-sustainability-report-web.pdf",
+    "title": "2026 Sustainability Report ([oxy.com](https://www.oxy.com/news/publications/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.oxy.com/siteassets/documents/publications/2025-sustainability-report-web.pdf",
+    "title": "2025 Sustainability Report ([oxy.com](https://www.oxy.com/siteassets/documents/publications/2025-sustainability-report-web.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.oxy.com/siteassets/documents/publications/2024-sustainability-report-web.pdf",
+    "title": "2024 Sustainability Report ([oxy.com](https://www.oxy.com/siteassets/documents/publications/2024-sustainability-report-web.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.oxy.com/siteassets/documents/publications/2023-sustainability-report-web.pdf",
+    "title": "Advancing Our Shared Future: Oxy 2023 Sustainability Report ([oxy.com](https://www.oxy.com/siteassets/documents/publications/2023-sustainability-report-web.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.oxy.com/siteassets/documents/publications/oxy-climate-report-2022.pdf",
+    "title": "Climate Report 2022: Building to Net Zero ([oxy.com](https://www.oxy.com/siteassets/documents/publications/oxy-climate-report-2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.oxy.com/siteassets/documents/publications/2021-sustainability-report-web.pdf",
+    "title": "Contributing to Society: Oxy 2021 Sustainability Report ([oxy.com](https://www.oxy.com/siteassets/documents/publications/2021-sustainability-report-web.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.oxy.com/siteassets/documents/publications/oxy-climate-report-2020.pdf",
+    "title": "Climate Report 2020 ([oxy.com](https://www.oxy.com/siteassets/documents/publications/oxy-climate-report-2020.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.oxy.com/siteassets/documents/publications/oxy-climate-report-2019.pdf",
+    "title": "Climate Report 2019 ([oxy.com](https://www.oxy.com/siteassets/documents/publications/oxy-climate-report-2019.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.oxy.com/siteassets/documents/publications/oxy-climate-report-2018.pdf",
+    "title": "Climate-Related Risks and Opportunities: Positioning for a Lower-Carbon Economy, 2018 ([oxy.com](https://www.oxy.com/siteassets/documents/publications/oxy-climate-report-2018.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 69331,
+  "output_tokens": 2076,
+  "web_search_calls": 9
+ },
+ "seconds": 45.0,
+ "error": "",
+ "at": "2026-11-19T06:11:36+00:00"
+}

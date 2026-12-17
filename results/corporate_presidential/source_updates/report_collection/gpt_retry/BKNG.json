@@ -1,0 +1,18 @@
+{
+ "company_id": "BKNG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.bookingholdings.com/sustainability/our-progress/"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 24771,
+  "output_tokens": 616,
+  "web_search_calls": 3
+ },
+ "seconds": 19.3,
+ "error": "",
+ "at": "2026-11-19T10:19:56+00:00"
+}

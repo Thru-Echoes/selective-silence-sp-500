@@ -1,0 +1,16 @@
+{
+ "company_id": "GME",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 38294,
+  "output_tokens": 962,
+  "web_search_calls": 4
+ },
+ "seconds": 27.5,
+ "error": "",
+ "at": "2026-11-19T05:59:14+00:00"
+}

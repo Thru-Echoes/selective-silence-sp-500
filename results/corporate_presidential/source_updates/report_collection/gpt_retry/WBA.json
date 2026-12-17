@@ -1,0 +1,35 @@
+{
+ "company_id": "WBA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://archives.walgreensbootsalliance.com/TreeBrowse.aspx?field=RefNo&key=WBA%2F10%2F1&src=CalmView.Catalog",
+   "https://corporate.walgreens.com/impact/impact-library/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.walgreensbootsalliance.com/sites/www/files/asset/Walgreens-Boots-Alliance-2021-ESG-Report_2.pdf",
+    "title": "Environmental, Social and Governance Report 2021 ([walgreensbootsalliance.com](https://www.walgreensbootsalliance.com/sites/www/files/asset/Walgreens-Boots-Alliance-2021-ESG-Report_2.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.walgreensbootsalliance.com/sites/www/files/2024-04/2022%20ESG%20Report.pdf",
+    "title": "Environmental, Social and Governance Report 2022 ([walgreensbootsalliance.com](https://www.walgreensbootsalliance.com/sites/www/files/2024-04/2022%20ESG%20Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.walgreensbootsalliance.com/sites/www/files/asset/2023-esg-report.pdf",
+    "title": "Environmental, Social and Governance Report 2023 ([walgreensbootsalliance.com](https://www.walgreensbootsalliance.com/sites/www/files/asset/2023-esg-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 88120,
+  "output_tokens": 2474,
+  "web_search_calls": 14
+ },
+ "seconds": 65.7,
+ "error": "",
+ "at": "2026-11-19T10:21:30+00:00"
+}

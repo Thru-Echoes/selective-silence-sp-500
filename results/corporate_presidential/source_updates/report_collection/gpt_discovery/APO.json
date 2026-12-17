@@ -1,0 +1,49 @@
+{
+ "company_id": "APO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.apollo.com/impact/transparency-reporting"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.apollo.com/content/dam/apolloaem/documents/impact/apollo-2025-sustainability-report-june-2026.pdf",
+    "title": "Sustainability Report, Volume 17: Driving a More Sustainable Future ([apollo.com](https://www.apollo.com/content/dam/apolloaem/documents/impact/apollo-2025-sustainability-report-june-2026.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.apollo.com/content/dam/apolloaem/documents/impact/apollo-2024-sustainability-report-june-2025.pdf",
+    "title": "Sustainability Report, Volume 16 ([apollo.com](https://www.apollo.com/content/dam/apolloaem/documents/impact/apollo-2024-sustainability-report-june-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.apollo.com/content/dam/apolloaem/documents/insights/apollo-2023-sustainability-report-june-2024.pdf",
+    "title": "Sustainability Report, Volume 15: Driving a More Sustainable Future ([apollo.com](https://www.apollo.com/content/dam/apolloaem/documents/insights/apollo-2023-sustainability-report-june-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.apollo.com/content/dam/apolloaem/documents/insights/apollo-2022-sustainability-report-June-19-2023.pdf",
+    "title": "Sustainability Report, Volume 14: Investing in Tomorrow, Today ([apollo.com](https://www.apollo.com/content/dam/apolloaem/documents/insights/apollo-2022-sustainability-report-June-19-2023.pdf?source=redirect&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.apollo.com/content/dam/apolloaem/documents/impact/apollo-2021-esg-report.pdf",
+    "title": "ESG Annual Report, Volume 13: Driving a More Sustainable Future ([apollo.com](https://www.apollo.com/content/dam/apolloaem/documents/impact/apollo-2021-esg-report.pdf?source=redirect&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.apollo.com/content/dam/apolloaem/documents/insights/apollo-esg-report-volume-12.pdf",
+    "title": "ESG Report, Volume 12: The Apollo ESG Effect ([apollo.com](https://www.apollo.com/content/dam/apolloaem/documents/insights/apollo-esg-report-volume-12.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46379,
+  "output_tokens": 1704,
+  "web_search_calls": 5
+ },
+ "seconds": 32.9,
+ "error": "",
+ "at": "2026-11-19T07:22:57+00:00"
+}

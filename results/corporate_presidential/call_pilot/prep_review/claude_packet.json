@@ -1,0 +1,12 @@
+{
+  "files": {
+    "BRIEF.md": "b20507ef0b065785acdb79f09783fe5ddddf0d7091d7a54c08f938d5ecedd905",
+    "INSTRUCTIONS.md": "9701c5dc24568434ae3dc9b69339090a5722d0b2707b10d8dfeda12a68897f11",
+    "excerpts.jsonl": "4a103b8373ac66a63a95d2d4e716791f7fec3c0801de765f9d1b826522e2bb57",
+    "profile.json": "4591c5b7e5471788a04df44572d87f75769d206bc5b1315d38f2c923e36697f5",
+    "repeated_runs.json": "9aa8d4234f6039e87c06e80487722a1a991fcfb89b6b70cf4484f7182c6d89c6",
+    "sample.jsonl": "ff13a0b2e7d873a9bcc236c6fbc7799e78cb985beb09761b254be90ed81e9cb5",
+    "schema.json": "6bfcebab828ec3df3f84496533c2d20e636d8a3817e6daec1de6dff6d5047079"
+  },
+  "folder": "developer:reap-blind-c4-prep-review"
+}

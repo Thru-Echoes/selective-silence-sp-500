@@ -1,0 +1,65 @@
+{
+ "company_id": "FTV",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://fortive.com/sustainability",
+   "https://fortive.com/archived-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://fortive.com/sites/default/files/2026-04/2025-Fortive-Sustainability-Report.pdf",
+    "title": "2025 Sustainability Report — newest available ([fortive.com](https://fortive.com/sustainability))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://fortive.com/sites/default/files/2025-04/2024-Fortive-Sustainability-Report.pdf",
+    "title": "2024 Sustainability Report ([fortive.com](https://fortive.com/archived-reports))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://fortive.com/sites/default/files/2024-04/2023-Fortive-Sustainability-Report.pdf",
+    "title": "2023 Annual Sustainability Report ([fortive.com](https://fortive.com/archived-reports))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://fortive.com/sites/default/files/files/2022-Fortive-Sustainability-Report_Updated.pdf",
+    "title": "Annual Sustainability Report, 2022 Reporting Year ([fortive.com](https://fortive.com/sites/default/files/files/2022-Fortive-Sustainability-Report_Updated.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://fortive.com/sites/default/files/files/Fortive_2022_SustainabilityReport_withDigitalAccessibility.pdf",
+    "title": "2022 Sustainability Report with GRI, SASB, and TCFD Indices ([fortive.com](https://fortive.com/archived-reports))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://dam-assets.fluke.com/s3fs-public/Fortive_2021_Sustainability_Report.pdf",
+    "title": "2021 Sustainability Report and GRI Index — Fortive's linked PDF returned HTTP 403 during automated access ([fortive.com](https://fortive.com/archived-reports))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://fortive.com/sites/default/files/files/55819-199_Fortive_SustainabilityReport_AW3_ONLINE.pdf",
+    "title": "2020 Corporate Responsibility Report ([fortive.com](https://fortive.com/sites/default/files/files/55819-199_Fortive_SustainabilityReport_AW3_ONLINE.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://fortive.com/sites/default/files/files/Fortive_CSR_Report_2019.pdf",
+    "title": "2019 Corporate Responsibility Report ([fortive.com](https://fortive.com/archived-reports))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://fortive.com/sites/default/files/files/Fortive_CSR_Report_2018.PDF",
+    "title": "2018 Corporate Responsibility Report — Fortive's first report; no reports for 2015 or 2016 were found ([fortive.com](https://fortive.com/sites/default/files/files/Fortive_CSR_Report_2018.PDF))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 43700,
+  "output_tokens": 1677,
+  "web_search_calls": 8
+ },
+ "seconds": 34.3,
+ "error": "",
+ "at": "2026-11-19T06:46:52+00:00"
+}

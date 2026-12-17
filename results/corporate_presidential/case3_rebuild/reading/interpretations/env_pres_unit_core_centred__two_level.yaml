@@ -1,0 +1,176 @@
+# Reader's interpretation of the core environmental-unit map at the two-level cut.
+# EXPLORATORY: one reader's judgment, not a validation. No passage text; quotes of at most 8 words.
+# Joined with the map's committed metrics by scripts/get_case3_cluster_reading.py.
+map: env_pres_unit_core_centred
+cut: two_level
+reader: Claude (AI model), reading inline; not yet checked by a person
+read_on: "2026-11-23"
+coverage: all_clusters
+coverage_note: null
+draw:
+  presidential_per_cluster: 10
+  presidential_rule: one passage per document, at most 3 per presidential term, drawn at random
+  company_per_source: {calls_prepared: 3, calls_answers: 3, calls_questions: 2, reports: 4}
+  trim_words_presidential: 170
+  trim_words_company: 130
+  seed: 7
+  passages_read_approx: 400
+  text_read: the environmental-unit text the map was built from (company text equals unit text for every passage drawn)
+  pack_kept_local: true
+  regenerable_from_committed_code: false
+clusters:
+  - cluster: 0
+    presidential_content: "Clean energy as investment and jobs: the climate law, clean-energy tax credits, biofuels, a recycling plant. Almost all Biden."
+    company_content: Capital plans for clean energy, demand for renewables, efficiency retrofits, renewable fuels.
+    fit: topic
+    fit_basis: subject
+  - cluster: 1
+    presidential_content: "Mostly written: grid modernisation, drinking water, offshore drilling, drought, a veto of a power-plant rule, a river-basin memorandum."
+    company_content: Utility grid plans and CO2 goals; circular-economy and waste passages.
+    fit: partial
+    fit_basis: mixed
+    fit_note: Grid and CO2 passages fit; circular-economy and waste passages share no visible subject.
+  - cluster: 2
+    presidential_content: "Vehicles and transport emissions: EV targets and chargers, truck fuel economy, Trump on car standards."
+    company_content: Fuel efficiency, EV investment, EV charging, fleet emissions.
+    fit: topic
+    fit_basis: subject
+  - cluster: 3
+    presidential_content: "Climate as a political fight: Biden and Obama on denial, Trump calling it a con, an order against ESG proxy advisers."
+    stance_note: Denial and the rebuttal of denial share the cluster.
+    company_content: ESG products and data from asset managers, and analysts' questions about ESG.
+    fit: partial
+    fit_basis: subject
+    fit_note: "Regraded from poor on a second reading: the presidential side includes ESG policy (the order on ESG proxy advisers, and a Biden veto message on ESG in retirement plans), so company passages on ESG in investing share that subject. None matches the denial speech."
+  - cluster: 4
+    presidential_content: "Pollution and environmental rules: clean air and water, power-plant carbon limits, NEPA, the Clean Water Act rollback."
+    company_content: Emissions controls and rule compliance, packaging-waste rules, compliance programmes.
+    fit: topic
+    fit_basis: subject
+  - cluster: 5
+    presidential_content: Water, drought, forests and wildfire, much of it Trump on California water.
+    company_content: Water treatment, water infrastructure, drought effects on hydropower, water risk in supply chains.
+    fit: topic
+    fit_basis: subject
+  - cluster: 6
+    presidential_content: "Vehicle mandates and the Paris accord: Trump against, Biden for."
+    stance_note: For and against vehicle mandates and the Paris accord share the cluster.
+    company_content: EV transition and fleet emissions; waste-hauling volumes and copper demand.
+    fit: partial
+    fit_basis: mixed
+    fit_note: EV and fleet passages fit; waste-hauling and copper-demand passages do not.
+  - cluster: 7
+    presidential_content: "Wind power and the Green New Deal: Trump against windmills and environmentalists, Biden for offshore wind."
+    stance_note: For and against wind power share the cluster.
+    company_content: Recycling, waste diversion, packaging; nothing on wind.
+    fit: poor
+    fit_basis: none_visible
+  - cluster: 8
+    presidential_content: "Global climate and the clean-energy transition: diplomacy, Paris, growth of solar and wind, jobs (Obama and Biden)."
+    company_content: Sustainability strategy, renewables, decarbonisation, climate risk, methane, scenario analysis.
+    fit: topic
+    fit_basis: subject_broad
+    fit_note: Topic only at the broad level of climate and the energy transition.
+  - cluster: 9
+    presidential_content: Monument proclamations describing landscapes, species and archaeology.
+    company_content: Report passages on land and wildlife stewardship; a few call passages placed loosely.
+    fit: partial
+    fit_basis: mixed
+    fit_note: Stewardship reports fit; the call passages share no visible subject. The cluster partly follows document form.
+  - cluster: 10
+    presidential_content: Conservation of national lands and parks in speech, from all four terms.
+    company_content: Site biodiversity, consultation on subsistence areas, and others with no visible subject.
+    fit: partial
+    fit_basis: mixed
+    fit_note: Biodiversity and subsistence-area passages fit; others share no visible subject (for example, a nuclear plant whose name contains a landscape word).
+  - cluster: 11
+    presidential_content: "Forests, trees and stewardship: deforestation, the Trillion Trees initiative, Earth Day, food waste."
+    company_content: Tree-planting pledges; circular-economy report passages.
+    fit: partial
+    fit_basis: mixed
+    fit_note: Tree-planting pledges fit closely; circular-economy passages do not.
+  - cluster: 12
+    presidential_content: "Written agency task lists (shall provisions) on climate, pollinators, wildfire, oceans."
+    company_content: Sustainable-finance methods, climate-target and TCFD statements, green bonds.
+    fit: partial
+    fit_basis: register
+    fit_note: Company passages match on procedural register more than subject. The cluster follows document form.
+  - cluster: 13
+    presidential_content: "Regulatory orders: EPA rules, Clean Water Act section 401, WOTUS, the Endangered Species Act, illegal fishing."
+    company_content: Calls on EPA rules, PFAS, FERC and coal-ash recovery; reports less close.
+    fit: topic
+    fit_basis: subject
+    fit_note: Call passages fit closely; report passages less so.
+  - cluster: 14
+    presidential_content: "Environmental governance: environmental-justice councils, federal emissions targets, permitting reform, deregulation."
+    company_content: Sustainability governance in reports (committees, policies, task forces); utility regulatory filings.
+    fit: topic
+    fit_basis: subject
+    fit_note: Shared subject is governance, not environmental justice.
+  - cluster: 15
+    presidential_content: Marine monument proclamations; Trump reopening commercial fishing.
+    company_content: Few placed; fishery sourcing, the rest loose.
+    fit: poor
+    fit_basis: none_visible
+    fit_note: Fishery-sourcing passages fit; the rest share no visible subject. The cluster partly follows document form.
+  - cluster: 16
+    presidential_content: "Monument management provisions (the Secretary shall manage)."
+    company_content: Compliance and permitting with agencies, land stewardship, tailings governance.
+    fit: partial
+    fit_basis: register
+    fit_note: Matches on procedural register. The cluster follows document form.
+  - cluster: 17
+    presidential_content: "Drinking water and toxics: lead pipes, Flint, PFAS, toxic chemicals."
+    company_content: Lead service lines, PFAS, water treatment and air filtration; some recycling passages.
+    fit: topic
+    fit_basis: subject
+    fit_note: Recycling passages do not fit.
+  - cluster: 18
+    presidential_content: Extreme weather, wildfire, drought and resilience.
+    company_content: Utility wildfire safety, storm resilience, TCFD physical-risk passages.
+    fit: topic
+    fit_basis: subject
+  - cluster: 19
+    presidential_content: "Toxic exposure: burn pits, veterans' cancers, chemical-safety law."
+    company_content: PFAS and asbestos liability; passages about hiring veterans or military-friendly awards.
+    fit: partial
+    fit_basis: mixed
+    fit_note: PFAS and asbestos passages fit; veteran-hiring passages share no environmental subject.
+    untested_hypotheses:
+      - Mention of veterans may weigh on the encoder's whole-passage vector. Not tested; placement uses no keywords.
+  - cluster: 20
+    presidential_content: Wildlife trade and fisheries conventions (CITES, Pelly certifications); Trump on fisheries rules.
+    company_content: Supply-chain sourcing standards (palm oil, restricted chemicals).
+    fit: poor
+    fit_basis: none_visible
+findings:
+  - kind: observation
+    statement: "Clusters follow subject, not stance: opposite positions share clusters. A company passage in a Trump-heavy cluster shares a subject he speaks about, which says nothing about agreeing with him."
+    clusters: [3, 6, 7]
+  - kind: observation
+    statement: "Presidents differ by which subjects they talk about. Trump's environmental speech centres on clean air and water, California water, rules and permits, vehicle mandates and wind; Obama's and Biden's on climate, the energy transition, clean-energy investment and resilience."
+    clusters: []
+  - kind: observation
+    statement: Most placed company passages share a broad subject with their cluster. A clear mismatch appears in three clusters, which take a small share of placed passages.
+    clusters: [7, 15, 20]
+  - kind: observation
+    statement: "Written clusters partly follow document form: agency task lists, monument management provisions and landscape descriptions group by the shape of the text. Report passages placed there match on procedural or governance register rather than subject."
+    clusters: [9, 12, 15, 16]
+  - kind: observation
+    statement: "Cluster 8 is broad: graded topic only at the level of climate and the energy transition, and it takes the largest share of placed company passages."
+    clusters: [8]
+  - kind: hypothesis
+    statement: "Where a company passage's only visible overlap with its cluster is a term (veterans), that term may weigh on the encoder. Untested; a test would mask the term, re-embed, re-place and see whether the passage moves."
+    clusters: [19]
+  - kind: limitation
+    statement: "A poor or partial grade says no shared subject is visible to a reader; it does not explain why a passage landed there. Placement uses whole-passage e5-large-v2 vectors and a nearest-neighbour vote, with no keywords; cluster words are descriptive only."
+    clusters: []
+  - kind: limitation
+    statement: Samples per cluster are small (at most 10 presidential and 12 company passages), so grades are rough, and the reading pack cannot be rebuilt from committed code.
+    clusters: []
+  - kind: open_decision
+    statement: Whether to split cluster 8 for a finer reading of company climate and transition language. Splitting would be a step beyond REAP's rule and is a choice for the researcher.
+    clusters: [8]
+  - kind: open_decision
+    statement: Which map and cut the chapter uses. The reader's recommendation is this map at this cut, with the all-units map as a robustness check; the HDBSCAN and single k-means cuts have not yet been read.
+    clusters: []

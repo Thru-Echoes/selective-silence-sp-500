@@ -1,0 +1,44 @@
+{
+ "company_id": "POOL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.poolcorp.com/responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://downloads.ctfassets.net/4khkh4jw49r9/1mPOBmsSsnpNZM89gQy8rP/aba28c2d7127274c175e4a9e4e224337/pool-corporation-esg-report_2025_ada.pdf",
+    "title": "2025 Corporate Responsibility Report — newest available ([poolcorp.com](https://www.poolcorp.com/responsibility))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.poolcorp.com/pdf/450402_1_1_scp-pool-corporation-esg-report_2024_ada.pdf",
+    "title": "2024 Corporate Responsibility Report ([poolcorp.com](https://www.poolcorp.com/pdf/450402_1_1_scp-pool-corporation-esg-report_2024_ada.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.poolcorp.com/pdf/esg-report-2023.pdf",
+    "title": "2023 Corporate Responsibility Report ([poolcorp.com](https://www.poolcorp.com/pdf/esg-report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.poolcorp.com/pdf/esg-report-2022Web.pdf",
+    "title": "2022 Corporate Responsibility Report ([poolcorp.com](https://www.poolcorp.com/pdf/esg-report-2022Web.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.poolcorp.com/pdf/esg-report-2021Web.pdf",
+    "title": "2021 Corporate Responsibility Report — inaugural report ([ir.poolcorp.com](https://ir.poolcorp.com/pool-corporation-releases-inaugural-corporate-responsibility-report/?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29518,
+  "output_tokens": 965,
+  "web_search_calls": 3
+ },
+ "seconds": 18.2,
+ "error": "",
+ "at": "2026-11-19T07:25:05+00:00"
+}

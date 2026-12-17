@@ -1,0 +1,18 @@
+{
+ "company_id": "SYK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.stryker.com/us/en/about/corporate-responsibility/cr-hub.html"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 37548,
+  "output_tokens": 960,
+  "web_search_calls": 4
+ },
+ "seconds": 30.2,
+ "error": "",
+ "at": "2026-11-19T16:53:41+00:00"
+}

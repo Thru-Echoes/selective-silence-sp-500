@@ -1,0 +1,114 @@
+# Reader's interpretation of the core environmental-unit map at the single k-means cut (REAP's
+# silhouette K). EXPLORATORY: one reader's judgment, not a validation. No passage text; quotes of at
+# most 8 words. Joined with the map's committed metrics by scripts/get_case3_cluster_reading.py.
+map: env_pres_unit_core_centred
+cut: rule_now
+reader: Claude (AI model), reading inline; not yet checked by a person
+read_on: "2026-11-23"
+coverage: all_clusters
+coverage_note: null
+draw:
+  presidential_per_cluster: 6
+  presidential_rule: up to 3 spoken and 3 written map passages per cluster, in the order of a salted hash of the id
+  company_per_source: {calls_prepared: 3, calls_answers: 3, calls_questions: 3, reports: 3}
+  trim_words_presidential: 70
+  trim_words_company: 70
+  seed: null
+  draw_salt: c3-reading-env_pres_unit_core_centred-rule_now
+  drawn_ids: review/env_pres_unit_core_centred/reading_rule_now_ids.csv
+  passages_read_approx: 179
+  text_read: the environmental-unit text the map was built from
+  pack_kept_local: true
+  regenerable_from_committed_code: true
+clusters:
+  - cluster: 0
+    presidential_content: "Biden's clean-energy investment: the climate law's spending, tax credits for heat pumps and solar, factories, EVs; written orders tying climate to industry and AI. Merges two-level clusters 0, 1 and 2."
+    company_content: Renewable power purchases, ESG goals, efficiency and design for lower emissions, decarbonisation as a demand driver, carbon storage and renewable gas capital, fleet electrification, clean-energy RFPs and tax credits.
+    fit: topic
+    fit_basis: subject_broad
+    fit_note: Company passages share clean energy and investment, but the cut no longer separates vehicles from other clean-energy spending.
+  - cluster: 1
+    presidential_content: "Mostly Trump: clean air and water, California water, windmills and the Green New Deal, faster environmental reviews; also an Obama California water statement and a Biden veto message on ESG in retirement plans. Merges two-level clusters 4, 5 and 7."
+    stance_note: Trump's claims on clean air and water and Democratic statements on water and ESG share the cluster.
+    company_content: Hazardous chemicals, wastewater, water conservation and drought, landfill fees and volumes, scrap recovery, an ESG question, nuclear and zero-carbon procurement, grid market design against renewables.
+    fit: partial
+    fit_basis: mixed
+    fit_note: Water and chemicals passages fit the clean-water subject; landfill volumes, scrap and ESG passages share no visible subject.
+  - cluster: 2
+    presidential_content: "Global climate and the transition: Paris and COP meetings, US-China climate cooperation, emissions cuts, a planet for our children (Obama and Biden). Same as two-level cluster 8."
+    company_content: TCFD support, carbon-neutrality goals, transition scenarios, recycling and renewables, ocean monitoring for a climate agenda, small reactors and clean power, emissions management, COP26 as a demand backdrop, hydrogen and carbon capture questions.
+    fit: topic
+    fit_basis: subject_broad
+    fit_note: Topic only at the broad level of climate and the energy transition, as at the two-level cut.
+  - cluster: 3
+    presidential_content: Monument proclamations describing landscapes, species and archaeology. Same as two-level cluster 9.
+    company_content: Bee habitat certification and bat conservation in reports; circular-economy design; call passages on a nuclear plant, wildfire risk, blockchain storage demand and an offshore project.
+    fit: partial
+    fit_basis: mixed
+    fit_note: Habitat and species passages in reports fit; the call passages share no visible subject.
+  - cluster: 4
+    presidential_content: "National lands, forests and conservation from all four terms: Trillion Trees, Everglades restoration, old-growth forests, public-land access, Arbor Day. Merges two-level clusters 10 and 11."
+    company_content: Recycling education and packaging waste, soil-health partnerships with farmers, ESG and sustainability commitments, a green real-estate benchmark, carbon markets, waste elimination, an offshore wind question.
+    fit: partial
+    fit_basis: mixed
+    fit_note: The soil-health and landscape partnership passages fit; most others share no visible subject beyond sustainability in general.
+  - cluster: 5
+    presidential_content: "Written agency task lists (shall provisions): environmental justice officers, pollinator strategy, Justice40; a few spoken passages on the ozone rule and the Clean Power Plan. Merges two-level clusters 12, 13 and 14."
+    company_content: Responsible sourcing and the UN Global Compact, ESG in fixed income, circular economy; call passages on ESG goals and actions, infrastructure incentives, landfill gas, EPA consultation, state clean-energy policy, coal-ash recovery and contracted renewables.
+    fit: partial
+    fit_basis: register
+    fit_note: Rule and regulator passages (EPA, coal ash) fit the regulatory subject; most report passages match on governance and procedural register.
+  - cluster: 6
+    presidential_content: "Monument proclamations and management provisions, including Trump reopening a marine monument to commercial fishing. Merges two-level clusters 15 and 16."
+    company_content: Supply-chain risk management, green roofs and land offsets, environmental management systems; calls on mine approvals with a regulator, resource plans, rig recycling and offshore wind permits.
+    fit: partial
+    fit_basis: register
+    fit_note: Land-offset and permit passages fit loosely; the rest match on management and compliance register. Few company passages are placed here.
+  - cluster: 7
+    presidential_content: "Biden on lead pipes, Great Lakes clean-up and drinking water; Trump second-term memoranda on invasive carp in the Great Lakes. Part of two-level cluster 17."
+    company_content: Lead service lines, water treatment, a water system brought back into compliance, a PFAS settlement question; reports on environmental education, e-waste and nature-related disclosure; recycled rare earths.
+    fit: partial
+    fit_basis: mixed
+    fit_note: Call passages fit drinking water closely; the report passages read share no clear subject, and reports are most of the placed passages.
+  - cluster: 8
+    presidential_content: "Extreme weather and disaster: Biden on hurricanes, floods, wildfires and building back, and on the Norfolk Southern derailment. Same as two-level cluster 18."
+    company_content: Climate physical risk and adaptation, utility wildfire safety and fire-damage costs, EPA rules in resource plans, a PFAS standards question, grid performance in a heat wave.
+    fit: topic
+    fit_basis: subject
+  - cluster: 9
+    presidential_content: "Toxic exposure: burn pits, Agent Orange, the PACT Act. Same as two-level cluster 19."
+    company_content: Product safety and ingredient disclosure in reports; calls on PFAS liability, coal-ash costs and an environmental liability ruling; ESG reporting, a safety record and a veteran-hiring goal.
+    fit: partial
+    fit_basis: mixed
+    fit_note: Liability and chemical-exposure passages fit; ESG reporting and veteran-hiring passages share no environmental subject.
+  - cluster: 10
+    presidential_content: Wildlife trade conventions (CITES, Pelly certifications, whaling, pangolins). Same as two-level cluster 20.
+    company_content: Palm oil and soy sourcing against deforestation, supplier emissions engagement; one call on vehicle emission standards in China.
+    fit: poor
+    fit_basis: none_visible
+    fit_note: Shares at most a frame of international sourcing and species protection; no shared subject.
+  - cluster: 11
+    presidential_content: "Obama on the Flint water crisis: lead exposure in children, filters, federal help. Part of two-level cluster 17."
+    company_content: PFAS compliance, water quality rules, water treatment and safe water service, air filters, water risk and produced-water management, healthy buildings.
+    fit: topic
+    fit_basis: subject
+    fit_note: Shared subject is safe water and contaminants.
+findings:
+  - kind: observation
+    statement: "Single k-means at REAP's K gives 12 clusters. Five are the same as two-level clusters (8, 9, 18, 19, 20); the others merge two or three two-level clusters, and two-level cluster 17 splits into Biden and Obama parts."
+    clusters: [0, 1, 4, 5, 6, 7, 11]
+  - kind: observation
+    statement: Merging loses distinctions the two-level cut makes. Clean-energy investment, vehicles and grid-and-water statements fall into one Biden cluster; Trump's clean air and water, California water and wind fall into one Trump cluster.
+    clusters: [0, 1]
+  - kind: observation
+    statement: The broad climate cluster is unchanged, so this cut does not resolve the breadth of two-level cluster 8.
+    clusters: [2]
+  - kind: observation
+    statement: Clusters still follow subject and president more than stance; the Trump-heavy cluster also holds Democratic water and ESG statements.
+    clusters: [1]
+  - kind: observation
+    statement: Written clusters again follow document form (task lists, proclamations), and company passages placed there match on procedural or management register.
+    clusters: [3, 5, 6]
+  - kind: limitation
+    statement: The draw is smaller than at the two-level cut (at most 3 passages per source per cluster), so grades are rough. The seed agreement of this cut is lower than the two-level cut's.
+    clusters: []

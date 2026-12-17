@@ -1,0 +1,24 @@
+{
+ "company_id": "YUM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.yum.com/wps/portal/yumbrands/Yumbrands/impact/esg-library"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.yum.com/wps/wcm/connect/yumbrands/9b104e05-5c1f-4063-8e35-fef9ec1872e8/YSR-19501%2B2018%2BRecipe%2Bfor%2BGood%2BProgress%2BUpdate_SINGLE_PAGE_FINAL.pdf?CVID=mRKd2FV&MOD=AJPERES",
+    "title": "2018 Global Citizenship & Sustainability Progress Update ([yum.com](https://www.yum.com/wps/wcm/connect/yumbrands/9b104e05-5c1f-4063-8e35-fef9ec1872e8/YSR-19501%2B2018%2BRecipe%2Bfor%2BGood%2BProgress%2BUpdate_SINGLE_PAGE_FINAL.pdf?CVID=mRKd2FV&MOD=AJPERES))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38819,
+  "output_tokens": 1179,
+  "web_search_calls": 4
+ },
+ "seconds": 29.4,
+ "error": "",
+ "at": "2026-11-19T16:44:24+00:00"
+}

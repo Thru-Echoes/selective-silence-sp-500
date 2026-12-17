@@ -1,0 +1,64 @@
+{
+ "company_id": "SWKS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.skyworksinc.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.skyworksinc.com/-/media/SkyWorks/Documents/Brochures/SustainabilityReport2025.pdf",
+    "title": "Sustainability Report 2025 ([skyworksinc.com](https://www.skyworksinc.com/-/media/SkyWorks/Documents/Brochures/SustainabilityReport2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.skyworksinc.com/-/media/SkyWorks/Documents/Brochures/SustainabilityReport2024.pdf",
+    "title": "Sustainability Report 2024 ([skyworksinc.com](https://www.skyworksinc.com/-/media/SkyWorks/Documents/Brochures/SustainabilityReport2024.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.skyworksinc.com/-/media/SkyWorks/Documents/Brochures/SustainabilityReport2023.pdf",
+    "title": "Sustainability Report 2023 ([skyworksinc.com](https://www.skyworksinc.com/-/media/SkyWorks/Documents/Brochures/SustainabilityReport2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.skyworksinc.com/-/media/SkyWorks/Documents/Brochures/SustainabilityReport2022.pdf",
+    "title": "Sustainability Report 2022 ([skyworksinc.com](https://www.skyworksinc.com/-/media/SkyWorks/Documents/Brochures/SustainabilityReport2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.skyworksinc.com/-/media/SkyWorks/Documents/Brochures/SustainabilityReport2021.pdf",
+    "title": "Sustainability Report 2021 ([skyworksinc.com](https://www.skyworksinc.com/-/media/SkyWorks/Documents/Brochures/SustainabilityReport2021.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.skyworksinc.com/-/media/SkyWorks/Documents/Brochures/SustainabilityReport2020.pdf",
+    "title": "Sustainability Report 2020 ([skyworksinc.com](https://www.skyworksinc.com/-/media/SkyWorks/Documents/Brochures/SustainabilityReport2020.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.skyworksinc.com/-/media/SkyWorks/Documents/Brochures/SustainabilityReport2019.pdf",
+    "title": "Sustainability Report 2019 ([skyworksinc.com](https://www.skyworksinc.com/-/media/SkyWorks/Documents/Brochures/SustainabilityReport2019.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.skyworksinc.com/-/media/SkyWorks/Documents/Sustainability/skyworks_sustainability.pdf",
+    "title": "Growing Sustainably: 2018 Report ([skyworksinc.com](https://www.skyworksinc.com/-/media/SkyWorks/Documents/Sustainability/skyworks_sustainability.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://doczz.net/doc/3151316/enabling-a-connected-world-%E2%80%93-sustainably",
+    "title": "Sustainability Report 2015 — third-party full-text copy ([doczz.net](https://doczz.net/doc/3151316/enabling-a-connected-world-%E2%80%93-sustainably?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59770,
+  "output_tokens": 2440,
+  "web_search_calls": 8
+ },
+ "seconds": 51.9,
+ "error": "",
+ "at": "2026-11-19T07:27:51+00:00"
+}

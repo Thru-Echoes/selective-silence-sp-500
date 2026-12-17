@@ -1,0 +1,29 @@
+{
+ "company_id": "LEN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.lennar.com/corporate-governance/social-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://investors.lennar.com/~/media/Files/L/Lennar-IR-V3/documents/governance-documents/Lennar%202023%20Social%20Responsibility%20Report.pdf",
+    "title": "Lennar 2023 Social Responsibility Report — latest found; includes fiscal 2022 data. ([investors.lennar.com](https://investors.lennar.com/~/media/Files/L/Lennar-IR-V3/documents/governance-documents/Lennar%202023%20Social%20Responsibility%20Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://investors.lennar.com/~/media/Files/L/Lennar-IR-V3/documents/governance-documents/lennar-2022-social-responsibility-report.pdf",
+    "title": "Lennar 2022 Social Responsibility Report — includes fiscal 2021 data. ([investors.lennar.com](https://investors.lennar.com/~/media/Files/L/Lennar-IR-V3/documents/governance-documents/lennar-2022-social-responsibility-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 41665,
+  "output_tokens": 1189,
+  "web_search_calls": 5
+ },
+ "seconds": 25.3,
+ "error": "",
+ "at": "2026-11-19T07:25:06+00:00"
+}

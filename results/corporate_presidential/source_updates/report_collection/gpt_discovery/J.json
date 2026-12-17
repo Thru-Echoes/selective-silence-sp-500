@@ -1,0 +1,49 @@
+{
+ "company_id": "J",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://invest.jacobs.com/governance/sustainability/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s205.q4cdn.com/384284279/files/doc_downloads/2026/05/FY25-Sustainability-Report_Combined_FINAL.pdf",
+    "title": "FY2025 Sustainability Report — newest available ([s205.q4cdn.com](https://s205.q4cdn.com/384284279/files/doc_downloads/2026/05/FY25-Sustainability-Report_Combined_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s205.q4cdn.com/384284279/files/doc_downloads/2024/ESG/FY24-Sustainability-Report_FINAL.pdf",
+    "title": "FY2024 Sustainability Report ([financialfilings.com](https://financialfilings.com/filings/jacobs-solutions-inc/environmental-social-information/2025/74212374/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s205.q4cdn.com/384284279/files/doc_downloads/CRA/Climate-Risk-Assessment-FY23-TCFD.pdf",
+    "title": "Climate Risk Assessment FY23 ([s205.q4cdn.com](https://s205.q4cdn.com/384284279/files/doc_downloads/CRA/Climate-Risk-Assessment-FY23-TCFD.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s205.q4cdn.com/384284279/files/doc_downloads/CRA/Climate-Risk-Assessment-FY22-TCFD.pdf",
+    "title": "Climate Risk Assessment FY22 ([invest.jacobs.com](https://invest.jacobs.com/governance/sustainability/default.aspx))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s205.q4cdn.com/384284279/files/doc_downloads/CRA/Climate-Risk-Assessment-FY21-TCFD.pdf",
+    "title": "Climate Risk Assessment FY21 ([invest.jacobs.com](https://invest.jacobs.com/governance/sustainability/default.aspx))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.jacobs.com/sites/default/files/2022-04/jacobs-2016-sustainability-report.pdf",
+    "title": "2016 Sustainability Report — reports on 2015 operations ([jacobs.com](https://www.jacobs.com/sites/default/files/2022-04/jacobs-2016-sustainability-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 45566,
+  "output_tokens": 1770,
+  "web_search_calls": 6
+ },
+ "seconds": 38.7,
+ "error": "",
+ "at": "2026-11-19T06:05:33+00:00"
+}

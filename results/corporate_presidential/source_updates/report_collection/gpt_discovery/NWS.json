@@ -1,0 +1,69 @@
+{
+ "company_id": "NWS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://newscorp.com/news-corp-sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://newscorp.com/wp-content/uploads/2026/10/News-Corp-2026-Social-Impact-Report-1a.pdf",
+    "title": "2026 Social Impact Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://newscorp.com/wp-content/uploads/2026/01/News-Corp_2025-ESG-Report_1.pdf",
+    "title": "2025 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://newscorp.com/wp-content/uploads/2024/10/News-Corp-ESG-2024_FINAL.pdf",
+    "title": "2024 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://newscorp.com/wp-content/uploads/2023/10/News-Corp-2023-ESG-Report-10.16.pdf",
+    "title": "2023 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://newscorp.com/wp-content/uploads/2022/10/News-Corp-2022-ESG-Report.pdf",
+    "title": "2022 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://newscorp.com/wp-content/uploads/2021/10/News-Corp-2021-ESG-Report.pdf",
+    "title": "2021 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://newscorp.com/wp-content/uploads/2021/07/NewsCorp_CarbonFootprintFY20.pdf",
+    "title": "News Corp’s Carbon Footprint – Fiscal 2020"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://newscorp.com/wp-content/uploads/2020/06/newscorp_carbonfootprintfy19-2.pdf",
+    "title": "News Corp’s Carbon Footprint – FY2019"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://newscorp.com/wp-content/uploads/2018/04/newscorp_carbonfootprintfy17.pdf",
+    "title": "News Corp’s Carbon Footprint – FY2017"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://newscorp.com/wp-content/uploads/2017/04/newscorp_carbonfootprint_fy16.pdf",
+    "title": "News Corp’s Carbon Footprint – FY2016"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57643,
+  "output_tokens": 2018,
+  "web_search_calls": 7
+ },
+ "seconds": 43.6,
+ "error": "",
+ "at": "2026-11-19T06:17:44+00:00"
+}

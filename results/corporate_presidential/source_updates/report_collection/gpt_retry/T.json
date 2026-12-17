@@ -1,0 +1,36 @@
+{
+ "company_id": "T",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://sustainability.att.com/reports",
+   "https://sustainability.att.com/reports/reporting-archive",
+   "https://sustainability.att.com/reporting"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://www.labs.att.com/ecms/dam/csr/2019/library/corporate-responsibility/2017-Update.pdf",
+    "title": "2017 Corporate Responsibility Update ([labs.att.com](https://www.labs.att.com/ecms/dam/csr/2019/library/corporate-responsibility/2017-Update.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://sustainability.att.com/ViewFile?fileGuid=b4632aa0-6d0d-4740-85e5-9010a361bb9e",
+    "title": "AT&T 2024 Sustainability Update ([sustainability.att.com](https://sustainability.att.com/ViewFile?fileGuid=b4632aa0-6d0d-4740-85e5-9010a361bb9e&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://sustainability.att.com/Media/2025SustainabilityUpdate.pdf",
+    "title": "AT&T 2025 Sustainability Update ([sustainability.att.com](https://sustainability.att.com/Media/2025SustainabilityUpdate.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55386,
+  "output_tokens": 1674,
+  "web_search_calls": 6
+ },
+ "seconds": 39.5,
+ "error": "",
+ "at": "2026-11-19T10:02:05+00:00"
+}

@@ -1,0 +1,65 @@
+{
+ "codebook": "env-discourse-v1.2",
+ "seed": 20261126,
+ "every": 400,
+ "size": 20,
+ "drawn_from_first": 200,
+ "stop_below_env_role_kappa": 0.7,
+ "checks": {
+  "1": {
+   "env_role_kappa": 1.0,
+   "specificity_kappa": 1.0,
+   "time_frame_kappa": 1.0,
+   "framing_kappa": 0.882,
+   "agency_kappa": 1.0,
+   "policy_reference_kappa": 1.0,
+   "claim_cues_kappa": 1.0,
+   "recast_as_efficiency_kappa": null,
+   "env_role_agreement": 1.0
+  },
+  "2": {
+   "env_role_kappa": 1.0,
+   "specificity_kappa": 1.0,
+   "time_frame_kappa": 1.0,
+   "framing_kappa": 1.0,
+   "agency_kappa": 1.0,
+   "policy_reference_kappa": 1.0,
+   "claim_cues_kappa": 1.0,
+   "recast_as_efficiency_kappa": null,
+   "env_role_agreement": 1.0
+  },
+  "3": {
+   "env_role_kappa": 1.0,
+   "specificity_kappa": 1.0,
+   "time_frame_kappa": 1.0,
+   "framing_kappa": 1.0,
+   "agency_kappa": 1.0,
+   "policy_reference_kappa": 1.0,
+   "claim_cues_kappa": 1.0,
+   "recast_as_efficiency_kappa": 1.0,
+   "env_role_agreement": 1.0
+  },
+  "4": {
+   "env_role_kappa": 1.0,
+   "specificity_kappa": 1.0,
+   "time_frame_kappa": 1.0,
+   "framing_kappa": 1.0,
+   "agency_kappa": 1.0,
+   "policy_reference_kappa": 1.0,
+   "claim_cues_kappa": 1.0,
+   "recast_as_efficiency_kappa": null,
+   "env_role_agreement": 1.0
+  },
+  "5": {
+   "env_role_kappa": 1.0,
+   "specificity_kappa": 1.0,
+   "time_frame_kappa": 1.0,
+   "framing_kappa": 1.0,
+   "agency_kappa": 1.0,
+   "policy_reference_kappa": 1.0,
+   "claim_cues_kappa": 1.0,
+   "recast_as_efficiency_kappa": 1.0,
+   "env_role_agreement": 1.0
+  }
+ }
+}

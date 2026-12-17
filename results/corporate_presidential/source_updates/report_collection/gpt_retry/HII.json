@@ -1,0 +1,49 @@
+{
+ "company_id": "HII",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.hii.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.huntingtoningalls.com/wp-content/uploads/2019/05/2018-Report_to_the_Community_5-9-19.pdf",
+    "title": "2018 Report to the Community"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.hii.com/documents/hii-2022-sustainability-report",
+    "title": "2022 Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://hii.com/wp-content/uploads/2023/04/HII_2022-Community-Report.pdf",
+    "title": "2022 Report to the Community"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.hii.com/documents/hii-2024-report-fv-compressed",
+    "title": "2024 Sustainability Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.hii.com/documents/hii-2025-sustainability-report-final-v2",
+    "title": "2025 Sustainability Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.hii.com/documents/2026-hii-sustainability-report",
+    "title": "2026 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 88354,
+  "output_tokens": 2408,
+  "web_search_calls": 14
+ },
+ "seconds": 91.2,
+ "error": "",
+ "at": "2026-11-19T16:52:29+00:00"
+}

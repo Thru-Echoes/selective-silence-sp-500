@@ -1,0 +1,34 @@
+{
+ "company_id": "GPC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.genpt.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://filecache.investorroom.com/mr5ir_genuineparts/260/download/819%20GPC_2018_Sustainability%20Report%20Update.pdf",
+    "title": "2018 Corporate Sustainability Report Update"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://filecache.investorroom.com/mr5ir_genuineparts/296/Final%202020%20Sustainability%20Report.pdf",
+    "title": "2019–2020 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.genpt.com/image/GPC%202025%20Sustainability%20Report-FINAL_ADA.pdf",
+    "title": "2025 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26155,
+  "output_tokens": 975,
+  "web_search_calls": 3
+ },
+ "seconds": 22.5,
+ "error": "",
+ "at": "2026-11-19T10:14:04+00:00"
+}

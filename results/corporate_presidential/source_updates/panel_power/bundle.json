@@ -1,0 +1,14 @@
+{
+  "record_format": "source-census-record/1.0",
+  "status": "EXPLORATORY",
+  "script": "scripts/panel_power.py",
+  "code": {
+    "commit": "f0ff9bd40ae4c7b91d675456f0596b509f4a9148"
+  },
+  "created_at": "2026-11-19T03:42:51+00:00",
+  "method": "noncentral t, two-sided, scipy.stats.nct",
+  "environment": {
+    "python": "3.12.13",
+    "scipy": "1.17.1"
+  }
+}

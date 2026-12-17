@@ -1,0 +1,75 @@
+{
+ "status": "EXPLORATORY, not citable: early re-code sample, small cells, no tests",
+ "frozen_copy_sha256": "779dd281b5f5436f7cc03c10be15328f4b17e02d38fe884ef9955dddfd3011eb",
+ "lines": 420,
+ "first_rid": "R0001",
+ "last_rid": "R0420",
+ "codebook": "env-discourse-v1.2",
+ "order_seed": 20261126,
+ "passages_outside_placement_strata": 402,
+ "calls": 299,
+ "reports": 103,
+ "first_pass_vs_recode_agreement": {
+  "env_role": {
+   "agreement": 0.638,
+   "kappa": 0.453
+  },
+  "specificity": {
+   "agreement": 0.621,
+   "kappa": 0.534
+  },
+  "time_frame": {
+   "agreement": 0.571,
+   "kappa": 0.428
+  },
+  "framing": {
+   "agreement": 0.469,
+   "kappa": 0.42
+  },
+  "agency": {
+   "agreement": 0.786,
+   "kappa": 0.652
+  },
+  "policy_reference": {
+   "agreement": 0.936,
+   "kappa": 0.826
+  },
+  "claim_cues": {
+   "agreement": 0.871,
+   "kappa": 0.522
+  },
+  "recast_as_efficiency": {
+   "agreement": 0.924,
+   "kappa": 0.294
+  }
+ },
+ "largest_changes": {
+  "env_role": {
+   "central -> one_value_among_several": 41,
+   "passing -> one_value_among_several": 29,
+   "central -> passing": 23,
+   "one_value_among_several -> passing": 17
+  },
+  "specificity": {
+   "description_only -> named_action": 57,
+   "description_only -> general_commitment": 24
+  }
+ },
+ "calls_passing_share_by_phase": {
+  "early_random": {
+   "first_pass": 0.368,
+   "re_code": 0.552,
+   "passages": 87
+  },
+  "late_census": {
+   "first_pass": 0.508,
+   "re_code": 0.435,
+   "passages": 177
+  },
+  "panel": {
+   "first_pass": 0.455,
+   "re_code": 0.455,
+   "passages": 44
+  }
+ }
+}

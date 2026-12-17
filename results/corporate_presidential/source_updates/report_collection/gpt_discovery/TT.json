@@ -1,0 +1,74 @@
+{
+ "company_id": "TT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.tranetechnologies.com/en/index/sustainability/sustainability-reports.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2025-Sustainability-Report.pdf",
+    "title": "2025 Sustainability Report — newest available ([tranetechnologies.com](https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2025-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2024-Sustainability-Report.pdf",
+    "title": "2024 Sustainability Report ([tranetechnologies.com](https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2024-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2023-ESG-Report.pdf",
+    "title": "2023 ESG Report ([tranetechnologies.com](https://www.tranetechnologies.com/en/index/sustainability/sustainability-reports.html))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2022-ESG-Report.pdf",
+    "title": "2022 ESG Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2021-ESG-Report.pdf",
+    "title": "2021 ESG Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2020-ESG-Report.pdf",
+    "title": "2020 ESG Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2019-ESG-Report.pdf",
+    "title": "2019 ESG Report ([tranetechnologies.com](https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2019-ESG-Report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/IR_2018_ESGReport.pdf",
+    "title": "2018 ESG Report ([tranetechnologies.com](https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/IR_2018_ESGReport.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2017_Sustainability_Report.pdf",
+    "title": "2017 Sustainability Supplement ([tranetechnologies.com](https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2017_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2016_Sustainability_Report.pdf",
+    "title": "2016 Sustainability Supplement ([tranetechnologies.com](https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2016_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2015_Sustainability_Report.pdf",
+    "title": "2015 Sustainability Supplement ([tranetechnologies.com](https://www.tranetechnologies.com/content/dam/cs-corporate/pdf/sustainability/annual/2015_Sustainability_Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29676,
+  "output_tokens": 1528,
+  "web_search_calls": 4
+ },
+ "seconds": 25.4,
+ "error": "",
+ "at": "2026-11-19T06:19:26+00:00"
+}

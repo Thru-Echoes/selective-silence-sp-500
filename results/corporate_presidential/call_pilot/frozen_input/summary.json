@@ -1,0 +1,113 @@
+{
+  "encoders": {
+    "e5_large_v2": {
+      "dimensions": 1024,
+      "key": "e5_large_v2",
+      "max_tokens": 512,
+      "model": "intfloat/e5-large-v2",
+      "note": "The AI-art case study's encoder (1,024 dimensions), with its 'query: ' prefix.",
+      "prefix": "query: ",
+      "provider": "local",
+      "revision": "f169b11e22de13617baa190a028a32f3493550b6",
+      "role": "candidate",
+      "seconds": 900.1
+    },
+    "openai_3_large": {
+      "dimensions": 3072,
+      "key": "openai_3_large",
+      "max_tokens": 8191,
+      "model": "text-embedding-3-large",
+      "note": "OpenAI's largest embedding model (3,072 dimensions); rejects, never cuts, longer inputs.",
+      "prefix": "",
+      "provider": "openai",
+      "revision": "api",
+      "role": "candidate",
+      "seconds": 84.4
+    }
+  },
+  "frozen": 10112,
+  "frozen_by_dataset": {
+    "fool_transcripts": 359,
+    "sp500_call_turns": 8891,
+    "sp500_transcripts": 209,
+    "white_house": 653
+  },
+  "frozen_by_source": {
+    "call": 9459,
+    "presidential": 653
+  },
+  "frozen_by_stratum": {
+    "call|analyst_question": 1628,
+    "call|management_answer": 3433,
+    "call|management_prepared": 4398,
+    "presidential|biden": 367,
+    "presidential|obama": 172,
+    "presidential|trump_1": 43,
+    "presidential|trump_2": 71
+  },
+  "frozen_by_term": {
+    "call|before_window": 2342,
+    "call|biden": 2352,
+    "call|obama": 2112,
+    "call|trump_1": 2042,
+    "call|trump_2": 611,
+    "presidential|biden": 367,
+    "presidential|obama": 172,
+    "presidential|trump_1": 43,
+    "presidential|trump_2": 71
+  },
+  "frozen_parents_by_source": {
+    "call": 2599,
+    "presidential": 306
+  },
+  "pool": 26132,
+  "relevance_by_source": {
+    "call": {
+      "both": 623,
+      "cannot_tell": 468,
+      "climate": 452,
+      "energy": 12444,
+      "neither": 10477
+    },
+    "presidential": {
+      "both": 104,
+      "cannot_tell": 7,
+      "climate": 230,
+      "energy": 396,
+      "neither": 931
+    }
+  },
+  "relevant": 14249,
+  "snapshots": {
+    "calls_presidential_e5/2026-11-20": {
+      "n": 5000,
+      "path": "reap_cache:2026-11-20",
+      "sha256": "16c9028e0eb2c5d474c47b9d64a7cf17bb2e5d07be5a29fda0c44f7652df37a3"
+    },
+    "calls_presidential_e5/smoke-1000": {
+      "n": 1000,
+      "path": "reap_cache:smoke-1000",
+      "sha256": "c718ec96939db95cef400fa0fc9371e492c722b1cfab1c09e7b155c353280985"
+    },
+    "calls_presidential_e5/smoke-2000": {
+      "n": 2000,
+      "path": "reap_cache:smoke-2000",
+      "sha256": "012dd31ba964be9aff80bac687ab0f135371ad154e8f13d5cee7ff1e2bf5b124"
+    },
+    "calls_presidential_openai/2026-11-20": {
+      "n": 5000,
+      "path": "reap_cache:2026-11-20",
+      "sha256": "c7f2446e406870f8091071e2d3287cdb251a387479cdf52ff1f6ac168392861a"
+    },
+    "calls_presidential_openai/smoke-1000": {
+      "n": 1000,
+      "path": "reap_cache:smoke-1000",
+      "sha256": "e4638a6a8edf1c2f3d9aa44eb0e8d5e6ad22e9c6a5fdd8599c4b109aae1fc629"
+    },
+    "calls_presidential_openai/smoke-2000": {
+      "n": 2000,
+      "path": "reap_cache:smoke-2000",
+      "sha256": "27bac531d39fa0dc6a3e2f9c00a4636a984370b63ccae192fa7d89b1ba5be7f4"
+    }
+  }
+}

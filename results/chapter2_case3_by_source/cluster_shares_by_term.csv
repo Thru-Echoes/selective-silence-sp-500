@@ -1,0 +1,97 @@
+source,term,cluster,label,passages,passages_of_source_in_term,companies,companies_of_source_in_term,share,share_low,share_high
+calls,obama,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",41,164,25,59,0.25,0.1867449799196787,0.30822974801285297
+calls,obama,1,"Unscripted talk on the environment, mostly Trump's",61,164,33,59,0.3719512195121951,0.2727118119975263,0.48346941713627567
+calls,obama,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",32,164,20,59,0.1951219512195122,0.13364209467821786,0.2562582236842105
+calls,obama,3,Landscapes described in monument proclamations,0,164,0,59,0.0,0.0,0.0
+calls,obama,4,"Conservation and public lands: parks, forests, stewardship",5,164,4,59,0.03048780487804878,0.006096637102734666,0.062184261658031044
+calls,obama,5,Executive-order and regulatory language,10,164,10,59,0.06097560975609756,0.02923869893712383,0.09826826494835592
+calls,obama,6,Management clauses of monument proclamations,0,164,0,59,0.0,0.0,0.0
+calls,obama,7,"Lead pipes, drinking water and the Great Lakes",4,164,4,59,0.024390243902439025,0.004949885382626934,0.05109956953022644
+calls,obama,8,"Climate disasters and disaster aid, with fenceline pollution",4,164,4,59,0.024390243902439025,0.005811461794019938,0.0440251572327044
+calls,obama,9,Burn pits and the toxic exposure of veterans,4,164,3,59,0.024390243902439025,0.0,0.05203068288748484
+calls,obama,10,"International wildlife trade, whaling and fisheries",0,164,0,59,0.0,0.0,0.0
+calls,obama,11,The Flint water crisis,3,164,2,59,0.018292682926829267,0.0,0.051290322580645115
+calls,trump_1,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",73,352,33,86,0.20738636363636365,0.15512311967460288,0.25907126359301724
+calls,trump_1,1,"Unscripted talk on the environment, mostly Trump's",99,352,39,86,0.28125,0.2066075713143162,0.3517729911110235
+calls,trump_1,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",116,352,49,86,0.32954545454545453,0.25923845193508116,0.4076251003978557
+calls,trump_1,3,Landscapes described in monument proclamations,1,352,1,86,0.002840909090909091,0.0,0.010500072715185
+calls,trump_1,4,"Conservation and public lands: parks, forests, stewardship",8,352,8,86,0.022727272727272728,0.008570211038961042,0.03915958395515596
+calls,trump_1,5,Executive-order and regulatory language,36,352,24,86,0.10227272727272728,0.06602472348731298,0.14433521880606998
+calls,trump_1,6,Management clauses of monument proclamations,0,352,0,86,0.0,0.0,0.0
+calls,trump_1,7,"Lead pipes, drinking water and the Great Lakes",7,352,6,86,0.019886363636363636,0.005649717514124294,0.03743566400481712
+calls,trump_1,8,"Climate disasters and disaster aid, with fenceline pollution",7,352,5,86,0.019886363636363636,0.0040438935175777365,0.04
+calls,trump_1,9,Burn pits and the toxic exposure of veterans,2,352,2,86,0.005681818181818182,0.0,0.015433293200321057
+calls,trump_1,10,"International wildlife trade, whaling and fisheries",0,352,0,86,0.0,0.0,0.0
+calls,trump_1,11,The Flint water crisis,3,352,3,86,0.008522727272727272,0.0,0.019324450677886858
+calls,biden,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",151,599,71,141,0.25208681135225375,0.2066112115472911,0.3027411975102192
+calls,biden,1,"Unscripted talk on the environment, mostly Trump's",69,599,45,141,0.11519198664440734,0.08848047166551941,0.14168129967412785
+calls,biden,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",288,599,98,141,0.48080133555926546,0.4273682981505698,0.5375540955631398
+calls,biden,3,Landscapes described in monument proclamations,1,599,1,141,0.001669449081803005,0.0,0.0054950105042016785
+calls,biden,4,"Conservation and public lands: parks, forests, stewardship",27,599,21,141,0.045075125208681135,0.026687467336933536,0.06799710985108526
+calls,biden,5,Executive-order and regulatory language,35,599,25,141,0.05843071786310518,0.03799071666605633,0.0808960146856697
+calls,biden,6,Management clauses of monument proclamations,1,599,1,141,0.001669449081803005,0.0,0.005387216064319719
+calls,biden,7,"Lead pipes, drinking water and the Great Lakes",8,599,5,141,0.01335559265442404,0.0028526623567143197,0.027510043521928346
+calls,biden,8,"Climate disasters and disaster aid, with fenceline pollution",12,599,9,141,0.02003338898163606,0.008168279467378527,0.0340290457234656
+calls,biden,9,Burn pits and the toxic exposure of veterans,4,599,3,141,0.00667779632721202,0.0,0.015761369116854367
+calls,biden,10,"International wildlife trade, whaling and fisheries",1,599,1,141,0.001669449081803005,0.0,0.005597342006656756
+calls,biden,11,The Flint water crisis,2,599,2,141,0.00333889816360601,0.0,0.008253379108074617
+calls,trump_2,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",66,250,37,82,0.264,0.1969029469029469,0.34000515463917524
+calls,trump_2,1,"Unscripted talk on the environment, mostly Trump's",59,250,34,82,0.236,0.17104846768820786,0.30416706273764255
+calls,trump_2,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",75,250,37,82,0.3,0.21991477679210186,0.3817551546804658
+calls,trump_2,3,Landscapes described in monument proclamations,3,250,3,82,0.012,0.0,0.027673495740358694
+calls,trump_2,4,"Conservation and public lands: parks, forests, stewardship",12,250,11,82,0.048,0.022291224345364475,0.08032218158347676
+calls,trump_2,5,Executive-order and regulatory language,15,250,13,82,0.06,0.03265068818224965,0.09090909090909091
+calls,trump_2,6,Management clauses of monument proclamations,5,250,5,82,0.02,0.004524886877828055,0.0391304347826087
+calls,trump_2,7,"Lead pipes, drinking water and the Great Lakes",7,250,6,82,0.028,0.007935723696593263,0.05263157894736842
+calls,trump_2,8,"Climate disasters and disaster aid, with fenceline pollution",5,250,4,82,0.02,0.0035211267605633804,0.04527216610549942
+calls,trump_2,9,Burn pits and the toxic exposure of veterans,2,250,2,82,0.008,0.0,0.01930688994642482
+calls,trump_2,10,"International wildlife trade, whaling and fisheries",0,250,0,82,0.0,0.0,0.0
+calls,trump_2,11,The Flint water crisis,1,250,1,82,0.004,0.0,0.014285714285714285
+reports,obama,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",252,1017,80,118,0.24778761061946902,0.202670956522657,0.2944549114792042
+reports,obama,1,"Unscripted talk on the environment, mostly Trump's",251,1017,83,118,0.24680432645034414,0.2167627788033774,0.2782369969728402
+reports,obama,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",201,1017,80,118,0.1976401179941003,0.16760032208669942,0.22867972571310025
+reports,obama,3,Landscapes described in monument proclamations,49,1017,28,118,0.048180924287118974,0.030938543383401507,0.06769417897480451
+reports,obama,4,"Conservation and public lands: parks, forests, stewardship",68,1017,40,118,0.06686332350049164,0.049523934969140454,0.08431366863868821
+reports,obama,5,Executive-order and regulatory language,125,1017,63,118,0.12291052114060963,0.09978606842281702,0.14921756676886702
+reports,obama,6,Management clauses of monument proclamations,20,1017,16,118,0.01966568338249754,0.0104047489391987,0.030752146486770632
+reports,obama,7,"Lead pipes, drinking water and the Great Lakes",22,1017,16,118,0.021632251720747297,0.01176285442234448,0.03327241849473356
+reports,obama,8,"Climate disasters and disaster aid, with fenceline pollution",7,1017,6,118,0.00688298918387414,0.0018975332068311196,0.013729539352965546
+reports,obama,9,Burn pits and the toxic exposure of veterans,4,1017,4,118,0.003933136676499509,0.0008984323063348363,0.00814023199316511
+reports,obama,10,"International wildlife trade, whaling and fisheries",11,1017,10,118,0.010816125860373648,0.0049794627239308385,0.017139933555101006
+reports,obama,11,The Flint water crisis,7,1017,5,118,0.00688298918387414,0.0010694901503725035,0.014577288314428893
+reports,trump_1,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",554,2294,178,270,0.24149956408020923,0.2105256933725041,0.2726850854598087
+reports,trump_1,1,"Unscripted talk on the environment, mostly Trump's",403,2294,159,270,0.17567567567567569,0.15849131632575114,0.19301203634532016
+reports,trump_1,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",547,2294,196,270,0.23844812554489975,0.21455577386919022,0.26387039395158474
+reports,trump_1,3,Landscapes described in monument proclamations,71,2294,54,270,0.03095030514385353,0.023170613993784724,0.03917120939642575
+reports,trump_1,4,"Conservation and public lands: parks, forests, stewardship",230,2294,119,270,0.1002615518744551,0.0841657776900847,0.11780904160523493
+reports,trump_1,5,Executive-order and regulatory language,344,2294,153,270,0.14995640802092414,0.13403368596414936,0.1665265186575207
+reports,trump_1,6,Management clauses of monument proclamations,29,2294,24,270,0.012641673931996512,0.007776457420648022,0.01791356664786327
+reports,trump_1,7,"Lead pipes, drinking water and the Great Lakes",44,2294,28,270,0.01918047079337402,0.012054092815259028,0.027718930252518256
+reports,trump_1,8,"Climate disasters and disaster aid, with fenceline pollution",43,2294,33,270,0.018744551002615517,0.012494672176950177,0.025488526401470053
+reports,trump_1,9,Burn pits and the toxic exposure of veterans,5,2294,5,270,0.002179598953792502,0.00044620452722138185,0.004361155218969206
+reports,trump_1,10,"International wildlife trade, whaling and fisheries",10,2294,10,270,0.004359197907585004,0.0019044744505987545,0.007167431324118966
+reports,trump_1,11,The Flint water crisis,14,2294,12,270,0.006102877070619006,0.0029980063159909414,0.00941407123251049
+reports,biden,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",849,3778,260,342,0.2247220751720487,0.20519317593189515,0.24606335786783878
+reports,biden,1,"Unscripted talk on the environment, mostly Trump's",558,3778,212,342,0.14769719428268926,0.13485152897932187,0.16185249284874956
+reports,biden,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",1033,3778,282,342,0.2734250926416093,0.25458231528579317,0.2940868312773146
+reports,biden,3,Landscapes described in monument proclamations,95,3778,66,342,0.02514557967178401,0.019691306904616818,0.030701944469634465
+reports,biden,4,"Conservation and public lands: parks, forests, stewardship",274,3778,135,342,0.07252514557967178,0.060986187006678814,0.08396520828704858
+reports,biden,5,Executive-order and regulatory language,740,3778,257,342,0.19587083112758072,0.17952012688633637,0.21165946184489712
+reports,biden,6,Management clauses of monument proclamations,49,3778,32,342,0.01296982530439386,0.008493351225960715,0.017858055799006713
+reports,biden,7,"Lead pipes, drinking water and the Great Lakes",50,3778,38,342,0.013234515616728428,0.00878548157135105,0.018325362712903744
+reports,biden,8,"Climate disasters and disaster aid, with fenceline pollution",79,3778,59,342,0.020910534674430915,0.015709501887556373,0.0265758006022869
+reports,biden,9,Burn pits and the toxic exposure of veterans,8,3778,8,342,0.0021175224986765486,0.0008048884694075124,0.0036558701957217347
+reports,biden,10,"International wildlife trade, whaling and fisheries",23,3778,19,342,0.006087877183695077,0.003547020210273069,0.009011577227892534
+reports,biden,11,The Flint water crisis,20,3778,16,342,0.005293806246691371,0.0029061002811793454,0.007812601778269932
+reports,trump_2,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",553,2764,183,265,0.20007235890014471,0.17554081515269204,0.22612785633827143
+reports,trump_2,1,"Unscripted talk on the environment, mostly Trump's",392,2764,158,265,0.14182344428364688,0.1261640639512719,0.1584926876234513
+reports,trump_2,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",726,2764,211,265,0.2626628075253256,0.24035245875068884,0.2871995761917579
+reports,trump_2,3,Landscapes described in monument proclamations,70,2764,49,265,0.02532561505065123,0.01849224966115435,0.03248433683763406
+reports,trump_2,4,"Conservation and public lands: parks, forests, stewardship",188,2764,100,265,0.06801736613603473,0.056341043011371154,0.08049214715312288
+reports,trump_2,5,Executive-order and regulatory language,665,2764,201,265,0.24059334298118668,0.21912715000485095,0.26595501713484787
+reports,trump_2,6,Management clauses of monument proclamations,28,2764,22,265,0.010130246020260492,0.0058801387775688175,0.014716102280946115
+reports,trump_2,7,"Lead pipes, drinking water and the Great Lakes",40,2764,26,265,0.01447178002894356,0.008594673869599412,0.021421566738056758
+reports,trump_2,8,"Climate disasters and disaster aid, with fenceline pollution",72,2764,60,265,0.02604920405209841,0.01983247775444761,0.032908109426475346
+reports,trump_2,9,Burn pits and the toxic exposure of veterans,5,2764,5,265,0.001808972503617945,0.00037105751391465676,0.003630039381178086
+reports,trump_2,10,"International wildlife trade, whaling and fisheries",2,2764,2,265,0.000723589001447178,0.0,0.0018743990122718917
+reports,trump_2,11,The Flint water crisis,23,2764,18,265,0.008321273516642547,0.004759500280583007,0.012368922613566313

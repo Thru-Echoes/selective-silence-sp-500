@@ -1,0 +1,49 @@
+{
+ "company_id": "MKC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.mccormickcorporation.com/responsibility/governance-and-approach/governance-and-reporting/plp-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://ir.mccormick.com/static-files/8b059d76-5777-4ffd-8ce2-db01cb08eecb",
+    "title": "2015 Corporate Social Responsibility Report ([ir.mccormick.com](https://ir.mccormick.com/static-files/8b059d76-5777-4ffd-8ce2-db01cb08eecb))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://embed.widencdn.net/download/mccormick/rqbybdz1ce/2019_PLP_Progress_Report.pdf?u=3ju37z&use=ydxs2",
+    "title": "2019 Purpose-led Performance Progress Report ([p.widencdn.net](https://p.widencdn.net/wieaak/2019_PLP_Progress_Report))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://mccormick.widen.net/content/feoghcnypd/original/2021_PLP_Report.pdf?download=true&use=pt5va",
+    "title": "2021 Purpose-led Performance Progress Report ([mccormick.widen.net](https://mccormick.widen.net/s/x5bmvpfgc7/2021_plp_report))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://mccormick.widen.net/s/dh2kf9rcld/2022-plp-report_final",
+    "title": "2022 Purpose-led Performance Progress Report ([ir.mccormick.com](https://ir.mccormick.com/node/29976))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://mccormick.widen.net/s/6gshfqfhbj/2023_plp_report_060424",
+    "title": "2023 Purpose-led Performance Progress Report ([mccormickcorporation.com](https://www.mccormickcorporation.com/responsibility/governance-and-approach/governance-and-reporting/plp-reports))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://ir.mccormick.com/static-files/24860841-c6b9-46cf-a239-2eb0abc4a9fc",
+    "title": "2024 Purpose-led Performance Progress Report ([ir.mccormick.com](https://ir.mccormick.com/static-files/24860841-c6b9-46cf-a239-2eb0abc4a9fc))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 84579,
+  "output_tokens": 2682,
+  "web_search_calls": 12
+ },
+ "seconds": 63.9,
+ "error": "",
+ "at": "2026-11-19T10:04:30+00:00"
+}

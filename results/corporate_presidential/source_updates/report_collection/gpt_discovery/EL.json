@@ -1,0 +1,74 @@
+{
+ "company_id": "EL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.elcompanies.com/en/news-and-media/media-resources/resources-and-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s26/sis-2026.pdf",
+    "title": "Social Impact & Sustainability Report — newest available; published October 28, 2026 ([elcompanies.com](https://www.elcompanies.com/en/news-and-media/newsroom/press-releases/2026/10-28-2026?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s25/sis-2025.pdf",
+    "title": "Social Impact & Sustainability Report ([media.elcompanies.com](https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s25/sis-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s24/sis-2024.pdf",
+    "title": "Social Impact & Sustainability Report ([media.elcompanies.com](https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s24/sis-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-commitments/2023-si-s-report/sis-report-2023.pdf",
+    "title": "Social Impact & Sustainability Report ([media.elcompanies.com](https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-commitments/2023-si-s-report/sis-report-2023.pdf?_sp=cc6fd4f3-1119-4ad8-8c70-d78d5bad5c96&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-commitments/2022-si-s-report/elc-si-s-2022-final-interactive-v2.pdf",
+    "title": "Social Impact & Sustainability Report ([media.elcompanies.com](https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-commitments/2022-si-s-report/elc-si-s-2022-final-interactive-v2.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-commitments/2021-ss-report/elc-socialimpact-sustainability-report-fy21.pdf",
+    "title": "Social Impact & Sustainability Report ([media.elcompanies.com](https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-commitments/2021-ss-report/elc-socialimpact-sustainability-report-fy21.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-commitments/2020-cs-report/elc-fy20-citizenship-sustainability-report.pdf",
+    "title": "Citizenship and Sustainability Report ([media.elcompanies.com](https://media.elcompanies.com/files/e/estee-lauder-companies/global/our-commitments/2020-cs-report/elc-fy20-citizenship-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/universal/our-commitments/2019-cr-report/elc-fy19-cr-report.pdf",
+    "title": "Corporate Responsibility Report ([aim.be](https://aim.be/publication/the-estee-lauder-companies-inc-inspired-by-beauty-driven-by-our-values))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/universal/our-commitments/sustainability/elc-citizenship-sustainability-report-fy17.pdf",
+    "title": "Inspired by Beauty, Driven by Our Values: Our Progress on Citizenship and Sustainability ([media.elcompanies.com](https://media.elcompanies.com/files/e/estee-lauder-companies/universal/our-commitments/sustainability/elc-citizenship-sustainability-report-fy17.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://assets.commonshare.com/uploads/reports/d6517c51-e139-4669-988e-15345d395aa7/89658-16Su-23311080U92347740F-Gl.pdf",
+    "title": "Future Beautiful: Our Progress on Sustainability and Citizenship — third-party-hosted PDF ([assets.commonshare.com](https://assets.commonshare.com/uploads/reports/d6517c51-e139-4669-988e-15345d395aa7/89658-16Su-23311080U92347740F-Gl.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://media.elcompanies.com/files/e/estee-lauder-companies/global/news-and-media/media-resources/resources-and-reports/reports/2015-corporate-sustainability-communication-progress.pdf",
+    "title": "The Beauty of Responsibility: Corporate Sustainability Communication on Progress ([media.elcompanies.com](https://media.elcompanies.com/files/e/estee-lauder-companies/global/news-and-media/media-resources/resources-and-reports/reports/2015-corporate-sustainability-communication-progress.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 75983,
+  "output_tokens": 2722,
+  "web_search_calls": 10
+ },
+ "seconds": 58.0,
+ "error": "",
+ "at": "2026-11-19T06:06:31+00:00"
+}

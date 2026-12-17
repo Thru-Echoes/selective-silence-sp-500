@@ -1,0 +1,29 @@
+{
+ "company_id": "VIAB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://cms-corp.paramount.com/about/sustainability/reporting-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://www.viacomcbs.com/files/documents/ViacomCBS_ESG_Report_2019_2020-1.pdf",
+    "title": "Action: ViacomCBS Environmental, Social, and Governance Report 2019"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.paramount.com/sites/g/files/dxjhpe356/files/2023-12/Paramount_ESG_Report_2020-2021.pdf",
+    "title": "Taking Action: ViacomCBS ESG Report 2020–2021"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 70534,
+  "output_tokens": 1973,
+  "web_search_calls": 10
+ },
+ "seconds": 68.6,
+ "error": "",
+ "at": "2026-11-19T16:43:08+00:00"
+}

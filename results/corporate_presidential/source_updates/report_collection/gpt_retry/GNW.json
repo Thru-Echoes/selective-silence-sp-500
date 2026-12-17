@@ -1,0 +1,25 @@
+{
+ "company_id": "GNW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.genworth.com/sustainability",
+   "https://www.genworth.com/about-us/social-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_d365ec57a0ce981c72d8a1451140dbbd/genworth/db/2390/22717/pdf/665101E-GNW2024SustainabilityReport_final_v2.pdf",
+    "title": "FY2024 Sustainability Report — original PDF link returned 403 during verification"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 91300,
+  "output_tokens": 2399,
+  "web_search_calls": 18
+ },
+ "seconds": 79.4,
+ "error": "",
+ "at": "2026-11-19T16:49:02+00:00"
+}

@@ -1,0 +1,50 @@
+{
+ "company_id": "DASH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.doordash.com/en-us/impact/measuring-our-impact",
+   "https://ir.doordash.com/governance/ESG-Resources/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://doordash2025.publicfirst.co/",
+    "title": "2025 U.S. Economic Impact Report — full online report ([about.doordash.com](https://about.doordash.com/en-us/news/2025-eir))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://doordash2024.publicfirst.co/wp-content/uploads/DoorDash%20USA%202024.pdf",
+    "title": "2024 U.S. Economic Impact Report ([doordash2024.publicfirst.co](https://doordash2024.publicfirst.co/wp-content/uploads/DoorDash%20USA%202024.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://downloads.ctfassets.net/trvmqu12jq2l/6bOAI7WpAzdopxJJiTsfZT/698b01c813c6bd3c18e74399eebfbe24/DoorDash_2023_Community_Impact_Report.pdf",
+    "title": "2023 U.S. Community Impact Report ([about.doordash.com](https://about.doordash.com/en-us/impact/measuring-our-impact))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://assets.ctfassets.net/trvmqu12jq2l/6O8X4VTFnzbolb25qkrp26/1f33d565662c708923c99d040c132bcb/DoorDash_2022_ESG_Update.pdf",
+    "title": "2022 ESG Update ([assets.ctfassets.net](https://assets.ctfassets.net/trvmqu12jq2l/6O8X4VTFnzbolb25qkrp26/1f33d565662c708923c99d040c132bcb/DoorDash_2022_ESG_Update.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://assets.ctfassets.net/trvmqu12jq2l/6EoIzYgtMuDpzEcfhjhIKY/7ea3fad8ec583f848ee240ddbf15d8cc/DoorDash-ESGreport-2021.pdf",
+    "title": "2021 ESG Report ([assets.ctfassets.net](https://assets.ctfassets.net/trvmqu12jq2l/6EoIzYgtMuDpzEcfhjhIKY/7ea3fad8ec583f848ee240ddbf15d8cc/DoorDash-ESGreport-2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://assets.ctfassets.net/trvmqu12jq2l/cNjxZm82wUqY3CY6jtDuH/cff05dae388b2f11ff50267b289ca2c2/2019-Economic-Impact-Report.pdf",
+    "title": "The Impact of DoorDash on Economic Activity and Restaurant Resilience — primarily 2019 economic data, with 2020 pandemic research ([assets.ctfassets.net](https://assets.ctfassets.net/trvmqu12jq2l/cNjxZm82wUqY3CY6jtDuH/cff05dae388b2f11ff50267b289ca2c2/2019-Economic-Impact-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57792,
+  "output_tokens": 1836,
+  "web_search_calls": 8
+ },
+ "seconds": 39.0,
+ "error": "",
+ "at": "2026-11-19T07:28:46+00:00"
+}

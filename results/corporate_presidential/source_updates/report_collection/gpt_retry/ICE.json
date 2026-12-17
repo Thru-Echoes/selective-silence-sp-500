@@ -1,0 +1,24 @@
+{
+ "company_id": "ICE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ice.com/about/sustainability-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://www.ice.com/publicdocs/2024_Sustainability_Report.pdf",
+    "title": "2024 Sustainability Report — ICE links to this PDF, but it returned a 404 when checked. ([ice.com](https://www.ice.com/about/sustainability-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 66823,
+  "output_tokens": 2014,
+  "web_search_calls": 9
+ },
+ "seconds": 47.6,
+ "error": "",
+ "at": "2026-11-19T10:28:55+00:00"
+}

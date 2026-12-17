@@ -1,0 +1,34 @@
+{
+ "company_id": "GEV",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.gevernova.com/sustainability/reports-data"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.gevernova.com/sustainability/documents/sustainability/ge-vernova-sustainability-report-2025.pdf",
+    "title": "GE Vernova 2025 Sustainability Report — newest available; published June 17, 2026. ([gevernova.com](https://www.gevernova.com/sustainability/reports-data?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.gevernova.com/sustainability/documents/sustainability/ge-vernova-sustainability-report-2024.pdf",
+    "title": "GE Vernova 2024 Sustainability Report. ([gevernova.com](https://www.gevernova.com/sustainability/documents/sustainability/ge-vernova-sustainability-report-2024.pdf?_rsc=c3x90&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.gevernova.com/sustainability/documents/Sustainability/GE_Vernova_Sustainability_Report_2023.pdf",
+    "title": "GE Vernova 2023 Sustainability Report — its first reporting year; no earlier standalone GE Vernova reports for 2015–2022. ([gevernova.com](https://www.gevernova.com/sustainability/documents/Sustainability/GE_Vernova_Sustainability_Report_2023.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 25170,
+  "output_tokens": 952,
+  "web_search_calls": 3
+ },
+ "seconds": 20.5,
+ "error": "",
+ "at": "2026-11-19T06:41:01+00:00"
+}

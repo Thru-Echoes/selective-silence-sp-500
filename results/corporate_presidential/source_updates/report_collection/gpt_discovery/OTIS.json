@@ -1,0 +1,44 @@
+{
+ "company_id": "OTIS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.otis.com/our-company/responsibility-and-purpose"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.otis.com/documents/d/company/connect-and-thrive",
+    "title": "2025 Connect & Thrive Report ([otis.com](https://www.otis.com/documents/d/company/connect-and-thrive))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.otis.com/documents/d/otis-2/connect-and-thrive",
+    "title": "2024 Connect & Thrive Report ([otis.com](https://www.otis.com/documents/d/otis-2/connect-and-thrive))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.otis.com/documents/d/otis-2/otis-esg-report-2023",
+    "title": "2023 ESG Report ([otis.com](https://www.otis.com/documents/d/otis-2/otis-esg-report-2023?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.otis.com/documents/d/otis-2/otis-esg-report-2022",
+    "title": "2022 ESG Report ([otis.com](https://www.otis.com/documents/d/otis-2/otis-esg-report-2022?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.otis.com/documents/d/otis-2/esg-report-2021-ada",
+    "title": "2021 ESG Report: Sustaining Connections ([otis.com](https://www.otis.com/documents/d/otis-2/esg-report-2021-ada))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46575,
+  "output_tokens": 1240,
+  "web_search_calls": 5
+ },
+ "seconds": 30.8,
+ "error": "",
+ "at": "2026-11-19T07:26:38+00:00"
+}

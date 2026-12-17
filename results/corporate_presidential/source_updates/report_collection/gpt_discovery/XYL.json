@@ -1,0 +1,75 @@
+{
+ "company_id": "XYL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.xylem.com/en-us/about/sustainability/downloads/",
+   "https://www.xylem.com/en-us/sustainability/company/archived-reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://amp.xylem.com/asset/c390be98-aab5-4266-8926-acb22a415938/Xylem-2025-Sustainability-Report.pdf",
+    "title": "Xylem 2025 Sustainability Report ([amp.xylem.com](https://amp.xylem.com/asset/c390be98-aab5-4266-8926-acb22a415938/Xylem-2025-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.xylem.com/siteassets/sustainability/2024/xylem-2024-sustainability-report.pdf",
+    "title": "Xylem 2024 Sustainability Report ([xylem.com](https://www.xylem.com/en-bg/sustainability/company/archived-reports/))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.xylem.com/siteassets/sustainability/2023/xylem-2023-sustainability-report.pdf",
+    "title": "Xylem 2023 Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.xylem.com/siteassets/sustainability/2022/2022_xylem_sustainability_report_r01.pdf",
+    "title": "Xylem 2022 Sustainability Report ([xylem.com](https://www.xylem.com/en-bg/sustainability/company/archived-reports/))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.xylem.com/siteassets/sustainability/2021/xylem-sustainability-report-2021.pdf",
+    "title": "Xylem 2021 Sustainability Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.xylem.com/siteassets/sustainability/2020/xylem-sustainability-report-2020.pdf",
+    "title": "Xylem 2020 Sustainability Report ([xylem.com](https://www.xylem.com/en-bg/sustainability/company/archived-reports/))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.xylem.com/siteassets/blogs/lets-solve-water-blog/xylem-2019-sustainability-report.pdf",
+    "title": "Xylem 2019 Sustainability Report ([xylem.com](https://www.xylem.com/siteassets/blogs/lets-solve-water-blog/xylem-2019-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.xylem.com/siteassets/sustainability/archived-reports/xylem-2018-sustainability-report-fv.pdf",
+    "title": "Xylem 2018 Sustainability Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.xylem.com/siteassets/sustainability/archived-reports/2017-xylem-sustainability-report.pdf",
+    "title": "Xylem 2017 Sustainability Report ([xylem.com](https://www.xylem.com/siteassets/sustainability/archived-reports/2017-xylem-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.xylem.com/siteassets/sustainability/archived-reports/2016-xylem-sustainability-report.pdf",
+    "title": "Xylem 2016 Sustainability Report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.xylem.com/siteassets/sustainability/archived-reports/2015-xylem-sustainability-report.pdf",
+    "title": "Xylem 2015 Sustainability Report ([xylem.com](https://www.xylem.com/siteassets/sustainability/archived-reports/2015-xylem-sustainability-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29859,
+  "output_tokens": 1622,
+  "web_search_calls": 4
+ },
+ "seconds": 29.9,
+ "error": "",
+ "at": "2026-11-19T06:06:34+00:00"
+}

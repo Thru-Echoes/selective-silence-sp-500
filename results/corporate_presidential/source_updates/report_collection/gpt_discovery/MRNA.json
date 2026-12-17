@@ -1,0 +1,44 @@
+{
+ "company_id": "MRNA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.modernatx.com/responsibility/corporate-policies"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://static.modernatx.com/pm/6cef78f8-8dad-4fc9-83d5-d2fbb7cff867/bbdf1281-483a-4888-b4cf-2b2e8a7d131b/bbdf1281-483a-4888-b4cf-2b2e8a7d131b_viewable_rendition__v.pdf",
+    "title": "2025 Impacting Human Health Report ([static.modernatx.com](https://static.modernatx.com/pm/6cef78f8-8dad-4fc9-83d5-d2fbb7cff867/bbdf1281-483a-4888-b4cf-2b2e8a7d131b/bbdf1281-483a-4888-b4cf-2b2e8a7d131b_viewable_rendition__v.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://static.modernatx.com/pm/6cef78f8-8dad-4fc9-83d5-d2fbb7cff867/93f4ddf4-db0f-4def-af23-11d3ff0339dc/93f4ddf4-db0f-4def-af23-11d3ff0339dc_viewable_rendition__v.pdf",
+    "title": "2024 Impacting Human Health Report ([static.modernatx.com](https://static.modernatx.com/pm/6cef78f8-8dad-4fc9-83d5-d2fbb7cff867/93f4ddf4-db0f-4def-af23-11d3ff0339dc/93f4ddf4-db0f-4def-af23-11d3ff0339dc_viewable_rendition__v.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://static.modernatx.com/pm/6cef78f8-8dad-4fc9-83d5-d2fbb7cff867/98c296b2-5436-49b4-8b57-06c298105626/98c296b2-5436-49b4-8b57-06c298105626_viewable_rendition__v.pdf",
+    "title": "Impacting Human Health: 2023 ESG Report ([static.modernatx.com](https://static.modernatx.com/pm/6cef78f8-8dad-4fc9-83d5-d2fbb7cff867/98c296b2-5436-49b4-8b57-06c298105626/98c296b2-5436-49b4-8b57-06c298105626_viewable_rendition__v.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://assets.modernatx.com/m/5cc10007e5a806e6/original/Moderna_ESG_2022.pdf",
+    "title": "Impacting Human Health: 2022 ESG Report ([modernatx.com](https://www.modernatx.com/responsibility/corporate-policies))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://static.modernatx.com/pm/6cef78f8-8dad-4fc9-83d5-d2fbb7cff867/18fe5a5f-8876-40f2-9ff6-f60b99b938de/18fe5a5f-8876-40f2-9ff6-f60b99b938de_viewable_rendition__v.pdf",
+    "title": "Impacting Human Health: 2021 ESG Report ([static.modernatx.com](https://static.modernatx.com/pm/6cef78f8-8dad-4fc9-83d5-d2fbb7cff867/18fe5a5f-8876-40f2-9ff6-f60b99b938de/18fe5a5f-8876-40f2-9ff6-f60b99b938de_viewable_rendition__v.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 37978,
+  "output_tokens": 1393,
+  "web_search_calls": 5
+ },
+ "seconds": 29.2,
+ "error": "",
+ "at": "2026-11-19T07:21:04+00:00"
+}

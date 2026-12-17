@@ -1,0 +1,24 @@
+{
+ "company_id": "VFC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.vfc.com/responsibility/governance/reporting-data/reporting-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://d1io3yog0oux5.cloudfront.net/vfc/files/live-import/documents/Sustainability/VF_CDP_Climate_Change_2021.pdf",
+    "title": "VF Corporation - Climate Change 2021 ([d1io3yog0oux5.cloudfront.net](https://d1io3yog0oux5.cloudfront.net/vfc/files/live-import/documents/Sustainability/VF_CDP_Climate_Change_2021.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 49670,
+  "output_tokens": 1079,
+  "web_search_calls": 7
+ },
+ "seconds": 34.3,
+ "error": "",
+ "at": "2026-11-19T16:54:40+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "company_id": "HRB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.hrblock.com/corporate-governance/esg-corporate-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.makeeveryblockbetter.com/H%26R-Block-Corporate-Social-Responsibility-2021.pdf",
+    "title": "2021 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://investors.hrblock.com/static-files/0123a0f6-dfee-46fa-9f06-9fe8ed3f8ebb",
+    "title": "2024 Annual ESG Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38129,
+  "output_tokens": 1047,
+  "web_search_calls": 5
+ },
+ "seconds": 23.4,
+ "error": "",
+ "at": "2026-11-19T05:53:43+00:00"
+}

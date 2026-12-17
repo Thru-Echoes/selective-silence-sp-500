@@ -1,0 +1,74 @@
+{
+ "company_id": "DVA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://davita.com/communitycare/esg-reporting-hub/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://davita.com/wp-content/uploads/sites/2/2026/05/2025-davita-community-care-report.pdf",
+    "title": "2025 Community Care Report — newest available ([davita.com](https://davita.com/wp-content/uploads/sites/2/2026/05/2025-davita-community-care-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://davitacommunitycare.com/wp-content/uploads/sites/6/2025/12/DaVita-Community-Care-Report-2024.pdf",
+    "title": "2024 Community Care Report ([davitacommunitycare.com](https://davitacommunitycare.com/wp-content/uploads/sites/6/2025/12/DaVita-Community-Care-Report-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://davitacommunitycare.com/wp-content/uploads/sites/6/2025/12/2023_DaVita_Community_Care_Report.pdf",
+    "title": "2023 Community Care Report ([davitacommunitycare.com](https://davitacommunitycare.com/wp-content/uploads/sites/6/2025/12/2023_DaVita_Community_Care_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://davitacommunitycare.com/wp-content/uploads/sites/6/2025/12/2022_DaVita_Community_Care_Report.pdf",
+    "title": "2022 Community Care Report ([davitacommunitycare.com](https://davitacommunitycare.com/wp-content/uploads/sites/6/2025/12/2022_DaVita_Community_Care_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://davitacommunitycare.com/wp-content/uploads/sites/6/2025/12/2021_DaVita_Community_Care_Report.pdf",
+    "title": "2021 Community Care Report ([davitacommunitycare.com](https://davitacommunitycare.com/wp-content/uploads/sites/6/2025/12/2021_DaVita_Community_Care_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sustainabilityreports.com/davita/2020/community-care",
+    "title": "2020 Community Care Report — third-party PDF download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/davita/2020/community-care))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.sustainabilityreports.com/davita/2019/community-care",
+    "title": "2019 Community Care Report — third-party PDF download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/davita/2019/community-care))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sustainabilityreports.com/davita/2018/community-care-report",
+    "title": "2018 Community Care Report — third-party PDF download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/davita/2018/community-care-report))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sustainabilityreports.com/davita/2017/community-care-report",
+    "title": "2017 Community Care Report — third-party PDF download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/davita/2017/community-care-report))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sustainabilityreports.com/davita/2016/community-care",
+    "title": "2016 Community Care Report — third-party PDF download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/davita/2016/community-care))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sustainabilityreports.com/davita/2015/community-care-report",
+    "title": "2015 Community Care Report — third-party PDF download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/davita/2015/community-care-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 49251,
+  "output_tokens": 1919,
+  "web_search_calls": 6
+ },
+ "seconds": 37.1,
+ "error": "",
+ "at": "2026-11-19T07:19:40+00:00"
+}

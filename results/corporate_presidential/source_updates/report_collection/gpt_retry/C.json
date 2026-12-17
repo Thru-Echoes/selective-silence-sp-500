@@ -1,0 +1,24 @@
+{
+ "company_id": "C",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.citigroup.com/global/our-impact/environmental-sustainability/sustainability-resources"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.citigroup.com/rcs/citigpa/storage/public/Global-Citizenship-Report-2018.pdf",
+    "title": "2018 Global Citizenship Report ([citigroup.com](https://www.citigroup.com/rcs/citigpa/storage/public/Global-Citizenship-Report-2018.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 44263,
+  "output_tokens": 1465,
+  "web_search_calls": 7
+ },
+ "seconds": 30.9,
+ "error": "",
+ "at": "2026-11-19T05:53:50+00:00"
+}

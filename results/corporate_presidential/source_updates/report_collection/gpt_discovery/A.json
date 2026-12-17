@@ -1,0 +1,70 @@
+{
+ "company_id": "A",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.agilent.com/about/esg/en/index.html",
+   "https://www.agilent.com/environment/esr/CCR-archive.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.agilent.com/about/esg/en/2025-agilent-esg-report.pdf",
+    "title": "2025 ESG Report — newest available ([agilent.com](https://www.agilent.com/about/esg/en/index.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.agilent.com/about/esg/en/2024-agilent-esg-report.pdf",
+    "title": "2024 ESG Report ([agilent.com](https://www.agilent.com/about/esg/en/2024-agilent-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.agilent.com/content/dam/about/newsroom/media-room/sustainability/2023-agilent-esg-report.pdf",
+    "title": "2023 ESG Report ([agilent.com](https://www.agilent.com/content/dam/about/newsroom/media-room/sustainability/2023-agilent-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.sustainabilityreports.com/agilent-technologies/2022/esg-report",
+    "title": "2022 ESG Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/agilent-technologies/2022/esg-report))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.sustainabilityreports.com/agilent-technologies/2021/esg-report",
+    "title": "2021 ESG Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/agilent-technologies/2021/esg-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://manuals.plus/m/d99daffbf9567f09e21c0856e62322bd859b7ce415bdd7f199cb58fe5124ea44.pdf",
+    "title": "Forward, Together: 2019 Corporate Social Responsibility Report — third-party PDF ([manuals.plus](https://manuals.plus/m/d99daffbf9567f09e21c0856e62322bd859b7ce415bdd7f199cb58fe5124ea44.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sustainabilityreports.com/agilent-technologies/2018/corporate-social-responsibility-report",
+    "title": "Powered by Purpose: 2018 Corporate Social Responsibility Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/agilent-technologies/2018/corporate-social-responsibility-report))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://sustainability-metrics.production.craft.co/sources/4380c284-4003-4c4e-a037-bd471975c052.pdf",
+    "title": "2017 Corporate Social Responsibility Report — third-party PDF ([sustainability-metrics.production.craft.co](https://sustainability-metrics.production.craft.co/sources/4380c284-4003-4c4e-a037-bd471975c052.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.agilent.com/cs/library/periodicals/public/5991-7988EN.pdf",
+    "title": "2016 Corporate Citizenship Report ([agilent.com](https://www.agilent.com/cs/library/periodicals/public/5991-7988EN.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.agilent.com/cs/library/sales/public/5991-6784EN.pdf",
+    "title": "2015 Corporate Citizenship Report ([agilent.com](https://www.agilent.com/cs/library/sales/public/5991-6784EN.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 87490,
+  "output_tokens": 2850,
+  "web_search_calls": 11
+ },
+ "seconds": 63.6,
+ "error": "",
+ "at": "2026-11-19T06:23:52+00:00"
+}

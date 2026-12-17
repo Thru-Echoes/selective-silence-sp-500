@@ -1,0 +1,44 @@
+{
+ "company_id": "RF",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.regions.com/about-regions/our-shared-value-approach"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.regions.com/virtualDocuments/social_responsibility_report_2016-2.pdf",
+    "title": "2016 Social Responsibility Report ([regions.com](https://www.regions.com/virtualDocuments/social_responsibility_report_2016-2.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.regions.com/-/media/pdfs/about-regions/ESG/Regions-2020-Annual-Review-and-ESG-Report.pdf",
+    "title": "2020 Annual Review & ESG Report ([regions.com](https://www.regions.com/-/media/pdfs/about-regions/ESG/Regions-2020-Annual-Review-and-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.regions.com/-/media/pdfs/about-regions/ESG/Regions---2021-TCFD-Report.pdf",
+    "title": "2021 Task Force on Climate-related Financial Disclosures Report ([regions.com](https://www.regions.com/-/media/pdfs/about-regions/ESG/Regions---2021-TCFD-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.regions.com/-/media/pdfs/about-regions/environmental-social-and-governance/Regions-2022-ESG-Report.pdf",
+    "title": "2022 ESG Report ([regions.com](https://www.regions.com/-/media/pdfs/about-regions/environmental-social-and-governance/Regions-2022-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.regions.com/-/media/pdfs/about-regions/2023-Shared-Value-Report.pdf",
+    "title": "2023 Shared Value Report ([regions.com](https://www.regions.com/-/media/pdfs/about-regions/2023-Shared-Value-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 73273,
+  "output_tokens": 2327,
+  "web_search_calls": 12
+ },
+ "seconds": 59.2,
+ "error": "",
+ "at": "2026-11-19T05:43:01+00:00"
+}

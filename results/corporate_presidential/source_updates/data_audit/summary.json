@@ -1,0 +1,37 @@
+{
+  "presidential": {
+    "tree_documents": 8678,
+    "tree_words": 11660755,
+    "pool_kept_passages": 7198,
+    "new_official_documents_after_tree_end": 979,
+    "new_official_words_after_tree_end": 2566401
+  },
+  "corporate": {
+    "reports": 1012,
+    "companies": 739,
+    "full_text_words": 43806042,
+    "pool_kept_passages": 669,
+    "full_text_kept_passages": 83805,
+    "companies_with_two_or_more_years": 37,
+    "pages_quantiles": {
+      "p10": 27,
+      "p25": 47,
+      "median": 73,
+      "p75": 120,
+      "p90": 171,
+      "max": 1100
+    },
+    "sources": {
+      "trellis_2025": 714,
+      "shibboleth": 298
+    },
+    "reporting_year_of_2025_reports": {
+      "2024": 510,
+      "2025": 184,
+      "2023": 12,
+      "None": 21,
+      "2027": 2,
+      "2026": 5
+    }
+  }
+}

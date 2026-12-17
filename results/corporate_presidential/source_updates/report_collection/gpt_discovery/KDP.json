@@ -1,0 +1,74 @@
+{
+ "company_id": "KDP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.keurigdrpepper.com/corporate-reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.keurigdrpepper.com/wp-content/uploads/2026/06/impact-report.pdf",
+    "title": "2025 Impact Report ([keurigdrpepper.com](https://www.keurigdrpepper.com/keurig-dr-pepper-highlights-performance-and-purpose-driven-outcomes-in-2025-impact-report/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.keurigdrpepper.com/wp-content/uploads/2025/06/2024-impact-report.pdf",
+    "title": "2024 Impact Report ([keurigdrpepper.com](https://www.keurigdrpepper.com/wp-content/uploads/2025/06/2024-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.keurigdrpepper.com/wp-content/uploads/2024/06/Keurig-Dr-Pepper-2023-Corporate-Responsibility-Report.pdf",
+    "title": "2023 Corporate Responsibility Report ([keurigdrpepper.com](https://www.keurigdrpepper.com/wp-content/uploads/2024/06/Keurig-Dr-Pepper-2023-Corporate-Responsibility-Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.keurigdrpepper.com/wp-content/uploads/2024/03/Keurig-Dr-Pepper-Corporate-Responsibility-Report-2022.pdf",
+    "title": "Keurig Dr Pepper Corporate Responsibility Report 2022 ([keurigdrpepper.com](https://www.keurigdrpepper.com/wp-content/uploads/2024/03/Keurig-Dr-Pepper-Corporate-Responsibility-Report-2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.keurigdrpepper.com/wp-content/uploads/2024/03/Keurig-Dr-Pepper-Corporate-Responsibility-Report-2021.pdf",
+    "title": "Keurig Dr Pepper Corporate Responsibility Report 2021"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.keurigdrpepper.com/wp-content/uploads/2024/03/Keurig-Dr-Pepper-Corporate-Responsibility-Report-2020.pdf",
+    "title": "Keurig Dr Pepper Corporate Responsibility Report 2020"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.keurigdrpepper.com/wp-content/uploads/2024/03/Keurig-Dr-Pepper-Corporate-Responsibility-Report-2019.pdf",
+    "title": "Keurig Dr Pepper Corporate Responsibility Report 2019"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.keurigdrpepper.com/wp-content/uploads/2024/03/Keurig-Dr-Pepper-Corporate-Responsibility-Report-2018.pdf",
+    "title": "Keurig Dr Pepper Corporate Responsibility Report 2018"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.keurigdrpepper.com/wp-content/uploads/2024/03/Keurig-Green-Mountain-Sustainability-Report-2017.pdf",
+    "title": "Keurig Green Mountain Sustainability Report 2017 ([keurigdrpepper.com](https://www.keurigdrpepper.com/wp-content/uploads/2024/03/Keurig-Green-Mountain-Sustainability-Report-2017.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.keurigdrpepper.com/wp-content/uploads/2024/03/Keurig-Green-Mountain-Sustainability-Report-2016.pdf",
+    "title": "Keurig Green Mountain Sustainability Report 2016"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.keurigdrpepper.com/wp-content/uploads/2024/03/KeurigSustainabilityReport_2015.pdf",
+    "title": "Keurig Green Mountain Sustainability Report 2015 ([keurigdrpepper.com](https://www.keurigdrpepper.com/corporate-reports/))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30576,
+  "output_tokens": 1610,
+  "web_search_calls": 4
+ },
+ "seconds": 29.7,
+ "error": "",
+ "at": "2026-11-19T06:31:30+00:00"
+}

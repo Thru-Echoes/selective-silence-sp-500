@@ -1,0 +1,54 @@
+{
+ "company_id": "EFX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.equifax.com/about-equifax/annual-responsible-business-reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://assets.equifax.com/assets/corp/equifax_2025_climate_report",
+    "title": "2025 Climate Report ([assets.equifax.com](https://assets.equifax.com/assets/corp/equifax_2025_climate_report))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://assets.equifax.com/assets/us/2024_climate_report.pdf",
+    "title": "2024 Climate Report ([assets.equifax.com](https://assets.equifax.com/assets/us/2024_climate_report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://assets.equifax.com/marketing/US/assets/2023_climate_report.pdf",
+    "title": "2023 Climate Report ([assets.equifax.com](https://assets.equifax.com/marketing/US/assets/2023_climate_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://assets.equifax.com/assets/us/2022-tcfd-report.pdf",
+    "title": "2022 TCFD Report ([assets.equifax.com](https://assets.equifax.com/assets/us/2022-tcfd-report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://assets.equifax.com/assets/us/2021-tcfd-report.pdf",
+    "title": "2021 TCFD Report ([assets.equifax.com](https://assets.equifax.com/assets/us/2021-tcfd-report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://assets.equifax.com/assets/corp/Equifax-2018-CSR-Report.pdf",
+    "title": "2018 Corporate Social Responsibility Report: We Thrive in Community ([assets.equifax.com](https://assets.equifax.com/assets/corp/Equifax-2018-CSR-Report.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://assets.equifax.com/legacy/assets/corp/social_responsibility_report.pdf",
+    "title": "2016 Corporate Social Responsibility Report ([assets.equifax.com](https://assets.equifax.com/legacy/assets/corp/social_responsibility_report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 62635,
+  "output_tokens": 1513,
+  "web_search_calls": 8
+ },
+ "seconds": 38.4,
+ "error": "",
+ "at": "2026-11-19T06:13:10+00:00"
+}

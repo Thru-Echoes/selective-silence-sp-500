@@ -1,0 +1,54 @@
+{
+ "company_id": "GL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.globelifeinsurance.com/environmental-social-and-governance"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://investors.globelifeinsurance.com/getContentAsset/8f413a1d-1870-4822-89f4-539c7947abe9/50c2bc4c-a8ff-46ba-95c2-0e74752d147f/2025-Sustainability-Report.pdf?language=en",
+    "title": "2025 Sustainability Report — newest available ([investors.globelifeinsurance.com](https://investors.globelifeinsurance.com/getContentAsset/8f413a1d-1870-4822-89f4-539c7947abe9/50c2bc4c-a8ff-46ba-95c2-0e74752d147f/2025-Sustainability-Report.pdf?language=en&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://investors.globelifeinsurance.com/getContentAsset/39da9fc4-d76b-40fc-b37e-5bfaa035b776/50c2bc4c-a8ff-46ba-95c2-0e74752d147f/GLB3864-Globe-Life-Sustainability-Report-121825.pdf?language=en",
+    "title": "2024 Sustainability Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://investors.globelifeinsurance.com/getContentAsset/d505db59-5803-46b8-b0d4-97727c7ca3b5/50c2bc4c-a8ff-46ba-95c2-0e74752d147f/GLB3864-Globe-Life-ESG-Report-0924_new.pdf?language=en",
+    "title": "2023 Environmental, Social, and Governance Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://investors.globelifeinsurance.com/getContentAsset/c2a06141-ca0f-4444-9fb8-509d7bedd3c7/50c2bc4c-a8ff-46ba-95c2-0e74752d147f/2022-Globe-Life-ESG-Report_Final_new.pdf?language=en",
+    "title": "2022 Environmental, Social, and Governance Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://investors.globelifeinsurance.com/getContentAsset/f853e2f6-1c44-4e13-9476-61b70d289065/50c2bc4c-a8ff-46ba-95c2-0e74752d147f/Globe-Life-2021-ESG-Report_updatedNov2022.pdf?language=en",
+    "title": "2021 Environmental, Social, and Governance Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://investors.globelifeinsurance.com/getContentAsset/032ee05b-55c3-4c8e-b5ef-bda91e235f17/50c2bc4c-a8ff-46ba-95c2-0e74752d147f/GLB3864-Globe-Life-ESG-Report-%2810-2020%29.pdf?language=en",
+    "title": "ESG Report 2020 — company archive label; the report includes both 2019 and 2020 information ([investors.globelifeinsurance.com](https://investors.globelifeinsurance.com/getContentAsset/032ee05b-55c3-4c8e-b5ef-bda91e235f17/50c2bc4c-a8ff-46ba-95c2-0e74752d147f/GLB3864-Globe-Life-ESG-Report-(10-2020).pdf?language=en))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://investors.globelifeinsurance.com/getContentAsset/aa058218-2eae-41f4-9a7f-2a4e6d921811/50c2bc4c-a8ff-46ba-95c2-0e74752d147f/GLB3864-Globe-Life-ESG-Report-%2808-2019%29.pdf?language=en",
+    "title": "ESG Report 2019 — company archive label; the report includes 2018 financial data ([investors.globelifeinsurance.com](https://investors.globelifeinsurance.com/environmental-social-and-governance))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 35058,
+  "output_tokens": 1844,
+  "web_search_calls": 5
+ },
+ "seconds": 31.9,
+ "error": "",
+ "at": "2026-11-19T06:40:37+00:00"
+}

@@ -1,0 +1,98 @@
+{
+ "status": "environmental units check (check 3): a person's blind codes against the model's (gpt-6.1-terra, low effort, env-unit-v1)",
+ "filled_workbook_sha256": "8e57e623199763e2f349af25e38307c3ef7201aa8b51aa12b546f64d255af6e6",
+ "passages": 60,
+ "sentences": 472,
+ "env_sentences_exact_match": 0.883,
+ "env_sentences_mean_jaccard": 0.948,
+ "env_sentences_per_sentence": {
+  "agreement": 0.977,
+  "kappa": 0.952
+ },
+ "env_sentences_marked": {
+  "person": 194,
+  "model": 193
+ },
+ "centrality": {
+  "agreement": 0.867,
+  "kappa": 0.811
+ },
+ "core_map_membership": {
+  "agreement": 0.9,
+  "kappa": 0.786
+ },
+ "core_map_counts": {
+  "person": 36,
+  "model": 40
+ },
+ "kept_in_unit_maps": {
+  "agreement": 0.95,
+  "kappa": 0.795
+ },
+ "register": {
+  "agreement": 0.967,
+  "kappa": 0.651
+ },
+ "position": {
+  "agreement": 0.817,
+  "kappa": 0.722
+ },
+ "centrality_model_by_person": {
+  "central": {
+   "central": 23,
+   "none": 0,
+   "partial": 0,
+   "passing": 0
+  },
+  "none": {
+   "central": 0,
+   "none": 5,
+   "partial": 0,
+   "passing": 0
+  },
+  "partial": {
+   "central": 1,
+   "none": 0,
+   "partial": 11,
+   "passing": 5
+  },
+  "passing": {
+   "central": 0,
+   "none": 1,
+   "partial": 1,
+   "passing": 13
+  }
+ },
+ "by_source": {
+  "calls_answers": {
+   "passages": 10,
+   "core_agreement": 0.8,
+   "sentence_sets_exact": 1.0
+  },
+  "calls_prepared": {
+   "passages": 10,
+   "core_agreement": 0.8,
+   "sentence_sets_exact": 0.9
+  },
+  "calls_questions": {
+   "passages": 10,
+   "core_agreement": 1.0,
+   "sentence_sets_exact": 0.9
+  },
+  "pres_speech": {
+   "passages": 10,
+   "core_agreement": 0.9,
+   "sentence_sets_exact": 0.9
+  },
+  "pres_written": {
+   "passages": 10,
+   "core_agreement": 0.9,
+   "sentence_sets_exact": 0.9
+  },
+  "reports": {
+   "passages": 10,
+   "core_agreement": 1.0,
+   "sentence_sets_exact": 0.7
+  }
+ }
+}

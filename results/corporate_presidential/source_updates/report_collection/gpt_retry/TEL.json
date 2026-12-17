@@ -1,0 +1,34 @@
+{
+ "company_id": "TEL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.te.com/en/about-te/corporate-responsibility/governance.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.te.com/content/dam/te-com/documents/about-te/corporate-responsibility/global/TE_CRReport2015_FINAL.PDF",
+    "title": "Corporate Responsibility Report 2015 ([te.com](https://www.te.com/content/dam/te-com/documents/about-te/corporate-responsibility/global/TE_CRReport2015_FINAL.PDF))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.te.com.cn/content/dam/te-com/documents/about-te/corporate-responsibility/global/TEConnectivityCorporateResponsibilityReport2024.pdf",
+    "title": "One Connected World: Corporate Responsibility Report 2024 ([te.com.cn](https://www.te.com.cn/content/dam/te-com/documents/about-te/corporate-responsibility/global/TEConnectivityCorporateResponsibilityReport2024.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.te.com/content/dam/te-com/documents/about-te/corporate-responsibility/global/TEConnectivityCorporateResponsibilityReport2025.pdf",
+    "title": "One Connected World: Corporate Responsibility Report 2025 ([te.com](https://www.te.com/content/dam/te-com/documents/about-te/corporate-responsibility/global/TEConnectivityCorporateResponsibilityReport2025.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33639,
+  "output_tokens": 874,
+  "web_search_calls": 5
+ },
+ "seconds": 21.9,
+ "error": "",
+ "at": "2026-11-19T10:02:01+00:00"
+}

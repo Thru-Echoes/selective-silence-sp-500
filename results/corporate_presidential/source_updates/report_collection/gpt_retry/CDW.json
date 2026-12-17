@@ -1,0 +1,19 @@
+{
+ "company_id": "CDW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cdw.com/content/cdw/en/why-cdw/business-resilience.html",
+   "https://www.cdwg.com/content/cdwg/en/about/overview/esg-overview.html"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 38272,
+  "output_tokens": 823,
+  "web_search_calls": 4
+ },
+ "seconds": 26.4,
+ "error": "",
+ "at": "2026-11-19T16:46:05+00:00"
+}

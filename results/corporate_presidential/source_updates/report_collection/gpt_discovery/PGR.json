@@ -1,0 +1,49 @@
+{
+ "company_id": "PGR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.progressive.com/sustainability/sustainability-report/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s202.q4cdn.com/605347829/files/doc_downloads/2026/09/progressive_2025corporate-sustainability-report.pdf",
+    "title": "2025 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s202.q4cdn.com/605347829/files/doc_downloads/2025/09/progressive_2024corporate-sustainability-report.pdf",
+    "title": "2024 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s202.q4cdn.com/605347829/files/doc_downloads/2024/10/progressive_2023corporatesustainabilityreport_a.pdf",
+    "title": "2023 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://investors.progressive.com/files/doc_downloads/2023/Progressive_2022CSR.pdf",
+    "title": "2022 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s202.q4cdn.com/605347829/files/doc_downloads/Progressive_2021CorporateSustainabilityReport_A2.pdf",
+    "title": "2021 Corporate Sustainability Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://business-integrity.ethics.org/wp-content/uploads/2023/04/Progressive_2020CSReport.pdf",
+    "title": "2020 Corporate Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59077,
+  "output_tokens": 1622,
+  "web_search_calls": 8
+ },
+ "seconds": 37.4,
+ "error": "",
+ "at": "2026-11-19T06:20:30+00:00"
+}

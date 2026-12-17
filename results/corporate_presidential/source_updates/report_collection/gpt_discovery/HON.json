@@ -1,0 +1,50 @@
+{
+ "company_id": "HON",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.honeywell.com/esg-information",
+   "https://www.honeywell.com/us/en/company/impact-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.honeywell.com/content/dam/honcorp/us-en/company/impact-report/documents/hon-2026-impact-report.pdf",
+    "title": "2026 Impact Report ([honeywell.com](https://www.honeywell.com/content/dam/honcorp/us-en/company/impact-report/documents/hon-2026-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.honeywell.com/content/dam/honeywellbt/en/documents/downloads/hon-2025-impact-report.pdf",
+    "title": "2025 Impact Report ([honeywell.com](https://www.honeywell.com/content/dam/honeywellbt/en/documents/downloads/hon-2025-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.honeywell.com/content/dam/honeywellbt/en/documents/downloads/hon-2024-impact-report.pdf",
+    "title": "2024 Impact Report ([honeywell.com](https://www.honeywell.com/content/dam/honeywellbt/en/documents/downloads/hon-2024-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://financialfilings.com/filings/honeywell-international-inc/environmental-social-information/2023/74197675/",
+    "title": "2023 Environmental, Social and Governance Report — digital copy ([financialfilings.com](https://financialfilings.com/filings/honeywell-international-inc/environmental-social-information/2023/74197675/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://net0tracker.com/download/supporting_docs/general/Honeywell_Inc._2022_sustainability_report.pdf",
+    "title": "2022 Environmental, Social and Governance Report — third-party PDF copy ([net0tracker.com](https://net0tracker.com/download/supporting_docs/general/Honeywell_Inc._2022_sustainability_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://srd.ga-institute.com/fileadmin/GAIReports/Honeywell-International/2019/Honeywell-2019-Corporate-Citizenship-Report.pdf",
+    "title": "Corporate Citizenship Report — third-party PDF copy ([srd.ga-institute.com](https://srd.ga-institute.com/fileadmin/GAIReports/Honeywell-International/2019/Honeywell-2019-Corporate-Citizenship-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 64798,
+  "output_tokens": 2003,
+  "web_search_calls": 10
+ },
+ "seconds": 49.9,
+ "error": "",
+ "at": "2026-11-19T07:30:22+00:00"
+}

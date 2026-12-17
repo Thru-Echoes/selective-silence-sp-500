@@ -1,0 +1,106 @@
+{
+ "schema_version": "1.0",
+ "map": "env_pres_unit_core_centred",
+ "alpha": 0.01,
+ "passages": 12034,
+ "cut": "two_level",
+ "methods": {
+  "neighbour": {
+   "same_cluster_as_the_neighbour_vote": 0.4604,
+   "kept_by_the_conformal_filter": {
+    "calls_answers": 0.0,
+    "calls_prepared": 0.0,
+    "calls_questions": 0.0,
+    "pres_speech": 0.0,
+    "pres_written": 0.0303,
+    "reports": 0.0001
+   },
+   "same_cluster_as_the_neighbour_vote_by_source": {
+    "calls_answers": 0.4246,
+    "calls_prepared": 0.4526,
+    "calls_questions": 0.391,
+    "pres_speech": 0.7435,
+    "pres_written": 0.7152,
+    "reports": 0.4409
+   }
+  },
+  "reap_128_64_d0.3": {
+   "same_cluster_as_the_neighbour_vote": 0.2264,
+   "kept_by_the_conformal_filter": {
+    "calls_answers": 0.0,
+    "calls_prepared": 0.0,
+    "calls_questions": 0.0,
+    "pres_speech": 0.0,
+    "pres_written": 0.0061,
+    "reports": 0.0
+   },
+   "same_cluster_as_the_neighbour_vote_by_source": {
+    "calls_answers": 0.2144,
+    "calls_prepared": 0.2425,
+    "calls_questions": 0.2115,
+    "pres_speech": 0.5038,
+    "pres_written": 0.503,
+    "reports": 0.203
+   }
+  },
+  "reap_512_128_d0.3": {
+   "same_cluster_as_the_neighbour_vote": 0.2457,
+   "kept_by_the_conformal_filter": {
+    "calls_answers": 0.0,
+    "calls_prepared": 0.0,
+    "calls_questions": 0.0,
+    "pres_speech": 0.0,
+    "pres_written": 0.0061,
+    "reports": 0.0001
+   },
+   "same_cluster_as_the_neighbour_vote_by_source": {
+    "calls_answers": 0.2251,
+    "calls_prepared": 0.252,
+    "calls_questions": 0.2115,
+    "pres_speech": 0.5545,
+    "pres_written": 0.5273,
+    "reports": 0.2217
+   }
+  },
+  "reap_512_128_d0.1": {
+   "same_cluster_as_the_neighbour_vote": 0.2414,
+   "kept_by_the_conformal_filter": {
+    "calls_answers": 0.0,
+    "calls_prepared": 0.0,
+    "calls_questions": 0.0,
+    "pres_speech": 0.0,
+    "pres_written": 0.0,
+    "reports": 0.0001
+   },
+   "same_cluster_as_the_neighbour_vote_by_source": {
+    "calls_answers": 0.2314,
+    "calls_prepared": 0.252,
+    "calls_questions": 0.2308,
+    "pres_speech": 0.5607,
+    "pres_written": 0.5636,
+    "reports": 0.2148
+   }
+  },
+  "reap_1024_256_d0.1": {
+   "same_cluster_as_the_neighbour_vote": 0.2471,
+   "kept_by_the_conformal_filter": {
+    "calls_answers": 0.0,
+    "calls_prepared": 0.0,
+    "calls_questions": 0.0,
+    "pres_speech": 0.0,
+    "pres_written": 0.0,
+    "reports": 0.0001
+   },
+   "same_cluster_as_the_neighbour_vote_by_source": {
+    "calls_answers": 0.2335,
+    "calls_prepared": 0.2534,
+    "calls_questions": 0.2308,
+    "pres_speech": 0.5637,
+    "pres_written": 0.5515,
+    "reports": 0.2215
+   }
+  }
+ },
+ "built_at_utc": "2026-11-23T23:55:55+00:00",
+ "code_commit": "452aee93e2ad6ec82aaa9019811eeeb72d22bb8d"
+}

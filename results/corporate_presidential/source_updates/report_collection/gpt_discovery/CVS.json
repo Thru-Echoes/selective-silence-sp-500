@@ -1,0 +1,69 @@
+{
+ "company_id": "CVS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cvshealth.com/impact/reporting-and-governance.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.cvshealth.com/impact.html",
+    "title": "Healthy 2030 Impact Report — online report; newest available. ([cvshealth.com](https://www.cvshealth.com/impact.html?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s2.q4cdn.com/447711729/files/doc_downloads/2024/08/cvs-health-2023-impact-report.pdf",
+    "title": "Healthy 2030 Impact Report. ([s2.q4cdn.com](https://s2.q4cdn.com/447711729/files/doc_downloads/2024/08/cvs-health-2023-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s2.q4cdn.com/447711729/files/doc_downloads/2023/04/2022-esg-report.pdf",
+    "title": "Environmental, Social and Governance Report. ([s2.q4cdn.com](https://s2.q4cdn.com/447711729/files/doc_downloads/2023/04/2022-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s2.q4cdn.com/447711729/files/doc_downloads/2022/esg/2021-ESG-Report.pdf",
+    "title": "Environmental, Social and Governance Report. ([s2.q4cdn.com](https://s2.q4cdn.com/447711729/files/doc_downloads/2022/esg/2021-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/29875/2021/RNS/29875_rns_2021-04-09_c1cf558f-34dc-41a6-a3a8-a95c5ffccd5e.pdf",
+    "title": "Corporate Social Responsibility Report — third-party PDF. ([financialfilings.com](https://financialfilings.com/filings/cvs-health-corp/environmental-social-information/2021/74273060/))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.sustainabilityreports.com/cvs-health/2019/corporate-social-responsibility-report",
+    "title": "Corporate Social Responsibility Report — third-party download page. ([sustainabilityreports.com](https://www.sustainabilityreports.com/cvs-health/2019/corporate-social-responsibility-report))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://s2.q4cdn.com/447711729/files/doc_downloads/company_documents/2018_CSR_Report.pdf",
+    "title": "Corporate Social Responsibility Report. ([s2.q4cdn.com](https://s2.q4cdn.com/447711729/files/doc_downloads/company_documents/2018_CSR_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://s2.q4cdn.com/447711729/files/doc_downloads/company_documents/2017-csr-full-report.pdf",
+    "title": "Corporate Social Responsibility Report. ([s2.q4cdn.com](https://s2.q4cdn.com/447711729/files/doc_downloads/company_documents/2017-csr-full-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://s2.q4cdn.com/447711729/files/doc_downloads/company_documents/2016-cvs-health-corporate-social-responsibility-report.pdf",
+    "title": "Corporate Social Responsibility Report: Prescription for a Better World. ([s2.q4cdn.com](https://s2.q4cdn.com/447711729/files/doc_downloads/company_documents/2016-cvs-health-corporate-social-responsibility-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://s2.q4cdn.com/447711729/files/doc_downloads/company_documents/csr-2015.pdf",
+    "title": "Corporate Social Responsibility Report: Prescription for a Better World. ([s2.q4cdn.com](https://s2.q4cdn.com/447711729/files/doc_downloads/company_documents/csr-2015.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 73297,
+  "output_tokens": 2794,
+  "web_search_calls": 12
+ },
+ "seconds": 73.7,
+ "error": "",
+ "at": "2026-11-19T06:43:34+00:00"
+}

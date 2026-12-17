@@ -1,0 +1,24 @@
+{
+ "company_id": "PHM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://pultegroupinc.com/sustainability/sustainability-reports/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://s204.q4cdn.com/680895981/files/doc_downloads/SUSTAINABILITY/PulteGroup_Corporate-Sustainability-Report_2016.pdf",
+    "title": "2016 Responsible Strategy Report: Quality. Sustainability. Transparency."
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38398,
+  "output_tokens": 935,
+  "web_search_calls": 4
+ },
+ "seconds": 31.4,
+ "error": "",
+ "at": "2026-11-19T17:03:26+00:00"
+}

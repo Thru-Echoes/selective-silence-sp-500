@@ -1,0 +1,29 @@
+{
+ "company_id": "MCO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.moodys.com/web/en/us/about-us/sustainability/sustainability-related-disclosures.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.moodys.com/sites/products/ProductAttachments/Sustainability/2021-stakeholder-sustainability.pdf",
+    "title": "2021 Stakeholder Sustainability Report — original PDF link; access could not be verified. ([ir.moodys.com](https://ir.moodys.com/press-releases/news-details/2022/Moodys-Spotlights-Its-Sustainability-Commitments-in-New-Reports/default.aspx))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.moodys.com/sites/products/ProductAttachments/Sustainability/2022-stakeholder-sustainability.pdf",
+    "title": "2022 Stakeholder Sustainability Report — original PDF link; access could not be verified. ([assets.bbhub.io](https://assets.bbhub.io/company/sites/60/2023/09/2023-Status-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 74885,
+  "output_tokens": 1908,
+  "web_search_calls": 9
+ },
+ "seconds": 56.6,
+ "error": "",
+ "at": "2026-11-19T16:44:37+00:00"
+}

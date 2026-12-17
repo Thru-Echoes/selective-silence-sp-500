@@ -1,0 +1,49 @@
+{
+ "company_id": "ENDP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.keenova.com/responsibility/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://www.endo.com/media/ybqbdti3/endo-2024-corp-resp-report-with-tcfd.pdf",
+    "title": "2024 Corporate Responsibility Report — Endo, Inc.; newest report found. No separate 2025 report was found. ([keenova.com](https://www.keenova.com/responsibility/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.endo.com/media/i04mwlz1/endo_corpresp-2023.pdf",
+    "title": "2023 Corporate Responsibility Report — issued by Endo, Inc., covering Endo International plc’s 2023 progress. ([endo.com](https://www.endo.com/media/i04mwlz1/endo_corpresp-2023.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.endo.com/media/k44hgnih/endo_2022_cr_report_05-01-23.pdf",
+    "title": "2022 Corporate Responsibility Report ([endo.com](https://www.endo.com/media/k44hgnih/endo_2022_cr_report_05-01-23.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.endo.com/media/vlvpkzyi/endo_2021_cr_report_4-26-22.pdf",
+    "title": "2021 Corporate Responsibility Report ([endo.com](https://www.endo.com/media/vlvpkzyi/endo_2021_cr_report_4-26-22.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.endo.com/media/dlvjyla4/endo_2020_csr_0503.pdf",
+    "title": "2020 Corporate Responsibility Report ([endo.com](https://www.endo.com/media/dlvjyla4/endo_2020_csr_0503.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.endo.com/media/zdokn1pw/endo_corpresp_report_final2-03-24-21.pdf",
+    "title": "2019 Corporate Responsibility Report — Endo’s first ESG report; no reports for 2015–2018 were found. ([endo.com](https://www.endo.com/media/zdokn1pw/endo_corpresp_report_final2-03-24-21.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 48203,
+  "output_tokens": 1761,
+  "web_search_calls": 6
+ },
+ "seconds": 37.5,
+ "error": "",
+ "at": "2026-11-19T06:46:59+00:00"
+}

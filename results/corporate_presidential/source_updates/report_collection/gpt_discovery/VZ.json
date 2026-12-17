@@ -1,0 +1,75 @@
+{
+ "company_id": "VZ",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.verizon.com/about/investors/responsible-business-reporting",
+   "https://www.verizon.com/about/investors/corporate-responsibility-report-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.verizon.com/about/sites/default/files/Verizon-2025-TCFD-Report.pdf",
+    "title": "2025 TCFD Report — climate reporting as of December 2025, rather than a full-year ESG report. ([verizon.com](https://www.verizon.com/about/sites/default/files/Verizon-2025-TCFD-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.verizon.com/about/sites/default/files/2024-Responsible-Business-Report.pdf",
+    "title": "Responsible Business Update 2024. ([verizon.com](https://www.verizon.com/about/sites/default/files/2024-Responsible-Business-Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.verizon.com/about/sites/default/files/Verizon-2023-ESG-Report.pdf",
+    "title": "Verizon 2023 ESG Report. ([verizon.com](https://www.verizon.com/about/sites/default/files/Verizon-2023-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.verizon.com/about/sites/default/files/Verizon-2022-ESG-Report.pdf",
+    "title": "Verizon 2022 ESG Report. ([verizon.com](https://www.verizon.com/about/sites/default/files/Verizon-2022-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.verizon.com/about/sites/default/files/Verizon-2021-ESG-Report.pdf",
+    "title": "Verizon 2021 ESG Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.verizon.com/about/sites/default/files/Verizon_2020_ESG_Report.pdf",
+    "title": "Verizon 2020 ESG Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.verizon.com/about/sites/default/files/Verizon-2019-ESG-Report.pdf",
+    "title": "Verizon 2019 ESG Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.verizon.com/about/sites/default/files/2018-Corporate-Responsibility-Report.pdf",
+    "title": "2018 Corporate Responsibility Report. ([verizon.com](https://www.verizon.com/about/sites/default/files/2018-Corporate-Responsibility-Report.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.verizon.com/about/sites/default/files/2017_Verizon_Corporate_Responsibility_Report.pdf",
+    "title": "2017 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.verizon.com/about/sites/default/files/VZ_CR16_CorpRespSupplement_v08c.pdf",
+    "title": "2016 Corporate Responsibility Supplement — a narrative corporate responsibility report, not a data supplement. ([verizon.com](https://www.verizon.com/about/sites/default/files/VZ_CR16_CorpRespSupplement_v08c.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.verizon.com/about/sites/default/files/2015_Verizon_Corporate_Responsibility_Supplement.pdf",
+    "title": "2015 Corporate Responsibility Supplement — a narrative corporate responsibility report, not a data supplement. ([verizon.com](https://www.verizon.com/about/sites/default/files/2015_Verizon_Corporate_Responsibility_Supplement.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57522,
+  "output_tokens": 1983,
+  "web_search_calls": 7
+ },
+ "seconds": 38.9,
+ "error": "",
+ "at": "2026-11-19T06:18:55+00:00"
+}

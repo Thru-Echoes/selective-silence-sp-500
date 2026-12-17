@@ -1,0 +1,29 @@
+{
+ "company_id": "PARA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://cms-corp.paramount.com/about/sustainability/reporting-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://www.paramount.com/files/documents/ViacomCBS_ESGreport_2020-2021_Updated.pdf",
+    "title": "ViacomCBS ESG Report 2020–2021 ([paramount.com](https://www.paramount.com/files/documents/ViacomCBS_ESGreport_2020-2021_Updated.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://cms-corp.paramount.com/files/documents/Paramount_ESG_Report_2023-2024.pdf",
+    "title": "Paramount ESG Report 2023–2024 (primarily 2023 reporting data, with some 2024 activities) ([ir.paramount.com](https://ir.paramount.com/news-releases/news-release-details/paramount-releases-2023-2024-environmental-social-and-governance/?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46791,
+  "output_tokens": 1321,
+  "web_search_calls": 5
+ },
+ "seconds": 34.3,
+ "error": "",
+ "at": "2026-11-19T10:02:35+00:00"
+}

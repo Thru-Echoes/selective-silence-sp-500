@@ -1,0 +1,27 @@
+{
+ "check": "C1 same-coder re-code",
+ "passages": 32,
+ "drawn": "32 of the first 224 coded passages, salted hash order (salt recode-c1)",
+ "agreement_by_field": {
+  "env_role": 1.0,
+  "specificity": 0.969,
+  "time_frame": 0.875,
+  "target_year": 1.0,
+  "verifiability": 1.0,
+  "framing": 0.969,
+  "hedging": 1.0,
+  "agency": 1.0,
+  "climate_vocabulary": 0.969,
+  "label": 1.0,
+  "policy_reference": 1.0,
+  "policy_stance": 1.0,
+  "fossil_framing": 1.0,
+  "claim_cues": 1.0,
+  "tone": 0.969,
+  "tradeoff_acknowledged": 1.0,
+  "recast_as_efficiency": 0.969,
+  "analyst_move": 0.969
+ },
+ "overall": 0.983,
+ "caveat": "same coder in the same working session, with the earlier codes still available to memory; this checks consistency weakly and is not a reliability estimate"
+}

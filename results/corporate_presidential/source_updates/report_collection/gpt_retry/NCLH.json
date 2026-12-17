@@ -1,0 +1,18 @@
+{
+ "company_id": "NCLH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.nclhltd.com/sustainability/reporting-and-downloads"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 75476,
+  "output_tokens": 1676,
+  "web_search_calls": 11
+ },
+ "seconds": 59.6,
+ "error": "",
+ "at": "2026-11-19T16:53:03+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "company_id": "TYL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.tylertech.com/about-us/about-tyler/corporate-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://www.tylertech.com/Portals/0/Corporate-Responsibility/Tyler-2023-CRR-Report.pdf",
+    "title": "2023 Corporate Responsibility Report ([tylertech.com](https://www.tylertech.com/Portals/0/Corporate-Responsibility/Tyler-2023-CRR-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.tylertech.com/Portals/0/Corporate-Responsibility/Tyler-2024-CRR-Report.pdf",
+    "title": "2024 Corporate Responsibility Report ([tylertech.com](https://www.tylertech.com/Portals/0/Corporate-Responsibility/Tyler-2024-CRR-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 63194,
+  "output_tokens": 1566,
+  "web_search_calls": 10
+ },
+ "seconds": 47.0,
+ "error": "",
+ "at": "2026-11-19T16:44:32+00:00"
+}

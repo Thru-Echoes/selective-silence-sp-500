@@ -1,0 +1,49 @@
+{
+ "company_id": "ROP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ropertech.com/esg-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://www.ropertech.com/static-files/a6f86d18-edf1-4fac-a2f0-38f98d261ac1",
+    "title": "Corporate Responsibility (October 2020) ([ropertech.com](https://www.ropertech.com/static-files/a6f86d18-edf1-4fac-a2f0-38f98d261ac1))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.ropertech.com/static-files/0022667a-5958-497a-935b-5d264e6ab992",
+    "title": "2021 ESG Report ([ropertech.gcs-web.com](https://ropertech.gcs-web.com/static-files/0022667a-5958-497a-935b-5d264e6ab992))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.ropertech.com/static-files/4e01251c-76bd-4e0b-8790-01917e17f6a3",
+    "title": "2022 ESG Update Report ([ropertech.com](https://www.ropertech.com/static-files/4e01251c-76bd-4e0b-8790-01917e17f6a3))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.ropertech.com/static-files/4c7560b0-0105-4bea-9212-414db9142456",
+    "title": "2023 ESG Report ([ropertech.com](https://www.ropertech.com/static-files/4c7560b0-0105-4bea-9212-414db9142456?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.ropertech.com/static-files/efae0487-c88a-445a-8f8f-c6093b994604",
+    "title": "2024 Sustainability Update ([ropertech.com](https://www.ropertech.com/static-files/efae0487-c88a-445a-8f8f-c6093b994604))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.ropertech.com/static-files/ca0d74f5-cba2-410b-bb66-3f06d041fa79",
+    "title": "2025 Sustainability Update ([ropertech.gcs-web.com](https://ropertech.gcs-web.com/esg-reports))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30355,
+  "output_tokens": 1464,
+  "web_search_calls": 3
+ },
+ "seconds": 26.4,
+ "error": "",
+ "at": "2026-11-19T10:33:15+00:00"
+}

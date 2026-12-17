@@ -1,0 +1,18 @@
+{
+ "company_id": "VNT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.vontier.com/responsibility"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 21672,
+  "output_tokens": 585,
+  "web_search_calls": 2
+ },
+ "seconds": 14.7,
+ "error": "",
+ "at": "2026-11-19T10:13:34+00:00"
+}

@@ -1,0 +1,34 @@
+{
+ "company_id": "MNK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.keenova.com/responsibility/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://www.keenova.com/media/ufyp4cus/mallinckrodt-2024-sustainabilityreport_final-1.pdf",
+    "title": "Mallinckrodt 2024 Sustainability Report ([keenova.com](https://www.keenova.com/media/ufyp4cus/mallinckrodt-2024-sustainabilityreport_final-1.pdf?PD=PbRt%2BA78MS6MltbsXHPO0z9NFiU/A%252...))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.mallinckrodt.com/globalassets/documents/corporate/2022-sustainability-report_final_mar-24.pdf",
+    "title": "Mallinckrodt 2022 Sustainability Report ([mallinckrodt.com](https://www.mallinckrodt.com/globalassets/documents/corporate/2022-sustainability-report_final_mar-24.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://mallinckrodt.com/globalassets/documents/corporate/ir/mallinckrodt_report_2020_final.pdf",
+    "title": "Mallinckrodt 2020 Corporate Social Responsibility Report ([mallinckrodt.com](https://mallinckrodt.com/globalassets/documents/corporate/ir/mallinckrodt_report_2020_final.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55117,
+  "output_tokens": 1562,
+  "web_search_calls": 9
+ },
+ "seconds": 39.4,
+ "error": "",
+ "at": "2026-11-19T06:20:32+00:00"
+}

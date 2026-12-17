@@ -1,0 +1,50 @@
+{
+ "company_id": "WSM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.williams-sonomainc.com/pages/sustainability",
+   "https://ir.williams-sonomainc.com/investor-information/governance/corporate-responsibility/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.williams-sonomainc.com/corpimgs/i/202631/0001/images/pdf/sustainability/WSI-2025-Impact-Report.pdf",
+    "title": "Impact Report 2025 — newest available; published July 2026 ([williams-sonomainc.com](https://www.williams-sonomainc.com/corpimgs/i/202631/0001/images/pdf/sustainability/WSI-2025-Impact-Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.williams-sonomainc.com/corpimgs/i/202602/0026/images/pdf/sustainability/WSI_2024_Impact_Report.pdf",
+    "title": "Impact Report 2024 ([williams-sonomainc.com](https://www.williams-sonomainc.com/corpimgs/i/202602/0026/images/pdf/sustainability/WSI_2024_Impact_Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://relayto.com/explore/williams-sonoma-inc-impact-report-0mpt3z80dm7sh/",
+    "title": "Impact Report 2021 — third-party online copy, not a direct PDF ([relayto.com](https://relayto.com/explore/williams-sonoma-inc-impact-report-0mpt3z80dm7sh?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://s24.q4cdn.com/161876561/files/doc_downloads/reporting/WS_CSR_Report_FINAL.pdf",
+    "title": "Corporate Responsibility Scorecard 2018 ([s24.q4cdn.com](https://s24.q4cdn.com/161876561/files/doc_downloads/reporting/WS_CSR_Report_FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://s24.q4cdn.com/161876561/files/doc_downloads/reporting/WSI_CSR_Scorecard_2016_FINAL_WEB.pdf",
+    "title": "Corporate Responsibility Scorecard 2016 ([s24.q4cdn.com](https://s24.q4cdn.com/161876561/files/doc_downloads/reporting/WSI_CSR_Scorecard_2016_FINAL_WEB.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://s24.q4cdn.com/161876561/files/doc_downloads/reporting/WSI_CSR_2016_Letter_Final718_INT2.pdf",
+    "title": "Corporate Responsibility Scorecard 2015 ([s24.q4cdn.com](https://s24.q4cdn.com/161876561/files/doc_downloads/reporting/WSI_CSR_2016_Letter_Final718_INT2.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 90787,
+  "output_tokens": 2633,
+  "web_search_calls": 12
+ },
+ "seconds": 62.9,
+ "error": "",
+ "at": "2026-11-19T06:14:07+00:00"
+}

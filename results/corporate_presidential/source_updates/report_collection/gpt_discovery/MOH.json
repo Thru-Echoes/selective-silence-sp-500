@@ -1,0 +1,44 @@
+{
+ "company_id": "MOH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.molinahealthcare.com/corporate-responsibility-resources"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://investors.molinahealthcare.com/static-files/157c5f7c-b4b1-4864-b6b0-a857ea9c8aeb",
+    "title": "Corporate Responsibility and Sustainability Report — newest available; company-hosted PDF ([investors.molinahealthcare.com](https://investors.molinahealthcare.com/static-files/157c5f7c-b4b1-4864-b6b0-a857ea9c8aeb))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://companiesmarketcap.com/sustainability-reports/7240.sar.en.2024.pdf",
+    "title": "Corporate Responsibility and Sustainability Report — third-party PDF ([companiesmarketcap.com](https://companiesmarketcap.com/sustainability-reports/7240.sar.en.2024.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://companiesmarketcap.com/esg-reports/7240.esg.en.2023.pdf",
+    "title": "Environmental, Social and Governance Report — third-party PDF ([companiesmarketcap.com](https://companiesmarketcap.com/esg-reports/7240.esg.en.2023.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://companiesmarketcap.com/esg-reports/7240.esg.en.2022.pdf",
+    "title": "Environmental, Social and Governance Report — third-party PDF ([companiesmarketcap.com](https://companiesmarketcap.com/esg-reports/7240.esg.en.2022.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://companiesmarketcap.com/esg-reports/7240.esg.en.2021.pdf",
+    "title": "Environmental, Social, and Governance Report — third-party PDF. Molina says its first ESG report was published in January 2022; no qualifying reports were found for 2015–2020. ([companiesmarketcap.com](https://companiesmarketcap.com/esg-reports/7240.esg.en.2021.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 58988,
+  "output_tokens": 1672,
+  "web_search_calls": 9
+ },
+ "seconds": 44.5,
+ "error": "",
+ "at": "2026-11-19T06:33:45+00:00"
+}

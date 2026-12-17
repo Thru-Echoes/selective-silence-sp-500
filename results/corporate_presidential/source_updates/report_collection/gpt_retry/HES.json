@@ -1,0 +1,51 @@
+{
+ "company_id": "HES",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://test.hess.com/sustainability/sustainability-reports/csr-report-archive",
+   "https://test-hessmidstream.hess.com/sustainability/sustainability-reports/csr-report-archive",
+   "https://www.hess.com/sustainability/sustainability-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.hess.com/docs/default-source/sustainability/hess-2015-csr.pdf?sfvrsn=2",
+    "title": "2015 Corporate Sustainability Report ([hess.com](https://www.hess.com/docs/default-source/sustainability/hess-2015-csr.pdf?sfvrsn=2&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://test-hessmidstream.hess.com/docs/default-source/sustainability/hess-2017-sustainability-report.pdf?sfvrsn=2",
+    "title": "2017 Sustainability Report ([test-hessmidstream.hess.com](https://test-hessmidstream.hess.com/docs/default-source/sustainability/hess-2017-sustainability-report.pdf?sfvrsn=2))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://test-hessmidstream.hess.com/docs/default-source/sustainability/hess-2018-sustainability-report.pdf",
+    "title": "2018 Sustainability Report ([test-hessmidstream.hess.com](https://test-hessmidstream.hess.com/docs/default-source/sustainability/hess-2018-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.hess.com/docs/default-source/sustainability/hess-2020-sustainability-report.pdf",
+    "title": "2020 Sustainability Report ([hess.com](https://www.hess.com/docs/default-source/sustainability/hess-2020-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.hess.com/docs/default-source/sustainability/hess-2021-sustainability-report.pdf",
+    "title": "2021 Sustainability Report ([hess.com](https://www.hess.com/docs/default-source/sustainability/hess-2021-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://test.hessmidstream.com/docs/default-source/sustainability/hess-2022-sustainability-report.pdf",
+    "title": "2022 Sustainability Report ([test.hessmidstream.com](https://test.hessmidstream.com/docs/default-source/sustainability/hess-2022-sustainability-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42084,
+  "output_tokens": 2028,
+  "web_search_calls": 7
+ },
+ "seconds": 45.2,
+ "error": "",
+ "at": "2026-11-19T10:12:47+00:00"
+}

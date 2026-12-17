@@ -1,0 +1,49 @@
+{
+ "company_id": "PNC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.pnc.com/en/about-pnc/corporate-responsibility/responsible-business.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/CSR/PNC_2015_CSR.pdf",
+    "title": "2015 Corporate Social Responsibility Report ([pnc.com](https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/CSR/PNC_2015_CSR.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.banktrack.org/download/updated_2016_csr_report",
+    "title": "2016 Corporate Social Responsibility Report ([banktrack.org](https://www.banktrack.org/download/updated_2016_csr_report))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/29908/2023/RNS/29908_rns_2023-11-16_d9d81a7a-1ae8-441c-a6e6-be5486ac2a7c.pdf",
+    "title": "2022 Corporate Responsibility Report ([financialfilings.com](https://financialfilings.com/filings/pnc-financial-services-group-inc/environmental-social-information/2023/74272970/))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/CorporateResponsibilityReports/PNC_Corporate_Responsibility_Report_2023.pdf",
+    "title": "2023 Corporate Responsibility Report ([pnc.com](https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/CorporateResponsibilityReports/PNC_Corporate_Responsibility_Report_2023.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.carbonaccountingfinancials.com/files/institutions_downloads/PNC-Corporate-Responsibility-Report-2024.pdf",
+    "title": "2024 Corporate Responsibility Report ([carbonaccountingfinancials.com](https://www.carbonaccountingfinancials.com/files/institutions_downloads/PNC-Corporate-Responsibility-Report-2024.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/CorporateResponsibilityReports/PNC_Corporate_Responsibility_Report_2025.pdf",
+    "title": "2025 Corporate Responsibility Report — newest available ([pnc.com](https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/CorporateResponsibilityReports/PNC_Corporate_Responsibility_Report_2025.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 78792,
+  "output_tokens": 2740,
+  "web_search_calls": 13
+ },
+ "seconds": 69.6,
+ "error": "",
+ "at": "2026-11-19T06:48:48+00:00"
+}

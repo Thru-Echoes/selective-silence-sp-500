@@ -1,0 +1,64 @@
+{
+ "company_id": "FANG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.diamondbackenergy.com/about/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://isu.pub/iwn7m93",
+    "title": "2026 Corporate Sustainability Report — newest company-linked report; 2025 reporting year inferred, but the report contents and a direct PDF could not be verified. ([ir.diamondbackenergy.com](https://ir.diamondbackenergy.com/about/sustainability))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.diamondbackenergy.com/static-files/faf5ab25-5ab5-4404-8c04-c7bd387ae418",
+    "title": "2025 Corporate Sustainability Report. ([diamondbackenergy.com](https://www.diamondbackenergy.com/static-files/faf5ab25-5ab5-4404-8c04-c7bd387ae418?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://companiesmarketcap.com/sustainability-reports/169.sar.en.2024.pdf",
+    "title": "2024 Corporate Sustainability Report. ([companiesmarketcap.com](https://companiesmarketcap.com/sustainability-reports/169.sar.en.2024.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://companiesmarketcap.com/sustainability-reports/169.sar.en.2023.pdf",
+    "title": "2023 Corporate Sustainability Report. ([companiesmarketcap.com](https://companiesmarketcap.com/sustainability-reports/169.sar.en.2023.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://companiesmarketcap.com/sustainability-reports/169.sar.en.2022.pdf",
+    "title": "2022 Corporate Sustainability Report. ([companiesmarketcap.com](https://companiesmarketcap.com/sustainability-reports/169.sar.en.2022.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://companiesmarketcap.com/sustainability-reports/169.sar.en.2021.pdf",
+    "title": "2021 Corporate Sustainability Report. ([companiesmarketcap.com](https://companiesmarketcap.com/sustainability-reports/169.sar.en.2021.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.sustainabilityreports.com/diamondback-energy/2019/corporate-responsibility-report",
+    "title": "2020 Corporate Responsibility Report — report download page; direct PDF not verified. ([sustainabilityreports.com](https://www.sustainabilityreports.com/diamondback-energy/2019/corporate-responsibility-report))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://media.corporate-ir.net/media_files/IROL/20/205368/ESG/images/Diamondback%202019CSR.pdf",
+    "title": "2019 Corporate Responsibility Report. ([media.corporate-ir.net](https://media.corporate-ir.net/media_files/IROL/20/205368/ESG/images/Diamondback%202019CSR.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://s3.amazonaws.com/content.stockpr.com/diamondbackenergy/files/pages/about/sustainability/DiamondbackEnergy_CSR2018.pdf",
+    "title": "2018 Corporate Responsibility Report — inaugural report. ([s3.amazonaws.com](https://s3.amazonaws.com/content.stockpr.com/diamondbackenergy/files/pages/about/sustainability/DiamondbackEnergy_CSR2018.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 69586,
+  "output_tokens": 2291,
+  "web_search_calls": 10
+ },
+ "seconds": 56.2,
+ "error": "",
+ "at": "2026-11-19T06:17:28+00:00"
+}

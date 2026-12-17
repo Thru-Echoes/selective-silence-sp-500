@@ -1,0 +1,49 @@
+{
+ "company_id": "TECH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.bio-techne.com/about/corporate-and-social-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/2026-corporate-sustainability-report.pdf",
+    "title": "2026 Corporate Sustainability Report — newest available, outside the requested range ([linkedin.com](https://www.linkedin.com/posts/michelle-eul_the-stories-behind-our-2026-sustainability-activity-7511468159493738496-FSh5?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/biotechne-sustainability-report-2025.pdf",
+    "title": "2025 Corporate Sustainability Report ([resources.bio-techne.com](https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/biotechne-sustainability-report-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/bio-techne-sustainability-report-2024.pdf",
+    "title": "2024 Corporate Sustainability Report ([resources.bio-techne.com](https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/bio-techne-sustainability-report-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/bio-techne-sustainability-report-2023.pdf",
+    "title": "2023 Corporate Sustainability Report ([resources.bio-techne.com](https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/bio-techne-sustainability-report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/bio-techne-sustainability-report-2022.pdf",
+    "title": "2022 Corporate Sustainability Report ([resources.bio-techne.com](https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/bio-techne-sustainability-report-2022.pdf?_gac=1.185979227.1685535295.Cj0KCQjw4NujBhC5ARIsAF4Iv6cIP3QiKkhtPSqKXsqNIQJ_yCTbvYlMUg_VKPPh71qH1Ow3Fa7zj5YaAlAeEALw_wcB&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sustainabilityreports.com/bio-techne/2020/corporate-sustainability-report",
+    "title": "2020 Corporate Sustainability Report — third-party report page; no company-hosted PDF found ([sustainabilityreports.com](https://www.sustainabilityreports.com/bio-techne/2020/corporate-sustainability-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 61380,
+  "output_tokens": 2126,
+  "web_search_calls": 8
+ },
+ "seconds": 45.7,
+ "error": "",
+ "at": "2026-11-19T06:22:38+00:00"
+}

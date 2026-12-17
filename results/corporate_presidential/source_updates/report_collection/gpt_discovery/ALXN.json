@@ -1,0 +1,19 @@
+{
+ "company_id": "ALXN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.astrazeneca.com/sustainability/resources.html",
+   "https://www.astrazeneca.com/sustainability/resources/archive.html"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 46375,
+  "output_tokens": 1163,
+  "web_search_calls": 5
+ },
+ "seconds": 31.3,
+ "error": "",
+ "at": "2026-11-19T06:29:54+00:00"
+}

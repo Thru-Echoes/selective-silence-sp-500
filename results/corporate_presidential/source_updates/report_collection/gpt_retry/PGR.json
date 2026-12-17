@@ -1,0 +1,16 @@
+{
+ "company_id": "PGR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 81172,
+  "output_tokens": 2078,
+  "web_search_calls": 14
+ },
+ "seconds": 55.0,
+ "error": "",
+ "at": "2026-11-19T10:24:17+00:00"
+}

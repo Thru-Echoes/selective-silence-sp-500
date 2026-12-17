@@ -1,0 +1,15 @@
+[
+ {
+  "missing": [],
+  "remove_or_merge": [],
+  "unclear": [
+   "renewable fuels (biofuels) discussed as a commodity-market driver (c070): the clean-energy rule makes them climate and energy, though nothing clean is said",
+   "a coal exit or coal retirement with no emissions language (c055): climate under the transition rule?",
+   "stance for business services in the clean-energy transition (c038, c047): pro_environmental or neutral?",
+   "wildfires attributed to forest management rather than climate (c006): non_environmental_framing or neutral?",
+   "corporate taglines such as 'operating sustainably' (c075): statement or boilerplate?",
+   "a water-treatment company naming 'clean water' as a capability (c036): ordinary water business or environmental?",
+   "reference_only for energy items (c023, pipeline-sanctions act named by acronym): the rule is written for environmental items"
+  ]
+ }
+]

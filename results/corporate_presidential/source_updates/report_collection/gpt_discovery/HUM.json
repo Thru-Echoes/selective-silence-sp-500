@@ -1,0 +1,59 @@
+{
+ "company_id": "HUM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.humana.com/about/impact"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://assets.humana.com/is/content/humana/2025_Humana_Impact_Reportpdf",
+    "title": "2025 Humana Impact Report — newest available ([assets.humana.com](https://assets.humana.com/is/content/humana/2025_Humana_Impact_Reportpdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://assets.humana.com/is/content/humana/2024-Humana-Impact-Reportpdf",
+    "title": "2024 Humana Impact Report ([assets.humana.com](https://assets.humana.com/is/content/humana/2024-Humana-Impact-Reportpdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://assets.humana.com/is/content/humana/2023%20Humana%20Impact%20Report_Finalpdf",
+    "title": "2023 Humana Impact Report ([assets.humana.com](https://assets.humana.com/is/content/humana/2023%20Humana%20Impact%20Report_Finalpdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://docushare-web.apps.external.pioneer.humana.com/Marketing/docushare-app?file=5118217",
+    "title": "2022 Humana Impact Report — published link found, but returned an error when checked ([journals.sagepub.com](https://journals.sagepub.com/doi/full/10.1089/pop.2024.0045?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://docushare-web.apps.external.pioneer.humana.com/Marketing/docushare-app?file=4707469",
+    "title": "2021 Humana Impact Report ([docushare-web.apps.external.pioneer.humana.com](https://docushare-web.apps.external.pioneer.humana.com/Marketing/docushare-app?file=4707469))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://docushare-web.apps.external.pioneer.humana.com/Marketing/docushare-app?file=4465188",
+    "title": "2020 Corporate Social Responsibility Report ([docushare-web.apps.external.pioneer.humana.com](https://docushare-web.apps.external.pioneer.humana.com/Marketing/docushare-app?file=4465188))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://uploads2.craft.co/uploads/operating_source/document/853334/00e1905301cdefa4.pdf",
+    "title": "Doing Well: 2019 Corporate Social Responsibility Report — third-party copy ([uploads2.craft.co](https://uploads2.craft.co/uploads/operating_source/document/853334/00e1905301cdefa4.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://uploads1.craft.co/uploads/operating_source/document/853336/eb4b1d35f36f1c42.pdf",
+    "title": "Inspiring Health & Well-being: 2018 Corporate Social Responsibility Report — third-party copy ([uploads1.craft.co](https://uploads1.craft.co/uploads/operating_source/document/853336/eb4b1d35f36f1c42.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 70122,
+  "output_tokens": 2107,
+  "web_search_calls": 9
+ },
+ "seconds": 50.5,
+ "error": "",
+ "at": "2026-11-19T06:39:13+00:00"
+}

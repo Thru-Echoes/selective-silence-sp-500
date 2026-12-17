@@ -1,0 +1,59 @@
+{
+ "company_id": "CINF",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.cinfin.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://companiesmarketcap.com/sustainability-reports/142.sar.en.2025.pdf",
+    "title": "Sustainability Report — direct PDF; newest available ([companiesmarketcap.com](https://companiesmarketcap.com/sustainability-reports/142.sar.en.2025.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://filecache.investorroom.com/mr5ir_cinfin/774/CINF%202024%20Sustainability%20Report%20FINAL.pdf",
+    "title": "Sustainability Report — direct PDF ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_cinfin/774/CINF%202024%20Sustainability%20Report%20FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://filecache.investorroom.com/mr5ir_cinfin/474/CINF%202023%20Sustainability%20Report%20FINAL.pdf",
+    "title": "Sustainability Report — direct PDF ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_cinfin/474/CINF%202023%20Sustainability%20Report%20FINAL.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.sustainabilityreports.com/cincinnati-financial/2022/esg-report",
+    "title": "Environmental, Social and Governance Report — report download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/cincinnati-financial/2022/esg-report))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.sustainabilityreports.com/cincinnati-financial/2021/esg-report",
+    "title": "Environmental, Social and Governance Report — report download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/cincinnati-financial/2021/esg-report))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sustainabilityreports.com/cincinnati-financial/2020/esg-report",
+    "title": "Environmental, Social and Governance Report — report download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/cincinnati-financial/2020/esg-report))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.marketscreener.com/quote/stock/CINCINNATI-FINANCIAL-CORP-40311119/news/Cincinnati-Financial-Environmental-Social-and-Governance-ESG-Report-31850302/",
+    "title": "Environmental, Social and Governance Report — full-text reproduction ([marketscreener.com](https://www.marketscreener.com/quote/stock/CINCINNATI-FINANCIAL-CORP-40311119/news/Cincinnati-Financial-Environmental-Social-and-Governance-ESG-Report-31850302/))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sustainabilityreports.com/cincinnati-financial/2018/environmental-social-and-governance-report",
+    "title": "Environmental, Social and Governance Report — report download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/cincinnati-financial/2018/environmental-social-and-governance-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 90053,
+  "output_tokens": 2896,
+  "web_search_calls": 13
+ },
+ "seconds": 70.0,
+ "error": "",
+ "at": "2026-11-19T07:27:17+00:00"
+}

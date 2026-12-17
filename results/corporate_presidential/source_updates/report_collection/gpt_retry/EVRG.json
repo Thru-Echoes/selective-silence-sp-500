@@ -1,0 +1,24 @@
+{
+ "company_id": "EVRG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://newsroom.evergy.com/reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://filecache.mediaroom.com/mr5mr_evergy/178440/Sustainability%20Report%202020.pdf",
+    "title": "Evergy 2020 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 61879,
+  "output_tokens": 1534,
+  "web_search_calls": 9
+ },
+ "seconds": 44.6,
+ "error": "",
+ "at": "2026-11-19T10:21:06+00:00"
+}

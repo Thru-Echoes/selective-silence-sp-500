@@ -1,0 +1,9 @@
+{
+ "source": "tranche1",
+ "passages": 48679,
+ "drawn": 83402,
+ "to_code": 34723,
+ "source_codes_sha256": "c709d9aaa80635667f37c7412799fe849127b7cf0eabb14559c0592e7c3236d7",
+ "code_commit": "f509026ab7b4403e6b90d09a6fee8c845c7b7a29",
+ "finished_at_utc": "2026-11-23T03:17:59+00:00"
+}

@@ -1,0 +1,65 @@
+{
+ "company_id": "SLB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.slb.com/sustainability/reporting-center",
+   "https://www.slb.com/zh-cn/sustainability/reporting-center"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.slb.com/-/media/files/sustainability/2025/sustainability-report-2025.pdf",
+    "title": "SLB 2025 Sustainability Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.slb.com/-/media/files/sustainability/2024/sustainability-report-2024.pdf",
+    "title": "SLB 2024 Sustainability Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.slb.com/-/media/files/sustainability/2023/sustainability-report-2023.pdf",
+    "title": "SLB 2023 Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.slb.com/-/media/files/sustainability/2022/sustainability-report-2022.pdf",
+    "title": "SLB 2022 Sustainability Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.slb.com/-/media/files/sustainability/2021/2021-slb-sustainability-report.pdf",
+    "title": "Schlumberger 2021 Sustainability Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.slb.com/-/media/files/sustainability/2020/2020-slb-sustainability-report.pdf",
+    "title": "Schlumberger 2020 Sustainability Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/356.sar.en.2019.pdf",
+    "title": "Schlumberger 2019 Global Stewardship Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.scribd.com/document/433843204/Schlumberger-GlobalStewardship-2018",
+    "title": "Schlumberger 2018 Global Stewardship Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.scribd.com/document/667283560/Schlumberger-GlobalStewardship-2017",
+    "title": "Schlumberger 2017 Global Stewardship Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 66851,
+  "output_tokens": 2073,
+  "web_search_calls": 9
+ },
+ "seconds": 55.8,
+ "error": "",
+ "at": "2026-11-19T05:55:37+00:00"
+}

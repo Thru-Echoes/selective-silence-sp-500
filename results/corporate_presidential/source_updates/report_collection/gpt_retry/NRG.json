@@ -1,0 +1,29 @@
+{
+ "company_id": "NRG",
+ "model": "gpt-6.2-sol",
+ "answer": {
+  "archive_pages": [
+   "https://www.nrg.com/en/sustainability/reporting"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2018-nrg-sustainability-report.pdf",
+    "title": "2018 Sustainability Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2024-year-in-review.pdf",
+    "title": "2024 Year in Review"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 23948,
+  "output_tokens": 421,
+  "web_search_calls": 3
+ },
+ "seconds": 12.9,
+ "error": "",
+ "at": "2026-11-19T05:42:14+00:00"
+}

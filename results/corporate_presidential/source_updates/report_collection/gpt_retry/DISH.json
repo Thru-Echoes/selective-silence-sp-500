@@ -1,0 +1,27 @@
+{
+ "company_id": "DISH",
+ "model": "gpt-6.2-sol",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://www.dish.com/dish-cares/pdfs/DISH-Cares-Annual-Report_2017.pdf",
+    "title": "2017 Corporate Citizenship Report (original DISH PDF link returns 404; no archived copy verified)"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://device.report/m/49b55b4a4ddc9b0fab6fecf1695e6c34895c5ddc49badad01a7b2780abfbc903.pdf",
+    "title": "2018 Corporate Citizenship Annual Report (PDF mirror)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 82917,
+  "output_tokens": 2892,
+  "web_search_calls": 12
+ },
+ "seconds": 68.9,
+ "error": "",
+ "at": "2026-11-19T05:38:39+00:00"
+}

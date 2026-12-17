@@ -1,0 +1,44 @@
+{
+ "company_id": "MOS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://mosaicco.com/Disclosures-and-Reports?categoryID=24"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://mosaicco.com/fileLibrary/publicFiles/0-2016-sustainability-report.pdf",
+    "title": "2016 Annual Sustainability Disclosure — Environment ([mosaicco.com](https://mosaicco.com/fileLibrary/publicFiles/0-2016-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://mosaicco.com/fileLibrary/publicFiles/1-Mosaic-2018-Sustainability-Disclosure-and-GRI-Index-1.pdf",
+    "title": "2018 Sustainability Disclosure & GRI Index ([mosaicco.com](https://mosaicco.com/fileLibrary/publicFiles/1-Mosaic-2018-Sustainability-Disclosure-and-GRI-Index-1.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://mosaicco.com/fileLibrary/publicFiles/1-2020_Sustainability_Disclosure_and_GRI.pdf",
+    "title": "2020 Sustainability Disclosure & GRI Index ([mosaicco.com](https://mosaicco.com/fileLibrary/publicFiles/1-2020_Sustainability_Disclosure_and_GRI.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://mosaicco.com/fileLibrary/publicFiles/0-2022-Sustainability-Disclosure-and-GRI.pdf",
+    "title": "2022 Sustainability Disclosure & GRI Index ([mosaicco.com](https://mosaicco.com/fileLibrary/publicFiles/0-2022-Sustainability-Disclosure-and-GRI.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://mosaicco.com/fileLibrary/publicFiles/0-2023-Sustainability-Disclosure-and-GRI.pdf",
+    "title": "2023 Sustainability Disclosure & GRI Index ([mosaicco.com](https://mosaicco.com/fileLibrary/publicFiles/0-2023-Sustainability-Disclosure-and-GRI.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 35996,
+  "output_tokens": 1410,
+  "web_search_calls": 5
+ },
+ "seconds": 28.7,
+ "error": "",
+ "at": "2026-11-19T10:18:51+00:00"
+}

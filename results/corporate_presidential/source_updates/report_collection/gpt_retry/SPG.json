@@ -1,0 +1,39 @@
+{
+ "company_id": "SPG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.simon.com/sustainability/sustainability-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://brochures.simon.com/view/850826198/",
+    "title": "Simon Sustainability Report 2022"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://investors.simon.com/static-files/675169ac-4c02-40cf-9996-bc91de86234d",
+    "title": "2023 Sustainability Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://investors.simon.com/static-files/07601000-7fdf-453f-8d9a-6e1cc69bf5b5",
+    "title": "2024 Sustainability Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://investors.simon.com/static-files/70612569-26a9-40d6-bf55-23c235bbace1",
+    "title": "2025 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 58118,
+  "output_tokens": 1805,
+  "web_search_calls": 9
+ },
+ "seconds": 42.5,
+ "error": "",
+ "at": "2026-11-19T10:13:45+00:00"
+}

@@ -1,0 +1,81 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "EXPLORE",
+  "run_id": "corporate_presidential/call_pilot/frozen_eda/smoke-2000",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "52e1c59c782b1356fef33f0b064d9fdb57afc498",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "frozen_input_record",
+      "path": "results/corporate_presidential/call_pilot/frozen_input/bundle.json",
+      "sha256": "61be1b110f8f6ab80af8066faaf42187536de003d0470151e2949c2113a174b9",
+      "n_rows": null
+    }
+  ],
+  "outputs": [
+    {
+      "role": "eda",
+      "path": "results/corporate_presidential/call_pilot/frozen_eda/smoke-2000/eda.json",
+      "sha256": "c115b2c7f5e1f9d3bd65abc08d1d41f8da8fa071c0ae874ebabf3bf2ae94bfdd",
+      "n_rows": null
+    },
+    {
+      "role": "figure_source",
+      "path": "results/corporate_presidential/call_pilot/frozen_eda/smoke-2000/umap_by_source.png",
+      "sha256": "5f9d8a1d3c5485fdf5b7e8dd39409d5b6109b84e250389c090f061487cd7b833",
+      "n_rows": null
+    },
+    {
+      "role": "figure_dataset",
+      "path": "results/corporate_presidential/call_pilot/frozen_eda/smoke-2000/umap_by_dataset.png",
+      "sha256": "8116e544817f3e2dbc856a852a49a0d4b73deecc200263319d8c3d73aa3f8310",
+      "n_rows": null
+    },
+    {
+      "role": "figure_term",
+      "path": "results/corporate_presidential/call_pilot/frozen_eda/smoke-2000/umap_by_term.png",
+      "sha256": "10fd70035452f9ac5e4fa18eb05f62484fa8c91308bee1e16ae378cdb9027c59",
+      "n_rows": null
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/frozen_eda/smoke-2000/README.md",
+      "sha256": "1a710fe65f3a3fb13d91215bdbdbaefac8444e244e6770de75361741c4690f22",
+      "n_rows": null
+    }
+  ],
+  "config": {
+    "version": "smoke-2000",
+    "k": 10,
+    "umap": {
+      "n_neighbors": 15,
+      "min_dist": 0.1,
+      "metric": "cosine",
+      "random_state": 0
+    }
+  },
+  "seeds": [
+    0
+  ],
+  "models": [],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T05:53:22.185989Z",
+  "finished_at": "2026-11-20T05:54:26.335180Z"
+}

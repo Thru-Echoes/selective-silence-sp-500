@@ -1,0 +1,10 @@
+{
+ "reader": "claude-inline",
+ "codebook": "env-concepts-v3",
+ "codebook_sha256": "eac36566b9653459cd5dcbd5068e6760f55132c330c9e08ffc701b547aec5e5d",
+ "passages": 81,
+ "evidence_not_found": 1,
+ "codes_sha256": "46ca502310c9b12baeacb218cdd3873cc16e0d4d07dc087b06675e7bdd0c7217",
+ "code_commit": "7ff7c97312d4ff911ba670fa2b02139c20f07a7e",
+ "finished_at_utc": "2026-11-23T00:17:49+00:00"
+}

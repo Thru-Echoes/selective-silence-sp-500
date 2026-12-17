@@ -1,0 +1,9 @@
+ref_cluster,ref_cluster_majority_class,alt.atheism,comp.os.ms-windows.misc,comp.windows.x,misc.forsale,rec.autos,rec.motorcycles,rec.sport.baseball,sci.crypt,sci.electronics,sci.med,talk.politics.misc,talk.religion.misc
+0,rec.sport.hockey,0,0,0,0,0,0,8,0,0,0,0,0
+1,talk.politics.guns,4,0,0,3,7,9,1,15,1,14,18,8
+2,comp.graphics,0,20,26,14,5,1,0,1,7,0,0,0
+3,talk.politics.mideast,1,0,0,0,0,0,0,0,0,0,1,0
+4,comp.sys.ibm.pc.hardware,0,13,4,13,3,1,0,1,10,0,0,0
+5,soc.religion.christian,16,0,0,0,1,0,0,0,0,0,2,22
+6,talk.politics.guns,2,0,0,0,3,6,1,10,0,1,13,4
+7,sci.space,9,0,7,2,7,11,0,5,9,11,2,1

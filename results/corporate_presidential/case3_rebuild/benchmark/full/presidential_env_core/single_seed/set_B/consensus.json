@@ -1,0 +1,39 @@
+{
+  "method": "single_seed",
+  "description": "Independent single-seed UMAP runs; reports mean and std across seeds",
+  "n_seeds": 30,
+  "runtime_seconds": 103.00645629223436,
+  "peak_memory_mb": 91.59912776947021,
+  "consensus": {
+    "k": null,
+    "silhouette_cell_D": null,
+    "trustworthiness": null,
+    "continuity": null,
+    "davies_bouldin": null,
+    "calinski_harabasz": null
+  },
+  "headline_summary": {
+    "silhouette": 0.4576414257287979,
+    "silhouette_std": 0.007301433859414732,
+    "trustworthiness": 0.9550734974991725,
+    "trustworthiness_std": 0.0005428713458873212,
+    "best_k": 11,
+    "best_k_std": 1.4590712418826195
+  },
+  "s2s_summary": {
+    "ari_mean": 0.8360724863122777,
+    "ari_std": 0.08615615384292633,
+    "ami_mean": 0.8766257650895785,
+    "ami_std": 0.04756968044181519,
+    "nmi_mean": 0.8777071692659392,
+    "nmi_std": 0.047257840539448245
+  },
+  "s2c_summary": {
+    "ari_mean": null,
+    "ari_std": null,
+    "ami_mean": null,
+    "ami_std": null,
+    "nmi_mean": null,
+    "nmi_std": null
+  }
+}

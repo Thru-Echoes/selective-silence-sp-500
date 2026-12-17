@@ -1,0 +1,27 @@
+{
+ "company_id": "SIVB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.svb.com/globalassets/library/uploadedfiles/content/svb-corporate-responsibility-report-2018.pdf",
+    "title": "Corporate Responsibility Report 2018 ([svb.com](https://www.svb.com/globalassets/library/uploadedfiles/content/svb-corporate-responsibility-report-2018.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.svb.com/globalassets/library/uploadedfiles/svb_csr-2020-report_092220_digital_final2.pdf",
+    "title": "Corporate Responsibility Report 2020 ([svb.com](https://www.svb.com/globalassets/library/uploadedfiles/svb_csr-2020-report_092220_digital_final2.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 58867,
+  "output_tokens": 1900,
+  "web_search_calls": 7
+ },
+ "seconds": 47.3,
+ "error": "",
+ "at": "2026-11-19T16:46:32+00:00"
+}

@@ -1,0 +1,49 @@
+{
+ "company_id": "LULU",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.lululemon.com/our-impact/reporting-and-governance/reporting-and-disclosure"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.lululemon.com/~/media/Files/L/Lululemon/our-impact/reporting-and-disclosure/2025-impact-report.pdf",
+    "title": "2025 Impact Report — newest available ([corporate.lululemon.com](https://corporate.lululemon.com/our-impact/reporting-and-governance/reporting-and-disclosure))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://corporate.lululemon.com/~/media/Files/L/Lululemon/our-impact/reporting-and-disclosure/2024-impact-report.pdf",
+    "title": "2024 Impact Report ([corporate.lululemon.com](https://corporate.lululemon.com/~/media/Files/L/Lululemon/our-impact/reporting-and-disclosure/2024-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://images.lululemon.com/is/content/lululemon/EMEA%20SALESFORCE/2024/Q4/Impact%20Report/lululemon-impact-report-2023.pdf",
+    "title": "2023 Impact Report ([images.lululemon.com](https://images.lululemon.com/is/content/lululemon/EMEA%20SALESFORCE/2024/Q4/Impact%20Report/lululemon-impact-report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://images.lululemon.com/is/content/lululemon/EMEA%20SALESFORCE/2024/Q3/LP/lululemon-2022-impact-report.pdf",
+    "title": "2022 Impact Report ([images.lululemon.com](https://images.lululemon.com/is/content/lululemon/EMEA%20SALESFORCE/2024/Q3/LP/lululemon-2022-impact-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://images.lululemon.com/is/content/lululemon/Asia-SFCC/2023/01-Jan/HK/lululemon-Impact-Report-FINAL-2021.pdf",
+    "title": "2021 Impact Report ([images.lululemon.com](https://images.lululemon.com/is/content/lululemon/Asia-SFCC/2023/01-Jan/HK/lululemon-Impact-Report-FINAL-2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sustainabilityreports.com/lululemon-athletica/2021/impact-report",
+    "title": "2020 Impact Report — third-party download page; the company's former PDF URL redirects. This was lululemon's inaugural annual Impact Report; no earlier main reports were found. ([sustainabilityreports.com](https://www.sustainabilityreports.com/lululemon-athletica/2021/impact-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 60774,
+  "output_tokens": 1854,
+  "web_search_calls": 8
+ },
+ "seconds": 38.6,
+ "error": "",
+ "at": "2026-11-19T06:31:35+00:00"
+}

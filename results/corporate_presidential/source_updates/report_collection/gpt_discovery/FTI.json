@@ -1,0 +1,65 @@
+{
+ "company_id": "FTI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.technipfmc.com/en/investors/presentations/agm/",
+   "https://www.technipfmc.com/en/about-us/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.technipfmc.com/media/3v5ivuht/2025-uk-annual-report-and-accounts.pdf",
+    "title": "U.K. Annual Report and Accounts — Corporate Sustainability section; newest available. ([technipfmc.com](https://www.technipfmc.com/media/3v5ivuht/2025-uk-annual-report-and-accounts.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.technipfmc.com/media/t24jxzg4/2024-uk-annual-report-technipfmc.pdf",
+    "title": "U.K. Annual Report and Accounts — includes sustainability reporting. ([technipfmc.com](https://www.technipfmc.com/en/about-us/sustainability/))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.technipfmc.com/media/ewmhhnbq/2023-uk-annual-report-technipfmc.pdf",
+    "title": "U.K. Annual Report and Accounts — Environmental, Social, and Governance section. ([technipfmc.com](https://www.technipfmc.com/media/ewmhhnbq/2023-uk-annual-report-technipfmc.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.technipfmc.com/media/b3ybfdnp/technipfmc-uk-annual-report-2022.pdf",
+    "title": "U.K. Annual Report and Accounts — includes ESG reporting. ([technipfmc.com](https://www.technipfmc.com/media/b3ybfdnp/technipfmc-uk-annual-report-2022.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.technipfmc.com/media/a5jfaew0/technipfmc-uk-annual-report-2021.pdf",
+    "title": "U.K. Annual Report and Accounts — includes sustainability reporting. ([technipfmc.com](https://www.technipfmc.com/en/investors/presentations/agm/))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.technipfmc.com/media/ltcplyvk/technipfmc-uk-annual-report-2020.pdf",
+    "title": "U.K. Annual Report and Accounts — Corporate Responsibility and Sustainability section. ([technipfmc.com](https://www.technipfmc.com/media/ltcplyvk/technipfmc-uk-annual-report-2020.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.technipfmc.com/media/zbtfgbex/technipfmc-uk-annual-report-2019-final.pdf",
+    "title": "U.K. Annual Report and Accounts — Corporate Responsibility and Sustainability section. ([technipfmc.com](https://www.technipfmc.com/media/zbtfgbex/technipfmc-uk-annual-report-2019-final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.technipfmc.com/media/cdjlsa1i/2019-03-17-2018-u-k-annual-report.pdf",
+    "title": "U.K. Annual Report and Accounts — includes corporate responsibility and sustainability reporting. ([technipfmc.com](https://www.technipfmc.com/media/cdjlsa1i/2019-03-17-2018-u-k-annual-report.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.technipfmc.com/media/tttnxsw1/final-2017-uk-annual-report.pdf",
+    "title": "U.K. Annual Report and Accounts — Non-Financial Reporting section. TechnipFMC began operating as the combined company in January 2017; 2015 and 2016 predate the merger. ([technipfmc.com](https://www.technipfmc.com/media/tttnxsw1/final-2017-uk-annual-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38354,
+  "output_tokens": 1923,
+  "web_search_calls": 4
+ },
+ "seconds": 37.4,
+ "error": "",
+ "at": "2026-11-19T06:05:31+00:00"
+}

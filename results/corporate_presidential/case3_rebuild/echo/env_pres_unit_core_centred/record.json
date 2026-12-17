@@ -1,0 +1,17 @@
+{
+ "schema_version": "1.0",
+ "map": "env_pres_unit_core_centred",
+ "plan": "docs/2026-11-23-case3-echo-test-plan.md",
+ "lean": "closeness (mean similarity of the 10 nearest map passages of other documents) to Trump-term map passages minus closeness to Obama- and Biden-term map passages; equal-size sets, 20 draws, seed 7",
+ "cluster_lean": "share of Trump-term map passages in the passage's two-level cluster minus that share over the whole map",
+ "map_passages_by_term": {
+  "biden": 1090,
+  "obama": 598,
+  "trump_2": 245,
+  "trump_1": 241
+ },
+ "weights": "inverse inclusion probability of the environmental-language sample (floor)",
+ "intervals": "2.5 and 97.5 percentiles of 1000 bootstrap draws of documents (companies for within_company.csv)",
+ "built_at_utc": "2026-11-23T23:55:07+00:00",
+ "code_commit": "452aee93e2ad6ec82aaa9019811eeeb72d22bb8d"
+}

@@ -1,0 +1,55 @@
+{
+ "company_id": "AYI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.acuityinc.com/download-center",
+   "https://investors.acuityinc.com/esg-investors"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://img.acuitybrands.com/general-site-storage/EarthLIGHT/2025-EarthLIGHT-Annual-Report.pdf",
+    "title": "2025 EarthLIGHT Annual Report ([img.acuitybrands.com](https://img.acuitybrands.com/general-site-storage/EarthLIGHT/2025-EarthLIGHT-Annual-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://investors.acuityinc.com/static-files/9a8fcde5-a5fb-4e80-9281-0cfd1984f4a3",
+    "title": "2024 EarthLIGHT Report ([investors.acuityinc.com](https://investors.acuityinc.com/static-files/9a8fcde5-a5fb-4e80-9281-0cfd1984f4a3?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://investors.acuityinc.com/static-files/d6d402b3-21da-47bb-b526-f7dcc10beead",
+    "title": "2023 EarthLIGHT Report ([investors.acuityinc.com](https://investors.acuityinc.com/download-center))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.acuitybrands.com/-/media/abl/acuitybrands/files/earthlight/earthlight-report-2022-single-pages.pdf?forcebehavior=open",
+    "title": "2022 EarthLIGHT Report ([investors.acuityinc.com](https://investors.acuityinc.com/download-center))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.acuitybrands.com/-/media/abl/acuitybrands/files/who-we-are/sustainability-company/earthlight-2021.pdf?forcebehavior=open",
+    "title": "2021 EarthLIGHT Report ([acuitybrands.com](https://www.acuitybrands.com/-/media/abl/acuitybrands/files/who-we-are/sustainability-company/earthlight-2021.pdf?forcebehavior=open&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.acuitybrands.com/-/media/abl/acuitybrands/files/about-us/sustainability/acuitybrandsesg20_final.pdf",
+    "title": "2020 EarthLIGHT Report ([acuitybrands.com](https://www.acuitybrands.com/-/media/abl/acuitybrands/files/about-us/sustainability/acuitybrandsesg20_final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.acuitybrands.com/-/media/abl/acuitybrands/files/about-us/sustainability/acuitybrandsesg19_final.pdf",
+    "title": "EarthLIGHT Report 2019 ([acuitybrands.com](https://www.acuitybrands.com/-/media/abl/acuitybrands/files/about-us/sustainability/acuitybrandsesg19_final.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 44902,
+  "output_tokens": 1734,
+  "web_search_calls": 7
+ },
+ "seconds": 39.2,
+ "error": "",
+ "at": "2026-11-19T06:33:49+00:00"
+}

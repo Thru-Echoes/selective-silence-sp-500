@@ -1,0 +1,136 @@
+{
+ "schema_version": "1.0",
+ "script": "scripts/run_chapter2_figures_by_source.py",
+ "code_commit": "496f9c14c504b9d4e6510bc745eab615f113d974",
+ "script_differs_from_commit": false,
+ "clusters_drawn": [
+  2,
+  0,
+  1,
+  5,
+  4
+ ],
+ "cluster_cutoff": "at least 5% of the projected passages of either source",
+ "figures": [
+  {
+   "stem": "fig2-5-environmental-share-by-year",
+   "files": [
+    "fig2-5-environmental-share-by-year.png",
+    "fig2-5-environmental-share-by-year.pdf",
+    "fig2-5-environmental-share-by-year.svg"
+   ],
+   "width_in": 6.43,
+   "png_pixels": [
+    1988,
+    1834
+   ],
+   "smallest_text_pt_at_text_width": 9.0,
+   "values": {
+    "path": "fig2-5-environmental-share-by-year.csv",
+    "sha256": "bd13a562c14fc36b181e15393b250545400c4c9565c68d1e986f43481fa04e2f"
+   },
+   "inputs": [
+    {
+     "path": "results/corporate_presidential/env_coding/floor/estimates/by_part_year.csv",
+     "sha256": "0761210ba70283041e7336cdcb4ae2eee0242d705ca2ee7c9b46631c8bcbb25c"
+    },
+    {
+     "path": "results/chapter2_case3_by_source/coverage.json",
+     "sha256": "b8465a527258d638056c4a27121143e90275658855b75a12a9583473bede558f"
+    }
+   ]
+  },
+  {
+   "stem": "fig2-6-cluster-shares-by-term",
+   "files": [
+    "fig2-6-cluster-shares-by-term.png",
+    "fig2-6-cluster-shares-by-term.pdf",
+    "fig2-6-cluster-shares-by-term.svg"
+   ],
+   "width_in": 6.29,
+   "png_pixels": [
+    1984,
+    1283
+   ],
+   "smallest_text_pt_at_text_width": 9.0,
+   "values": {
+    "path": "fig2-6-cluster-shares-by-term.csv",
+    "sha256": "63277bc43ee851236cd6167742c7f30933e0e2e9e4f49cc4a1aa6d8e97ed2f7c"
+   },
+   "inputs": [
+    {
+     "path": "results/chapter2_case3_by_source/cluster_shares_by_term.csv",
+     "sha256": "840abfaa6a12dcad390fdb136bbfdb58718b413ed2e23ba121568c449a01139e"
+    },
+    {
+     "path": "results/chapter2_case3_by_source/cluster_shares_by_source.csv",
+     "sha256": "f5597d4ad8a2642c177bf992ba82157b0b194d35884113266374f5f67dce2292"
+    }
+   ]
+  },
+  {
+   "stem": "fig2-candidate-environmental-share-by-cluster-and-year",
+   "files": [
+    "fig2-candidate-environmental-share-by-cluster-and-year.png",
+    "fig2-candidate-environmental-share-by-cluster-and-year.pdf",
+    "fig2-candidate-environmental-share-by-cluster-and-year.svg"
+   ],
+   "width_in": 6.26,
+   "png_pixels": [
+    1989,
+    1807
+   ],
+   "smallest_text_pt_at_text_width": 9.0,
+   "values": {
+    "path": "fig2-candidate-environmental-share-by-cluster-and-year.csv",
+    "sha256": "6c3981db3accdfe848b74e72fabcf64ee918d8c7ccc9d82d4cba1d3b6624ee4a"
+   },
+   "inputs": [
+    {
+     "path": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_year.csv",
+     "sha256": "1cd16501539e2b799cca25014fe31c78af9910ac5186bb21bc0e4819fc6bb680"
+    },
+    {
+     "path": "results/chapter2_case3_by_source/cluster_shares_by_source.csv",
+     "sha256": "f5597d4ad8a2642c177bf992ba82157b0b194d35884113266374f5f67dce2292"
+    },
+    {
+     "path": "results/corporate_presidential/env_coding/floor/estimates/by_part_year.csv",
+     "sha256": "0761210ba70283041e7336cdcb4ae2eee0242d705ca2ee7c9b46631c8bcbb25c"
+    },
+    {
+     "path": "results/chapter2_case3_by_source/coverage.json",
+     "sha256": "b8465a527258d638056c4a27121143e90275658855b75a12a9583473bede558f"
+    }
+   ]
+  },
+  {
+   "stem": "fig2-candidate-environmental-share-by-cluster-and-term",
+   "files": [
+    "fig2-candidate-environmental-share-by-cluster-and-term.png",
+    "fig2-candidate-environmental-share-by-cluster-and-term.pdf",
+    "fig2-candidate-environmental-share-by-cluster-and-term.svg"
+   ],
+   "width_in": 6.22,
+   "png_pixels": [
+    1982,
+    1369
+   ],
+   "smallest_text_pt_at_text_width": 9.0,
+   "values": {
+    "path": "fig2-candidate-environmental-share-by-cluster-and-term.csv",
+    "sha256": "60d7927004be236d073541a2a7c618525efe8122accd6efc0ab397b2fb98337c"
+   },
+   "inputs": [
+    {
+     "path": "results/chapter2_case3_by_source/environmental_share_by_cluster_and_term.csv",
+     "sha256": "34d23a562ef70645214a08df17f88609352e997f50b1fe322f7710fbf854c5ea"
+    },
+    {
+     "path": "results/chapter2_case3_by_source/cluster_shares_by_source.csv",
+     "sha256": "f5597d4ad8a2642c177bf992ba82157b0b194d35884113266374f5f67dce2292"
+    }
+   ]
+  }
+ ]
+}

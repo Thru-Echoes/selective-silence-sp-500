@@ -1,0 +1,46 @@
+{
+ "company_id": "LUMN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.lumen.com/en-us/about/corporate-responsibility.html",
+   "https://ir.lumen.com/governance/esg/default.aspx",
+   "https://www.lumen.com/en-in/about/corporate-responsibility/social-responsibility.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://assets.lumen.com/is/content/Lumen/2024-Impact-Report",
+    "title": "2024 Impact Report — newest found; no qualifying 2025 report found ([lumen.com](https://www.lumen.com/en-us/about/corporate-responsibility.html))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://assets.lumen.com/is/content/Lumen/lumen-esg-report-2023",
+    "title": "2023 Environmental, Social and Governance Report ([lumen.com](https://www.lumen.com/en-in/about/corporate-responsibility/social-responsibility.html))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://assets.lumen.com/is/content/Lumen/lumen-esg-report-2022",
+    "title": "ESG Report 2022: Unleashing the World’s Digital Potential ([assets.lumen.com](https://assets.lumen.com/is/content/Lumen/lumen-esg-report-2022))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://assets.lumen.com/is/content/Lumen/lumen-esg-report",
+    "title": "ESG Report 2021: Our Journey to Amazing Things ([assets.lumen.com](https://assets.lumen.com/is/content/Lumen/lumen-esg-report))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.companiesmarketcap.com/esg-reports/52145.esg.en.2020.pdf",
+    "title": "Environmental, Social and Governance Report for 2020 — third-party PDF; no downloadable qualifying reports found for 2015–2019 ([companiesmarketcap.com](https://www.companiesmarketcap.com/esg-reports/52145.esg.en.2020.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 61232,
+  "output_tokens": 2086,
+  "web_search_calls": 10
+ },
+ "seconds": 52.6,
+ "error": "",
+ "at": "2026-11-19T06:17:24+00:00"
+}

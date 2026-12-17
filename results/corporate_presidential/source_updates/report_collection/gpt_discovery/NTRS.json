@@ -1,0 +1,74 @@
+{
+ "company_id": "NTRS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.northerntrust.com/united-states/about-us/corporate-social-responsibility/policy"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/10529/2026/RNS/10529_rns_2026-08-04_015dff7e-5525-4119-afd5-e74349efb671.pdf",
+    "title": "2025 Sustainability Report — newest available; third-party PDF copy ([financialfilings.com](https://financialfilings.com/filings/northern-trust-corporation/environmental-social-information/2026/74196242/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.northerntrust.com/content/dam/northerntrust/corporate/global/en/documents/about-us/corporate-sustainability/corporate-sustainability-report-2024.pdf",
+    "title": "2024 Sustainability Report ([northerntrust.com](https://www.northerntrust.com/content/dam/northerntrust/corporate/global/en/documents/about-us/corporate-sustainability/corporate-sustainability-report-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.northerntrust.com/content/dam/northerntrust/corporate/global/en/documents/about-us/corporate-sustainability/corporate-sustainability-report-2023.pdf",
+    "title": "2023 Sustainability Report ([northerntrust.com](https://www.northerntrust.com/content/dam/northerntrust/corporate/global/en/documents/about-us/corporate-sustainability/corporate-sustainability-report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://insights.northerntrust.com/story/sustainability-report-2022/page/1",
+    "title": "2022 Sustainability Report — online edition ([insights.northerntrust.com](https://insights.northerntrust.com/story/sustainability-report-2022/page/1))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://insights.northerntrust.com/story/sustainability-report-2021/page/1",
+    "title": "2021 Sustainability Report — online edition ([insights.northerntrust.com](https://insights.northerntrust.com/story/sustainability-report-2021/page/1?utm_campaign=corp-global-csr2021-20220908&utm_medium=digital&utm_source=3bl+reportalert))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://insights.northerntrust.com/story/2020-csr/page/1",
+    "title": "2020 Corporate Social Responsibility Report — online edition ([insights.northerntrust.com](https://insights.northerntrust.com/story/2020-csr/page/1))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.northerntrust.com/content/dam/northerntrust/pws/nt/documents/about-us/csr-annual-report-2019.pdf",
+    "title": "2019 Corporate Social Responsibility Report — the cover says 2018, but the report identifies its period as 2019 ([northerntrust.com](https://www.northerntrust.com/content/dam/northerntrust/pws/nt/documents/about-us/csr-annual-report-2019.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://cdn.northerntrust.com/pws/nt/documents/about-us/csr-annual-report-2018.pdf",
+    "title": "2018 Corporate Social Responsibility Report ([cdn.northerntrust.com](https://cdn.northerntrust.com/pws/nt/documents/about-us/csr-annual-report-2018.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.northerntrust.com/content/dam/northerntrust/pws/nt/documents/about-us/csr-annual-report-2017.pdf",
+    "title": "2017 Corporate Social Responsibility Report ([northerntrust.com](https://www.northerntrust.com/content/dam/northerntrust/pws/nt/documents/about-us/csr-annual-report-2017.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.northerntrust.com/documents/annual-reports/csr/northern-trust-corporate-social-responsibility-annual-report-2016.pdf",
+    "title": "2016 Corporate Social Responsibility Report ([northerntrust.com](https://www.northerntrust.com/documents/annual-reports/csr/northern-trust-corporate-social-responsibility-annual-report-2016.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.northerntrust.com/documents/annual-reports/csr/csr-annual-report-2015.pdf?bc=4320",
+    "title": "2015 Corporate Social Responsibility Report ([northerntrust.com](https://www.northerntrust.com/documents/annual-reports/csr/csr-annual-report-2015.pdf?bc=4320&utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 82882,
+  "output_tokens": 2625,
+  "web_search_calls": 15
+ },
+ "seconds": 64.9,
+ "error": "",
+ "at": "2026-11-19T04:22:19+00:00"
+}

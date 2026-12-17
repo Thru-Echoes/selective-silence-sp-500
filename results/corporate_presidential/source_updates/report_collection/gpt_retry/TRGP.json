@@ -1,0 +1,44 @@
+{
+ "company_id": "TRGP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.targaresources.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://www.targaresources.com/static-files/59c7d573-cda5-495c-b34e-d49b7d1392b5",
+    "title": "2019 Sustainability Report ([targaresources.com](https://www.targaresources.com/static-files/59c7d573-cda5-495c-b34e-d49b7d1392b5))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.targaresources.com/static-files/fc7c9303-bf39-45f9-82e1-00fa111057ef",
+    "title": "2021 Sustainability Report ([sec.gov](https://www.sec.gov/Archives/edgar/data/1389170/000121465923005337/trgp413230px14a6g.htm?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.targaresources.com/static-files/f16d011c-8387-4f94-a4c5-212888a49db8",
+    "title": "2022 Annual Sustainability Report ([asyousow.squarespace.com](https://asyousow.squarespace.com/resolutions/2024/11/11-targa-resources-disclose-climate-transition-plan))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.targaresources.com/static-files/c7f9001a-da7e-44ff-b6bd-0f7b73a30a1c",
+    "title": "2024 Annual Sustainability Report ([targaresources.com](https://www.targaresources.com/static-files/c7f9001a-da7e-44ff-b6bd-0f7b73a30a1c?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.targaresources.com/static-files/20982111-38d5-4ce4-a982-d44e85aa0dc5",
+    "title": "2025 Sustainability Report ([targaresources.com](https://www.targaresources.com/sustainability))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 74923,
+  "output_tokens": 2402,
+  "web_search_calls": 10
+ },
+ "seconds": 64.1,
+ "error": "",
+ "at": "2026-11-19T10:22:36+00:00"
+}

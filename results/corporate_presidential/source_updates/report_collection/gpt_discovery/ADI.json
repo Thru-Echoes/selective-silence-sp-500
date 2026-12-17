@@ -1,0 +1,64 @@
+{
+ "company_id": "ADI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.analog.com/en/corporate-responsibility/reports-library.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.analog.com/media/en/company-csr/2025-esg-report.pdf",
+    "title": "Resiliency and Responsibility: 2025 ESG Report — fiscal 2025; newest available. ([analog.com](https://www.analog.com/en/corporate-responsibility/reports-library.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.analog.com/media/en/company-csr/2024-esg-report.pdf",
+    "title": "Resiliency & Responsibility: 2024 ESG Report — fiscal 2024. ([analog.com](https://www.analog.com/media/en/company-csr/2024-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://device.report/m/f030c8c42841ed99cccd7a0be330326116ab2213b4116afddda717d276b011b8.pdf",
+    "title": "Resiliency and Responsibility: 2023 ESG Report — calendar 2023; third-party PDF copy. ([device.report](https://device.report/m/f030c8c42841ed99cccd7a0be330326116ab2213b4116afddda717d276b011b8.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://manuals.plus/m/89f4925ffb428e1dbcb11b2472c5a76c68f998b4c43c9150536b71b51b021df2.pdf",
+    "title": "2022 ESG Report — calendar 2022; third-party PDF copy. ([manuals.plus](https://manuals.plus/m/89f4925ffb428e1dbcb11b2472c5a76c68f998b4c43c9150536b71b51b021df2?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://d306pr3pise04h.cloudfront.net/attachments/cop_2022/519679/original/ADI%20ESG%20Report%20%20ADA%20Compliant.pdf?1667414740=",
+    "title": "2021 ESG Report — calendar 2021; copy hosted by the UN Global Compact. ([unglobalcompact.org](https://unglobalcompact.org/participation/report/cop/learner/475432))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.analog.com/media/en/company-csr/adi-2020-corporate-responsibility-report.pdf",
+    "title": "Engineering Good: 2020 Corporate Responsibility Report — calendar 2020. ([analog.com](https://www.analog.com/media/en/company-csr/adi-2020-corporate-responsibility-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.analog.com/media/en/company-csr/adi-csr-report-2019.pdf",
+    "title": "Engineering Good: 2019 Corporate Responsibility Report — calendar 2019. ([analog.com](https://www.analog.com/media/en/company-csr/adi-csr-report-2019.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sustainabilityreports.com/analog-devices/2017/sustainability-report",
+    "title": "2016 to 2018 Sustainability Report — covers 2016–2018; third-party download page, catalogued there under 2017. ([srstoragewe.blob.core.windows.net](https://srstoragewe.blob.core.windows.net/thumb/XNAS_ADI/XNAS_ADI_2017_SR.jpg))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sustainabilityreports.com/analog-devices/2015/sustainability-report",
+    "title": "2014–2015 Sustainability Report — covers 2014–2015; third-party download page. ([sustainabilityreports.com](https://www.sustainabilityreports.com/analog-devices/2015/sustainability-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 81310,
+  "output_tokens": 2588,
+  "web_search_calls": 11
+ },
+ "seconds": 63.2,
+ "error": "",
+ "at": "2026-11-19T06:05:57+00:00"
+}

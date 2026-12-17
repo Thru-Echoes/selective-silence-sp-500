@@ -1,0 +1,23 @@
+{
+ "schema_version": "1.0",
+ "mode": "sync parallel",
+ "codebook": "env-unit-v1",
+ "sentence_rule": "unit-split-v1",
+ "model": "gpt-6.1-terra",
+ "reasoning_effort": "low",
+ "groups": [
+  "pres_speech",
+  "pres_written"
+ ],
+ "passages": 3707,
+ "requests": 149,
+ "workers": 8,
+ "seconds": 251.3,
+ "tokens": {
+  "prompt": 988899,
+  "completion": 154918
+ },
+ "cost_usd_at_1_5": 1.7635,
+ "built_at_utc": "2026-11-23T22:15:46+00:00",
+ "code_commit": "7a1c729367f46b270d824429a4977750ed4b1bd2"
+}

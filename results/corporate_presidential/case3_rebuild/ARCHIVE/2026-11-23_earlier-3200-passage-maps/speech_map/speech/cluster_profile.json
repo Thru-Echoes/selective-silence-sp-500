@@ -1,0 +1,600 @@
+{
+ "schema_version": "1.0",
+ "name": "speech",
+ "map_passages": 3200,
+ "other_eligible_passages": 28669,
+ "rules": {
+  "two_level": {
+   "clusters": {
+    "0": {
+     "map_passages": 511,
+     "placed_passages": 5360,
+     "map_by_group": {
+      "calls_prepared": 499,
+      "calls_answers": 12
+     },
+     "all_by_group": {
+      "calls_prepared": 5665,
+      "calls_answers": 203,
+      "calls_questions": 2,
+      "pres_speech": 1
+     },
+     "climate": 717,
+     "energy_only": 5154,
+     "presidential_by_term": {
+      "biden": 1
+     },
+     "companies": 84,
+     "words": [
+      "growth",
+      "strong",
+      "business",
+      "million",
+      "expect",
+      "sales",
+      "demand",
+      "market",
+      "customers",
+      "higher"
+     ]
+    },
+    "1": {
+     "map_passages": 277,
+     "placed_passages": 3921,
+     "map_by_group": {
+      "calls_prepared": 254,
+      "calls_answers": 22,
+      "calls_questions": 1
+     },
+     "all_by_group": {
+      "calls_prepared": 3996,
+      "calls_answers": 193,
+      "calls_questions": 7,
+      "pres_speech": 2
+     },
+     "climate": 1172,
+     "energy_only": 3026,
+     "presidential_by_term": {
+      "biden": 2
+     },
+     "companies": 26,
+     "words": [
+      "energy",
+      "customers",
+      "plan",
+      "rate",
+      "projects",
+      "gas",
+      "slide",
+      "service",
+      "project",
+      "generation"
+     ]
+    },
+    "2": {
+     "map_passages": 258,
+     "placed_passages": 2419,
+     "map_by_group": {
+      "calls_answers": 230,
+      "calls_questions": 15,
+      "calls_prepared": 11,
+      "pres_speech": 2
+     },
+     "all_by_group": {
+      "calls_answers": 2499,
+      "calls_prepared": 97,
+      "calls_questions": 75,
+      "pres_speech": 6
+     },
+     "climate": 478,
+     "energy_only": 2199,
+     "presidential_by_term": {
+      "obama": 4,
+      "trump_2": 2
+     },
+     "companies": 50,
+     "words": [
+      "energy",
+      "plan",
+      "certainly",
+      "clean",
+      "state",
+      "generation",
+      "customers",
+      "transmission",
+      "forward",
+      "carbon"
+     ]
+    },
+    "3": {
+     "map_passages": 181,
+     "placed_passages": 1459,
+     "map_by_group": {
+      "calls_answers": 158,
+      "calls_prepared": 13,
+      "calls_questions": 10
+     },
+     "all_by_group": {
+      "calls_answers": 1554,
+      "calls_questions": 57,
+      "calls_prepared": 28,
+      "pres_speech": 1
+     },
+     "climate": 17,
+     "energy_only": 1623,
+     "presidential_by_term": {
+      "trump_1": 1
+     },
+     "companies": 78,
+     "words": [
+      "oil",
+      "fuel",
+      "prices",
+      "price",
+      "business",
+      "gas",
+      "impact",
+      "pretty",
+      "seeing",
+      "overall"
+     ]
+    },
+    "4": {
+     "map_passages": 388,
+     "placed_passages": 4603,
+     "map_by_group": {
+      "calls_answers": 353,
+      "calls_prepared": 23,
+      "calls_questions": 9,
+      "pres_speech": 3
+     },
+     "all_by_group": {
+      "calls_answers": 4706,
+      "calls_prepared": 233,
+      "calls_questions": 43,
+      "pres_speech": 9
+     },
+     "climate": 558,
+     "energy_only": 4433,
+     "presidential_by_term": {
+      "obama": 3,
+      "trump_2": 3,
+      "biden": 2,
+      "trump_1": 1
+     },
+     "companies": 71,
+     "words": [
+      "business",
+      "market",
+      "energy",
+      "gas",
+      "power",
+      "terms",
+      "projects",
+      "demand",
+      "growth",
+      "transition"
+     ]
+    },
+    "5": {
+     "map_passages": 275,
+     "placed_passages": 612,
+     "map_by_group": {
+      "pres_speech": 271,
+      "calls_answers": 4
+     },
+     "all_by_group": {
+      "pres_speech": 878,
+      "calls_answers": 8,
+      "calls_prepared": 1
+     },
+     "climate": 769,
+     "energy_only": 118,
+     "presidential_by_term": {
+      "biden": 443,
+      "obama": 388,
+      "trump_1": 39,
+      "trump_2": 8
+     },
+     "companies": 7,
+     "words": [
+      "climate",
+      "change",
+      "climate change",
+      "energy",
+      "countries",
+      "world",
+      "united",
+      "states",
+      "united states",
+      "work"
+     ]
+    },
+    "6": {
+     "map_passages": 309,
+     "placed_passages": 1029,
+     "map_by_group": {
+      "pres_speech": 309
+     },
+     "all_by_group": {
+      "pres_speech": 1331,
+      "calls_answers": 6,
+      "calls_questions": 1
+     },
+     "climate": 142,
+     "energy_only": 1196,
+     "presidential_by_term": {
+      "trump_2": 773,
+      "trump_1": 356,
+      "biden": 172,
+      "obama": 30
+     },
+     "companies": 5,
+     "words": [
+      "oil",
+      "energy",
+      "american",
+      "country",
+      "prices",
+      "russia",
+      "gas",
+      "world",
+      "doing",
+      "big"
+     ]
+    },
+    "7": {
+     "map_passages": 211,
+     "placed_passages": 452,
+     "map_by_group": {
+      "pres_speech": 209,
+      "calls_answers": 2
+     },
+     "all_by_group": {
+      "pres_speech": 657,
+      "calls_answers": 6
+     },
+     "climate": 384,
+     "energy_only": 279,
+     "presidential_by_term": {
+      "biden": 457,
+      "obama": 170,
+      "trump_1": 21,
+      "trump_2": 9
+     },
+     "companies": 4,
+     "words": [
+      "jobs",
+      "america",
+      "energy",
+      "american",
+      "families",
+      "clean",
+      "manufacturing",
+      "world",
+      "country",
+      "economy"
+     ]
+    },
+    "8": {
+     "map_passages": 790,
+     "placed_passages": 5194,
+     "map_by_group": {
+      "calls_questions": 765,
+      "calls_answers": 19,
+      "pres_speech": 6
+     },
+     "all_by_group": {
+      "calls_questions": 5754,
+      "calls_answers": 206,
+      "calls_prepared": 15,
+      "pres_speech": 9
+     },
+     "climate": 308,
+     "energy_only": 5676,
+     "presidential_by_term": {
+      "biden": 5,
+      "trump_2": 2,
+      "obama": 1,
+      "trump_1": 1
+     },
+     "companies": 82,
+     "words": [
+      "guess",
+      "wondering",
+      "thinking",
+      "carbon",
+      "terms",
+      "gas",
+      "energy",
+      "wanted",
+      "seeing",
+      "business"
+     ]
+    }
+   },
+   "map_passages_unassigned": 0,
+   "placement": {
+    "vote_size": 10,
+    "similarity_cutoff": 0.8442,
+    "placed": 25049,
+    "unplaced_by_group": {
+     "pres_speech": 176,
+     "calls_prepared": 484,
+     "calls_answers": 2627,
+     "calls_questions": 333
+    }
+   }
+  },
+  "islands": {
+   "clusters": {
+    "0": {
+     "map_passages": 795,
+     "placed_passages": 2254,
+     "map_by_group": {
+      "pres_speech": 789,
+      "calls_answers": 6
+     },
+     "all_by_group": {
+      "pres_speech": 3004,
+      "calls_answers": 39,
+      "calls_prepared": 5,
+      "calls_questions": 1
+     },
+     "climate": 1374,
+     "energy_only": 1675,
+     "presidential_by_term": {
+      "biden": 1135,
+      "trump_2": 812,
+      "obama": 623,
+      "trump_1": 434
+     },
+     "companies": 17,
+     "words": [
+      "energy",
+      "climate",
+      "jobs",
+      "world",
+      "oil",
+      "american",
+      "country",
+      "america",
+      "change",
+      "climate change"
+     ]
+    },
+    "1": {
+     "map_passages": 827,
+     "placed_passages": 10895,
+     "map_by_group": {
+      "calls_answers": 741,
+      "calls_prepared": 47,
+      "calls_questions": 34,
+      "pres_speech": 5
+     },
+     "all_by_group": {
+      "calls_answers": 10839,
+      "calls_prepared": 528,
+      "calls_questions": 331,
+      "pres_speech": 24
+     },
+     "climate": 1158,
+     "energy_only": 10564,
+     "presidential_by_term": {
+      "obama": 10,
+      "biden": 6,
+      "trump_2": 5,
+      "trump_1": 3
+     },
+     "companies": 90,
+     "words": [
+      "energy",
+      "gas",
+      "business",
+      "market",
+      "certainly",
+      "terms",
+      "customers",
+      "power",
+      "oil",
+      "projects"
+     ]
+    },
+    "2": {
+     "map_passages": 790,
+     "placed_passages": 5198,
+     "map_by_group": {
+      "calls_questions": 765,
+      "calls_answers": 19,
+      "pres_speech": 6
+     },
+     "all_by_group": {
+      "calls_questions": 5756,
+      "calls_answers": 207,
+      "calls_prepared": 16,
+      "pres_speech": 9
+     },
+     "climate": 308,
+     "energy_only": 5680,
+     "presidential_by_term": {
+      "biden": 5,
+      "trump_2": 2,
+      "obama": 1,
+      "trump_1": 1
+     },
+     "companies": 82,
+     "words": [
+      "guess",
+      "wondering",
+      "thinking",
+      "carbon",
+      "terms",
+      "gas",
+      "energy",
+      "wanted",
+      "seeing",
+      "business"
+     ]
+    },
+    "3": {
+     "map_passages": 276,
+     "placed_passages": 3922,
+     "map_by_group": {
+      "calls_prepared": 253,
+      "calls_answers": 22,
+      "calls_questions": 1
+     },
+     "all_by_group": {
+      "calls_prepared": 3996,
+      "calls_answers": 193,
+      "calls_questions": 7,
+      "pres_speech": 2
+     },
+     "climate": 1171,
+     "energy_only": 3027,
+     "presidential_by_term": {
+      "biden": 2
+     },
+     "companies": 26,
+     "words": [
+      "energy",
+      "customers",
+      "plan",
+      "rate",
+      "projects",
+      "gas",
+      "slide",
+      "growth",
+      "service",
+      "project"
+     ]
+    },
+    "4": {
+     "map_passages": 175,
+     "placed_passages": 3382,
+     "map_by_group": {
+      "calls_prepared": 172,
+      "calls_answers": 3
+     },
+     "all_by_group": {
+      "calls_prepared": 3418,
+      "calls_answers": 137,
+      "calls_questions": 2
+     },
+     "climate": 143,
+     "energy_only": 3414,
+     "presidential_by_term": {},
+     "companies": 52,
+     "words": [
+      "fuel",
+      "million",
+      "higher",
+      "growth",
+      "second",
+      "guidance",
+      "cost",
+      "earnings",
+      "expect",
+      "increase"
+     ]
+    },
+    "5": {
+     "map_passages": 112,
+     "placed_passages": 855,
+     "map_by_group": {
+      "calls_prepared": 112
+     },
+     "all_by_group": {
+      "calls_prepared": 962,
+      "calls_answers": 5
+     },
+     "climate": 98,
+     "energy_only": 869,
+     "presidential_by_term": {},
+     "companies": 32,
+     "words": [
+      "growth",
+      "sales",
+      "demand",
+      "strong",
+      "market",
+      "revenue",
+      "markets",
+      "orders",
+      "power",
+      "driven"
+     ]
+    },
+    "6": {
+     "map_passages": 64,
+     "placed_passages": 148,
+     "map_by_group": {
+      "calls_prepared": 64
+     },
+     "all_by_group": {
+      "calls_prepared": 208,
+      "calls_answers": 4
+     },
+     "climate": 124,
+     "energy_only": 88,
+     "presidential_by_term": {},
+     "companies": 21,
+     "words": [
+      "projects",
+      "performance",
+      "sustainability",
+      "nucor",
+      "expect",
+      "renewable",
+      "growth",
+      "business",
+      "strategy",
+      "value"
+     ]
+    },
+    "7": {
+     "map_passages": 109,
+     "placed_passages": 123,
+     "map_by_group": {
+      "calls_prepared": 106,
+      "calls_answers": 3
+     },
+     "all_by_group": {
+      "calls_prepared": 226,
+      "calls_answers": 6
+     },
+     "climate": 170,
+     "energy_only": 62,
+     "presidential_by_term": {},
+     "companies": 42,
+     "words": [
+      "customers",
+      "sustainability",
+      "emissions",
+      "solutions",
+      "energy",
+      "business",
+      "data",
+      "report",
+      "carbon",
+      "global"
+     ]
+    }
+   },
+   "map_passages_unassigned": 52,
+   "placement": {
+    "vote_size": 10,
+    "similarity_cutoff": 0.8438,
+    "placed": 26777,
+    "unplaced_by_group": {
+     "pres_speech": 31,
+     "calls_prepared": 1114,
+     "calls_answers": 572,
+     "calls_questions": 175
+    }
+   }
+  }
+ },
+ "built_at_utc": "2026-11-22T00:53:01+00:00",
+ "code_commit": "414d5dfd24de95868da0436cb4159d164aad402b"
+}

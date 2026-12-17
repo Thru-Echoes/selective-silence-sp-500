@@ -1,0 +1,24 @@
+{
+ "company_id": "GPN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.globalpayments.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://d1io3yog0oux5.cloudfront.net/_43075bc64568448bfd54eb1baa5e9bde/globalpayments/db/2315/21030/report/gpn-2022-global-responsibility-report_website.pdf",
+    "title": "2022 Global Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 21863,
+  "output_tokens": 826,
+  "web_search_calls": 2
+ },
+ "seconds": 16.2,
+ "error": "",
+ "at": "2026-11-19T10:33:46+00:00"
+}

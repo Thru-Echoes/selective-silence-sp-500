@@ -1,0 +1,29 @@
+{
+ "company_id": "IDXX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.idexx.com/en/about-idexx/corporate-responsibility/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.idexx.com/files/idexx-corporate-responsibility-report-2021.pdf",
+    "title": "2021 Corporate Responsibility Report ([idexx.com](https://www.idexx.com/files/idexx-corporate-responsibility-report-2021.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://ca.idexx.com/files/idexx-corporate-responsibility-report-2022.pdf",
+    "title": "2022 Corporate Responsibility Report: Purpose-Driven Progress ([ca.idexx.com](https://ca.idexx.com/files/idexx-corporate-responsibility-report-2022.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 37969,
+  "output_tokens": 1332,
+  "web_search_calls": 5
+ },
+ "seconds": 34.7,
+ "error": "",
+ "at": "2026-11-19T16:54:36+00:00"
+}

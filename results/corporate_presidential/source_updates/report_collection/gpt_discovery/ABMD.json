@@ -1,0 +1,16 @@
+{
+ "company_id": "ABMD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 50085,
+  "output_tokens": 1168,
+  "web_search_calls": 6
+ },
+ "seconds": 29.6,
+ "error": "",
+ "at": "2026-11-19T06:33:45+00:00"
+}

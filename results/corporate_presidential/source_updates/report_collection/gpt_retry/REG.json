@@ -1,0 +1,24 @@
+{
+ "company_id": "REG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.regencycenters.com/corporate-responsibility/all-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://stregcorpweb.blob.core.windows.net/sitefinityfiles/docs/default-source/corporate-responsibility/regency-centers-2023-corporate-responsibility-report.pdf?sfvrsn=fc3c9b13_17",
+    "title": "2023 Corporate Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 83558,
+  "output_tokens": 3213,
+  "web_search_calls": 20
+ },
+ "seconds": 75.9,
+ "error": "",
+ "at": "2026-11-19T05:43:17+00:00"
+}

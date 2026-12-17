@@ -1,0 +1,74 @@
+{
+ "company_id": "MSFT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.microsoft.com/en-us/corporate-responsibility/reports-hub"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://download.microsoft.com/download/7/3/6/736CED21-9D8B-4CBB-98E8-DCBAE7026251/Microsoft%202015%20Citizenship%20Report.pdf",
+    "title": "Microsoft 2015 Citizenship Report ([download.microsoft.com](https://download.microsoft.com/download/7/3/6/736CED21-9D8B-4CBB-98E8-DCBAE7026251/Microsoft%202015%20Citizenship%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-2016-Corporate-Social-Responsibility-0.pdf",
+    "title": "Microsoft 2016 Corporate Social Responsibility ([cdn-dynmedia-1.microsoft.com](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-2016-Corporate-Social-Responsibility-0.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-2017-CSR-Annual-Report.pdf",
+    "title": "Microsoft 2017 Corporate Social Responsibility Report ([microsoft.com](https://www.microsoft.com/en-us/corporate-responsibility/reports-hub))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://ddd.uab.cat/pub/infsos/123532/irsMICROSOFTa2018ieng.pdf",
+    "title": "Microsoft 2018 Corporate Social Responsibility Report — university-hosted copy ([ddd.uab.cat](https://ddd.uab.cat/pub/infsos/123532/irsMICROSOFTa2018ieng.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-2019-CSR-Annual-Report-0.pdf",
+    "title": "Microsoft 2019 Corporate Social Responsibility Report ([cdn-dynmedia-1.microsoft.com](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-2019-CSR-Annual-Report-0.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-2020-CSR-Report.pdf",
+    "title": "2020 Microsoft Corporate Social Responsibility Report ([microsoft.com](https://www.microsoft.com/en-us/corporate-responsibility/reports-hub))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2021-Environmental-Sustainability-Report.pdf",
+    "title": "2021 Environmental Sustainability Report ([cdn-dynmedia-1.microsoft.com](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2021-Environmental-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2022-Environmental-Sustainability-Report.pdf",
+    "title": "2022 Environmental Sustainability Report ([msftstories.thesourcemediaassets.com](https://msftstories.thesourcemediaassets.com/sites/42/2023/05/2022-Environmental-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-2024-Environmental-Sustainability-Report.pdf",
+    "title": "2024 Environmental Sustainability Report — reporting fiscal year 2023 ([sustainabilityreports.com](https://www.sustainabilityreports.com/microsoft/2023/environmental-sustainability-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2025-Microsoft-Environmental-Sustainability-Report.pdf",
+    "title": "2025 Environmental Sustainability Report — reporting fiscal year 2024 ([cdn-dynmedia-1.microsoft.com](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2025-Microsoft-Environmental-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Sustainability-Report-PDF.pdf",
+    "title": "2026 Environmental Sustainability Report — reporting fiscal year 2025; newest available ([blogs.microsoft.com](https://blogs.microsoft.com/on-the-issues/2026/07/09/responsibly-building-the-ai-future/?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 63305,
+  "output_tokens": 2632,
+  "web_search_calls": 10
+ },
+ "seconds": 69.9,
+ "error": "",
+ "at": "2026-11-19T06:30:26+00:00"
+}

@@ -1,0 +1,31 @@
+{
+  "record_format": "source-census-record/1.0",
+  "status": "EXPLORATORY",
+  "script": "scripts/count_corporate_fulltext.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "e52cb68d268d3ef690ae01ef5ea28d388c378426",
+    "scripts_dirty": false
+  },
+  "created_at": "2026-11-18T23:18:20+00:00",
+  "inputs": {
+    "manifest_db_sha256": "e3eb0d41e54ecb2b35c469a53a210b998180c38881e6485dbe73c4416e0e0b36",
+    "reserve_split": "results/corporate_presidential/label_exploration/e0_reserve/split.json",
+    "reserve_split_sha256": "c327e692e1170ba1d5b5e92790d6d28be2d90a74ff9005f0624d91bab1b12ec4"
+  },
+  "rules": {
+    "chunking": "cp-chunk-v1",
+    "keywords": "cp-keywords-v1",
+    "reserve": "cp-reserve-v1",
+    "paragraphs": "one PyMuPDF text block per paragraph"
+  },
+  "outputs": {
+    "reports.csv": "63d4e4af2e3b78e8e1d375ef28aa31577fbf3d989333ea518572e7eb3333f231",
+    "summary.json": "c26feb8f5103ac48664f22623e3e65511ac5005acc0c60b9d3b4f49265af3bac"
+  },
+  "environment": {
+    "python": "3.12.13",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "pymupdf": "1.27.2.2"
+  }
+}

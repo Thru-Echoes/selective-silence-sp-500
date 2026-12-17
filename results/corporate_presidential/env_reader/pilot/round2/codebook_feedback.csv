@@ -1,0 +1,47 @@
+reader,batch,kind,note,id
+terra,0.0,unclear,p015: Whether mentioning energy prices only to define an inflation measure constitutes an energy statement.,
+terra,0.0,unclear,p028: Whether identifying emissions rules by title permits assigning climate without naming greenhouse gases.,
+terra,0.0,unclear,p030: Whether a reference to civil nuclear activities without substantive detail constitutes an energy statement.,
+terra,1.0,unclear,p002: Stance is ambiguous when an environmental order is revoked alongside claims of continued protection.,
+terra,1.0,unclear,p011: Broad claims of sustainable operation do not specify an environmental benefit.,
+terra,1.0,unclear,p014: It is unclear whether ordinary pesticide sales count absent an environmental pathway or impact.,
+terra,1.0,unclear,p029: Unspecified environmental program standards do not clearly fit a resource or reporting subtopic.,
+terra,2.0,unclear,p008: Rental rates in energy markets may not describe the energy business itself.,
+terra,2.0,unclear,"p023: Undergrounding suggests power lines, but the passage does not explicitly identify them.",
+terra,2.0,unclear,"p005: EPA fuel economy testing is an energy statement, but its environmental regulatory status is unclear.",
+claude,0.0,missing,"no counterpart to 'energy' for the waste and water industries: ordinary waste-collection or water-utility business (prices, volumes) is neither environmental nor energy (c047)",
+claude,0.0,missing,"resource efficiency without emissions framing (materials, water, energy conservation as resource saving) lost its home when efficiency was dropped (c112)",
+claude,0.0,missing,"refrigerant transitions (low-GWP refrigerants, HFC phase-down) appear as product news with the climate link unstated (c059)",
+claude,0.0,remove_or_merge,regulation_compliance was rarely needed after the narrowing; it could become a flag rather than a subtopic,
+claude,0.0,unclear,"stance for statements supporting clean energy with no environmental framing (c001, c037): the rule makes them energy-only and neutral, though they take a policy position",
+claude,0.0,unclear,"a list of revoked orders inside a revocation (c040): bare names, or a statement of rescinding climate action?",
+claude,0.0,unclear,"data tables in reports (c121): a statement of reported performance, or boilerplate?",
+claude,0.0,unclear,report photo captions and taglines (c118): statement or boilerplate?,
+claude,0.0,unclear,food-waste programs framed mainly as hunger relief (c110),
+claude,0.0,unclear,the disaster flag versus weather as a sales factor when a passage excludes hurricanes from a growth figure (c091),
+claude,,outside_codebook_passage,resilient infrastructure against earthquakes and tsunamis,dcpd-DCPD-202200301|u1|s10
+claude,,outside_codebook_passage,"ordinary waste-collection and landfill business (pricing, volumes) with no environmental angle: no counterpart to 'energy' for waste or water industries",sp500_call_turns|RSG|2016|1.0|t3|s6
+claude,,outside_codebook_passage,"refrigerant transition (R454B) and heat pump growth as business, climate link unstated",sp500_call_turns|LII|2023|4.0|t5|s14
+claude,,outside_codebook_passage,food-waste reduction framed mainly as hunger relief,rep-fc389005f6|pg71|s192
+claude,,outside_codebook_passage,resource efficiency without emissions framing has no home now that efficiency is dropped,rep-84556ec5b3|pg12|s49
+sol,0.0,missing,"Labor outcomes of the energy transition: job retention, wages, and worker access to new jobs (p017).",
+sol,0.0,missing,Industrial accidents and infrastructure disruptions distinct from natural disasters or documented pollution (p033).,
+sol,0.0,missing,"Cultural and intergenerational values used to justify conservation (p004, p016).",
+sol,0.0,unclear,"Clarify when supporting clean energy implies a system transition rather than energy-only development (p001, p017).",
+sol,0.0,unclear,Clarify whether to assign pollutant subtopics from the identity of a cited rule when the passage does not name the pollutants (p012).,
+sol,0.0,unclear,Clarify whether habitat descriptions in monument documents qualify without an explicit impact or protection claim (p016).,
+sol,0.0,unclear,Clarify how to code an order title in a legal list when the operative action is outside the supplied excerpt (p019).,
+sol,0.0,unclear,"Clarify how to distinguish conditional rollback reviews and revocations paired with replacement measures from neutral review or policy reframing (p012, p020).",
+sol,0.0,unclear,Clarify when industrial water treatment and an unquantified sustainability claim establish an environmental statement (p026).,
+sol,0.0,unclear,"Clarify when hot, dry weather affecting planting qualifies as extreme weather rather than routine business context (p027).",
+sol,1.0,missing,"Third-party assurance of environmental disclosures, including assurance scope and verifier qualifications (p012, p020).",
+sol,1.0,unclear,p001: Clarify when EPA fuel economy testing is environmental regulation rather than energy efficiency alone.,
+sol,1.0,unclear,p009: Clarify when paired industry acronyms are enough to establish an energy statement without expansions.,
+sol,1.0,unclear,p011: Clarify that social-only GRI disclosures do not establish an environmental statement.,
+sol,1.0,unclear,p012: Clarify whether excluding oil and gas assets from assurance scope counts as an energy statement.,
+sol,1.0,unclear,"p013, p014: Clarify when food rescue or a nutrition goal also establishes food waste reduction.",
+sol,,outside_codebook_passage,Family traditions and cultural attachment as motivations for conservation,dcpd-DCPD-201600664|u20|s32
+sol,,outside_codebook_passage,Archaeological and cultural resources on conservation lands,dcpd-DCPD-202100834|s29
+sol,,outside_codebook_passage,"Job retention, wage quality, and worker priority during the energy transition",dcpd-DCPD-202300731|s0
+sol,,outside_codebook_passage,Seasonal weather delays planting and affects agricultural inventories,sp500_call_turns|FMC|2020|3.0|t2|s5
+sol,,outside_codebook_passage,Industrial disruptions and operational resilience without reported environmental harm,sp500_call_turns|LYB|2016|3.0|t106|s98

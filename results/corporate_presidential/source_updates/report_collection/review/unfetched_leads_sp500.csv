@@ -1,0 +1,877 @@
+company_id,name,reporting_year,url,host,status,site_named_for_company,third_party_copy,found_by
+WBA,"Walgreens Boots Alliance, Inc.",2023,https://www.walgreensbootsalliance.com/sites/www/files/asset/2023-esg-report.pdf,www.walgreensbootsalliance.com,not_pdf,True,False,gpt_search
+WBA,"Walgreens Boots Alliance, Inc.",2018,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/w/NASDAQ_WBA_2018.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+WBA,"Walgreens Boots Alliance, Inc.",2017,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/w/NASDAQ_WBA_2017.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+WBA,"Walgreens Boots Alliance, Inc.",2016,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/w/NASDAQ_WBA_2016.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+EMN,Eastman Chemical Company,2022,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/e/NYSE_EMN_2023.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+EMN,Eastman Chemical Company,2021,https://www.eastman.com/content/dam/eastman/corporate/en/media-center/resources/eastman-sustainability-report-2022.pdf,www.eastman.com,http_error,True,False,gpt_search
+OMC,Omnicom Group Inc.,2022,https://www.omnicomgroup.com/wp-content/uploads/2023/06/NYSE_OMC_2022.pdf,www.omnicomgroup.com,http_error,True,False,gpt_search
+OMC,Omnicom Group Inc.,2021,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/o/NYSE_OMC_2021.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+OMC,Omnicom Group Inc.,2018,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/o/NYSE_OMC_2018.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+OMC,Omnicom Group Inc.,2017,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/o/NYSE_OMC_2017.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+OMC,Omnicom Group Inc.,2016,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/o/NYSE_OMC_2016.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+SBUX,Starbucks Corporation,2022,https://about.starbucks.com/uploads/2023/04/2022-Starbucks-Global-Environmental-Social-Impact-Report.pdf,about.starbucks.com,http_error,True,False,gpt_search
+SBUX,Starbucks Corporation,2021,https://about.starbucks.com/uploads/2022/04/Starbucks-2021-Global-Environmental-and-Social-Impact-Report.pdf,about.starbucks.com,http_error,True,False,gpt_search
+SBUX,Starbucks Corporation,2020,https://stories.starbucks.com/uploads/2021/04/Starbucks-2020-Global-Environmental-and-Social-Impact-Report.pdf,stories.starbucks.com,http_error,True,False,gpt_search
+SBUX,Starbucks Corporation,2019,https://stories.starbucks.com/uploads/2020/06/2019-Starbucks-Global-Social-Impact-Report.pdf,stories.starbucks.com,http_error,True,False,gpt_search
+SBUX,Starbucks Corporation,2018,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/s/NASDAQ_SBUX_2018.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+SBUX,Starbucks Corporation,2015,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/s/NASDAQ_SBUX_2015.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+HRL,Hormel Foods Corporation,2019,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HRL_2019.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+HRL,Hormel Foods Corporation,2018,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HRL_2018.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+HRL,Hormel Foods Corporation,2017,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HRL_2017.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+HRL,Hormel Foods Corporation,2016,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HRL_2016.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+HRL,Hormel Foods Corporation,2015,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HRL_2015.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+RF,Regions Financial Corporation,2023,https://www.regions.com/-/media/pdfs/about-regions/2023-Shared-Value-Report.pdf,www.regions.com,http_error,True,False,gpt_search
+RF,Regions Financial Corporation,2022,https://www.regions.com/-/media/pdfs/about-regions/environmental-social-and-governance/Regions-2022-ESG-Report.pdf,www.regions.com,not_pdf,True,False,gpt_search
+RF,Regions Financial Corporation,2021,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/r/NYSE_RF_2021.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+RF,Regions Financial Corporation,2020,https://www.regions.com/-/media/pdfs/about-regions/ESG/Regions-2020-Annual-Review-and-ESG-Report.pdf,www.regions.com,http_error,True,False,gpt_search
+RF,Regions Financial Corporation,2019,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/r/NYSE_RF_2019.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+RF,Regions Financial Corporation,2017,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/r/NYSE_RF_2017.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MTD,Mettler-Toledo International Inc.,2016,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MTD_2016.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+REG,Regency Centers Corporation,2022,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/r/NYSE_REG_2022.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+REG,Regency Centers Corporation,2021,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/r/NYSE_REG_2021.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+REG,Regency Centers Corporation,2020,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/r/NYSE_REG_2020.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+REG,Regency Centers Corporation,2019,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/r/NYSE_REG_2019.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+REG,Regency Centers Corporation,2017,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/r/NYSE_REG_2017.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MSI,"Motorola Solutions, Inc.",2017,https://www.motorolasolutions.com/content/dam/msi/docs/about-us/cr/2017-corporate-responsibility-report.pdf,www.motorolasolutions.com,not_pdf,True,False,gpt_search
+MSI,"Motorola Solutions, Inc.",2016,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MSI_2016.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MSI,"Motorola Solutions, Inc.",2015,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MSI_2015.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+AEP,"American Electric Power Company, Inc.",2018,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_AEP_2019.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MRO,MARATHON OIL CORP,2021,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MRO_2021.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MRO,MARATHON OIL CORP,2020,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MRO_2020.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MRO,MARATHON OIL CORP,2019,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MRO_2019.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MRO,MARATHON OIL CORP,2017,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MRO_2017.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MRO,MARATHON OIL CORP,2016,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MRO_2016.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MRO,MARATHON OIL CORP,2015,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MRO_2015.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+CZR,"Caesars Entertainment, Inc.",2020,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NASDAQ_CZR_2020.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+CZR,"Caesars Entertainment, Inc.",2019,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NASDAQ_CZR_2019.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+CZR,"Caesars Entertainment, Inc.",2018,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NASDAQ_CZR_2018.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+CZR,"Caesars Entertainment, Inc.",2017,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NASDAQ_CZR_2017.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+CZR,"Caesars Entertainment, Inc.",2016,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NASDAQ_CZR_2016.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+CZR,"Caesars Entertainment, Inc.",2015,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NASDAQ_CZR_2015.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+STZ,"Constellation Brands, Inc.",2017,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_STZ_2017.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+STZ,"Constellation Brands, Inc.",2016,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_STZ_2016.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+STZ,"Constellation Brands, Inc.",2015,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_STZ_2015.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+ALL,The Allstate Corporation,2021,https://www.companiesmarketcap.com/sustainability-reports/84.sar.en.2021.pdf,www.companiesmarketcap.com,blocked_by_robots,False,True,gpt_search
+ALL,The Allstate Corporation,2020,https://www.companiesmarketcap.com/sustainability-reports/84.sar.en.2020.pdf,www.companiesmarketcap.com,blocked_by_robots,False,True,gpt_search
+ALL,The Allstate Corporation,2018,https://www.companiesmarketcap.com/sustainability-reports/84.sar.en.2018.pdf,www.companiesmarketcap.com,blocked_by_robots,False,True,gpt_search
+ALL,The Allstate Corporation,2017,https://www.companiesmarketcap.com/sustainability-reports/84.sar.en.2017.pdf,www.companiesmarketcap.com,blocked_by_robots,False,True,gpt_search
+ALL,The Allstate Corporation,2016,https://www.companiesmarketcap.com/sustainability-reports/84.sar.en.2016-2017.pdf,www.companiesmarketcap.com,blocked_by_robots,False,True,gpt_search
+MCK,McKesson Corporation,2023,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MCK_2022.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MCK,McKesson Corporation,2021,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MCK_2021.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MCK,McKesson Corporation,2017,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MCK_2017.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+AMT,American Tower Corporation,2023,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_AMT_2023.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+AMT,American Tower Corporation,2022,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_AMT_2022.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+AMT,American Tower Corporation,2021,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_AMT_2021.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+AMT,American Tower Corporation,2020,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_AMT_2020.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+AMT,American Tower Corporation,2019,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_AMT_2019.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+AMT,American Tower Corporation,2018,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_AMT_2018.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+AMT,American Tower Corporation,2017,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_AMT_2017.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MU,"Micron Technology, Inc.",2022,https://assets.micron.com/adobe/assets/urn%3Aaaid%3Aaem%3A2282fa50-925d-42cd-a603-f88636f9d861/original/as/2023-micron-sustainability-report.pdf,assets.micron.com,not_pdf,True,False,gpt_search
+MU,"Micron Technology, Inc.",2021,https://assets.micron.com/adobe/assets/urn%3Aaaid%3Aaem%3Aecbdf86e-c978-4f8c-931d-af4a28a33143/original/as/2021-micron-sustainabilityreport.pdf,assets.micron.com,not_pdf,True,False,gpt_search
+MU,"Micron Technology, Inc.",2019,https://assets.micron.com/adobe/assets/urn%3Aaaid%3Aaem%3Aedde7445-a720-4566-908e-b49d280f3005/original/as/sustainability-report-2020.pdf,assets.micron.com,not_pdf,True,False,gpt_search
+MU,"Micron Technology, Inc.",2017,https://assets.micron.com/adobe/assets/urn%3Aaaid%3Aaem%3Ab06e34f6-5352-4ab3-ab67-1dc1ce9fa8bb/original/as/sustainability-report-2018.pdf,assets.micron.com,not_pdf,True,False,gpt_search
+HES,Hess Corporation,2022,https://www.responsibilityreports.com/HostedData/ResponsibilityReports/PDF/NYSE_HES_2022.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+HES,Hess Corporation,2021,https://www.hess.com/docs/default-source/sustainability/hess-2021-sustainability-report.pdf,www.hess.com,http_error,True,False,gpt_search
+HES,Hess Corporation,2020,https://www.hess.com/docs/default-source/sustainability/hess-2020-sustainability-report.pdf,www.hess.com,http_error,True,False,gpt_search
+HES,Hess Corporation,2018,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HES_2018.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+HES,Hess Corporation,2017,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HES_2017.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+HES,Hess Corporation,2015,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/h/NYSE_HES_2015.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+ALB,Albemarle Corporation,2015,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_ALB_2015.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+T,AT&T Inc.,2017,https://www.labs.att.com/ecms/dam/csr/2019/library/corporate-responsibility/2017-Update.pdf,www.labs.att.com,http_error,False,False,gpt_search
+T,AT&T Inc.,2016,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_T_2016.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+T,AT&T Inc.,2015,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_T_2015.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+NCLH,Norwegian Cruise Line Holdings Ltd.,2018,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/N/NASDAQ_NCLH_2018.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+NCLH,Norwegian Cruise Line Holdings Ltd.,2017,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/N/NASDAQ_NCLH_2017.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+NCLH,Norwegian Cruise Line Holdings Ltd.,2016,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/N/NASDAQ_NCLH_2016.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MPC,Marathon Petroleum Corporation,2022,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2022.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MPC,Marathon Petroleum Corporation,2021,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2021.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MPC,Marathon Petroleum Corporation,2020,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2020.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MPC,Marathon Petroleum Corporation,2019,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2019.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MPC,Marathon Petroleum Corporation,2018,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2018.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MPC,Marathon Petroleum Corporation,2017,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2017.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MPC,Marathon Petroleum Corporation,2016,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2016.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MPC,Marathon Petroleum Corporation,2015,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MPC_2015.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MMM,3M Company,2023,https://multimedia.3m.com/mws/media/2395043O/3m-2024-global-impact-report.pdf,multimedia.3m.com,http_error,False,False,gpt_search
+MMM,3M Company,2019,https://multimedia.3m.com/mws/media/1836747O/2020-sustainability-report.pdf,multimedia.3m.com,http_error,False,False,gpt_search
+MMM,3M Company,2018,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/3/NYSE_MMM_2019.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MMM,3M Company,2017,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/3/NYSE_MMM_2018.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+MMM,3M Company,2015,https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/3/NYSE_MMM_2016.pdf,www.responsibilityreports.com,blocked_by_robots,False,True,gpt_search
+IFF,International Flavors & Fragrances Inc.,2016,https://www.companiesmarketcap.com/sustainability-reports/419.sar.en.2016.pdf,www.companiesmarketcap.com,blocked_by_robots,False,True,gpt_search
+ALL,The Allstate Corporation,2020,https://business-integrity.ethics.org/wp-content/uploads/2023/04/2020_Allstate_Sustainability_Report.pdf,business-integrity.ethics.org,blocked_by_robots,False,False,claude_search
+RCL,Royal Caribbean Cruises Ltd.,2025,https://cdn.financialreports.eu/financialreports/media/filings/29893/2026/RNS/29893_rns_2026-08-12_6edebd1e-65d8-44a1-8df3-4f8313ac4fb5.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+RCL,Royal Caribbean Cruises Ltd.,2024,https://cdn.financialreports.eu/financialreports/media/filings/29893/2025/RNS/29893_rns_2025-07-10_1f42da90-53f0-4e3a-b8fb-70154b511fcd.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+VLO,Valero Energy Corporation,2015,https://www.energievalero.ca/en-ca/PublishingImages/Company/ResourceCenter/2015%20Responsibility%20Report.pdf,www.energievalero.ca,not_pdf,True,False,gpt_search
+RCL,Royal Caribbean Cruises Ltd.,2024,https://companiesmarketcap.com/sustainability-reports/354.sar.en.2024.pdf,companiesmarketcap.com,blocked_by_robots,False,True,gpt_retry
+RCL,Royal Caribbean Cruises Ltd.,2025,https://companiesmarketcap.com/sustainability-reports/354.sar.en.2025.pdf,companiesmarketcap.com,blocked_by_robots,False,True,gpt_retry
+VLO,Valero Energy Corporation,2017,https://www.energievalero.ca/en-ca/PublishingImages/Company/ResourceCenter/2017_Valero_SRR_Booklet_Web.pdf,www.energievalero.ca,not_pdf,True,False,gpt_retry
+DISH,DISH Network CORP,2018,https://device.report/m/49b55b4a4ddc9b0fab6fecf1695e6c34895c5ddc49badad01a7b2780abfbc903.pdf,device.report,http_error,False,True,gpt_search
+DISH,DISH Network CORP,2017,https://www.dish.com/dish-cares/pdfs/DISH-Cares-Annual-Report_2017.pdf,www.dish.com,http_error,True,False,gpt_retry
+MU,"Micron Technology, Inc.",2021,https://assets.micron.com/adobe/assets/urn%3Aaaid%3Aaem%3Aaf1685b3-82e1-4eb4-9c7f-f4c5d21077c3/original/as/2022-micron-sustainability-report.pdf,assets.micron.com,not_pdf,True,False,gpt_retry
+TSN,"Tyson Foods, Inc.",2025,https://www.tysonfoods.com/sites/default/files/2026-08/Tyson%20Foods%20FY25%20Sustainability%20Report%208.27.26.pdf,www.tysonfoods.com,blocked_by_robots,True,False,gpt_search
+TSN,"Tyson Foods, Inc.",2022,https://www.tysonfoods.com/sites/default/files/2023-10/Tyson%20Foods%20Sustainability%20Report%20FY2022%20%281%29.pdf,www.tysonfoods.com,blocked_by_robots,True,False,gpt_search
+TSN,"Tyson Foods, Inc.",2020,https://business-integrity.ethics.org/wp-content/uploads/2023/04/Tyson_2020_Sustainability_Report-1.pdf,business-integrity.ethics.org,blocked_by_robots,False,False,gpt_search
+C,Citigroup Inc.,2015,https://back.3blmedia.com/sites/default/files/reports/pdf/Citi_RA_PDF.pdf,back.3blmedia.com,blocked_by_robots,False,False,gpt_search
+AMGN,Amgen Inc.,2025,https://cdn.financialreports.eu/financialreports/media/filings/29819/2026/RNS/29819_rns_2026-05-11_35bc63af-1384-4eb5-a77c-15326c455b0a.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+HRB,H&R BLOCK INC,2021,https://www.makeeveryblockbetter.com/H%26R-Block-Corporate-Social-Responsibility-2021.pdf,www.makeeveryblockbetter.com,blocked_by_robots,True,False,gpt_retry
+EQIX,"Equinix, Inc.",2019,https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn:aaid:aem:715b97da-c445-4556-8923-f1c2c98f5d53/Sustainability-Report-2019.pdf,delivery-p112322-e1154416.adobeaemcloud.com,blocked_by_robots,False,False,gpt_retry
+EQIX,"Equinix, Inc.",2024,https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn:aaid:aem:50ec63a7-2b52-4a4a-90a9-514a5516e30c/Equinix-Inc_2024-Sustainability-Report.pdf,delivery-p112322-e1154416.adobeaemcloud.com,blocked_by_robots,False,False,gpt_retry
+SLB,Schlumberger Limited,2025,https://www.slb.com/-/media/files/sustainability/2025/sustainability-report-2025.pdf,www.slb.com,blocked_by_robots,False,False,gpt_search
+SLB,Schlumberger Limited,2024,https://www.slb.com/-/media/files/sustainability/2024/sustainability-report-2024.pdf,www.slb.com,blocked_by_robots,False,False,gpt_search
+SLB,Schlumberger Limited,2023,https://www.slb.com/-/media/files/sustainability/2023/sustainability-report-2023.pdf,www.slb.com,blocked_by_robots,False,False,gpt_search
+SLB,Schlumberger Limited,2022,https://www.slb.com/-/media/files/sustainability/2022/sustainability-report-2022.pdf,www.slb.com,blocked_by_robots,False,False,gpt_search
+SLB,Schlumberger Limited,2021,https://www.slb.com/-/media/files/sustainability/2021/2021-slb-sustainability-report.pdf,www.slb.com,blocked_by_robots,False,False,gpt_search
+SLB,Schlumberger Limited,2020,https://www.slb.com/-/media/files/sustainability/2020/2020-slb-sustainability-report.pdf,www.slb.com,blocked_by_robots,False,False,gpt_search
+MET,"MetLife, Inc.",2022,https://investments.metlife.com/content/dam/metlifecom/us/sustainability/Sustainability-2024/sustainability-evergreen-microsite/pdf/2022-sustainability-report.pdf,investments.metlife.com,not_pdf,True,False,gpt_search
+UNH,UnitedHealth Group Incorporated,2024,https://www.unitedhealthgroup.com/content/dam/sustainability-report/2024/pdf/2024-sustainability-report.pdf,www.unitedhealthgroup.com,blocked_by_robots,True,False,gpt_search
+UNH,UnitedHealth Group Incorporated,2023,https://www.unitedhealthgroup.com/content/dam/sustainability-report/2023/pdf/2023-UHG-Sustainability-Report.pdf,www.unitedhealthgroup.com,blocked_by_robots,True,False,gpt_search
+UNH,UnitedHealth Group Incorporated,2015,https://www.unitedhealthgroup.com/content/dam/UHG/PDF/2015/UNH-2015-Social-Responsibility-Report.pdf,www.unitedhealthgroup.com,not_pdf,True,False,gpt_search
+TEL,TE Connectivity plc,2025,https://www.te.com/content/dam/te-com/documents/about-te/corporate-responsibility/global/TEConnectivityCorporateResponsibilityReport2025.pdf,www.te.com,http_error,False,False,gpt_search
+TEL,TE Connectivity plc,2015,https://www.te.com/content/dam/te-com/documents/about-te/corporate-responsibility/global/TE_CRReport2015_FINAL.PDF,www.te.com,http_error,False,False,gpt_search
+PPL,PPL Corporation,2018,https://www.pplweb.com/wp-content/uploads/2019/07/PPL-Corporate-Sustainability-Report-2018.pdf,www.pplweb.com,http_error,False,False,gpt_search
+PPL,PPL Corporation,2017,https://www.pplweb.com/wp-content/uploads/2018/07/ppl-corporation-2017-sustainability-report.pdf,www.pplweb.com,http_error,False,False,gpt_search
+PPL,PPL Corporation,2015,https://www.pplweb.com/wp-content/uploads/2018/09/PPL_2015-Sustainability-Report_ONLINE-UPDATED-LINKS.pdf,www.pplweb.com,http_error,False,False,gpt_search
+PARA,Paramount Global,2020,https://www.paramount.com/sites/g/files/dxjhpe356/files/2024-01/ViacomCBS-Social-Impact-Review.pdf,www.paramount.com,http_error,True,False,gpt_search
+IP,International Paper Company,2025,https://www.internationalpaper.com/sites/default/files/file/2026-05/2025%20International%20Paper%20Sustainability%20Report.pdf,www.internationalpaper.com,blocked_by_robots,True,False,gpt_search
+IP,International Paper Company,2024,https://www.internationalpaper.com/sites/default/files/file/2025-04/IP_Sustainability%20Report_2024.pdf,www.internationalpaper.com,blocked_by_robots,True,False,gpt_search
+IP,International Paper Company,2023,https://www.internationalpaper.com/sites/default/files/file/2024-05/2023%20International%20Paper%20Sustainability%20Report.pdf,www.internationalpaper.com,blocked_by_robots,True,False,gpt_search
+IP,International Paper Company,2022,https://www.internationalpaper.com/sites/default/files/file/2023-05/2022%20Sustainability%20Report.pdf,www.internationalpaper.com,blocked_by_robots,True,False,gpt_search
+IP,International Paper Company,2021,https://www.internationalpaper.com/sites/default/files/file/2023-01/2021-ip-sustainability-report.pdf,www.internationalpaper.com,blocked_by_robots,True,False,gpt_search
+IP,International Paper Company,2020,https://www.internationalpaper.com/sites/default/files/file/2023-01/2020-ip-global-citizenship-report.pdf,www.internationalpaper.com,blocked_by_robots,True,False,gpt_search
+IP,International Paper Company,2019,https://www.internationalpaper.com/sites/default/files/file/2023-01/2019-ip-global-citizenship-report.pdf,www.internationalpaper.com,blocked_by_robots,True,False,gpt_search
+IP,International Paper Company,2018,https://www.internationalpaper.com/sites/default/files/file/2023-01/2018-ip-global-citizenship-report.pdf,www.internationalpaper.com,blocked_by_robots,True,False,gpt_search
+IP,International Paper Company,2017,https://www.internationalpaper.com/sites/default/files/file/2023-01/2017-ip-global-citizenship-report.pdf,www.internationalpaper.com,blocked_by_robots,True,False,gpt_search
+IP,International Paper Company,2016,https://www.internationalpaper.com/sites/default/files/file/2023-01/2016-ip-global-citizenship-report.pdf,www.internationalpaper.com,blocked_by_robots,True,False,gpt_search
+MDLZ,"Mondelez International, Inc.",2025,https://www.mondelezinternational.com/assets/Snacking-Made-Right/SMR-Report/2025/2025-MDLZ-Snacking-Made-Right-Report.pdf,www.mondelezinternational.com,blocked_by_robots,True,False,gpt_search
+MDLZ,"Mondelez International, Inc.",2024,https://www.mondelezinternational.com/assets/Snacking-Made-Right/SMR-Report/2024/2024-MDLZ-Snacking-Made-Right-ESG-Report.pdf,www.mondelezinternational.com,blocked_by_robots,True,False,gpt_search
+MDLZ,"Mondelez International, Inc.",2023,https://www.mondelezinternational.com/assets/Snacking-Made-Right/SMR-Report/2023/2023-MDLZ-Snacking-Made-Right-ESG-Report.pdf,www.mondelezinternational.com,blocked_by_robots,True,False,gpt_search
+MDLZ,"Mondelez International, Inc.",2022,https://www.mondelezinternational.com/assets/Snacking-Made-Right/SMR-Report/2022/2022-MDLZ-Snacking-Made-Right-ESG-Report.pdf,www.mondelezinternational.com,blocked_by_robots,True,False,gpt_search
+MDLZ,"Mondelez International, Inc.",2019,https://www.mondelezinternational.com/-/media/Mondelez/Snacking-Made-Right/SMR-Report/2019_MDLZ_Snacking_Made_Right_Report.pdf,www.mondelezinternational.com,blocked_by_robots,True,False,gpt_search
+MDLZ,"Mondelez International, Inc.",2018,https://www.mondelezinternational.com/assets/Snacking-Made-Right/Impact-Reporting/Measuring-Our-Progress/Additional-Resources-1/2018_Impact_Progress_Report.pdf,www.mondelezinternational.com,blocked_by_robots,True,False,gpt_search
+MDLZ,"Mondelez International, Inc.",2016,http://www.mondelezinternational.com/impact/our-progress/~/media/MondelezCorporate/uploads/downloads/MDLZ2016_progress_report.pdf,www.mondelezinternational.com,blocked_by_robots,True,False,gpt_search
+MDLZ,"Mondelez International, Inc.",2015,http://www.mondelezinternational.com/~/media/mondelezcorporate/uploads/downloads/cfwbprogressreport.pdf,www.mondelezinternational.com,blocked_by_robots,True,False,gpt_search
+TFC,Truist Financial Corporation,2017,https://filecache.mediaroom.com/mr5mr_bbt/203176/download/BBT%202017%20Corporate%20Social%20Responsibility%20report%202017_Final.pdf,filecache.mediaroom.com,http_error,False,False,gpt_search
+CRM,"Salesforce, Inc.",2025,https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/white-papers/salesforce-fy25-stakeholder-impact-report.pdf?bc=OTH,www.salesforce.com,blocked_by_robots,True,False,gpt_search
+CRM,"Salesforce, Inc.",2019,https://www.salesforce.com/content/dam/web/en_us/www/documents/reports/sustainability-FY19-stakeholder-impact-report.pdf,www.salesforce.com,blocked_by_robots,True,False,gpt_search
+CRM,"Salesforce, Inc.",2018,https://www.salesforce.com/content/dam/web/en_us/www/documents/reports/sustainability-FY18-stakeholder-impact-report.pdf,www.salesforce.com,blocked_by_robots,True,False,gpt_search
+CRM,"Salesforce, Inc.",2015,https://www.salesforce.com/content/dam/web/en_us/www/assets/pdf/datasheets/sustainability-report-fy1516.pdf,www.salesforce.com,blocked_by_robots,True,False,gpt_search
+LYB,LyondellBasell Industries N.V.,2019,https://www.lyondellbasell.com/globalassets/sustainability/2019_sustainability_report.pdf,www.lyondellbasell.com,http_error,True,False,gpt_search
+MKC,"McCormick & Company, Incorporated",2019,https://cdn.financialreports.eu/financialreports/media/filings/30330/2021/RNS/30330_rns_2021-10-15_32f962ce-24c4-4407-a1af-46f9872771fd.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+EQT,EQT Corporation,2019,https://esg.eqt.com/content/EQT_ESG_Report_Calendar_Year_2019.pdf,esg.eqt.com,blocked_by_robots,False,False,gpt_search
+EQT,EQT Corporation,2018,https://esg.eqt.com/content/EQT-2019-CSR-Report.pdf,esg.eqt.com,blocked_by_robots,False,False,gpt_search
+EQT,EQT Corporation,2017,https://esg.eqt.com/content/EQT-2018-CSR-Report.pdf,esg.eqt.com,blocked_by_robots,False,False,gpt_search
+EQT,EQT Corporation,2016,https://esg.eqt.com/content/EQT-2017-CSR-Report.pdf,esg.eqt.com,blocked_by_robots,False,False,gpt_search
+EQT,EQT Corporation,2015,https://esg.eqt.com/content/EQT-2016-CSR-Report.pdf,esg.eqt.com,blocked_by_robots,False,False,gpt_search
+AXP,American Express Company,2023,https://www.americanexpress.com/content/dam/amex/en-us/newsroom/pdfs/AXP_2023_2024_ESG_Report.pdf,www.americanexpress.com,not_pdf,True,False,gpt_search
+AXP,American Express Company,2022,https://www.americanexpress.com/content/dam/amex/en-us/newsroom/pdfs/AXP_2022-2023_ESG_Report.pdf,www.americanexpress.com,not_pdf,True,False,gpt_search
+AXP,American Express Company,2019,https://www.americanexpress.com/content/dam/amex/en-us/newsroom/pdfs/American-Express-2019-2020-ESG-Report.pdf,www.americanexpress.com,http_error,True,False,gpt_search
+EQR,Equity Residential,2020,https://cdn.financialreports.eu/financialreports/media/filings/30212/2021/RNS/30212_rns_2021-10-19_58e0f745-7c83-4c64-98fb-9b63c047bf80.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+INTC,Intel Corporation,2025,https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-08/csr-2025-26-full-report.pdf,www.intel.com,http_error,True,False,gpt_search
+INTC,Intel Corporation,2024,https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-08/csr-2024-25-full-report.pdf,www.intel.com,http_error,True,False,gpt_search
+INTC,Intel Corporation,2023,https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-08/csr-2023-24-full-report.pdf,www.intel.com,http_error,True,False,gpt_search
+INTC,Intel Corporation,2022,https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-08/csr-2022-23-full-report.pdf,www.intel.com,http_error,True,False,gpt_search
+INTC,Intel Corporation,2021,https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-08/csr-2021-22-full-report.pdf,www.intel.com,http_error,True,False,gpt_search
+INTC,Intel Corporation,2020,https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-08/csr-2020-21-full-report.pdf,www.intel.com,http_error,True,False,gpt_search
+INTC,Intel Corporation,2019,https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-08/csr-2019-20-full-report.pdf,www.intel.com,http_error,True,False,gpt_search
+INTC,Intel Corporation,2018,https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-08/csr-2018-full-report.pdf,www.intel.com,http_error,True,False,gpt_search
+INTC,Intel Corporation,2017,https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-08/csr-2017-full-report.pdf,www.intel.com,http_error,True,False,gpt_search
+INTC,Intel Corporation,2016,https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2026-08/csr-2016-full-report.pdf,www.intel.com,http_error,True,False,gpt_search
+APD,"Air Products and Chemicals, Inc.",2023,https://www.airproducts.com/-/media/files/en/900/900-24-001-us-sustainability-report-2024.pdf,www.airproducts.com,http_error,True,False,gpt_search
+GOOGL,Alphabet Inc.,2024,https://www.gstatic.com/gumdrop/sustainability/google-2025-environmental-report.pdf,www.gstatic.com,blocked_by_robots,False,False,gpt_search
+GOOGL,Alphabet Inc.,2023,https://www.gstatic.com/gumdrop/sustainability/google-2024-environmental-report.pdf,www.gstatic.com,blocked_by_robots,False,False,gpt_search
+GOOGL,Alphabet Inc.,2022,https://www.gstatic.com/gumdrop/sustainability/google-2023-environmental-report.pdf,www.gstatic.com,blocked_by_robots,False,False,gpt_search
+GOOGL,Alphabet Inc.,2020,https://www.gstatic.com/gumdrop/sustainability/google-2021-environmental-report.pdf,www.gstatic.com,blocked_by_robots,False,False,gpt_search
+GOOGL,Alphabet Inc.,2019,https://www.gstatic.com/gumdrop/sustainability/google-2020-environmental-report.pdf,www.gstatic.com,blocked_by_robots,False,False,gpt_search
+GOOGL,Alphabet Inc.,2018,https://www.gstatic.com/gumdrop/sustainability/google-2019-environmental-report.pdf,www.gstatic.com,blocked_by_robots,False,False,gpt_search
+GOOGL,Alphabet Inc.,2015,https://www.gstatic.com/gumdrop/sustainability/environmental-report-2016.pdf,www.gstatic.com,blocked_by_robots,False,False,gpt_search
+CME,CME Group Inc.,2024,https://www.cmegroup.com/company/corporate-citizenship/files/2024-cme-group-corporate-citizenship-report.pdf,www.cmegroup.com,http_error,False,False,gpt_search
+CME,CME Group Inc.,2019,https://www.cmegroup.com/company/corporate-citizenship/files/cme-esg-report.pdf,www.cmegroup.com,http_error,False,False,gpt_search
+CME,CME Group Inc.,2018,https://www.cmegroup.com/company/files/corporate-citizen-report-2018.pdf,www.cmegroup.com,http_error,False,False,gpt_search
+CME,CME Group Inc.,2017,https://www.cmegroup.com/company/files/corporate-citizen-report-2017.pdf,www.cmegroup.com,http_error,False,False,gpt_search
+CME,CME Group Inc.,2016,https://www.cmegroup.com/company/files/corporate-citizen-report-2016.pdf,www.cmegroup.com,http_error,False,False,gpt_search
+CME,CME Group Inc.,2015,https://www.cmegroup.com/content/dam/cmegroup/education/files/2015-corporate-citizen-report.pdf,www.cmegroup.com,http_error,False,False,gpt_search
+CE,Celanese Corp,2016,https://www.celanese.com/-/media/cewebjssapp/project/productdocuments/sustainability-documents/previous-reports/celanese-stewardship-report-2017.pdf,www.celanese.com,http_error,True,False,gpt_search
+MTCH,"Match Group, Inc.",2020,https://d1sud0deeo84nn.cloudfront.net/WCrxplt63uNCw4hJxqckDJRDN6jH5h41k1BqB3nf.pdf,d1sud0deeo84nn.cloudfront.net,blocked_by_robots,False,False,gpt_search
+LW,"Lamb Weston Holdings, Inc.",2025,https://www.lambweston.com/content/dam/lamb-weston/website/general-content/pdf/sustainability/2025-Sustainability-Report.pdf,www.lambweston.com,blocked_by_robots,True,False,gpt_search
+LW,"Lamb Weston Holdings, Inc.",2024,https://www.lambweston.com/content/dam/lamb-weston/website/general-content/pdf/sustainability/2024-Sustainability-Report.pdf,www.lambweston.com,blocked_by_robots,True,False,gpt_search
+LW,"Lamb Weston Holdings, Inc.",2023,https://www.lambweston.com/content/dam/lamb-weston/website/general-content/pdf/sustainability/LambWeston_2023_ESG.pdf,www.lambweston.com,blocked_by_robots,True,False,gpt_search
+LW,"Lamb Weston Holdings, Inc.",2022,https://www.lambweston.com/content/dam/lamb-weston/website/general-content/pdf/sustainability/LambWeston_2022_ESG.pdf,www.lambweston.com,blocked_by_robots,True,False,gpt_search
+CVX,Chevron Corporation,2023,https://www.chevron.com/-/media/shared-media/documents/chevron-sustainability-report-2023.pdf,www.chevron.com,http_error,True,False,gpt_search
+CVX,Chevron Corporation,2022,https://www.chevron.com/-/media/shared-media/documents/chevron-sustainability-report-2022.pdf,www.chevron.com,http_error,True,False,gpt_search
+CVX,Chevron Corporation,2020,https://www.chevron.com/-/media/shared-media/documents/chevron-sustainability-report-2020.pdf,www.chevron.com,http_error,True,False,gpt_search
+CVX,Chevron Corporation,2019,https://www.chevron.com/-/media/shared-media/documents/2019-corporate-sustainability-report.pdf,www.chevron.com,http_error,True,False,gpt_search
+PFE,Pfizer Inc.,2020,https://s28.q4cdn.com/781576035/files/doc_financials/2020/AR/Pfizer-ESG-Report-2020_2021-03-10.pdf,s28.q4cdn.com,http_error,False,False,gpt_search
+FLS,FLOWSERVE CORP,2016,https://back.3blmedia.com/sites/default/files/reports/pdf/Flowserve_RA_PDF.pdf,back.3blmedia.com,blocked_by_robots,False,False,gpt_search
+FLS,FLOWSERVE CORP,2015,https://back.3blmedia.com/sites/default/files/reports/pdf/Flowserve_Sustainability_Report.pdf,back.3blmedia.com,blocked_by_robots,False,False,gpt_search
+SHW,The Sherwin-Williams Company,2023,https://www.sherwin-williams.com/content/dam/sherwin/corp/corp-aem-sherwin/sustainability/sustainability-reports/2023/Sherwin-Williams%202023%20Sustainability%20Report.pdf,www.sherwin-williams.com,http_error,True,False,gpt_search
+KO,The Coca-Cola Company,2021,https://www.coca-colacompany.com/content/dam/company/us/en/reports/coca-cola-business-environmental-social-governance-report-2021.pdf,www.coca-colacompany.com,http_error,True,False,gpt_search
+RRC,RANGE RESOURCES CORP,2024,https://www.rangeresources.com/wp-content/uploads/2025/07/Range-Resources_CSR-Report-2025_FINAL.pdf,www.rangeresources.com,http_error,True,False,gpt_search
+RRC,RANGE RESOURCES CORP,2019,https://cdn.financialreports.eu/financialreports/media/filings/30675/2021/RNS/30675_rns_2021-05-26_d5adfad8-8bbe-43b1-b593-b291949491c6.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+XRAY,DENTSPLY SIRONA Inc.,2015,https://www.dentsply.com/content/dam/dentsply/web/corporate/en/ComplianceEthics/CSR_2015_Final.pdf,www.dentsply.com,blocked_by_robots,True,False,gpt_search
+FL,"FOOT LOCKER, INC.",2022,https://dq06ugkuram52.cloudfront.net/files/18082587/47011632.pdf,dq06ugkuram52.cloudfront.net,http_error,False,False,gpt_search
+WMT,Walmart Inc.,2020,https://corporate.walmart.com/content/dam/corporate/documents/purpose/environmental-social-and-governance-report-archive/2020-environmental-social-and-governance-report.pdf?cid=esgreport,corporate.walmart.com,blocked_by_robots,True,False,gpt_search
+ADI,"Analog Devices, Inc.",2025,https://www.analog.com/media/en/company-csr/2025-esg-report.pdf,www.analog.com,blocked_by_robots,True,False,gpt_search
+ADI,"Analog Devices, Inc.",2022,https://manuals.plus/m/89f4925ffb428e1dbcb11b2472c5a76c68f998b4c43c9150536b71b51b021df2.pdf,manuals.plus,http_error,False,False,gpt_search
+ADI,"Analog Devices, Inc.",2021,https://d306pr3pise04h.cloudfront.net/attachments/cop_2022/519679/original/ADI%20ESG%20Report%20%20ADA%20Compliant.pdf?1667414740=,d306pr3pise04h.cloudfront.net,blocked_by_robots,False,False,gpt_search
+EXC,Exelon Corporation,2021,https://www-stg.exeloncorp.com/content/dam/exelon/sustainability/interactive-csr/Documents/2021/csr-year-2021-pdf.pdf,www-stg.exeloncorp.com,http_error,True,False,gpt_search
+CF,"CF Industries Holdings, Inc.",2025,https://www.cfindustries.com/globalassets/cf-industries/media/documents/reports/sustainability-reports/2025_cf-industries_cs-report.pdf,www.cfindustries.com,blocked_by_robots,True,False,gpt_search
+CF,"CF Industries Holdings, Inc.",2023,https://www.cfindustries.com/globalassets/cf-industries/media/documents/reports/sustainability-reports/2023-cf-industries-esg-report.pdf,www.cfindustries.com,blocked_by_robots,True,False,gpt_search
+CF,"CF Industries Holdings, Inc.",2022,https://www.cfindustries.com/globalassets/cf-industries/media/documents/reports/sustainability-reports/2022-cf-industries-esg-report.pdf,www.cfindustries.com,blocked_by_robots,True,False,gpt_search
+CF,"CF Industries Holdings, Inc.",2021,https://www.cfindustries.com/globalassets/cf-industries/media/documents/reports/sustainability-reports/2021_cf_industries_esg_report22.pdf,www.cfindustries.com,blocked_by_robots,True,False,gpt_search
+CF,"CF Industries Holdings, Inc.",2019,https://www.cfindustries.com/globalassets/cf-industries/media/documents/reports/sustainability-reports/cf-2019-sustainability-report.pdf,www.cfindustries.com,blocked_by_robots,True,False,gpt_search
+CF,"CF Industries Holdings, Inc.",2018,https://www.cfindustries.com/globalassets/cf-industries/media/documents/reports/sustainability-reports/2018cfindustriessr.pdf,www.cfindustries.com,blocked_by_robots,True,False,gpt_search
+CF,"CF Industries Holdings, Inc.",2017,https://www.cfindustries.com/globalassets/cf-industries/media/documents/reports/sustainability-reports/cfi-2017-csr-final.pdf,www.cfindustries.com,blocked_by_robots,True,False,gpt_search
+CF,"CF Industries Holdings, Inc.",2015,https://www.cfindustries.com/globalassets/cf-industries/media/documents/reports/sustainability-reports/cf_2015sr.pdf,www.cfindustries.com,blocked_by_robots,True,False,gpt_search
+CMCSA,Comcast Corporation,2023,https://update.comcast.com/wp-content/uploads/dlm_uploads/2024/06/Comcast-2024ImpactReport-Final-1.pdf,update.comcast.com,http_error,True,False,gpt_search
+CMCSA,Comcast Corporation,2022,https://update.comcast.com/wp-content/uploads/dlm_uploads/2023/09/Comcast-Impact-Report-2023-Final-Web.pdf,update.comcast.com,http_error,True,False,gpt_search
+VRTX,Vertex Pharmaceuticals Incorporated,2025,https://www.vrtx.com/sites/default/files/2025_Vertex_Corporate_Responsibility_Report.pdf,www.vrtx.com,http_error,False,False,gpt_search
+VRTX,Vertex Pharmaceuticals Incorporated,2024,https://www.vrtx.com/sites/global/files/2024_Vertex_Corporate_Responsibility_Report.pdf,www.vrtx.com,http_error,False,False,gpt_search
+VRTX,Vertex Pharmaceuticals Incorporated,2023,https://www.vrtx.com/sites/en-us/files/2023_Vertex_Corporate_Responsibility_Report.pdf,www.vrtx.com,http_error,False,False,gpt_search
+VRTX,Vertex Pharmaceuticals Incorporated,2022,https://www.vrtx.com/sites/en-au/files/2022_Vertex_Corporate_Responsibility_Report.pdf,www.vrtx.com,http_error,False,False,gpt_search
+SRE,Sempra,2021,https://www.sempra.com/sites/default/files/resource-library/reports/2021/sempra_sustainability-report_2021_5.18.22.pdf,www.sempra.com,http_error,True,False,gpt_search
+SRE,Sempra,2020,https://www.sempra.com/sites/default/files/resource-library/reports/2020/Sempra_2020_Corporate-Sustainability-Report.pdf,www.sempra.com,http_error,True,False,gpt_search
+SRE,Sempra,2019,https://www.sempra.com/sites/default/files/content/files/node-media-document/2019/2019-sempra-corporate-sustainability-report.pdf,www.sempra.com,http_error,True,False,gpt_search
+SRE,Sempra,2018,https://www.sempra.com/sites/default/files/content/files/node-page/file-list/2019/2018-corporate-sustainability-report-sempra.pdf,www.sempra.com,http_error,True,False,gpt_search
+SRE,Sempra,2017,https://www.sempra.com/sites/default/files/content/files/node-page/file-list/2018/2017-corporate-sustainability-report-sempra.pdf,www.sempra.com,http_error,True,False,gpt_search
+TMUS,"T-Mobile US, Inc.",2023,https://manuals.plus/m/0d925b07fe4b3479266d8bf320ec34d38de9fa4045ba5392b6a85f201d3db4a2.pdf,manuals.plus,http_error,False,False,gpt_search
+TMUS,"T-Mobile US, Inc.",2020,https://www.t-mobile.com/content/dam/t-mobile/assets/pdf/T-Mobile_CSR20_10921.pdf,www.t-mobile.com,http_error,True,False,gpt_search
+MTB,M&T Bank Corporation,2025,https://www.mtb.com/content/dam/mtb-web/pdfs/sustainability-report-2025.pdf,www.mtb.com,blocked_by_robots,False,False,gpt_search
+FIS,"Fidelity National Information Services, Inc.",2025,https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2025-Global-Sustainability-Report.pdf,www.fisglobal.com,blocked_by_robots,False,False,gpt_search
+FIS,"Fidelity National Information Services, Inc.",2024,https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2024-global-sustainability-report.pdf,www.fisglobal.com,blocked_by_robots,False,False,gpt_search
+FIS,"Fidelity National Information Services, Inc.",2023,https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/fis-2023esgreport-final.pdf,www.fisglobal.com,blocked_by_robots,False,False,gpt_search
+FIS,"Fidelity National Information Services, Inc.",2022,https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2022-global-sustainability-report.pdf,www.fisglobal.com,blocked_by_robots,False,False,gpt_search
+FIS,"Fidelity National Information Services, Inc.",2021,https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2021-fis-global-sustainability-report.pdf,www.fisglobal.com,blocked_by_robots,False,False,gpt_search
+FIS,"Fidelity National Information Services, Inc.",2020,https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2020-fis-global-sustainability-report.pdf,www.fisglobal.com,blocked_by_robots,False,False,gpt_search
+FIS,"Fidelity National Information Services, Inc.",2019,https://www.fisglobal.com/-/media/fisglobal/files/pdf/report/2019-fis-global-sustainability-report.pdf,www.fisglobal.com,blocked_by_robots,False,False,gpt_search
+DOW,Dow Inc.,2021,https://corporate.dow.com/content/dam/corp/documents/about/066-00397-01-2021-esg-report.pdf,corporate.dow.com,http_error,False,False,gpt_search
+DOW,Dow Inc.,2019,https://nshosting.dow.com/sustainability2019/includes/downloads/Sustainability_Report_2019.pdf,nshosting.dow.com,http_error,False,False,gpt_search
+DOW,Dow Inc.,2017,https://corporate.dow.com/content/dam/corp/documents/science-sustainability/910-00002-01-annual-sustainability-report-2017.pdf,corporate.dow.com,http_error,False,False,gpt_search
+CL,Colgate-Palmolive Company,2020,https://www.colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/en_us/corp/locale-assets/pdf/colgate-sustainability-and-social-impact-report-2020.pdf,www.colgatepalmolive.com,http_error,True,False,gpt_search
+CL,Colgate-Palmolive Company,2019,https://www.colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/en_us/corp/locale-assets/pdf/sustainability-report-colgate-palmolive-2019.pdf,www.colgatepalmolive.com,http_error,True,False,gpt_search
+CL,Colgate-Palmolive Company,2018,https://www.colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/en_us/corp/locale-assets/pdf/sustainability-report-2018.pdf,www.colgatepalmolive.com,http_error,True,False,gpt_search
+CL,Colgate-Palmolive Company,2015,https://www.colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/reports/2015/sustainability-report-colgate-palmolive-2015.pdf,www.colgatepalmolive.com,http_error,True,False,gpt_search
+TXN,Texas Instruments Incorporated,2015,https://www.ti.com/corp/docs/csr/downloads/CCR-2015Report-PRINT.pdf,www.ti.com,http_error,False,False,gpt_search
+GOOG,Alphabet Inc.,2024,https://www.gstatic.com/gumdrop/sustainability/google-2025-environmental-report.pdf,www.gstatic.com,blocked_by_robots,False,False,gpt_search
+GOOG,Alphabet Inc.,2023,https://www.gstatic.com/gumdrop/sustainability/google-2024-environmental-report.pdf,www.gstatic.com,blocked_by_robots,False,False,gpt_search
+GOOG,Alphabet Inc.,2022,https://www.gstatic.com/gumdrop/sustainability/google-2023-environmental-report.pdf,www.gstatic.com,blocked_by_robots,False,False,gpt_search
+GOOG,Alphabet Inc.,2021,https://www.gstatic.com/gumdrop/sustainability/google-2022-environmental-report.pdf,www.gstatic.com,blocked_by_robots,False,False,gpt_search
+GOOG,Alphabet Inc.,2020,https://www.gstatic.com/gumdrop/sustainability/google-2021-environmental-report.pdf,www.gstatic.com,blocked_by_robots,False,False,gpt_search
+GOOG,Alphabet Inc.,2019,https://www.gstatic.com/gumdrop/sustainability/google-2020-environmental-report.pdf,www.gstatic.com,blocked_by_robots,False,False,gpt_search
+GOOG,Alphabet Inc.,2018,https://www.gstatic.com/gumdrop/sustainability/google-2019-environmental-report.pdf,www.gstatic.com,blocked_by_robots,False,False,gpt_search
+GOOG,Alphabet Inc.,2015,https://www.gstatic.com/gumdrop/sustainability/environmental-report-2016.pdf,www.gstatic.com,blocked_by_robots,False,False,gpt_search
+AON,Aon plc,2025,https://assets.aon.com/-/media/files/aon/about/impact/2025/aon-2025-impact-report.pdf,assets.aon.com,blocked_by_robots,False,False,gpt_search
+AON,Aon plc,2024,https://assets.aon.com/-/media/files/aon/about/impact/2024/aon-2024-impact-report.pdf,assets.aon.com,blocked_by_robots,False,False,gpt_search
+AON,Aon plc,2023,https://assets.aon.com/-/media/files/aon/about/impact/2023/aon-2023-impact-report.pdf,assets.aon.com,blocked_by_robots,False,False,gpt_search
+AON,Aon plc,2022,https://assets.aon.com/-/media/files/aon/about/impact/aon-2022-esg-impact-report.pdf,assets.aon.com,blocked_by_robots,False,False,gpt_search
+AON,Aon plc,2021,https://assets.aon.com/-/media/files/aon/about/impact/aon-2021-esg-impact-report.pdf,assets.aon.com,blocked_by_robots,False,False,gpt_search
+SO,The Southern Company,2021,https://www.southerncompany.com/content/dam/southerncompany/sustainability/pdfs/2022_cdpclimatechangedisclosure.pdf,www.southerncompany.com,http_error,True,False,gpt_search
+SO,The Southern Company,2020,https://www.southerncompany.com/content/dam/southerncompany/pdfs/about/governance/reports/CDP-Climate-Disclosure-2021.pdf,www.southerncompany.com,http_error,True,False,gpt_search
+SO,The Southern Company,2019,https://www.southerncompany.com/content/dam/southerncompany/pdfs/about/governance/reports/CDP-Climate-Disclosure.pdf,www.southerncompany.com,http_error,True,False,gpt_search
+SO,The Southern Company,2018,https://www.southerncompany.com/content/dam/southern-company/pdf/corpresponsibility/2018_Corporate_Responsibility_Report.pdf,www.southerncompany.com,http_error,True,False,gpt_search
+SO,The Southern Company,2016,https://www.southerncompany.com/content/dam/southerncompany/pdfs/about/governance/reports/2016_Corporate_Responsibility_Report_PDF3.pdf,www.southerncompany.com,http_error,True,False,gpt_search
+NLSN,Nielsen Holdings plc,2025,https://www.nielsen.com/wp-content/uploads/sites/2/2026/08/2026-Responsibility-and-Sustainability-Report.pdf,www.nielsen.com,blocked_by_robots,True,False,gpt_search
+NLSN,Nielsen Holdings plc,2024,https://www.nielsen.com/wp-content/uploads/sites/2/2025/08/2025-responsibility-and-sustainability-update.pdf,www.nielsen.com,blocked_by_robots,True,False,gpt_search
+NLSN,Nielsen Holdings plc,2022,https://beta.nielsen.com/wp-content/uploads/sites/2/2022/09/2023-environmental-social-governance-esg-report.pdf,beta.nielsen.com,blocked_by_robots,True,False,gpt_search
+NLSN,Nielsen Holdings plc,2021,https://beta.nielsen.com/wp-content/uploads/sites/2/2022/06/2022-environmental-social-and-governance-esg-report.pdf,beta.nielsen.com,blocked_by_robots,True,False,gpt_search
+NLSN,Nielsen Holdings plc,2018,https://microsites.nielseniq.com/globalresponsibilityreport/wp-content/uploads/sites/8/2020/09/Copy-of-200709-create-pdf-of-2020-nielsen-global-responsibility-report-d03.pdf,microsites.nielseniq.com,blocked_by_robots,True,False,gpt_search
+NLSN,Nielsen Holdings plc,2016,https://beta.nielsen.com/wp-content/uploads/sites/2/2023/01/Nielsen-Global-Responsibility-Report-published-June-2018.pdf,beta.nielsen.com,blocked_by_robots,True,False,gpt_search
+PRU,"Prudential Financial, Inc.",2021,https://news.prudential.com/files/doc_news/2021/11/PRU_ESG21.pdf,news.prudential.com,not_pdf,True,False,gpt_search
+DOV,Dover Corporation,2025,https://www.dovercorporation.com/docs/libraries/esg/cdp-response-2026.pdf,www.dovercorporation.com,http_error,True,False,gpt_search
+DOV,Dover Corporation,2024,https://www.dovercorporation.com/docs/libraries/esg/cdp-response-2025.pdf,www.dovercorporation.com,http_error,True,False,gpt_search
+DOV,Dover Corporation,2023,https://www.dovercorporation.com/docs/libraries/esg/CDP-Response-2024.pdf,www.dovercorporation.com,http_error,True,False,gpt_search
+DOV,Dover Corporation,2022,https://www.dovercorporation.com/docs/libraries/esg/Dover-CDP-Climate-Change-Response-2023.pdf,www.dovercorporation.com,http_error,True,False,gpt_search
+DOV,Dover Corporation,2020,https://www.dovercorporation.com/docs/libraries/esg/dover-cdp-climate-change-response-2021.pdf,www.dovercorporation.com,http_error,True,False,gpt_search
+DOV,Dover Corporation,2019,https://www.dovercorporation.com/docs/libraries/esg/2020-dover-cdp-climate-change-full-response.pdf?sfvrsn=284d6e5f_6,www.dovercorporation.com,http_error,True,False,gpt_search
+DOV,Dover Corporation,2018,https://www.dovercorporation.com/docs/libraries/esg/2019-dover-cdp-climate-change-full-response.pdf?sfvrsn=c9bfa06e_4,www.dovercorporation.com,http_error,True,False,gpt_search
+MMC,"Marsh & McLennan Companies, Inc.",2022,https://www.corporate.marsh.com/content/dam/mmc-web/v3/esg-report-2022/Marsh-McLennan-2022-ESG-Report.pdf,www.corporate.marsh.com,http_error,True,False,gpt_search
+MMC,"Marsh & McLennan Companies, Inc.",2021,https://www.corporate.marsh.com/assets/v3/esg/Marsh-McLennan-2021-ESG-Report-FINAL.pdf,www.corporate.marsh.com,http_error,True,False,gpt_search
+GIS,"General Mills, Inc.",2024,https://globalresponsibility.generalmills.com/general-mills-global-responsibility-report-2025-AccLinkVersion.pdf,globalresponsibility.generalmills.com,blocked_by_robots,True,False,gpt_search
+GIS,"General Mills, Inc.",2020,https://d306pr3pise04h.cloudfront.net/attachments/cop_2021/496748/original/2021%20Global%20Responsibility%20Report%20Final.pdf?1619532580=,d306pr3pise04h.cloudfront.net,blocked_by_robots,False,False,gpt_search
+GIS,"General Mills, Inc.",2019,https://globalresponsibility.generalmills.com/2020/images/General_Mills-Global_Responsibility_2020.pdf,globalresponsibility.generalmills.com,blocked_by_robots,True,False,gpt_search
+GIS,"General Mills, Inc.",2017,https://d306pr3pise04h.cloudfront.net/attachments/cop_2018/462592/original/2018_General_Mills_GRR.pdf?1523550597=,d306pr3pise04h.cloudfront.net,blocked_by_robots,False,False,gpt_search
+GIS,"General Mills, Inc.",2015,https://globalresponsibility.generalmills.com/2016/images/General_Mills-Global_Responsibility_2016.pdf,globalresponsibility.generalmills.com,blocked_by_robots,True,False,gpt_search
+APA,APA Corporation,2018,https://www.apachecorp.com/wp-content/uploads/2020/01/APA_2019SustainabilityReport.pdf,www.apachecorp.com,blocked_by_robots,False,False,gpt_search
+CHRW,"C.H. Robinson Worldwide, Inc.",2025,https://www.chrobinson.com/en-us/-/media/chrglobal/documents/esg-report/chr-esg-report-english.pdf,www.chrobinson.com,blocked_by_robots,True,False,gpt_search
+CHRW,"C.H. Robinson Worldwide, Inc.",2021,https://www.chrobinson.com/en-us/en/-/media/chrglobal/documents/esg-report/chr-esg-report-2021-portuguese.pdf,www.chrobinson.com,blocked_by_robots,True,False,gpt_search
+PXD,PIONEER NATURAL RESOURCES CO,2022,https://www.pxd.com/sites/default/files/reports/2023_SustainabilityReport.pdf,www.pxd.com,blocked_by_robots,False,False,gpt_search
+PXD,PIONEER NATURAL RESOURCES CO,2020,https://www.pxd.com/sites/default/files/reports/0018021_SustainabilityReport_FINAL_3.pdf,www.pxd.com,blocked_by_robots,False,False,gpt_search
+PXD,PIONEER NATURAL RESOURCES CO,2019,https://www.pxd.com/sites/default/files/reports/2020-sustainability-report-final.pdf,www.pxd.com,blocked_by_robots,False,False,gpt_search
+PXD,PIONEER NATURAL RESOURCES CO,2018,https://www.pxd.com/sites/default/files/reports/2019-Sustainability-Report.pdf,www.pxd.com,blocked_by_robots,False,False,gpt_search
+PXD,PIONEER NATURAL RESOURCES CO,2017,https://www.pxd.com/sites/default/files/reports/2018%20Sustainability%20Report.pdf,www.pxd.com,blocked_by_robots,False,False,gpt_search
+PXD,PIONEER NATURAL RESOURCES CO,2016,https://www.pxd.com/sites/default/files/reports/2017%20SustainabilityReport.pdf,www.pxd.com,blocked_by_robots,False,False,gpt_search
+TJX,"The TJX Companies, Inc.",2025,https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2025-global-corporate-responsibility-report.pdf,www.tjx.com,http_error,False,False,gpt_search
+TJX,"The TJX Companies, Inc.",2024,https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2024-global-corporate-responsibility-report.pdf,www.tjx.com,http_error,False,False,gpt_search
+TJX,"The TJX Companies, Inc.",2023,https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2023-global-corporate-responsibility-report.pdf?sfvrsn=1fc7308_3,www.tjx.com,http_error,False,False,gpt_search
+TJX,"The TJX Companies, Inc.",2022,https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2022-global-corporate-responsibility-report.pdf?sfvrsn=c99dc79c_1,www.tjx.com,http_error,False,False,gpt_search
+ETN,Eaton Corporation plc,2025,https://www.eaton.com/content/dam/eaton/company/sustainability/eaton-sustainability-report-2025.pdf,www.eaton.com,blocked_by_robots,True,False,gpt_search
+ETN,Eaton Corporation plc,2024,https://www.eaton.com/content/dam/eaton/company/sustainability/files/eaton-sustainability-report.pdf,www.eaton.com,blocked_by_robots,True,False,gpt_search
+ETN,Eaton Corporation plc,2022,https://www.eaton.com/content/dam/eaton/company/sustainability/eaton-sustainability-report.pdf,www.eaton.com,blocked_by_robots,True,False,gpt_search
+PNW,Pinnacle West Capital Corporation,2025,https://cdn.financialreports.eu/financialreports/media/filings/30576/2026/RNS/30576_rns_2026-07-30_ea3587cd-71b3-4cfb-8639-d0bc7c3ba859.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+DECK,Deckers Outdoor Corporation,2024,https://deckers.com/sites/default/files/pdf/FY24%20Deckers%20Creating%20Change%20Report.pdf,deckers.com,http_error,True,False,gpt_search
+DECK,Deckers Outdoor Corporation,2020,https://www.deckers.com/sites/default/files/images/responsibility/Deckers%202020%20Corporate%20Responsibility%20Report.pdf,www.deckers.com,http_error,True,False,gpt_search
+DECK,Deckers Outdoor Corporation,2018,https://www.deckers.com/sites/default/files/images/responsibility/Corporate_Responsibility_Report_2018.pdf,www.deckers.com,http_error,True,False,gpt_search
+DECK,Deckers Outdoor Corporation,2017,https://www.deckers.com/sites/default/files/images/responsibility/Corporate_Responsibility_Report_2017.pdf,www.deckers.com,http_error,True,False,gpt_search
+DECK,Deckers Outdoor Corporation,2016,https://www.deckers.com/sites/default/files/images/responsibility/Corporate%20Responsibility%20Report%202016.pdf,www.deckers.com,http_error,True,False,gpt_search
+COTY,COTY INC.,2020,https://www.coty.com/sites/default/files/coty_sustainability_report_fy20.pdf,www.coty.com,http_error,True,False,gpt_search
+ABBV,AbbVie Inc.,2018,https://www.abbvie.com/content/dam/abbvie-dotcom/uploads/PDFs/abbvie-responsible-action-report-2018.pdf?sf212468759=1,www.abbvie.com,http_error,True,False,gpt_search
+MCHP,Microchip Technology Incorporated,2025,https://ww1.microchip.com/downloads/aemDocuments/documents/corporate-responsibilty/sustainability/2025-Microchip-Sustainability-Report.pdf,ww1.microchip.com,blocked_by_robots,True,False,gpt_search
+MCHP,Microchip Technology Incorporated,2024,https://ww1.microchip.com/downloads/aemDocuments/documents/corporate-responsibilty/sustainability/2024-Microchip-Sustainability-Report.pdf,ww1.microchip.com,blocked_by_robots,True,False,gpt_search
+MCHP,Microchip Technology Incorporated,2023,https://ww1.microchip.com/downloads/aemDocuments/documents/corporate-responsibilty/sustainability/2023-Microchip-Sustainability-Report.pdf,ww1.microchip.com,blocked_by_robots,True,False,gpt_search
+MCHP,Microchip Technology Incorporated,2022,https://ww1.microchip.com/downloads/aemDocuments/documents/corporate-responsibilty/sustainability/2022-Microchip-Sustainability-Report.pdf,ww1.microchip.com,blocked_by_robots,True,False,gpt_search
+MCHP,Microchip Technology Incorporated,2021,https://ww1.microchip.com/downloads/aemDocuments/documents/corporate-responsibilty/sustainability/2021-Microchip-Sustainability-Report_web.pdf,ww1.microchip.com,blocked_by_robots,True,False,gpt_search
+MCHP,Microchip Technology Incorporated,2020,https://ww1.microchip.com/downloads/aemDocuments/documents/corporate-responsibilty/sustainability/Microchip-Sustainability-Report-Final-High-Res-2020.pdf,ww1.microchip.com,blocked_by_robots,True,False,gpt_search
+MCHP,Microchip Technology Incorporated,2019,https://ww1.microchip.com/downloads/aemDocuments/documents/corporate-responsibilty/sustainability/2019-MicrochipSustainabilityReport.pdf,ww1.microchip.com,blocked_by_robots,True,False,gpt_search
+MCHP,Microchip Technology Incorporated,2018,https://ww1.microchip.com/downloads/aemDocuments/documents/corporate-responsibilty/sustainability/2018%2BMicrochip%2BSustainability%2BReport.pdf,ww1.microchip.com,blocked_by_robots,True,False,gpt_search
+MCHP,Microchip Technology Incorporated,2017,https://ww1.microchip.com/downloads/aemDocuments/documents/corporate-responsibilty/sustainability/2017-Microchip-Sustainability-Report.pdf,ww1.microchip.com,blocked_by_robots,True,False,gpt_search
+MCHP,Microchip Technology Incorporated,2016,https://ww1.microchip.com/downloads/aemDocuments/documents/corporate-responsibilty/sustainability/2016-Microchip-Sustainability-Report.pdf,ww1.microchip.com,blocked_by_robots,True,False,gpt_search
+MCHP,Microchip Technology Incorporated,2015,https://ww1.microchip.com/downloads/en/DeviceDoc/2015%20Sustainability%20Report.pdf,ww1.microchip.com,blocked_by_robots,True,False,gpt_search
+PEP,"PepsiCo, Inc.",2023,https://www.pepsico.com/docs/default-source/foundation/pepsico_foundation_2023_impact_report.pdf,www.pepsico.com,http_error,True,False,gpt_search
+PEP,"PepsiCo, Inc.",2022,https://www.pepsico.com/docs/default-source/foundation/the_pepsico_foundation_2022_impact_report.pdf,www.pepsico.com,http_error,True,False,gpt_search
+PGR,The Progressive Corporation,2020,https://business-integrity.ethics.org/wp-content/uploads/2023/04/Progressive_2020CSReport.pdf,business-integrity.ethics.org,blocked_by_robots,False,False,gpt_search
+BMY,Bristol-Myers Squibb Company,2022,https://www.bms.com/assets/bms/us/en-us/pdf/bmy-2022-esg-report.pdf,www.bms.com,http_error,False,False,gpt_search
+BMY,Bristol-Myers Squibb Company,2015,https://www.bms.com/assets/bms/us/en-us/pdf/2016-bms-global-citizenship-report1.pdf,www.bms.com,http_error,False,False,gpt_search
+CNP,"CenterPoint Energy, Inc.",2024,https://sustainability.centerpointenergy.com/wp-content/uploads/2026/03/2025-CenterPoint-Energy-Sustainability-Report.pdf,sustainability.centerpointenergy.com,not_pdf,True,False,gpt_search
+NUE,Nucor Corporation,2022,https://www.nucortubular.com/wp-content/uploads/2023/08/2022_Sustainability_Report.pdf,www.nucortubular.com,not_pdf,True,False,gpt_search
+NUE,Nucor Corporation,2021,https://nucortubular.com/wp-content/uploads/2022/09/2021-Sustainability-Report-compressed.pdf,nucortubular.com,not_pdf,True,False,gpt_search
+NUE,Nucor Corporation,2019,https://www.nucortubular.com/wp-content/uploads/2020/11/2020_SR_DIGITAL_Reduced.pdf,www.nucortubular.com,not_pdf,True,False,gpt_search
+CHTR,"Charter Communications, Inc.",2023,https://dq06ugkuram52.cloudfront.net/files/19579945/48794915.pdf,dq06ugkuram52.cloudfront.net,http_error,False,False,gpt_search
+NWL,NEWELL BRANDS INC.,2024,https://www.newellbrands.com/dA/2bf0eb4a6a/asset/Newell-CCR-Report-2024.pdf,www.newellbrands.com,http_error,True,False,gpt_search
+NWL,NEWELL BRANDS INC.,2022,https://www.newellbrands.com/contentAsset/raw-data/12371821-f855-4859-8997-a8562ae500bf/asset/5c894e36-eebb-48de-8a5b-67198a4e60e9/5c894e36-eebb-48de-8a5b-67198a4e60e9/Newell-CCR-Report-2022-072623.pdf,www.newellbrands.com,http_error,True,False,gpt_search
+NWL,NEWELL BRANDS INC.,2021,https://www.newellbrands.com/dA/8cfefe94d6/asset/newell-ccr-report-2021-final.pdf,www.newellbrands.com,http_error,True,False,gpt_search
+NWL,NEWELL BRANDS INC.,2020,https://www.newellbrands.com/dA/df48ffd155/asset/newell-cc-report-2020-final.pdf,www.newellbrands.com,http_error,True,False,gpt_search
+KKR,KKR & Co. Inc.,2020,https://cdn.financialreports.eu/financialreports/media/filings/10262/2021/RNS/10262_rns_2021-08-14_ef567a32-e6a6-4ad7-ba70-d6e158800754.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+TECH,Bio-Techne Corporation,2025,https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/biotechne-sustainability-report-2025.pdf,resources.bio-techne.com,blocked_by_robots,True,False,gpt_search
+TECH,Bio-Techne Corporation,2024,https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/bio-techne-sustainability-report-2024.pdf,resources.bio-techne.com,blocked_by_robots,True,False,gpt_search
+TECH,Bio-Techne Corporation,2023,https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/bio-techne-sustainability-report-2023.pdf,resources.bio-techne.com,blocked_by_robots,True,False,gpt_search
+TECH,Bio-Techne Corporation,2022,https://resources.bio-techne.com/bio-techne-assets/docs/pdfs/bio-techne-sustainability-report-2022.pdf,resources.bio-techne.com,blocked_by_robots,True,False,gpt_search
+A,"Agilent Technologies, Inc.",2019,https://manuals.plus/m/d99daffbf9567f09e21c0856e62322bd859b7ce415bdd7f199cb58fe5124ea44.pdf,manuals.plus,http_error,False,False,gpt_search
+FRT,Federal Realty Investment Trust,2023,https://www.federalrealty.com/wp-content/uploads/2024/05/Federal-Realty-2023-Sustainability-Report.pdf?x89406=,www.federalrealty.com,blocked_by_robots,True,False,gpt_search
+FRT,Federal Realty Investment Trust,2019,https://www.federalrealty.com/wp-content/uploads/2020/04/Federal-2019-Corporate-Responsibility-Report.pdf?x81170=,www.federalrealty.com,blocked_by_robots,True,False,gpt_search
+FTNT,"Fortinet, Inc.",2025,https://www.fortinet.com/content/dam/fortinet/assets/reports/fortinet-2025-sustainability-report.pdf,www.fortinet.com,blocked_by_robots,True,False,gpt_search
+FTNT,"Fortinet, Inc.",2024,https://www.fortinet.com/content/dam/fortinet/assets/reports/fortinet-2024-sustainability-report.pdf,www.fortinet.com,blocked_by_robots,True,False,gpt_search
+FTNT,"Fortinet, Inc.",2023,https://www.fortinet.com/content/dam/fortinet/assets/reports/fortinet-2023-sustainability-report.pdf,www.fortinet.com,blocked_by_robots,True,False,gpt_search
+FTNT,"Fortinet, Inc.",2022,https://www.fortinet.com/content/dam/fortinet/assets/reports/fortinet-2022-sustainability-report.pdf,www.fortinet.com,blocked_by_robots,True,False,gpt_search
+FTNT,"Fortinet, Inc.",2021,https://www.fortinet.com/content/dam/fortinet/assets/reports/fortinet-sustainability-report-2021.pdf,www.fortinet.com,blocked_by_robots,True,False,gpt_search
+PDCO,"PATTERSON COMPANIES, INC.",2020,https://s25.q4cdn.com/552046950/files/doc_downloads/footer/2021/PDCO_CorpResponsibilityReport_2020.pdf,s25.q4cdn.com,http_error,False,False,gpt_search
+EXPE,"Expedia Group, Inc.",2022,https://s27.q4cdn.com/708721433/files/doc_downloads/2023/06/Expedia-Group-Global-Impact-Report-2022.pdf,s27.q4cdn.com,http_error,False,False,gpt_search
+RMD,ResMed Inc.,2019,https://media.resmed.com/20220215203706/resmed-bids-esg-report.pdf,media.resmed.com,http_error,True,False,gpt_search
+JNPR,"Juniper Networks, Inc.",2024,https://www.juniper.net/content/dam/www/assets/factsheet/us/en/2025/corporate-social-responsibility-report-2025.pdf,www.juniper.net,blocked_by_robots,True,False,gpt_search
+JNPR,"Juniper Networks, Inc.",2023,https://www.juniper.net/assets/uk/en/local/pdf/fact-sheets-backgrounder/3000071-en.pdf,www.juniper.net,blocked_by_robots,True,False,gpt_search
+JNPR,"Juniper Networks, Inc.",2019,https://www.juniper.net/content/dam/www/assets/factsheet/us/en/juniper-corporate-citizenship-and-sustainability-report.pdf,www.juniper.net,blocked_by_robots,True,False,gpt_search
+DLTR,"Dollar Tree, Inc.",2023,https://corporate.dollartree.com/_assets/_c3783a91fbc9dacf112990b7edd10a75/dollartreeinfo/db/867/10606/file/2024%2BSustainability%2BReport%2B%28FINAL%29.pdf,corporate.dollartree.com,http_error,True,False,gpt_search
+UNP,Union Pacific Corporation,2023,https://v0g.prod-e.web.apps.uprr.com/content/dam/upcom/migration/uprr/corprel/documents/up-pdf-nativedocs/pdf-up-2023-build-america-rpt.pdf,v0g.prod-e.web.apps.uprr.com,blocked_by_robots,False,False,gpt_search
+UNP,Union Pacific Corporation,2022,https://www.up.com/content/dam/upcom/migration/uprr/corprel/documents/up-pdf-nativedocs/pdf-up-2022-bar.pdf,www.up.com,http_error,False,False,gpt_search
+AVGO,Broadcom Inc.,2025,https://cdn.financialreports.eu/financialreports/media/filings/29739/2026/RNS/29739_rns_2026-04-08_5893cc01-7a8b-419d-94ea-e28c9ab3164f.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+AVGO,Broadcom Inc.,2024,https://manuals.plus/m/eb7459acb54901d11783b01bd3a9b2284a33e3e4ea75a73dce71dc523dd230b0.pdf,manuals.plus,http_error,False,False,gpt_search
+AVGO,Broadcom Inc.,2021,https://business-integrity.ethics.org/wp-content/uploads/2023/04/Broadcom-ESG-Report-2021.pdf,business-integrity.ethics.org,blocked_by_robots,False,False,gpt_search
+ETR,Entergy Corporation,2021,https://cdn.entergy.com/userfiles/content/investor_relations/pdfs/2021_Integrated_Report.pdf,cdn.entergy.com,blocked_by_robots,True,False,gpt_search
+ETR,Entergy Corporation,2020,https://cdn.entergy.com/userfiles/content/investor_relations/pdfs/2020_Integrated_Report.pdf,cdn.entergy.com,blocked_by_robots,True,False,gpt_search
+ETR,Entergy Corporation,2016,https://www.entergy.com/userfiles/content/investor_relations/pdfs/2016_Integrated_Report.pdf,www.entergy.com,http_error,True,False,gpt_search
+DELL,Dell Technologies Inc.,2020,https://www.dell.com/content/dam/delltechnologies/assets/corporate/pdf/progress-made-real-reports/delltechnologies-fy20-progress-made-real-report.pdf,www.dell.com,http_error,True,False,gpt_search
+DELL,Dell Technologies Inc.,2018,https://www.dell.com/content/dam/delltechnologies/assets/corporate/pdf/progress-made-real-reports/Dell-FY18%20Legacy%20of%20Good%20Annual%20Update.pdf,www.dell.com,http_error,True,False,gpt_search
+DELL,Dell Technologies Inc.,2015,https://i.dell.com/sites/csdocuments/Corporate_corp-Comm_Documents/en/fy15-cr-report.pdf,i.dell.com,http_error,True,False,gpt_search
+D,"Dominion Energy, Inc.",2020,https://cdn.financialreports.eu/financialreports/media/filings/30006/2022/RNS/30006_rns_2022-03-21_a5db825e-75f0-4b09-8911-6ef1e0f74257.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+DG,Dollar General Corporation,2021,https://business-integrity.ethics.org/wp-content/uploads/2023/04/Serving-Others-FY2021.pdf,business-integrity.ethics.org,blocked_by_robots,False,False,gpt_search
+DG,Dollar General Corporation,2020,https://www.dollargeneral.com/content/dam/footer-images/Serving-Others-Report-2020.pdf,www.dollargeneral.com,http_error,True,False,gpt_search
+DG,Dollar General Corporation,2019,https://www.dollargeneral.com/content/dam/footer-images/DG-Serving-Others-Report.pdf,www.dollargeneral.com,http_error,True,False,gpt_search
+XOM,Exxon Mobil Corporation,2016,https://corporate.exxonmobil.com/en/~/media/Global/Files/sustainability-report/publication/2016-CCR-full-digital.pdf,corporate.exxonmobil.com,http_error,True,False,gpt_search
+MA,Mastercard Incorporated,2023,https://stage.mastercard.com/content/dam/mccom/shared/for-the-world/corporate-impact/pdfs/mastercard-esg-sustainabilty-report-2023.pdf,stage.mastercard.com,http_error,True,False,gpt_search
+MA,Mastercard Incorporated,2020,https://www.mastercard.us/content/dam/public/mastercardcom/na/global-site/documents/mastercard-sustainability-report-2020.pdf,www.mastercard.us,http_error,True,False,gpt_search
+MA,Mastercard Incorporated,2019,https://www.mastercard.us/content/dam/mccom/global/aboutus/Sustainability/mastercard-sustainability-report-2019.pdf,www.mastercard.us,http_error,True,False,gpt_search
+MA,Mastercard Incorporated,2018,https://d306pr3pise04h.cloudfront.net/attachments/cop_2019/478855/original/Mastercard_2018_Corporate_Sustainability_Report.pdf?1569342285=,d306pr3pise04h.cloudfront.net,blocked_by_robots,False,False,gpt_search
+DE,Deere & Company,2022,https://www.deere.com.au/assets/pdfs/common/our-company/sustainability/sustainability-report-2022.pdf,www.deere.com.au,http_error,True,False,gpt_search
+DE,Deere & Company,2020,https://www.deere.ca/assets/pdfs/common/our-company/sustainability/sustainability-report-2020.pdf,www.deere.ca,http_error,True,False,gpt_search
+NOW,"ServiceNow, Inc.",2023,https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/other-document/servicenow-global-impact-report-2024.pdf,www.servicenow.com,blocked_by_robots,True,False,gpt_search
+NOW,"ServiceNow, Inc.",2021,https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/public-document/servicenow-global-impact-report-2022.pdf,www.servicenow.com,blocked_by_robots,True,False,gpt_search
+NOW,"ServiceNow, Inc.",2020,https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/other-document/servicenow-global-impact-report-2021.pdf,www.servicenow.com,blocked_by_robots,True,False,gpt_search
+FE,FirstEnergy Corp.,2020,https://www.fecorporateresponsibility.com/content/dam/fecorporateresponsibility/files/reports-resources/crreport/FECorporateResponsibilityReport2021.pdf,www.fecorporateresponsibility.com,not_pdf,False,False,gpt_search
+AYI,ACUITY INC. (DE),2022,https://www.acuitybrands.com/-/media/abl/acuitybrands/files/earthlight/earthlight-report-2022-single-pages.pdf?forcebehavior=open,www.acuitybrands.com,blocked_by_robots,True,False,gpt_search
+COST,Costco Wholesale Corporation,2024,https://manuals.plus/m/551a0e6f585b793eff57ff1959625eb00a47eb1867309b7fa40b0ebf2111648e.pdf,manuals.plus,http_error,False,False,gpt_search
+COST,Costco Wholesale Corporation,2023,https://manuals.plus/m/9954e8862ec49eaa914d1445e7bd83d1760d77695053b49823a08b95b5fc8071.pdf,manuals.plus,http_error,False,False,gpt_search
+COST,Costco Wholesale Corporation,2021,https://manuals.plus/m/0d2524d3b044145f80f053b095e3830871b6221bf3817851559bd400f016dceb.pdf,manuals.plus,http_error,False,False,gpt_search
+CFG,"Citizens Financial Group, Inc.",2019,https://p1.aprimocdn.net/citizensbank/06ea611f-dd46-4128-a025-b1ea0133b2d3/corporate_responsibility_Original%20file.pdf,p1.aprimocdn.net,blocked_by_robots,False,False,gpt_search
+CFG,"Citizens Financial Group, Inc.",2017,https://p1.aprimocdn.net/citizensbank/1796ccf4-cf0c-4e3b-8700-b1ea0133b5fe/2017-corporate-responsibility_Original%20file.pdf,p1.aprimocdn.net,blocked_by_robots,False,False,gpt_search
+DLR,"Digital Realty Trust, Inc.",2019,https://go2.digitalrealty.com/rs/087-YZJ-646/images/Report_Digital_Realty_2019_ESG_Report.pdf,go2.digitalrealty.com,blocked_by_robots,True,False,gpt_search
+DLR,"Digital Realty Trust, Inc.",2018,https://go2.digitalrealty.com/rs/087-YZJ-646/images/Report_Digital_Realty_1906_Environmental_Social_Governance.pdf,go2.digitalrealty.com,blocked_by_robots,True,False,gpt_search
+WYND,Travel & Leisure Co.,2021,https://www.travelandleisureco.com/content/dam/travel-and-leisure/social-responsibility/overview/2021-2022-esg-report-072922.pdf,www.travelandleisureco.com,http_error,True,False,gpt_search
+WYND,Travel & Leisure Co.,2020,https://www.wyndhamdestinations.com/content/dam/travel-and-leisure/social-responsibility/overview/social-responsibility-report/090921-social-responsibility-report.pdf,www.wyndhamdestinations.com,http_error,False,False,gpt_search
+WYND,Travel & Leisure Co.,2019,https://www.wyndhamdestinations.com/content/dam/wyndham/wynd-investor-site/corporate-social-responsibility/overview-and-performance/social-responsibility-report-2020.pdf,www.wyndhamdestinations.com,http_error,False,False,gpt_search
+WYND,Travel & Leisure Co.,2018,https://www.wyndhamdestinations.com/content/dam/wyndham/wynd-investor-site/corporate-social-responsibility/overview-and-performance/social-responsibility-report-2019-sr-report.pdf,www.wyndhamdestinations.com,http_error,False,False,gpt_search
+AIZ,"Assurant, Inc.",2023,https://www.assurant.com/documents/assurant/csr/2024-assurant-sustainability-report.pdf,www.assurant.com,http_error,True,False,gpt_search
+AIZ,"Assurant, Inc.",2022,https://www.assurant.com/documents/assurant/csr/2023-assurant-sustainability-report.pdf,www.assurant.com,http_error,True,False,gpt_search
+AIZ,"Assurant, Inc.",2021,https://www.assurant.com/documents/assurant/csr/2022-assurant-esg.pdf?sfvrsn=2c9d4d05_19,www.assurant.com,http_error,True,False,gpt_search
+KEYS,"Keysight Technologies, Inc.",2018,https://www.keysight.com/zz/en/assets/7018-06482/brochures/5992-3626.pdf,www.keysight.com,not_pdf,True,False,gpt_search
+KEYS,"Keysight Technologies, Inc.",2017,https://www.keysight.com/zz/en/assets/7018-06125/brochures/5992-2908.pdf,www.keysight.com,not_pdf,True,False,gpt_search
+KEYS,"Keysight Technologies, Inc.",2016,https://www.keysight.com/dk/en/assets/7018-05751/brochures/5992-2319.pdf,www.keysight.com,not_pdf,True,False,gpt_search
+FOSL,"Fossil Group, Inc.",2024,https://www.fossilgroup.com/wp-content/uploads/2025/09/FOSSIL-Group-ESG-2024-Highlights.pdf,www.fossilgroup.com,blocked_by_robots,True,False,gpt_search
+FOSL,"Fossil Group, Inc.",2023,https://www.fossilgroup.com/wp-content/uploads/2024/09/Fossil-Group-ESG-2023-Highlights.pdf,www.fossilgroup.com,blocked_by_robots,True,False,gpt_search
+FOSL,"Fossil Group, Inc.",2022,https://www.fossilgroup.com/wp-content/uploads/2023/11/Fossil-Group-ESG-2023-Highlights.pdf,www.fossilgroup.com,blocked_by_robots,True,False,gpt_search
+FOSL,"Fossil Group, Inc.",2021,https://www.fossilgroup.com/wp-content/uploads/2022/08/FG_2021SustainabilityReport_FINAL.pdf,www.fossilgroup.com,blocked_by_robots,True,False,gpt_search
+CLX,The Clorox Company,2020,https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_CLX_2020.pdf,www.annualreports.com,blocked_by_robots,False,False,gpt_search
+CLX,The Clorox Company,2018,https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_CLX_2018.pdf,www.annualreports.com,blocked_by_robots,False,False,gpt_search
+CLX,The Clorox Company,2016,https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_CLX_2016.pdf,www.annualreports.com,blocked_by_robots,False,False,gpt_search
+CLX,The Clorox Company,2015,https://www.annualreports.com/HostedData/AnnualReportArchive/t/NYSE_CLX_2015.pdf,www.annualreports.com,blocked_by_robots,False,False,gpt_search
+BLK,"BlackRock, Inc.",2023,https://www.blackrock.com/corporate/literature/continuous-disclosure-and-important-information/blackrock-2023-sasb-disclosure.pdf,www.blackrock.com,not_pdf,True,False,gpt_search
+BLK,"BlackRock, Inc.",2019,https://srd.ga-institute.com/fileadmin/GAIReports/BlackRock-Inc/2020/BlackRock%20Inc-2020-SASB%20Disclosure.pdf,srd.ga-institute.com,blocked_by_robots,False,False,gpt_search
+UPS,"United Parcel Service, Inc.",2017,https://www.ups.com/assets/resources/media/knowledge-center/UPS_2017_SR.pdf,www.ups.com,not_pdf,False,False,gpt_search
+UPS,"United Parcel Service, Inc.",2015,https://back.3blmedia.com/sites/default/files/reports/pdf/UPS_2015_SustainabilityReport_Full_7.25.16.pdf,back.3blmedia.com,blocked_by_robots,False,False,gpt_search
+NXPI,NXP Semiconductors N.V.,2025,https://www.nxp.com/docs/en/supporting-information/Corporate-Sustainability-Report-2025.pdf,www.nxp.com,http_error,False,False,gpt_search
+NXPI,NXP Semiconductors N.V.,2024,https://www.nxp.com/docs/en/supporting-information/Corporate-Sustainability-Report-2024.pdf,www.nxp.com,http_error,False,False,gpt_search
+NXPI,NXP Semiconductors N.V.,2023,https://www.nxp.com/docs/en/supporting-information/Corporate-Sustainability-Report-2023.pdf,www.nxp.com,http_error,False,False,gpt_search
+NXPI,NXP Semiconductors N.V.,2022,https://www.nxp.com/docs/en/supporting-information/Corporate-Sustainability-Report-2022.pdf,www.nxp.com,http_error,False,False,gpt_search
+NXPI,NXP Semiconductors N.V.,2021,https://www.nxp.com/docs/en/supporting-information/Corporate-Sustainability-Report-2021.pdf,www.nxp.com,http_error,False,False,gpt_search
+NXPI,NXP Semiconductors N.V.,2020,https://www.nxp.com/docs/en/supporting-information/Corporate-Sustainability-Report-2020.pdf,www.nxp.com,http_error,False,False,gpt_search
+NXPI,NXP Semiconductors N.V.,2019,https://www.nxp.com/docs/en/supporting-information/CSR-Report-2019.pdf,www.nxp.com,http_error,False,False,gpt_search
+NXPI,NXP Semiconductors N.V.,2018,https://www.nxp.com/docs/en/supporting-information/CSR-Report-2018.pdf,www.nxp.com,http_error,False,False,gpt_search
+NXPI,NXP Semiconductors N.V.,2017,https://www.nxp.com/docs/en/supporting-information/2017-CR-Report-Final.pdf,www.nxp.com,http_error,False,False,gpt_search
+RHI,ROBERT HALF INC.,2025,https://www.roberthalf.com/content/dam/roberthalf/documents/us/en/non-indexed/esg/Robert_Half_Corporate_Responsibility_Report_2025.pdf,www.roberthalf.com,blocked_by_robots,True,False,gpt_search
+KLAC,KLA Corporation,2023,https://www.kla.com/wp-content/uploads/KLA-2023-Global-Impact-Report-1.pdf,www.kla.com,not_pdf,False,False,gpt_search
+KLAC,KLA Corporation,2022,https://www.kla.com/documents/2022/2022_Global_Impact_Report.pdf,www.kla.com,not_pdf,False,False,gpt_search
+KLAC,KLA Corporation,2021,https://www.kla.com/wp-content/uploads/KLA_2021_Global_Impact_Report.pdf,www.kla.com,not_pdf,False,False,gpt_search
+HBI,Hanesbrands Inc.,2023,https://hbisustains.com/wp-content/uploads/2024/09/Hanesbrands-Draft-TCFD-Report-2023-Final-9.30.24.pdf,hbisustains.com,http_error,False,False,gpt_search
+CSCO,"Cisco Systems, Inc.",2025,https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/purpose-report-2025.pdf,www.cisco.com,http_error,True,False,gpt_search
+CSCO,"Cisco Systems, Inc.",2023,https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/purpose-report-2023.pdf,www.cisco.com,http_error,True,False,gpt_search
+CSCO,"Cisco Systems, Inc.",2022,https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/purpose-report-2022.pdf,www.cisco.com,http_error,True,False,gpt_search
+CSCO,"Cisco Systems, Inc.",2020,https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/csr-report-2020.pdf,www.cisco.com,http_error,True,False,gpt_search
+HLT,Hilton Worldwide Holdings Inc.,2023,https://travelwithpurpose.hilton.com/wp-content/uploads/sites/4/2024/05/2023-Travel-with-Purpose-Report-ADA-final.pdf,travelwithpurpose.hilton.com,http_error,True,False,gpt_search
+SWK,"Stanley Black & Decker, Inc.",2025,https://www.stanleyblackanddecker.com/sites/default/files/2026-07/2025_sbd_impact_report_0.pdf,www.stanleyblackanddecker.com,blocked_by_robots,True,False,gpt_search
+SWK,"Stanley Black & Decker, Inc.",2024,https://www.stanleyblackanddecker.com/sites/default/files/2025-08/2024_sbd_impact_report.pdf,www.stanleyblackanddecker.com,blocked_by_robots,True,False,gpt_search
+SWK,"Stanley Black & Decker, Inc.",2023,https://www.stanleyblackanddecker.com/sites/default/files/2025-01/2023_sbd_impact_report.pdf,www.stanleyblackanddecker.com,blocked_by_robots,True,False,gpt_search
+SWK,"Stanley Black & Decker, Inc.",2022,https://www.stanleyblackanddecker.com/sites/default/files/2023-09/2022_sbd_esg_report.pdf,www.stanleyblackanddecker.com,blocked_by_robots,True,False,gpt_search
+SWK,"Stanley Black & Decker, Inc.",2021,https://www.stanleyblackanddecker.com/sites/default/files/2022-07/2021_esg_report.pdf,www.stanleyblackanddecker.com,blocked_by_robots,True,False,gpt_search
+UHS,"Universal Health Services, Inc.",2023,https://uhs.com/wp-content/uploads/2024/04/242214159-PR-2269832-2023-Sustainability-Report-BKLT_FNL.pdf,uhs.com,http_error,False,False,gpt_search
+UHS,"Universal Health Services, Inc.",2022,https://www.uhs.com/wp-content/uploads/2023/04/231562953-CORP-PR-1613827-2022-UHS-Overview-and-ESG-Profile-BKLT_FNL_WEB.pdf,www.uhs.com,http_error,False,False,gpt_search
+UHS,"Universal Health Services, Inc.",2021,https://uhs.com/wp-content/uploads/2022/04/22745102-CORP-PR-747590-2021-UHS-Annual-Report-Overview-and-ESG_BRO_Web.pdf,uhs.com,http_error,False,False,gpt_search
+BDX,"Becton, Dickinson and Company",2025,https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/bd-sustainability-report-2025.pdf,www.bd.com,http_error,False,False,gpt_search
+BDX,"Becton, Dickinson and Company",2022,https://www.bd.com/content/dam/bd-assets/bd-com/ga-assets/en-sea/document/policy/ethics-and-compliance/BD_ESG-Report_2022_EN.pdf,www.bd.com,http_error,False,False,gpt_search
+BDX,"Becton, Dickinson and Company",2021,https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_2021_ESG_Report.pdf,www.bd.com,http_error,False,False,gpt_search
+BDX,"Becton, Dickinson and Company",2020,https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_Sustainability-report-2020_EN2.pdf,www.bd.com,http_error,False,False,gpt_search
+BDX,"Becton, Dickinson and Company",2019,https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_Sustainability-report-2019_EN1.pdf,www.bd.com,http_error,False,False,gpt_search
+BDX,"Becton, Dickinson and Company",2017,https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_Sustainability-Performance-Update-2017_EN.pdf,www.bd.com,http_error,False,False,gpt_search
+BDX,"Becton, Dickinson and Company",2015,https://www.bd.com/content/dam/bd-assets/bd-com/en-us/document/policy/corporate-policies-and-guidelines/report/BD_Sustainability-Performance-Update-2015_EN.pdf,www.bd.com,http_error,False,False,gpt_search
+AKAM,"Akamai Technologies, Inc.",2022,https://www.akamai.com/content/dam/site/en/documents/corporate/2023/akamai-2022-esg-impact-report.pdf,www.akamai.com,http_error,True,False,gpt_search
+AKAM,"Akamai Technologies, Inc.",2016,https://www.akamai.com/content/dam/sdl-content/us/en/multimedia/documents/sustainability/environmental-sustainability-at-akamai.pdf,www.akamai.com,http_error,True,False,gpt_search
+GWW,"W.W. Grainger, Inc.",2025,https://new.grainger.ca/medias/sys_master/root/h3e/h8f/9246718951454/Grainger-Impact-Report-2026-EN-1-.pdf,new.grainger.ca,http_error,True,False,gpt_search
+CVS,CVS Health Corporation,2020,https://cdn.financialreports.eu/financialreports/media/filings/29875/2021/RNS/29875_rns_2021-04-09_c1cf558f-34dc-41a6-a3a8-a95c5ffccd5e.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+CVS,CVS Health Corporation,2017,https://s2.q4cdn.com/447711729/files/doc_downloads/company_documents/2017-csr-full-report.pdf,s2.q4cdn.com,http_error,False,False,gpt_search
+VIAB,Viacom Inc.,2019,https://www.viacomcbs.com/files/documents/ViacomCBS_ESG_Report_2019_2020-1.pdf,www.viacomcbs.com,http_error,True,False,gpt_search
+CAH,"Cardinal Health, Inc.",2019,https://www.cardinalhealth.com/content/dam/corp/web/documents/Report/cardinal-health-corporate-citizenship-report-2019.pdf,www.cardinalhealth.com,blocked_by_robots,True,False,gpt_search
+CAH,"Cardinal Health, Inc.",2018,https://www.cardinalhealth.com/content/dam/corp/web/documents/Report/cardinal-health-corporate-citizenship-report-2018.pdf,www.cardinalhealth.com,blocked_by_robots,True,False,gpt_search
+PH,Parker-Hannifin Corporation,2024,https://www.parker.com/content/dam/parker/na/united-states/sustainability/pdfs/Parker-FY24-Sustainability-Report.pdf,www.parker.com,http_error,True,False,gpt_search
+PH,Parker-Hannifin Corporation,2023,https://www.parker.com/content/dam/parker/na/united-states/sustainability/pdfs/Parker-FY23-Sustainability-Report.pdf,www.parker.com,http_error,True,False,gpt_search
+PH,Parker-Hannifin Corporation,2022,https://www.parker.com/content/dam/parker/na/united-states/sustainability/pdfs/Parker%20FY22%20Sustainability%20Report.pdf,www.parker.com,http_error,True,False,gpt_search
+PH,Parker-Hannifin Corporation,2019,https://www.parker.com/parkerimages/Parker.com/Countries-2011/United%20States/About%20Us/Documents/Parker%20Sustainability%20Report%202019.pdf,www.parker.com,http_error,True,False,gpt_search
+PH,Parker-Hannifin Corporation,2018,https://www.parker.com/content/dam/Parker-com/Literature/China/About-Us/Parker-Sustainability-Report-2018.pdf,www.parker.com,http_error,True,False,gpt_search
+PH,Parker-Hannifin Corporation,2016,https://www.parker.com/content/dam/Parker-com/Literature/Switzerland/Swiss-Literature-Documents/ParkerHannifin-2016-SustainabilityReport.pdf,www.parker.com,http_error,True,False,gpt_search
+BX,Blackstone Inc.,2023,https://www.blackstone.com/wp-content/uploads/sites/2/2023/12/Blackstone-ESG-Report-2023.pdf,www.blackstone.com,http_error,True,False,gpt_search
+BX,Blackstone Inc.,2022,https://www.blackstone.com/wp-content/uploads/sites/2/2023/11/2022_TCFD_Report_Blackstone.pdf?v=1718227059,www.blackstone.com,http_error,True,False,gpt_search
+SMCI,"Super Micro Computer, Inc.",2025,https://www.supermicro.com/GreenComputing/Supermicro-ESG-Report-2025.pdf,www.supermicro.com,http_error,True,False,gpt_search
+SMCI,"Super Micro Computer, Inc.",2024,https://www.supermicro.com/GreenComputing/Supermicro-ESG-Report-2024.pdf,www.supermicro.com,http_error,True,False,gpt_search
+SMCI,"Super Micro Computer, Inc.",2023,https://www.supermicro.com/GreenComputing/Supermicro-ESG-Report-2023.pdf,www.supermicro.com,http_error,True,False,gpt_search
+DAY,Dayforce Inc.,2024,https://www.dayforce.com/Ceridian/media/documents/esg%20reporting%20hub/Dayforce-2025-Sustainability-Report-Final.pdf,www.dayforce.com,blocked_by_robots,True,False,gpt_search
+DAY,Dayforce Inc.,2023,https://www.dayforce.com/Ceridian/media/documents/esg%20reporting%20hub/Dayforce-2024-ESG-Report.pdf,www.dayforce.com,blocked_by_robots,True,False,gpt_search
+DAY,Dayforce Inc.,2022,https://www.dayforce.com/Ceridian/media/documents/esg%20reporting%20hub/2023-ESG-Report.pdf,www.dayforce.com,blocked_by_robots,True,False,gpt_search
+DAY,Dayforce Inc.,2021,https://www.dayforce.com/Ceridian/media/documents/esg%20reporting%20hub/Ceridian-ESG-Report-2022.pdf,www.dayforce.com,blocked_by_robots,True,False,gpt_search
+DAY,Dayforce Inc.,2020,https://www.dayforce.com/Ceridian/media/documents/esg%20reporting%20hub/Ceridian-ESG-Report-2021.pdf,www.dayforce.com,blocked_by_robots,True,False,gpt_search
+MCO,Moody's Corporation,2022,https://www.moodys.com/sites/products/ProductAttachments/Sustainability/2022-stakeholder-sustainability.pdf,www.moodys.com,http_error,True,False,gpt_search
+MCO,Moody's Corporation,2021,https://www.moodys.com/sites/products/ProductAttachments/Sustainability/2021-stakeholder-sustainability.pdf,www.moodys.com,http_error,True,False,gpt_search
+TYL,"Tyler Technologies, Inc.",2025,https://cdn.financialreports.eu/financialreports/media/filings/30230/2026/SR/30230_sr_2026-04-15_18f24dc0-2990-4488-a63d-d52f0d037c22.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+TYL,"Tyler Technologies, Inc.",2024,https://www.tylertech.com/Portals/0/Corporate-Responsibility/Tyler-2024-CRR-Report.pdf,www.tylertech.com,blocked_by_robots,True,False,gpt_search
+TYL,"Tyler Technologies, Inc.",2023,https://www.tylertech.com/Portals/0/Corporate-Responsibility/Tyler-2023-CRR-Report.pdf,www.tylertech.com,blocked_by_robots,True,False,gpt_search
+TSS,TOTAL SYSTEM SERVICES INC,2018,https://assets.tsys.com/Assets/TSYS/downloads/br_tsys-global-citizenship-2018.pdf,assets.tsys.com,blocked_by_robots,False,False,gpt_search
+TSS,TOTAL SYSTEM SERVICES INC,2017,https://www.tsysprime.com/Assets/TSYS/downloads/br_tsys-global-citizenship-2017.pdf,www.tsysprime.com,blocked_by_robots,False,False,gpt_search
+TSS,TOTAL SYSTEM SERVICES INC,2015,https://assets.tsys.com/Assets/TSYS/downloads/br_tsys-global-citizenship-2016.pdf,assets.tsys.com,blocked_by_robots,False,False,gpt_search
+KMX,"CarMax, Inc.",2019,https://socialresponsibility.carmax.com/pdf/CarMax%202019%20Responsibility.pdf,socialresponsibility.carmax.com,http_error,True,False,gpt_search
+WST,"West Pharmaceutical Services, Inc.",2025,https://www.westpharma.com/-/media/WestPharma/Files/Corporate/2025-Corporate-Sustainability-Report.pdf,www.westpharma.com,blocked_by_robots,True,False,gpt_search
+WST,"West Pharmaceutical Services, Inc.",2024,https://www.westpharma.com/-/media/WestPharma/Files/Corporate/2024-Corporate-Responsibility-Report.pdf,www.westpharma.com,blocked_by_robots,True,False,gpt_search
+WST,"West Pharmaceutical Services, Inc.",2023,https://www.westpharma.com/-/media/WestPharma/Files/Corporate/2023-ESG-Report.pdf,www.westpharma.com,blocked_by_robots,True,False,gpt_search
+WST,"West Pharmaceutical Services, Inc.",2022,https://www.westpharma.com/-/media/WestPharma/Files/Corporate/ESG-Report-2022.pdf,www.westpharma.com,blocked_by_robots,True,False,gpt_search
+WST,"West Pharmaceutical Services, Inc.",2021,https://www.westpharma.com/-/media/WestPharma/Files/Corporate/2021-West-CR-Report-FINAL.pdf,www.westpharma.com,blocked_by_robots,True,False,gpt_search
+WST,"West Pharmaceutical Services, Inc.",2020,https://www.westpharma.com/-/media/WestPharma/Files/Corporate/210623-West-CR-Report-FINAL.pdf,www.westpharma.com,blocked_by_robots,True,False,gpt_search
+WST,"West Pharmaceutical Services, Inc.",2019,https://www.westpharma.com/-/media/WestPharma/Files/Corporate/Corporate-Responsibility/2019-CR-Report-FINAL-ONLINE.pdf,www.westpharma.com,blocked_by_robots,True,False,gpt_search
+WST,"West Pharmaceutical Services, Inc.",2018,https://www.westpharma.com/-/media/WestPharma/Files/Corporate/2018CRReportFINAL_ONLINE.pdf,www.westpharma.com,blocked_by_robots,True,False,gpt_search
+WST,"West Pharmaceutical Services, Inc.",2017,https://www.westpharma.com/-/media/WestPharma/Files/Corporate/Corporate-Responsibility/2017-CR-Report-FINAL-for-web.pdf,www.westpharma.com,blocked_by_robots,True,False,gpt_search
+WST,"West Pharmaceutical Services, Inc.",2016,https://www.westpharma.com/-/media/WestPharma/Files/Corporate/Corporate-Responsibility/2016-Corporate-Responsibility-Report.pdf,www.westpharma.com,blocked_by_robots,True,False,gpt_search
+GNRC,Generac Holdings Inc.,2021,https://www.generac.com/globalassets/footer/about/esg/previous-esg/esg-report-2021-1_c.pdf,www.generac.com,not_pdf,True,False,gpt_search
+PANW,"Palo Alto Networks, Inc.",2025,https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/corporate/panw-fy25-cr-report.pdf,www.paloaltonetworks.com,blocked_by_robots,True,False,gpt_search
+PANW,"Palo Alto Networks, Inc.",2024,https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/corporate/panw-fy24-cr-report.pdf,www.paloaltonetworks.com,blocked_by_robots,True,False,gpt_search
+PANW,"Palo Alto Networks, Inc.",2023,https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/corporate/panw-fy23-esg-report.pdf,www.paloaltonetworks.com,blocked_by_robots,True,False,gpt_search
+PANW,"Palo Alto Networks, Inc.",2022,https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/corporate/panw-fy22-esg-report.pdf,www.paloaltonetworks.com,blocked_by_robots,True,False,gpt_search
+PANW,"Palo Alto Networks, Inc.",2021,https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/corporate/panw-fy21-esg-supplement.pdf,www.paloaltonetworks.com,blocked_by_robots,True,False,gpt_search
+DNB,DUN & BRADSTREET CORP/NW,2019,https://www.dnb.com/content/dam/bisnode/international/2019_csr_report_final1.pdf,www.dnb.com,http_error,False,False,gpt_search
+DNB,DUN & BRADSTREET CORP/NW,2018,https://www.dnb.co.uk/content/dam/english/company/2018_CSR_Report.pdf,www.dnb.co.uk,http_error,False,False,gpt_search
+MHK,"Mohawk Industries, Inc.",2018,https://manuals.plus/m/9b141bebfa7bfc807d07c6d29b6627d7711eeaec52f4c1dafe2d6a7cee02c8aa.pdf,manuals.plus,http_error,False,False,gpt_search
+SPGI,S&P Global Inc.,2024,https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/sp-global-impact-report-2024.pdf,www.spglobal.com,http_error,True,False,gpt_search
+SPGI,S&P Global Inc.,2022,https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/Impact-Report-2022.pdf,www.spglobal.com,http_error,True,False,gpt_search
+SPGI,S&P Global Inc.,2019,https://www.spglobal.com/en/who-we-are/corporate-responsibility/spgi-environmental-social-governance-report-2019.pdf,www.spglobal.com,http_error,True,False,gpt_search
+SPGI,S&P Global Inc.,2018,https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/sp-global-TCFD-Report-May-2019.pdf,www.spglobal.com,http_error,True,False,gpt_search
+SPGI,S&P Global Inc.,2017,https://www.spglobal.com/en/who-we-are/corporate-responsibility/spgi-environmental-social-governance-report-2017.pdf,www.spglobal.com,http_error,True,False,gpt_search
+SPGI,S&P Global Inc.,2016,https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/SPGlobal_CR_Report_100417.pdf,www.spglobal.com,http_error,True,False,gpt_search
+SIVB,SVB FINANCIAL GROUP,2020,https://www.svb.com/globalassets/library/uploadedfiles/svb-corporate-responsibility-report-2021.pdf,www.svb.com,not_pdf,False,False,gpt_search
+SIVB,SVB FINANCIAL GROUP,2018,https://www.svb.com/globalassets/library/uploadedfiles/content/svb-corporate-responsibility-report-2018.pdf,www.svb.com,not_pdf,False,False,gpt_search
+CRL,"Charles River Laboratories International, Inc.",2021,https://assets.www.criver.com/storage-account-container/noindex/corporate/CR-2021-corporate-citizenship-report.pdf,assets.www.criver.com,http_error,True,False,gpt_search
+CRL,"Charles River Laboratories International, Inc.",2019,https://assets.www.criver.com/storage-account-container/noindex/corporate-citizenship-report.pdf,assets.www.criver.com,http_error,True,False,gpt_search
+LHX,"L3Harris Technologies, Inc.",2024,https://www.l3harris.com/sites/default/files/2025-04/L3Harris-2024-Sustainability-Report.pdf,www.l3harris.com,http_error,True,False,gpt_search
+TER,"Teradyne, Inc.",2025,https://www.teradyne.com/wp-content/uploads/2026/11/Teradyne-2026-CRR-Report.pdf,www.teradyne.com,blocked_by_robots,True,False,gpt_search
+TER,"Teradyne, Inc.",2024,https://www.teradyne.com/wp-content/uploads/2025/09/Teradyne-CSR-Report-2025.pdf,www.teradyne.com,blocked_by_robots,True,False,gpt_search
+TER,"Teradyne, Inc.",2023,https://www.teradyne.com/wp-content/uploads/2024/10/Teradyne-CSR-Report-2024.pdf,www.teradyne.com,blocked_by_robots,True,False,gpt_search
+TER,"Teradyne, Inc.",2022,https://www.teradyne.com/wp-content/uploads/2023/12/Teradyne-CSR-Report-2023.pdf,www.teradyne.com,blocked_by_robots,True,False,gpt_search
+TER,"Teradyne, Inc.",2021,https://www.teradyne.com/wp-content/uploads/2022/12/Teradyne-2022-CSR-Report.pdf,www.teradyne.com,blocked_by_robots,True,False,gpt_search
+CARR,Carrier Global Corporation,2025,https://brandportal.carrier.com/asset/405c78a6-2d0f-4b99-b3bf-03bb3bea408e/sustainability-impact-full-report-2026.pdf,brandportal.carrier.com,blocked_by_robots,True,False,gpt_search
+CARR,Carrier Global Corporation,2023,https://brandportal.carrier.com/asset/c3e7ad7c-b075-465b-b26e-d4484f905899/corporate-carrier-2024-sir-report.pdf,brandportal.carrier.com,blocked_by_robots,True,False,gpt_search
+CARR,Carrier Global Corporation,2022,https://brandportal.carrier.com/asset/274a5324-fd52-418e-9280-f38a8bddfbc4/corporate-carrier-2023-esg-report.pdf,brandportal.carrier.com,blocked_by_robots,True,False,gpt_search
+CARR,Carrier Global Corporation,2021,https://brandportal.carrier.com/asset/c1f0a0a3-f1d8-4c86-92e8-241f54476718/corporate-carrier-2022-esg-report.pdf,brandportal.carrier.com,blocked_by_robots,True,False,gpt_search
+GLW,Corning Incorporated,2025,https://www.corning.com/media/worldwide/Sustainability/Files/GlobalImpactReport/2025/Corning-2025-Global-Impact-Report.pdf,www.corning.com,http_error,True,False,gpt_search
+GLW,Corning Incorporated,2022,https://www.corning.com/media/worldwide/global/documents/Corning_2022_Sustainability_Report.pdf,www.corning.com,http_error,True,False,gpt_search
+GLW,Corning Incorporated,2021,https://www.corning.com/media/worldwide/global/documents/2021_Sustainability_Report_Corning_Incorporated.pdf,www.corning.com,http_error,True,False,gpt_search
+GLW,Corning Incorporated,2020,https://www.corning.com/media/worldwide/global/images/Sustainability/2020_Sustainability_Report_Corning_Incorporated.pdf,www.corning.com,http_error,True,False,gpt_search
+PNC,"The PNC Financial Services Group, Inc.",2015,https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/CSR/PNC_2015_CSR.pdf,www.pnc.com,blocked_by_robots,False,False,gpt_search
+PNC,"The PNC Financial Services Group, Inc.",2022,https://cdn.financialreports.eu/financialreports/media/filings/29908/2023/RNS/29908_rns_2023-11-16_d9d81a7a-1ae8-441c-a6e6-be5486ac2a7c.pdf,cdn.financialreports.eu,blocked_by_robots,True,False,gpt_search
+PNC,"The PNC Financial Services Group, Inc.",2025,https://www.pnc.com/content/dam/pnc-com/pdf/aboutpnc/CorporateResponsibilityReports/PNC_Corporate_Responsibility_Report_2025.pdf,www.pnc.com,blocked_by_robots,False,False,gpt_search
+HPQ,HP Inc.,2024,https://h20195.www2.hp.com/v2/getpdf.aspx/c09205260.pdf,h20195.www2.hp.com,blocked_by_robots,False,False,gpt_search
+HPQ,HP Inc.,2023,https://h20195.www2.hp.com/v2/getpdf.aspx/c08980815.pdf,h20195.www2.hp.com,blocked_by_robots,False,False,gpt_search
+HPQ,HP Inc.,2022,https://www8.hp.com/h20195/v2/GetPDF.aspx/c08636600.pdf,www8.hp.com,blocked_by_robots,False,False,gpt_search
+HPQ,HP Inc.,2021,https://h20195.www2.hp.com/v2/getpdf.aspx/c08228880.pdf,h20195.www2.hp.com,blocked_by_robots,False,False,gpt_search
+HPQ,HP Inc.,2020,https://h20195.www2.hp.com/v2/getpdf.aspx/c07539064.pdf,h20195.www2.hp.com,blocked_by_robots,False,False,gpt_search
+HPQ,HP Inc.,2019,https://www8.hp.com/h20195/v2/GetPDF.aspx/c06601778.pdf,www8.hp.com,blocked_by_robots,False,False,gpt_search
+HPQ,HP Inc.,2018,https://www8.hp.com/h20195/v2/GetPDF.aspx/c06293935.pdf,www8.hp.com,blocked_by_robots,False,False,gpt_search
+HPQ,HP Inc.,2017,https://www8.hp.com/h20195/v2/GetPDF.aspx/c05968415.pdf,www8.hp.com,blocked_by_robots,False,False,gpt_search
+HPQ,HP Inc.,2016,https://www8.hp.com/h20195/v2/GetPDF.aspx/c05507473.pdf,www8.hp.com,blocked_by_robots,False,False,gpt_search
+HPQ,HP Inc.,2015,https://www8.hp.com/h20195/v2/GetPDF.aspx/c05154920.pdf,www8.hp.com,blocked_by_robots,False,False,gpt_search
+BALL,Ball Corporation,2025,https://www.ball.com/getmedia/4dc26494-2141-42a6-82b1-61aada8b0f4c/Ball_2025_Combined_Report.pdf,www.ball.com,http_error,True,False,gpt_search
+BALL,Ball Corporation,2023,https://www.ball.com/getmedia/b59c067e-1ee9-49c1-9963-4ac9d94ded62/combined-report-04-02.pdf,www.ball.com,http_error,True,False,gpt_search
+BALL,Ball Corporation,2021,https://www.ball.com/getattachment/03cb556b-9ace-4d8d-9b96-94c68079e06b/Ball-2021-Combined-Report.pdf,www.ball.com,http_error,True,False,gpt_search
+BALL,Ball Corporation,2018,https://www.ball.com/getattachment/6e281e99-3361-4f4a-a964-ac312986bdf4/Ball-SR20-Web_FINAL.pdf,www.ball.com,http_error,True,False,gpt_search
+BALL,Ball Corporation,2015,https://www.ball.com/getattachment/745d5779-dbe3-4b7a-987b-82a67536f2e0/2016BallSustainabilityReport.pdf,www.ball.com,http_error,True,False,gpt_search
+MRK,"Merck & Co., Inc.",2022,https://www.merck.com/wp-content/uploads/sites/124/2023/08/Merck-Impact-Report-22-23.pdf,www.merck.com,http_error,True,False,gpt_search
+AME,"AMETEK, Inc.",2023,https://www.ametek.com/-/media/project/oneweb/oneweb/ametek/sustainability/documents/ametek_sustainability_report-2023.pdf,www.ametek.com,http_error,True,False,gpt_search
+FLIR,"Teledyne FLIR, LLC",2022,https://www.flir.com/globalassets/corporate/sustainability/2022-eng-flir-systems-ab-sustainability-report.pdf,www.flir.com,blocked_by_robots,True,False,gpt_search
+FLIR,"Teledyne FLIR, LLC",2018,https://manuals.plus/m/3aac5df3079c4de94ac6de4c99a8bd0726c564699a91173a6eb0f32183c2f4a7.pdf,manuals.plus,http_error,False,False,gpt_search
+MCD,McDonald's Corporation,2021,https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/McDonalds_Purpose_Impact_Reporting_WebsiteArchive_2021.pdf,corporate.mcdonalds.com,http_error,True,False,gpt_search
+KEY,KeyCorp,2025,https://www.key.com/content/dam/kco/documents/about/cr-reports/2025-keycorp-cr-report.pdf,www.key.com,blocked_by_robots,False,False,gpt_search
+KEY,KeyCorp,2024,https://www.key.com/content/dam/kco/documents/about/esg-reports/2024-keycorp-cr-report.pdf,www.key.com,blocked_by_robots,False,False,gpt_search
+KEY,KeyCorp,2022,https://www.key.com/content/dam/kco/documents/about/esg-reports/2022_KeyCorp_ESG_Report.pdf,www.key.com,blocked_by_robots,False,False,gpt_search
+KEY,KeyCorp,2021,https://www.key.com/content/dam/kco/documents/about/esg-reports/2021-keycorp-esg-report.pdf,www.key.com,blocked_by_robots,False,False,gpt_search
+KEY,KeyCorp,2020,https://www.key.com/content/dam/kco/documents/about/esg-reports/2020-keycorp-esg-report.pdf,www.key.com,blocked_by_robots,False,False,gpt_search
+KEY,KeyCorp,2019,https://www.key.com/content/dam/kco/documents/about/esg-reports/2019-cr-report.pdf,www.key.com,blocked_by_robots,False,False,gpt_search
+KEY,KeyCorp,2017,https://www.key.com/content/dam/kco/documents/about/esg-reports/2017-cr-report.pdf,www.key.com,blocked_by_robots,False,False,gpt_search
+KEY,KeyCorp,2016,https://www.key.com/content/dam/kco/documents/about/esg-reports/2016-cr-report.pdf,www.key.com,blocked_by_robots,False,False,gpt_search
+HII,"Huntington Ingalls Industries, Inc.",2022,https://manuals.plus/m/9bb13dbba10efaf9bd0c195c1d8765c0e3c1b1a14b54a1e755d6af2dcad2d62b.pdf,manuals.plus,http_error,False,False,gpt_search
+LDOS,"Leidos Holdings, Inc.",2025,https://leidos.widen.net/content/ohcp83njfm/original/Leidos_Holdings_Inc_CY2025_SB253_GHG_Emissions_Report.pdf?download=true&u=mfpowb,leidos.widen.net,blocked_by_robots,True,False,gpt_search
+LDOS,"Leidos Holdings, Inc.",2024,https://leidos.widen.net/content/njlucodrfk/original/2025-cdp-corporate-questionnaire.pdf?download=true&u=vpg0xb,leidos.widen.net,blocked_by_robots,True,False,gpt_search
+LDOS,"Leidos Holdings, Inc.",2020,https://www.leidos.com/sites/leidos/files/2022-03/REPORT-CR-Leidos-2020.pdf,www.leidos.com,not_pdf,True,False,gpt_search
+LDOS,"Leidos Holdings, Inc.",2019,https://www.leidos.com/sites/leidos/files/2021-03/REPORT-CR-Leidos-2019.pdf,www.leidos.com,not_pdf,True,False,gpt_search
+IVZ,Invesco Ltd.,2023,https://www.invesco.com/content/dam/invesco/corporate/en/pdfs/reports/2023_ESG_Investment_Stewardship_Report.pdf,www.invesco.com,http_error,True,False,gpt_search
+MDT,Medtronic plc,2025,https://www.medtronic.com/content/dam/medtronic-wide/public/brand-corporate-assets/resources/2025-impact-report_corpmark_mdt.pdf,www.medtronic.com,not_pdf,True,False,gpt_search
+MDT,Medtronic plc,2024,https://www.medtronic.com/content/dam/medtronic-wide/public/brand-corporate-assets/resources/2024-impact-report_corpmark_mdt.pdf,www.medtronic.com,not_pdf,True,False,gpt_search
+MDT,Medtronic plc,2023,https://asiapac.medtronic.com/content/dam/medtronic-wide/public/brand-corporate-assets/resources/2023-sustainability-report_corpmark_mdt.pdf,asiapac.medtronic.com,not_pdf,True,False,gpt_search
+MDT,Medtronic plc,2022,https://www.medtronic.com/content/dam/medtronic-wide/public/brand-corporate-assets/resources/2022-integrated-report_corpmark_mdt.pdf,www.medtronic.com,not_pdf,True,False,gpt_search
+MDT,Medtronic plc,2021,https://www.medtronic.com/content/dam/medtronic-wide/public/brand-corporate-assets/resources/2021-integrated-report_corpmark_mdt.pdf,www.medtronic.com,not_pdf,True,False,gpt_search
+MDT,Medtronic plc,2020,https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/customer-support-services/principles-ethics/integrated-performance-report-2020_ci_corpmark_mdt.pdf,www.medtronic.com,not_pdf,True,False,gpt_search
+MDT,Medtronic plc,2018,https://www.medtronic.com/content/dam/medtronic-wide/public/brand-corporate-assets/company-story/2018-integrated-performance-report.pdf,www.medtronic.com,not_pdf,True,False,gpt_search
+MDT,Medtronic plc,2016,https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/customer-support-services/principles-ethics/integrated-performance-report-2016.pdf,www.medtronic.com,not_pdf,True,False,gpt_search
+MDT,Medtronic plc,2015,https://www.medtronic.com/content/dam/medtronic-wide/public/united-states/customer-support-services/principles-ethics/integrated-performance-report-2015.pdf,www.medtronic.com,not_pdf,True,False,gpt_search
+DAL,"Delta Air Lines, Inc.",2023,https://esghub.delta.com/content/dam/esg/2023/pdf/Delta-2023-ESG-Report.pdf,esghub.delta.com,not_pdf,True,False,gpt_search
+DAL,"Delta Air Lines, Inc.",2021,https://content.delta.com/content/dam/delta-www/about-delta/corporate-responsibility/2021-esg-report.pdf,content.delta.com,blocked_by_robots,True,False,gpt_search
+DAL,"Delta Air Lines, Inc.",2020,https://www.delta.com/content/dam/delta-www/about-delta/corporate-responsibility/2020-esg-report.pdf,www.delta.com,blocked_by_robots,True,False,gpt_search
+DAL,"Delta Air Lines, Inc.",2019,https://www.delta.com/content/dam/delta-www/pdfs/crr-2019.pdf,www.delta.com,blocked_by_robots,True,False,gpt_search
+DAL,"Delta Air Lines, Inc.",2015,https://content.delta.com/content/dam/delta-www/about-delta/corporate-responsibility/2015DeltaAirLines_CorporateResponsibilityReport.pdf,content.delta.com,blocked_by_robots,True,False,gpt_search
+MRNA,"Moderna, Inc.",2025,https://static.modernatx.com/pm/6cef78f8-8dad-4fc9-83d5-d2fbb7cff867/bbdf1281-483a-4888-b4cf-2b2e8a7d131b/bbdf1281-483a-4888-b4cf-2b2e8a7d131b_viewable_rendition__v.pdf,static.modernatx.com,blocked_by_robots,True,False,gpt_search
+MRNA,"Moderna, Inc.",2024,https://static.modernatx.com/pm/6cef78f8-8dad-4fc9-83d5-d2fbb7cff867/93f4ddf4-db0f-4def-af23-11d3ff0339dc/93f4ddf4-db0f-4def-af23-11d3ff0339dc_viewable_rendition__v.pdf,static.modernatx.com,blocked_by_robots,True,False,gpt_search
+MRNA,"Moderna, Inc.",2023,https://static.modernatx.com/pm/6cef78f8-8dad-4fc9-83d5-d2fbb7cff867/98c296b2-5436-49b4-8b57-06c298105626/98c296b2-5436-49b4-8b57-06c298105626_viewable_rendition__v.pdf,static.modernatx.com,blocked_by_robots,True,False,gpt_search
+MRNA,"Moderna, Inc.",2022,https://assets.modernatx.com/m/5cc10007e5a806e6/original/Moderna_ESG_2022.pdf,assets.modernatx.com,blocked_by_robots,True,False,gpt_search
+MRNA,"Moderna, Inc.",2021,https://static.modernatx.com/pm/6cef78f8-8dad-4fc9-83d5-d2fbb7cff867/18fe5a5f-8876-40f2-9ff6-f60b99b938de/18fe5a5f-8876-40f2-9ff6-f60b99b938de_viewable_rendition__v.pdf,static.modernatx.com,blocked_by_robots,True,False,gpt_search
+HUBB,Hubbell Incorporated,2025,https://cdn.financialreports.eu/financialreports/media/filings/30249/2026/RNS/30249_rns_2026-03-30_88c46a11-7976-459d-b8c8-234ecc8ecb8d.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+HUBB,Hubbell Incorporated,2024,https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell-2025-Sustainability-Report.pdf,hubbellcdn.com,blocked_by_robots,True,False,gpt_search
+HUBB,Hubbell Incorporated,2023,https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell-2024-Sustainability-Report.pdf,hubbellcdn.com,blocked_by_robots,True,False,gpt_search
+HUBB,Hubbell Incorporated,2022,https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell-ESG-Report-2023.pdf,hubbellcdn.com,blocked_by_robots,True,False,gpt_search
+HUBB,Hubbell Incorporated,2021,https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell%20ESG%20Report%202022.pdf,hubbellcdn.com,blocked_by_robots,True,False,gpt_search
+HUBB,Hubbell Incorporated,2020,https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell%20ESG%20Report%202021%20Online_FIN%202.pdf,hubbellcdn.com,blocked_by_robots,True,False,gpt_search
+SEE,SEALED AIR CORP/DE,2022,https://cdn.financialreports.eu/financialreports/media/filings/31001/2023/RNS/31001_rns_2023-10-03_af47473d-72af-40c4-a575-a2654f1cca9e.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+WTW,Willis Towers Watson Public Limited Company,2025,https://www.wtwco.com/-/media/wtw/about-us/2025-wtw-sustainability-report.pdf,www.wtwco.com,http_error,False,False,gpt_search
+WTW,Willis Towers Watson Public Limited Company,2024,https://www.wtwco.com/-/media/wtw/about-us/sustainability-report-2024.pdf?modified=00010101000000,www.wtwco.com,http_error,False,False,gpt_search
+WTW,Willis Towers Watson Public Limited Company,2023,https://www.wtwco.com/-/media/wtw/about-us/wtw-2023-sustainability-report.pdf?modified=20240627225049,www.wtwco.com,http_error,False,False,gpt_search
+WTW,Willis Towers Watson Public Limited Company,2021,https://www.wtwco.com/-/media/wtw/about-us/tcfd-disclosure-2022final.pdf,www.wtwco.com,http_error,False,False,gpt_search
+IDXX,"IDEXX Laboratories, Inc.",2021,https://www.idexx.com/files/idexx-corporate-responsibility-report-2021.pdf,www.idexx.com,http_error,True,False,gpt_search
+HPE,Hewlett Packard Enterprise Company,2025,https://www.hpe.com/psnow/downloadDoc/2025%20Living%20Progress%20Report-a00159583enw.pdf?contentDisposition=attachment&deepLink=&form=false&hf=regular&id=a00159583enw&isFutureVersion=true&isLinearized=false&originalObjectName=&prelaunchSection=&preview=false&print=&r=&section=&softrollSection=&ver=,www.hpe.com,blocked_by_robots,False,False,gpt_search
+HPE,Hewlett Packard Enterprise Company,2024,https://www.hpe.com/psnow/downloadDoc/HPE%202024%20Living%20Progress%20Report-a00147418enw.pdf?contentDisposition=attachment&form=false&hf=regular&id=a00147418enw&isFutureVersion=true&isLinearized=false&preview=false&ver=4,www.hpe.com,blocked_by_robots,False,False,gpt_search
+HPE,Hewlett Packard Enterprise Company,2023,https://www.hpe.com/psnow/downloadDoc/Living%20Progress%20Report%20%E2%80%93%20Fiscal%20year%202023-a00140803enw.pdf?deepLink=&form=false&hf=regular&id=a00140803enw&isFutureVersion=true&originalObjectName=&prelaunchSection=&preview=false&print=&r=&section=&softrollSection=&ver=5,www.hpe.com,blocked_by_robots,False,False,gpt_search
+HPE,Hewlett Packard Enterprise Company,2020,https://assets.ext.hpe.com/is/content/hpedam/documents/a00113000-3999/a00113526/a00113526enw.pdf,assets.ext.hpe.com,blocked_by_robots,False,False,gpt_search
+HPE,Hewlett Packard Enterprise Company,2019,https://d306pr3pise04h.cloudfront.net/attachments/cop_2021/494217/original/HPE%202019%20Living%20Progress%20Report.pdf?1614983157=,d306pr3pise04h.cloudfront.net,blocked_by_robots,False,False,gpt_search
+HPE,Hewlett Packard Enterprise Company,2018,https://assets.ext.hpe.com/is/content/hpedam/documents/a00069000-9999/a00069386/a00069386enw.pdf,assets.ext.hpe.com,blocked_by_robots,False,False,gpt_search
+HPE,Hewlett Packard Enterprise Company,2015,https://d306pr3pise04h.cloudfront.net/attachments/cop_2016/300221/original/HPE_Living_Progress_Positions__Policies__and_Programs.pdf?1468331116=,d306pr3pise04h.cloudfront.net,blocked_by_robots,False,False,gpt_search
+WAT,Waters Corporation,2025,https://www.waters.com/content/dam/waters/en/library/corporate/esg-reports/2025/2025-sustainability-report.pdf,www.waters.com,http_error,True,False,gpt_search
+WAT,Waters Corporation,2024,https://www.waters.com/content/dam/waters/en/library/corporate/esg-reports/2024-waters-sustainability-report.pdf,www.waters.com,http_error,True,False,gpt_search
+WAT,Waters Corporation,2019,https://www.waters.com/webassets/cms/category/docs/Waters_Sustainability_Report_2020.pdf,www.waters.com,http_error,True,False,gpt_search
+WAT,Waters Corporation,2015,https://www.waters.com/webassets/other/corp/about/assets/files/Waters_2014-2017_CSR_Report_121918.pdf,www.waters.com,http_error,True,False,gpt_search
+F,Ford Motor Company,2019,https://corporate.ford.com/microsites/integrated-sustainability-and-financial-report-2021/files/ir21-sr20.pdf,corporate.ford.com,http_error,True,False,gpt_search
+F,Ford Motor Company,2017,https://corporate.ford.com/microsites/integrated-sustainability-and-financial-report-2021/files/ir21-sr17.pdf,corporate.ford.com,http_error,True,False,gpt_search
+F,Ford Motor Company,2016,https://corporate.ford.com/microsites/sustainability-report-2020/assets/files/sr16.pdf,corporate.ford.com,http_error,True,False,gpt_search
+AMP,"Ameriprise Financial, Inc.",2024,https://cdn.financialreports.eu/financialreports/media/filings/30029/2025/RNS/30029_rns_2025-11-18_dcdd7195-4812-4d26-9d6f-927a3836fdde.pdf,cdn.financialreports.eu,blocked_by_robots,True,False,gpt_search
+AMP,"Ameriprise Financial, Inc.",2021,https://afi-www.ameriprise.com/binaries/content/assets/ampcom/2022-responsible-business-report.pdf,afi-www.ameriprise.com,http_error,True,False,gpt_search
+STE,STERIS plc,2024,https://cdn.financialreports.eu/financialreports/media/filings/30229/2024/RNS/30229_rns_2024-10-03_764d4697-21ec-4363-82d7-90bb87208943.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+FAST,Fastenal Company,2025,https://cdn.financialreports.eu/financialreports/media/filings/29988/2026/RNS/29988_rns_2026-09-16_295b7e05-f33e-46d5-bf3d-71a89e3798d1.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+ACN,Accenture plc,2015,https://d306pr3pise04h.cloudfront.net/attachments/cop_2016/272371/original/Accenture_2015_Corporate_Citizenship_Report_3.28.16.pdf?1459190930=,d306pr3pise04h.cloudfront.net,blocked_by_robots,False,False,gpt_search
+BIO,"BIO-RAD LABORATORIES, INC.",2024,https://cdn.financialreports.eu/financialreports/media/filings/30786/2026/RNS/30786_rns_2026-02-11_c03322c7-ebc4-4458-8101-3f97ec12b0c1.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+BIO,"BIO-RAD LABORATORIES, INC.",2023,https://www.bio-rad.com/sites/default/files/2024-12/2023_BioRad_SustainabilityReport.pdf,www.bio-rad.com,http_error,False,False,gpt_search
+BIO,"BIO-RAD LABORATORIES, INC.",2022,https://www.bio-rad.com/sites/default/files/2023-07/2022-Bio-Rad-Sustainability-Report.pdf,www.bio-rad.com,http_error,False,False,gpt_search
+BIO,"BIO-RAD LABORATORIES, INC.",2021,https://www.bio-rad.com/sites/default/files/2022-06/Bio-Rad-CSR-2021.pdf,www.bio-rad.com,http_error,False,False,gpt_search
+BIO,"BIO-RAD LABORATORIES, INC.",2020,https://www.bio-rad.com/sites/default/files/2021-10/Bio-Rad-CSR-2020.pdf,www.bio-rad.com,http_error,False,False,gpt_search
+WU,Western Union CO,2019,https://corporate.westernunion.com/wp-content/uploads/2021/06/2019-Western-Union-ESG-Report.pdf,corporate.westernunion.com,blocked_by_robots,True,False,gpt_search
+WU,Western Union CO,2018,https://corporate.westernunion.com/wp-content/uploads/2021/06/2018-Western-Union-ESG-Report.pdf,corporate.westernunion.com,blocked_by_robots,True,False,gpt_search
+POOL,Pool Corporation,2024,https://www.poolcorp.com/pdf/450402_1_1_scp-pool-corporation-esg-report_2024_ada.pdf,www.poolcorp.com,http_error,True,False,gpt_search
+POOL,Pool Corporation,2022,https://www.poolcorp.com/pdf/esg-report-2022Web.pdf,www.poolcorp.com,http_error,True,False,gpt_search
+POOL,Pool Corporation,2021,https://www.poolcorp.com/pdf/esg-report-2021Web.pdf,www.poolcorp.com,http_error,True,False,gpt_search
+UA,"Under Armour, Inc.",2023,https://about.underarmour.com/content/dam/ua/sustainability/FINAL_FY2023_SIR_09.08.23.pdf,about.underarmour.com,blocked_by_robots,True,False,gpt_search
+UA,"Under Armour, Inc.",2021,https://about.underarmour.com/content/dam/ua/sustainability/sustainability-report/UA_2021SustainabilityImpactReport.pdf,about.underarmour.com,blocked_by_robots,True,False,gpt_search
+UA,"Under Armour, Inc.",2017,https://dq06ugkuram52.cloudfront.net/files/5451681/20799486.pdf,dq06ugkuram52.cloudfront.net,http_error,False,False,gpt_search
+SEDG,"SOLAREDGE TECHNOLOGIES, INC.",2025,https://knowledge-center.solaredge.com/sites/kc/files/se-sustainability-report-2025.pdf,knowledge-center.solaredge.com,http_error,True,False,gpt_search
+SEDG,"SOLAREDGE TECHNOLOGIES, INC.",2022,https://knowledge-center.solaredge.com/sites/kc/files/se-solaredge-2022-sustainability-report-nam.pdf,knowledge-center.solaredge.com,http_error,True,False,gpt_search
+SEDG,"SOLAREDGE TECHNOLOGIES, INC.",2018,https://knowledge-center.solaredge.com/sites/kc/files/se_sustainability_report_2018_eng.pdf,knowledge-center.solaredge.com,http_error,True,False,gpt_search
+TSLA,"Tesla, Inc.",2025,https://www.tesla.com/ns_videos/2025-extended-version-tesla-impact-report.pdf,www.tesla.com,http_error,True,False,gpt_search
+TSLA,"Tesla, Inc.",2024,https://www.tesla.com/ns_videos/2024-extended-version-tesla-impact-report.pdf,www.tesla.com,http_error,True,False,gpt_search
+TSLA,"Tesla, Inc.",2023,https://www.tesla.com/ns_videos/2023-tesla-impact-report.pdf,www.tesla.com,http_error,True,False,gpt_search
+TSLA,"Tesla, Inc.",2022,https://www.tesla.com/ns_videos/2022-tesla-impact-report.pdf,www.tesla.com,http_error,True,False,gpt_search
+WFC,Wells Fargo & Company,2022,https://www.wellsfargo.com/assets/pdf/about/corporate/2022-sustainability-and-governance-report.pdf,www.wellsfargo.com,http_error,True,False,gpt_search
+WFC,Wells Fargo & Company,2021,https://www08.wellsfargomedia.com/assets/pdf/about/corporate-responsibility/environmental-social-governance-report.pdf,www08.wellsfargomedia.com,http_error,True,False,gpt_search
+BAX,Baxter International Inc.,2025,https://p1.aprimocdn.net/hillrom/2bbfcb40-afcb-48ba-aba6-b46e00ccca9e/Baxter%20-%202025%20Sustainability%20Report%20-%20June%202026_Original%20file.pdf,p1.aprimocdn.net,blocked_by_robots,False,False,gpt_search
+JCI,Johnson Controls International plc,2017,https://www.latam.johnsoncontrols.com/es/-/media/jci/corporate-sustainability/bsr/2017/businesssustainabilityreport2017.pdf?hash=3BFA0677FE78EC9B6EE23E756B691BD94D0C3802&la=es,www.latam.johnsoncontrols.com,not_pdf,True,False,gpt_search
+WM,"Waste Management, Inc.",2019,https://sustainability.wm.com/downloads/WM_2020_SR.pdf,sustainability.wm.com,http_error,False,False,gpt_search
+WM,"Waste Management, Inc.",2015,https://www.wm.com/sustainability/pdfs/2016SustainabilityReport_WM.pdf,www.wm.com,not_pdf,False,False,gpt_search
+UAL,"United Airlines Holdings, Inc.",2025,https://cdn.financialreports.eu/financialreports/media/filings/30113/2026/RNS/30113_rns_2026-07-20_5b96cabf-5c9c-4ede-bca9-b32def8660d5.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+UAL,"United Airlines Holdings, Inc.",2022,https://corporateimpact.united.com/pdfs/United-2022-CR-Report.pdf,corporateimpact.united.com,http_error,True,False,gpt_search
+ADBE,Adobe Inc.,2019,https://www.adobe.com/content/dam/cc/en/corporate-responsibility/pdfs/Adobe-CSR-Report-FY2019.pdf,www.adobe.com,http_error,True,False,gpt_search
+ADBE,Adobe Inc.,2017,https://www.adobe.com/content/dam/cc/en/corporate-responsibility/pdfs/Adobe-SSI-Report-2017.pdf,www.adobe.com,http_error,True,False,gpt_search
+BBY,"Best Buy Co., Inc.",2016,https://manuals.plus/m/d6826d3419bc469fb163e61b4d9e01f1af41419f7205f377fd8d257fc9a20158.pdf,manuals.plus,http_error,False,False,gpt_search
+HIG,"The Hartford Insurance Group, Inc.",2022,https://ts0.hfdstatic.com/sites/the_hartford/files/sustainability-highlight-report.pdf,ts0.hfdstatic.com,http_error,False,False,gpt_search
+HIG,"The Hartford Insurance Group, Inc.",2016,https://assets.thehartford.com/image/upload/2015_sustainability_report.pdf,assets.thehartford.com,network_error,True,False,gpt_search
+TDC,TERADATA CORP /DE/,2016,https://d306pr3pise04h.cloudfront.net/attachments/cop_2017/400371/original/CSR_Report_for_Teradata_covering_2016.pdf?1499365625=,d306pr3pise04h.cloudfront.net,blocked_by_robots,False,False,gpt_search
+RJF,"Raymond James Financial, Inc.",2023,https://www.raymondjames.com/-/media/rj/dotcom/files/pdfs/2023_corp_responsibility_report.pdf,www.raymondjames.com,blocked_by_robots,True,False,gpt_search
+RJF,"Raymond James Financial, Inc.",2022,https://www.raymondjames.com/-/media/rj/dotcom/files/pdfs/2022_corp_responsibility_report.pdf,www.raymondjames.com,blocked_by_robots,True,False,gpt_search
+RJF,"Raymond James Financial, Inc.",2021,https://www.raymondjames.com/-/media/rj/dotcom/files/about-us/2021-cr-report.pdf,www.raymondjames.com,blocked_by_robots,True,False,gpt_search
+RJF,"Raymond James Financial, Inc.",2020,https://www.raymondjames.com/-/media/rj/dotcom/files/our-company/about-us/corporate-responsibility/2020-cr-report.pdf,www.raymondjames.com,blocked_by_robots,True,False,gpt_search
+QCOM,QUALCOMM Incorporated,2020,https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/2020-qualcomm-corporate-responsibility-report_1.pdf,www.qualcomm.com,http_error,True,False,gpt_search
+QCOM,QUALCOMM Incorporated,2018,https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/2018-qualcomm-sustainability-report.pdf,www.qualcomm.com,http_error,True,False,gpt_search
+GM,General Motors Company,2017,https://d306pr3pise04h.cloudfront.net/attachments/cop_2018/468471/original/GM_2017_Sustainability_Report_062718.pdf?1540233090=,d306pr3pise04h.cloudfront.net,blocked_by_robots,False,False,gpt_search
+GM,General Motors Company,2016,https://d306pr3pise04h.cloudfront.net/attachments/cop_2017/432711/original/GM_2016_Sustainability_Report.pdf?1509213771=,d306pr3pise04h.cloudfront.net,blocked_by_robots,False,False,gpt_search
+GM,General Motors Company,2015,https://media.gm.com/dld/content/dam/Media/microsites/Plants/ca/en/oshawa/doc/GM_2015_Sustainability_Report.pdf,media.gm.com,blocked_by_robots,False,False,gpt_search
+HON,Honeywell International Inc.,2023,https://www.honeywell.com/content/dam/honeywellbt/en/documents/downloads/hon-2024-impact-report.pdf,www.honeywell.com,http_error,True,False,gpt_search
+IPGP,IPG PHOTONICS CORP,2025,https://cdn.financialreports.eu/financialreports/media/filings/31300/2026/RNS/31300_rns_2026-08-31_25c31f63-b0af-4270-85df-1fbb2d950393.pdf,cdn.financialreports.eu,blocked_by_robots,False,False,gpt_search
+IPGP,IPG PHOTONICS CORP,2024,https://cdn.ipgphotonics.com/a1c86f5e-bb22-4191-8003-b2cf0148a04f/IPG_Photonics_2025_CSR.pdf,cdn.ipgphotonics.com,blocked_by_robots,True,False,gpt_search
+IPGP,IPG PHOTONICS CORP,2023,https://cdn.ipgphotonics.com/940394f7-0408-4a49-a76d-b1760142aecd/IPG_Photonics_2024_CSR.pdf,cdn.ipgphotonics.com,blocked_by_robots,True,False,gpt_search
+IPGP,IPG PHOTONICS CORP,2022,https://cdn.ipgphotonics.com/ecd090b0-93d4-43ba-9390-b01c01060f6b/IPG_CSR-Guide-2023_BR_EN_LTR.pdf,cdn.ipgphotonics.com,blocked_by_robots,True,False,gpt_search
+IPGP,IPG PHOTONICS CORP,2021,https://cdn.ipgphotonics.com/c5ed164d-b337-46b6-83bb-b17601045587/IPG_CSR-Report-2022_EN_LTR.pdf,cdn.ipgphotonics.com,blocked_by_robots,True,False,gpt_search
+LVS,Las Vegas Sands Corp.,2025,https://www.sands.com/content/uploads/2026/04/Sands-2025-ESG-Report.pdf,www.sands.com,http_error,True,False,gpt_search
+LVS,Las Vegas Sands Corp.,2024,https://www.sands.com/content/uploads/2025/04/2024-SANDS-ESG-Report.pdf,www.sands.com,http_error,True,False,gpt_search
+LVS,Las Vegas Sands Corp.,2023,https://www.sands.com/content/uploads/2024/06/LVS-ESG-Report-2023.pdf,www.sands.com,http_error,True,False,gpt_search
+LVS,Las Vegas Sands Corp.,2022,https://www.sands.com/content/uploads/2023/03/LVS_ESG-Report-2022.pdf,www.sands.com,http_error,True,False,gpt_search
+LVS,Las Vegas Sands Corp.,2021,https://www.sands.com/content/uploads/2022/04/LVSC_ESG-Report-2021_spreads.pdf,www.sands.com,http_error,True,False,gpt_search
+LVS,Las Vegas Sands Corp.,2020,https://www.sands.com/content/uploads/2021/08/2020-sands-esg-report_compressed.pdf,www.sands.com,http_error,True,False,gpt_search
+LVS,Las Vegas Sands Corp.,2019,https://www.sands.com/content/uploads/2021/08/2019-sands-esg-report_compressed.pdf,www.sands.com,http_error,True,False,gpt_search
+LVS,Las Vegas Sands Corp.,2018,https://www.sands.com/content/uploads/2021/08/2018-sands-eco360-annual-report_compressed.pdf,www.sands.com,http_error,True,False,gpt_search
+LVS,Las Vegas Sands Corp.,2016,https://www.sands.com/content/uploads/2021/08/2016-sands-eco360-annual-report_compressed.pdf,www.sands.com,http_error,True,False,gpt_search
+LVS,Las Vegas Sands Corp.,2015,https://www.sands.com/content/uploads/2021/08/2015-sands-eco360-annual-report_compressed.pdf,www.sands.com,http_error,True,False,gpt_search
+GEN,Gen Digital Inc.,2025,https://s201.q4cdn.com/771113172/files/doc_downloads/2025/06/Gen-Social-Impact-Report-2025.pdf,s201.q4cdn.com,http_error,False,False,gpt_search
+GEN,Gen Digital Inc.,2024,https://s201.q4cdn.com/771113172/files/doc_downloads/ESG/2024/Gen_Social_Impact_Report_2024.pdf,s201.q4cdn.com,http_error,False,False,gpt_search
+GEN,Gen Digital Inc.,2016,https://www.symantec.com/content/dam/symantec/docs/other-resources/CR_REPORT_2016_Complete_092816.pdf,www.symantec.com,http_error,False,False,gpt_search
+GEN,Gen Digital Inc.,2015,https://d306pr3pise04h.cloudfront.net/attachments/cop_2015/219491/original/2015-corporate-responsibility-report-en-us.pdf?1450126298=,d306pr3pise04h.cloudfront.net,blocked_by_robots,False,False,gpt_search
+ADP,"Automatic Data Processing, Inc.",2023,https://sustainability-iat.adp.com/pdf/ADP-2023-Corporate-Responsibility-Report.pdf,sustainability-iat.adp.com,blocked_by_robots,False,False,gpt_search
+ADP,"Automatic Data Processing, Inc.",2019,https://www.truevaluemetrics.org/DBpdfs/Companies/ADP/ADP-2019-Nov-Corporate-Responsibility-Report.pdf,www.truevaluemetrics.org,http_error,False,False,gpt_search
+NOC,Northrop Grumman Corporation,2023,https://media.northropgrumman.com/da138acb-3183-4a75-b699-b385003233e1/2023-sustainability-report_Original%20file.pdf,media.northropgrumman.com,blocked_by_robots,True,False,gpt_search
+LRCX,Lam Research Corporation,2020,https://www.lamresearch.com/wp-content/uploads/2021/07/Lam-Research-2020-ESG-Report.pdf,www.lamresearch.com,http_error,True,False,gpt_search
+LRCX,Lam Research Corporation,2019,https://www.lamresearch.com/wp-content/uploads/2020/07/Lam-Research-2019-CSR-Report.pdf,www.lamresearch.com,http_error,True,False,gpt_search
+LRCX,Lam Research Corporation,2018,https://www.lamresearch.com/wp-content/uploads/2019/09/Lam-Research-Corporate-Social-Responsibility-Report-2018.pdf,www.lamresearch.com,http_error,True,False,gpt_search
+LRCX,Lam Research Corporation,2017,https://www.lamresearch.com/wp-content/uploads/2018/06/Lam_Research_Corporate_Social_Responsibility_Report_2017_v2.pdf,www.lamresearch.com,http_error,True,False,gpt_search
+LRCX,Lam Research Corporation,2016,https://www.lamresearch.com/wp-content/uploads/2017/09/Lam_Research_Corporate_Social_Responsibility_Report_2016-en.pdf,www.lamresearch.com,http_error,True,False,gpt_search
+LRCX,Lam Research Corporation,2015,https://www.lamresearch.com/wp-content/uploads/2019/10/Lam_Research_Corporate_Social_Responsibility_Report_2015.pdf,www.lamresearch.com,http_error,True,False,gpt_search
+ANET,Arista Networks Inc,2020,https://manuals.plus/m/471bd3d9f854f4041230ac3208a32ace134867c7e7ca3eae32608955a880c82d.pdf,manuals.plus,http_error,False,False,gpt_search
+ANET,Arista Networks Inc,2019,https://www.arista.com/assets/data/pdf/Arista_CRR_Report_2019.pdf,www.arista.com,not_pdf,True,False,gpt_search
+AMAT,"Applied Materials, Inc.",2025,https://www.appliedmaterials.com/content/dam/site/company/csr/doc/2025_impact_report.pdf.coredownload.inline.pdf,www.appliedmaterials.com,http_error,True,False,gpt_search
+AMAT,"Applied Materials, Inc.",2023,https://www.appliedmaterials.com/content/dam/site/company/csr/doc/2023_Sustainability_F.pdf.coredownload.inline.pdf,www.appliedmaterials.com,http_error,True,False,gpt_search
+AMAT,"Applied Materials, Inc.",2022,https://www.appliedmaterials.com/content/dam/site/company/csr/doc/2022_Sustainability_F.pdf.coredownload.inline.pdf,www.appliedmaterials.com,http_error,True,False,gpt_search
+AMAT,"Applied Materials, Inc.",2021,https://www.appliedmaterials.com/content/dam/site/company/csr/doc/2021_Sustainability_F.pdf.coredownload.inline.pdf,www.appliedmaterials.com,http_error,True,False,gpt_search
+EMN,Eastman Chemical Company,2022,https://www.eastman.com/content/dam/eastman/corporate/en/media-center/resources/eastman-sustainability-report-2023.pdf,www.eastman.com,http_error,True,False,year_probe
+HES,Hess Corporation,2018,https://www.hess.com/docs/default-source/sustainability/hess-2018-sustainability-report.pdf,www.hess.com,http_error,True,False,year_probe
+MET,"MetLife, Inc.",2023,https://investments.metlife.co.uk/content/dam/metlifecom/us/investments/about/esg/img/MetLife-2023-Sustainability-Report.pdf,investments.metlife.co.uk,not_pdf,True,False,gpt_retry
+UNH,UnitedHealth Group Incorporated,2024,https://web.archive.org/web/20260730004241id_/https://www.unitedhealthgroup.com/content/dam/sustainability-report/2024/pdf/UHG%202024%20Sustainibility%20Report.pdf,web.archive.org,network_error,False,False,gpt_retry
+PARA,Paramount Global,2020,https://www.paramount.com/files/documents/ViacomCBS_ESGreport_2020-2021_Updated.pdf,www.paramount.com,http_error,True,False,gpt_retry
+IP,International Paper Company,2024,https://www.internationalpaper.com/sites/default/files/file/2025-04/IP_Sustainability%20Report_2024.pdf?cacheToken=RlEOuwoghlFyJ7Ys,www.internationalpaper.com,blocked_by_robots,True,False,gpt_retry
+MDLZ,"Mondelez International, Inc.",2015,http://www.mondelezinternational.com/~/media/MondelezCorporate/uploads/downloads/cfwbprogressreport.pdf,www.mondelezinternational.com,blocked_by_robots,True,False,gpt_retry
+MDLZ,"Mondelez International, Inc.",2016,https://www.mondelezinternational.com/~/media/MondelezCorporate/uploads/downloads/MDLZ2016_progress_report.pdf,www.mondelezinternational.com,blocked_by_robots,True,False,gpt_retry
+MPC,Marathon Petroleum Corporation,2018,https://www.marathonpetroleum.com/content/documents/Citizenship/2018/Sustainability_Report_10_21.pdf,www.marathonpetroleum.com,http_error,True,False,gpt_retry
+MPC,Marathon Petroleum Corporation,2021,https://www.marathonpetroleum.com/content/documents/Responsibility/Sustainability_Report/2021_MPC_Sustainability_Report.pdf,www.marathonpetroleum.com,http_error,True,False,gpt_retry
+MPC,Marathon Petroleum Corporation,2022,https://www.marathonpetroleum.com/content/documents/Responsibility/Sustainability_Report/2022_SustainabilityReport.pdf,www.marathonpetroleum.com,http_error,True,False,gpt_retry
+PCAR,PACCAR Inc,2021,https://www.paccar.com/media/3200/sasb-esg-combined-report-february2022.pdf,www.paccar.com,http_error,True,False,gpt_retry
+CRM,"Salesforce, Inc.",2025,https://web.archive.org/web/20251019160559id_/https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/white-papers/salesforce-fy25-stakeholder-impact-report.pdf,web.archive.org,network_error,False,False,gpt_retry
+DFS,Discover Financial Services,2019,https://www.corporatereport.com/discover/2019/crr/discover_2019_crr.pdf,www.corporatereport.com,http_error,False,False,gpt_retry
+MKC,"McCormick & Company, Incorporated",2019,https://embed.widencdn.net/download/mccormick/rqbybdz1ce/2019_PLP_Progress_Report.pdf?u=3ju37z&use=ydxs2,embed.widencdn.net,blocked_by_robots,False,False,gpt_retry
+LMT,Lockheed Martin Corporation,2015,http://www.lockheedmartin.com/content/dam/lockheed/data/corporate/documents/Sustainability/2015-sustainability-report.pdf,www.lockheedmartin.com,http_error,True,False,gpt_retry
+LMT,Lockheed Martin Corporation,2019,https://www.lockheedmartin.com/content/dam/lockheed-martin/eo/documents/sustainability/Lockheed_Martin_Sustainability_Report_Full_2019.pdf,www.lockheedmartin.com,http_error,True,False,gpt_retry
+SNPS,"Synopsys, Inc.",2019,https://www.synopsys.com/content/dam/synopsys/company/company-pdfs/Synopsys-2019-CSR-Report.pdf,www.synopsys.com,http_error,True,False,gpt_retry
+CHD,"Church & Dwight Co., Inc.",2017,https://churchdwight.com/pdf/Sustainability/2017-Sustainability-Report.pdf,churchdwight.com,not_pdf,True,False,gpt_retry
+CHD,"Church & Dwight Co., Inc.",2018,https://churchdwight.com/pdf/Sustainability/2018-Sustainability-Report.pdf,churchdwight.com,not_pdf,True,False,gpt_retry
+CHD,"Church & Dwight Co., Inc.",2019,https://churchdwight.com/pdf/Sustainability/2019-Sustainability-Report.pdf,churchdwight.com,not_pdf,True,False,gpt_retry
+CHD,"Church & Dwight Co., Inc.",2020,https://churchdwight.com/pdf/Sustainability/2020-Sustainability-Report.pdf,churchdwight.com,not_pdf,True,False,gpt_retry
+EMR,Emerson Electric Co.,2017,https://www.emerson.cn/documents/corporate/2017-emerson-csr-final-en-cn-6774502.pdf,www.emerson.cn,http_error,True,False,gpt_retry
+INTC,Intel Corporation,2016,https://csrreportbuilder.intel.com/PDFfiles/archived_reports/Intel-2016-CSR-Report.pdf,csrreportbuilder.intel.com,http_error,True,False,gpt_retry
+INTC,Intel Corporation,2018,https://csrreportbuilder.intel.com/PDFfiles/archived_reports/Intel-2018-CSR-Report.pdf,csrreportbuilder.intel.com,http_error,True,False,gpt_retry
+INTC,Intel Corporation,2022,https://csrreportbuilder.intel.com/pdfbuilder/pdfs/CSR-2022-23-Full-Report.pdf,csrreportbuilder.intel.com,http_error,True,False,gpt_retry
+INTC,Intel Corporation,2023,https://csrreportbuilder.intel.com/pdfbuilder/pdfs/CSR-2023-24-Full-Report.pdf,csrreportbuilder.intel.com,http_error,True,False,gpt_retry
+APD,"Air Products and Chemicals, Inc.",2016,http://www.airproducts.com/~/media/Files/PDF/company/2017-sustainability-report.pdf?la=en,www.airproducts.com,http_error,True,False,gpt_retry
+APD,"Air Products and Chemicals, Inc.",2017,https://www.airproducts.com/-/media/Files/PDF/company/2018-sustainability-report.pdf,www.airproducts.com,http_error,True,False,gpt_retry
+APD,"Air Products and Chemicals, Inc.",2018,http://www.airproducts.com/~/media/Files/PDF/company/2019-Sustainability-Report.pdf?la=en,www.airproducts.com,http_error,True,False,gpt_retry
+APD,"Air Products and Chemicals, Inc.",2021,https://www.airproducts.com/-/media/airproducts/files/en/900/900-22-005-us-sustainability-report-2022.pdf?la=en&hash=5125FDEA8091B65E9F658A7B1A18C559,www.airproducts.com,http_error,True,False,gpt_retry
+CE,Celanese Corp,2016,https://www.celanese.com/-/media/Corporate/Files/Sustainability-Reports/Celanese-Stewardship-Report-2017.pdf,www.celanese.com,http_error,True,False,gpt_retry
+LW,"Lamb Weston Holdings, Inc.",2023,https://esg.lambweston.com/lambweston-2023-esg.pdf,esg.lambweston.com,http_error,True,False,gpt_retry
+CVX,Chevron Corporation,2017,https://www.chevron.com/-/media/shared-media/documents/climate-risk-perspective.pdf,www.chevron.com,http_error,True,False,gpt_retry
+CVX,Chevron Corporation,2018,https://www.chevron.com/-/media/shared-media/documents/climate-change-resilience.pdf,www.chevron.com,http_error,True,False,gpt_retry
+TRMB,Trimble Inc.,2017,https://www.trimble.com/corporate/pdf/Trimble_RCC_Final.pdf,www.trimble.com,http_error,True,False,gpt_retry
+TRMB,Trimble Inc.,2020,http://www.trimble.com/Corporate/Sustainability/2020_Sustainability_Report.pdf,www.trimble.com,http_error,True,False,gpt_retry
+RRC,RANGE RESOURCES CORP,2019,https://csr.rangeresources.com/wp-content/uploads/2020/09/Range_resources_CSR_report.pdf,csr.rangeresources.com,blocked_by_robots,True,False,gpt_retry
+AEE,Ameren Corporation,2015,https://www.ameren.com/-/media/Corporate-Site/Files/sustainability/CSR-2015.pdf,www.ameren.com,not_pdf,True,False,gpt_retry
+AEE,Ameren Corporation,2019,https://www.ameren.com/-/media/corporate-site/files/sustainability/buildingacleanerenergyfuture.pdf,www.ameren.com,not_pdf,True,False,gpt_retry
+LNT,Alliant Energy Corporation,2024,https://www.alliantenergy.com/-/media/alliant/documents/ourenergy/responsibilityreport/corporateresponsibilityreport.pdf?hash=55BCA18A0AC14F31F9F2A110E0F6129A&la=en&sc_lang=en,www.alliantenergy.com,http_error,True,False,gpt_retry
+OMC,Omnicom Group Inc.,2021,https://web.archive.org/web/20230419190823id_/https://www.omnicomgroup.com/wp-content/uploads/2023/03/Omnicom-Group-2022-CSR-Report.pdf,web.archive.org,network_error,False,False,gpt_retry
+HES,Hess Corporation,2015,https://www.hess.com/docs/default-source/sustainability/hess-2015-csr.pdf?sfvrsn=2,www.hess.com,http_error,True,False,gpt_retry
+HES,Hess Corporation,2017,https://test-hessmidstream.hess.com/docs/default-source/sustainability/hess-2017-sustainability-report.pdf?sfvrsn=2,test-hessmidstream.hess.com,http_error,True,False,gpt_retry
+HES,Hess Corporation,2018,https://test-hessmidstream.hess.com/docs/default-source/sustainability/hess-2018-sustainability-report.pdf,test-hessmidstream.hess.com,http_error,True,False,gpt_retry
+HES,Hess Corporation,2022,https://test.hessmidstream.com/docs/default-source/sustainability/hess-2022-sustainability-report.pdf,test.hessmidstream.com,blocked_by_robots,True,False,gpt_retry
+HOG,"HARLEY-DAVIDSON, INC.",2015,http://www.harley-davidson.com/content/dam/h-d/images/company/sustainability/2015_Sustainability_Report.pdf,www.harley-davidson.com,http_error,True,False,gpt_retry
+POM,Exelon Corp,2020,https://www.constellation.com/content/dam/constellationenergy/pdfs/Corporate-Sustainability-Report.pdf,www.constellation.com,http_error,False,False,gpt_retry
+POM,Exelon Corp,2021,https://www-stg.exeloncorp.com/content/dam/exelon/sustainability/interactive-csr/Documents/2021/csr-year-2021-pdf.pdf,www-stg.exeloncorp.com,http_error,True,False,gpt_retry
+VRTX,Vertex Pharmaceuticals Incorporated,2023,https://www.vrtx.com/sites/default/files/2023_Vertex_Corporate_Responsibility_Report.pdf,www.vrtx.com,http_error,False,False,gpt_retry
+VRTX,Vertex Pharmaceuticals Incorporated,2024,https://www.vrtx.com/sites/default/files/2024_Vertex_Corporate_Responsibility_Report.pdf,www.vrtx.com,http_error,False,False,gpt_retry
+SRE,Sempra,2021,https://www.sempra.com/sites/default/files/content/files/node-report/2022/2021_sempra_corporate_sustainability_report.pdf,www.sempra.com,http_error,True,False,gpt_retry
+SRE,Sempra,2022,https://csr.sempra.com/wp-content/uploads/sempra_csr_2022_rgb.pdf,csr.sempra.com,blocked_by_robots,True,False,gpt_retry
+CMA,COMERICA INC,2016,https://www.comerica.com/content/dam/comerica/en/documents/resources/about/sustainability/2016_Comerica_Corporate_Responsibility_Report-Final073117.pdf,www.comerica.com,not_pdf,True,False,gpt_retry
+TMUS,"T-Mobile US, Inc.",2023,https://www.t-mobile.com/content/dam/digx/tmobile/us/en/non-dynamic-media/pdf/T-Mobile_2023_Corporate_Responsibility_Report.pdf?icid=MGPO_TMO_U_TMOCPSOCRS_0AAA00919C04722639817,www.t-mobile.com,http_error,True,False,gpt_retry
+ETSY,ETSY INC,2025,https://investors.etsy.com/_assets/_0b0227f947295382a60bc8e7a1d3d1e1/etsy/db/1016/10067/pdf/2025%2BEtsy%2C%2BInc.%2BClimate%2BIndex%2B_fv.pdf,investors.etsy.com,http_error,True,False,gpt_retry
+MTB,M&T Bank Corporation,2020,https://www3.mtb.com/content/dam/mtb-web/pdfs/2020-esg-report.pdf,www3.mtb.com,blocked_by_robots,False,False,gpt_retry
+FIS,"Fidelity National Information Services, Inc.",2020,https://www.fisglobal.com/-/media/fisglobal/files/PDF/report/2020-FIS-Global-Sustainability-Report.pdf,www.fisglobal.com,blocked_by_robots,False,False,gpt_retry
+TXN,Texas Instruments Incorporated,2022,https://www.ti.com.cn/cn/lit/ml/zhco024b/zhco024b.pdf?ts=1703476398921,www.ti.com.cn,http_error,False,False,gpt_retry
+AON,Aon plc,2022,https://assets.aon.com/-/media/files/aon/about/impact/2022/aon-2022-esg-impact-report.pdf,assets.aon.com,blocked_by_robots,False,False,gpt_retry
+AON,Aon plc,2024,https://assets.aon.com/-/media/files/aon/about/impact/2024/aon-2024-full-impact-report.pdf,assets.aon.com,blocked_by_robots,False,False,gpt_retry
+VTRS,Viatris Inc.,2018,https://www.mylan.com/-/media/mylancom/files/gsr-pdfs/social-responsibility-pdf/2018-global-social-responsibility-report.pdf?la=en,www.mylan.com,blocked_by_robots,False,False,gpt_retry
+VTRS,Viatris Inc.,2019,https://www.mylan.com/-/media/mylancom/files/gsr-pdfs/social-responsibility-pdf/2019-global-social-responsibility-report.pdf?la=en,www.mylan.com,blocked_by_robots,False,False,gpt_retry
+SO,The Southern Company,2023,https://www.southerncompany.com/content/dam/southerncompany/sustainability/pdfs/2023-moving-to-equity-report.pdf,www.southerncompany.com,http_error,True,False,gpt_retry
+NLSN,Nielsen Holdings plc,2019,https://www.nielsen.com/wp-content/uploads/sites/2/2023/01/Nielsen-global-responsibility-report-2020.pdf,www.nielsen.com,blocked_by_robots,True,False,gpt_retry
+NLSN,Nielsen Holdings plc,2021,https://beta.nielsen.com/wp-content/uploads/sites/2/2023/07/2022-environmental-social-and-governance-esg-report.pdf,beta.nielsen.com,blocked_by_robots,True,False,gpt_retry
+WSM,"Williams-Sonoma, Inc.",2019,https://sustainability.williams-sonomainc.com/wp-content/uploads/2020/10/FINAL_WSI_Sustainability_Report_2019-compressed.pdf,sustainability.williams-sonomainc.com,blocked_by_robots,True,False,gpt_retry
+WSM,"Williams-Sonoma, Inc.",2020,https://sustainability.williams-sonomainc.com/wp-content/uploads/2021/06/WSI-2020-Impact-Report.pdf,sustainability.williams-sonomainc.com,blocked_by_robots,True,False,gpt_retry
+WSM,"Williams-Sonoma, Inc.",2021,https://sustainability.williams-sonomainc.com/wp-content/uploads/2022/07/WSI-2021-Impact-Report.pdf,sustainability.williams-sonomainc.com,blocked_by_robots,True,False,gpt_retry
+WSM,"Williams-Sonoma, Inc.",2022,https://sustainability.williams-sonomainc.com/wp-content/uploads/2023/07/WSI-2022-Impact-Report.pdf,sustainability.williams-sonomainc.com,blocked_by_robots,True,False,gpt_retry
+WSM,"Williams-Sonoma, Inc.",2023,https://sustainability.williams-sonomainc.com/wp-content/uploads/2024/07/WSI-2023-Impact-Report.pdf,sustainability.williams-sonomainc.com,blocked_by_robots,True,False,gpt_retry
+DUK,Duke Energy Corporation,2017,https://p-micro.duke-energy.com/esg/-/media/pdfs/our-company/esg-archive/2017-duke-energy-sustainability-report-complete.pdf,p-micro.duke-energy.com,blocked_by_robots,True,False,gpt_retry
+DUK,Duke Energy Corporation,2019,https://p-micro.duke-energy.com/esg/-/media/pdfs/our-company/esg-archive/2019-duke-energy-sustainability-report-complete.pdf,p-micro.duke-energy.com,blocked_by_robots,True,False,gpt_retry
+DUK,Duke Energy Corporation,2021,https://p-micro.duke-energy.com/esg/-/media/pdfs/our-company/esg/2021-esg-report-full.pdf,p-micro.duke-energy.com,blocked_by_robots,True,False,gpt_retry
+DUK,Duke Energy Corporation,2023,https://p-micro.duke-energy.com/impact/-/media/pdfs/our-company/esg/2023-impact-report.pdf?rev=7b7bcad8db084cd5b92b2ff123bd08c2,p-micro.duke-energy.com,blocked_by_robots,True,False,gpt_retry
+TGNA,TEGNA INC,2020,https://www.tegna.com/wp-content/uploads/2021/10/TEGNA-2020-Social-Responsibility-Highlights.pdf,www.tegna.com,http_error,True,False,gpt_retry
+GIS,"General Mills, Inc.",2018,https://globalresponsibility.generalmills.com/2018/images/General_Mills-Global_Responsibility_2018.pdf,globalresponsibility.generalmills.com,http_error,True,False,gpt_retry
+GIS,"General Mills, Inc.",2019,https://globalresponsibility.generalmills.com/2019/images/General_Mills-Global_Responsibility_2019.pdf,globalresponsibility.generalmills.com,http_error,True,False,gpt_retry
+GIS,"General Mills, Inc.",2024,https://globalresponsibility.generalmills.com/images/General_Mills-Global_Responsibility_2024.pdf,globalresponsibility.generalmills.com,http_error,True,False,gpt_retry
+CHRW,"C.H. Robinson Worldwide, Inc.",2020,https://www.chrobinson.com/en-us/-/media/chrobinson/documents/ch_robinson_2020_sustainability_report.pdf,www.chrobinson.com,blocked_by_robots,True,False,gpt_retry
+CHRW,"C.H. Robinson Worldwide, Inc.",2021,https://www.chrobinson.com/en-us/-/media/chrglobal/documents/chr-sustainability-report-2021.pdf,www.chrobinson.com,blocked_by_robots,True,False,gpt_retry
+CHRW,"C.H. Robinson Worldwide, Inc.",2024,https://www.chrobinson.com/en/-/media/CHRGlobal/documents/ESG-report/CHR-ESG-Report-en.pdf,www.chrobinson.com,blocked_by_robots,True,False,gpt_retry
+CHRW,"C.H. Robinson Worldwide, Inc.",2025,https://www.chrobinson.com/-/media/chrglobal/documents/esg-report/chr-esg-report-english.pdf,www.chrobinson.com,blocked_by_robots,True,False,gpt_retry
+PXD,PIONEER NATURAL RESOURCES CO,2016,https://www.pxd.com/docs/default-source/default-document-library/2017sustainabilityreport.pdf?sfvrsn=2,www.pxd.com,blocked_by_robots,False,False,gpt_retry
+PXD,PIONEER NATURAL RESOURCES CO,2020,https://www.pxd.com/sites/default/files/reports/0018021_SustainabilityReport_FINAL_2.pdf,www.pxd.com,blocked_by_robots,False,False,gpt_retry
+TJX,"The TJX Companies, Inc.",2021,https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2021-global-corporate-responsibility-report.pdf?sfvrsn=353c0aee_1,www.tjx.com,http_error,False,False,gpt_retry
+TJX,"The TJX Companies, Inc.",2024,https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2024-global-corporate-responsibility-report.pdf?sfvrsn=54a00e39_3,www.tjx.com,http_error,False,False,gpt_retry
+TJX,"The TJX Companies, Inc.",2025,https://www.tjx.com/docs/default-source/corporate-responsibility/tjx-2025-global-corporate-responsibility-report.pdf?sfvrsn=fb161861_2,www.tjx.com,http_error,False,False,gpt_retry
+CTSH,Cognizant Technology Solutions Corporation,2015,https://www.cognizant.com/about-cognizant-resources/cognizant-sustainability-report2015.pdf,www.cognizant.com,http_error,True,False,gpt_retry
+ABBV,AbbVie Inc.,2019,https://www.abbvie.cl/content/dam/abbvie-dotcom/uploads/PDFs/responsibility/abbvie-responsible-action-report.pdf,www.abbvie.cl,http_error,True,False,gpt_retry
+PEP,"PepsiCo, Inc.",2021,https://www.pepsico.com.mx/docs/default-source/diversity-equity-inclusion/pepsico-diversity-equity-inclusion-annual-report-2021.pdf,www.pepsico.com.mx,http_error,True,False,gpt_retry
+CNP,"CenterPoint Energy, Inc.",2021,https://sustainability.centerpointenergy.com/wp-content/uploads/2022/08/CenterPoint-Energy-2022-Corporate-Sustainability-Report.pdf,sustainability.centerpointenergy.com,not_pdf,True,False,gpt_retry
+CHTR,"Charter Communications, Inc.",2023,https://web.archive.org/web/20251216194520id_/https://corporate.charter.com/esg-report.pdf,web.archive.org,network_error,False,False,gpt_retry
+KSS,KOHLS Corp,2019,https://corporate.kohls.com/content/dam/kohlscorp/corporate-responsibility/landing-page/Kohls-2019-CSR-Report.pdf,corporate.kohls.com,http_error,True,False,gpt_retry
+KKR,KKR & Co. Inc.,2016,https://www.kkr.com/content/dam/kkr/sustainability/pdf/2016-esg-and-citizenship-update.pdf,www.kkr.com,http_error,False,False,gpt_retry
+KKR,KKR & Co. Inc.,2020,https://www.kkr.com/content/dam/kkr/sustainability/pdf/climate-action-report-tcfd-november-2021.pdf,www.kkr.com,http_error,False,False,gpt_retry
+A,"Agilent Technologies, Inc.",2021,https://www.agilent.com/about/esg/en/2021-agilent-esg-report.pdf,www.agilent.com,http_error,True,False,gpt_retry
+FRT,Federal Realty Investment Trust,2019,https://www.federalrealty.com/wp-content/uploads/2020/04/Federal-2019-Corporate-Responsibility-Report.pdf,www.federalrealty.com,blocked_by_robots,True,False,gpt_retry
+FRT,Federal Realty Investment Trust,2023,https://www.federalrealty.com/wp-content/uploads/2024/05/Federal-Realty-2023-Sustainability-Report.pdf,www.federalrealty.com,blocked_by_robots,True,False,gpt_retry
+ICE,"Intercontinental Exchange, Inc.",2024,https://www.ice.com/publicdocs/2024_Sustainability_Report.pdf,www.ice.com,http_error,False,False,gpt_retry
+WRB,W. R. Berkley Corporation,2019,https://s22.q4cdn.com/912518152/files/doc_financials/2019/ar/WR-Berkley-Sustainability-Report-Full-2019-Final.pdf,s22.q4cdn.com,http_error,False,False,gpt_retry
+D,"Dominion Energy, Inc.",2018,https://sustainability.dominionenergy.com/assets/pdf/2018/DOM18CSR-WorkingTowardASustainableFuture.pdf,sustainability.dominionenergy.com,not_pdf,True,False,gpt_retry
+D,"Dominion Energy, Inc.",2020,https://sustainability.dominionenergy.com/assets/pdf/2020-Sustainability-Report.pdf,sustainability.dominionenergy.com,not_pdf,True,False,gpt_retry
+D,"Dominion Energy, Inc.",2021,https://sustainability.dominionenergy.com/assets/pdf/SCR-Report-2021.pdf,sustainability.dominionenergy.com,not_pdf,True,False,gpt_retry
+BAC,Bank of America Corporation,2019,https://about.bankofamerica.com/content/dam/about/report-center/esg/2019/task-force-climate-financial-disclosures-report.pdf,about.bankofamerica.com,not_pdf,True,False,gpt_retry
+ADT,Adt Corp,2015,https://www.adt.com/content/dam/adt-core/pdf/SUS_REPORT_16.pdf,www.adt.com,http_error,False,False,gpt_retry
+ALXN,"ALEXION PHARMACEUTICALS, INC.",2019,https://csr.alexion.com/2019-alexion-csr-report.pdf,csr.alexion.com,blocked_by_robots,True,False,gpt_retry
+ALXN,"ALEXION PHARMACEUTICALS, INC.",2021,https://www.astrazeneca.com/content/dam/az/Sustainability/2022/pdf/Sustainability_Report_2021.pdf,www.astrazeneca.com,http_error,False,False,gpt_retry
+ALXN,"ALEXION PHARMACEUTICALS, INC.",2022,https://www.astrazeneca.com/content/dam/az/Sustainability/2023/pdf/Sustainability_Report_2022.pdf,www.astrazeneca.com,http_error,False,False,gpt_retry
+ALXN,"ALEXION PHARMACEUTICALS, INC.",2023,https://www.astrazeneca.com/content/dam/az/Sustainability/2024/pdf/Sustainability-Report-2023.pdf,www.astrazeneca.com,http_error,False,False,gpt_retry
+ALXN,"ALEXION PHARMACEUTICALS, INC.",2024,https://www.astrazeneca.com/content/dam/az/Sustainability/2025/pdf/AZ-Sustainability-Impact-Publication_May2025Final.pdf,www.astrazeneca.com,http_error,False,False,gpt_retry
+ALXN,"ALEXION PHARMACEUTICALS, INC.",2025,https://www.astrazeneca.com/content/dam/az/Sustainability/2026/pdf/AZ-Sustainability-Impact-Publication-2026.pdf,www.astrazeneca.com,http_error,False,False,gpt_retry
+DG,Dollar General Corporation,2021,https://www.dollargeneral.com/content/dam/webvisualassets/sitedownloads/Serving%20Others%20FY2021.pdf,www.dollargeneral.com,http_error,True,False,gpt_retry
+MA,Mastercard Incorporated,2018,https://www.mastercard.com/content/dam/mccom/global/aboutus/Sustainability/mastercard-sustainability-report-2018.pdf,www.mastercard.com,http_error,True,False,gpt_retry
+MA,Mastercard Incorporated,2023,https://www.mastercard.com/content/dam/mccom/shared/for-the-world/corporate-impact/pdfs/mastercard-esg-sustainabilty-report-2023.pdf,www.mastercard.com,http_error,True,False,gpt_retry
+INFO,IHS Markit Ltd.,2022,https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/Impact-Report-2022.pdf,www.spglobal.com,http_error,False,False,gpt_retry
+INFO,IHS Markit Ltd.,2023,https://prod.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/sp-global-impact-report-2023.pdf,prod.spglobal.com,http_error,False,False,gpt_retry
+INFO,IHS Markit Ltd.,2024,https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/sp-global-impact-report-2024.pdf,www.spglobal.com,http_error,False,False,gpt_retry
+INFO,IHS Markit Ltd.,2025,https://www.spglobal.com/content/dam/spglobal/corporate/en/documents/organization/who-we-are/2025-Impact-Report.pdf,www.spglobal.com,http_error,False,False,gpt_retry
+AYI,ACUITY INC. (DE),2024,https://img.acuitybrands.com/general-site-storage/EarthLIGHT/earthlight-report-2024-english.pdf,img.acuitybrands.com,http_error,True,False,gpt_retry
+COST,Costco Wholesale Corporation,2023,https://mobilecontent.costco.com/live/resource/img/23w10059/costcos-consolidated-commitment-2023.pdf,mobilecontent.costco.com,http_error,True,False,gpt_retry
+COST,Costco Wholesale Corporation,2024,https://mobilecontent.costco.com/staging/resource/img/25w03130/Costco_Consolidated_2024_v01.pdf,mobilecontent.costco.com,http_error,True,False,gpt_retry
+CFG,"Citizens Financial Group, Inc.",2019,https://www.citizensbank.com/pdf/corporate_responsibility.pdf,www.citizensbank.com,http_error,True,False,gpt_retry
+DXC,DXC Technology Co,2018,https://assets1.dxc.technology/cr/downloads/DXC_Technology_Corporate_Responsibility_Sustainability_Report_2018.pdf,assets1.dxc.technology,blocked_by_robots,True,False,gpt_retry
+AIZ,"Assurant, Inc.",2017,https://www.assurant.com/documents/assurant/featured-news/assurant_csrreport_r6_2.pdf?sfvrsn=9619804_8,www.assurant.com,http_error,True,False,gpt_retry
+BLK,"BlackRock, Inc.",2023,https://www.blackrock.com/corporate/literature/continuous-disclosure-and-important-information/blackrock-2022-sasb-disclosure.pdf,www.blackrock.com,not_pdf,True,False,gpt_retry
+AMT,American Tower Corporation,2021,https://pardot.americantower.com/l/25692/2022-07-20/799sn8/25692/1704410727ztZWIAdF/atc_responsibility_american_tower_2021_sustainability_report.pdf,pardot.americantower.com,not_pdf,True,False,gpt_retry
+AMT,American Tower Corporation,2022,https://pardot.americantower.com/l/25692/2023-07-19/7l27l4/25692/1704409610oPhsMlfz/atc_responsibility_american_tower_2022_sustainability_report.pdf,pardot.americantower.com,not_pdf,True,False,gpt_retry
+AMT,American Tower Corporation,2023,https://pardot.americantower.com/l/25692/2024-07-16/7vpwpl/25692/1721136244NRF47Zs7/american_tower_2023_sustainability_executive_report.pdf,pardot.americantower.com,not_pdf,True,False,gpt_retry
+RHI,ROBERT HALF INC.,2023,https://www.roberthalf.com/content/dam/roberthalf/documents/us/en/non-indexed/esg/Robert%20Half%20ESG%20Report%202023.pdf,www.roberthalf.com,blocked_by_robots,True,False,gpt_retry
+PG,The Procter & Gamble Company,2021,https://s1.q4cdn.com/695946674/files/doc_downloads/2022/12/Climate-Change-2022_ProcterGamble.pdf,s1.q4cdn.com,http_error,False,False,gpt_retry
+MCK,McKesson Corporation,2023,https://www.mckesson.com/uploadedFiles/McKessoncom/Content/_Documents/About_McKesson/McKesson%20FY22%20FY23%20Impact%20Report.pdf,www.mckesson.com,blocked_by_robots,True,False,gpt_retry
+HLT,Hilton Worldwide Holdings Inc.,2023,https://esg.hilton.com/wp-content/uploads/sites/4/2024/07/2023-Travel-with-Purpose-Report-final.pdf,esg.hilton.com,http_error,True,False,gpt_retry
+SWK,"Stanley Black & Decker, Inc.",2023,https://www.stanleyblackanddecker.com/sites/default/files/2024-10/2023_sbd_impact_report.pdf,www.stanleyblackanddecker.com,blocked_by_robots,True,False,gpt_retry
+JBL,Jabil Inc.,2020,https://www.jabil.com/dam/jcr%3Aaf1b474f-1338-44b9-bbc5-08c715b58268/Jabil%20FY21%20Sustainability%20Report_Updated.pdf,www.jabil.com,not_pdf,True,False,gpt_retry
+GT,GOODYEAR TIRE & RUBBER CO /OH/,2015,https://corporate.goodyear.com/documents/responsibility/2015_cr_website_full_text.pdf,corporate.goodyear.com,http_error,True,False,gpt_retry
+GT,GOODYEAR TIRE & RUBBER CO /OH/,2016,https://corporate.goodyear.com/documents/responsibility/2016-gri-index-and-full-text.pdf,corporate.goodyear.com,http_error,True,False,gpt_retry
+GT,GOODYEAR TIRE & RUBBER CO /OH/,2017,https://corporate.goodyear.com/documents/responsibility/2017-corporate-responsibility-report.pdf,corporate.goodyear.com,http_error,True,False,gpt_retry
+GT,GOODYEAR TIRE & RUBBER CO /OH/,2018,https://corporate.goodyear.com/documents/responsibility/2018-corporate-responsibility-report.pdf,corporate.goodyear.com,http_error,True,False,gpt_retry
+GT,GOODYEAR TIRE & RUBBER CO /OH/,2019,https://corporate.goodyear.com/documents/responsibility/2019-corporate-responsibility-report.pdf,corporate.goodyear.com,http_error,True,False,gpt_retry
+UHS,"Universal Health Services, Inc.",2021,https://uhs.com/wp-content/uploads/2022/04/UHS-Annual-Report-ESG.pdf,uhs.com,http_error,False,False,gpt_retry
+OI,"O-I Glass, Inc. /DE/",2020,https://www.o-i.com/wp-content/uploads/2021/12/O-I_SustainabilityReport_2021.pdf,www.o-i.com,http_error,False,False,gpt_retry
+AKAM,"Akamai Technologies, Inc.",2022,https://www.akamai.com/site/en/documents/akamai/2023/akamai-2022-esg-impact-report.pdf,www.akamai.com,http_error,True,False,gpt_retry
+CB,Chubb Limited,2020,https://www.chubb.com/content/dam/annual-corporate-governance/Chubb%202020%20Environmental%20Report.pdf,www.chubb.com,http_error,True,False,gpt_retry
+PRGO,PERRIGO Co plc,2017,http://perrigodocs.com/2018CSRReport.pdf,perrigodocs.com,http_error,True,False,gpt_retry
+CVS,CVS Health Corporation,2020,https://cvshealth.com/sites/default/files/2020-csr-report.pdf,cvshealth.com,http_error,True,False,gpt_retry
+CAH,"Cardinal Health, Inc.",2019,https://www.cardinalhealth.com/content/dam/corp/web/documents/esg/cardinal-health-corporate-citizenship-report-2019.pdf,www.cardinalhealth.com,blocked_by_robots,True,False,gpt_retry
+PH,Parker-Hannifin Corporation,2023,https://www.parker.com/content/dam/parker/na/united-states/sustainability/pdfs/Parker-FY23-Sustainability-Report.pdf?trk=public_post_comment-text,www.parker.com,http_error,True,False,gpt_retry
+BX,Blackstone Inc.,2022,https://www.blackstone.com/wp-content/uploads/sites/2/2023/11/2022_TCFD_Report_Blackstone.pdf,www.blackstone.com,http_error,True,False,gpt_retry
+BX,Blackstone Inc.,2023,https://www.blackstone.com/wp-content/uploads/sites/2/2024/06/2023-BX-TCFD-Report.pdf,www.blackstone.com,http_error,True,False,gpt_retry
+MMM,3M Company,2015,https://multimedia.3m.com/mws/media/1214315O/2016-3m-sustainability-report.pdf,multimedia.3m.com,http_error,False,False,gpt_retry
+MMM,3M Company,2017,https://multimedia.3m.com/mws/media/1542803O/2018-sustainability-report.pdf,multimedia.3m.com,http_error,False,False,gpt_retry
+GNRC,Generac Holdings Inc.,2020,https://www.generac.com/globalassets/footer/about/esg/previous-esg/inaugural-esg-report-september-2021-1_.pdf,www.generac.com,not_pdf,True,False,gpt_retry
+SIVB,SVB FINANCIAL GROUP,2020,https://www.svb.com/globalassets/library/uploadedfiles/svb_csr-2020-report_092220_digital_final2.pdf,www.svb.com,not_pdf,False,False,gpt_retry
+WDC,Western Digital Corporation,2017,https://www.westerndigital.com/content/dam/wdc/website/about-wd/global-citizenship/WDC-GHG-Report-CY2017-Digital.pdf,www.westerndigital.com,blocked_by_robots,True,False,gpt_retry
+SBUX,Starbucks Corporation,2015,https://content-prod-live.cert.starbucks.com/binary/v2/asset/143-71939.pdf,content-prod-live.cert.starbucks.com,http_error,True,False,gpt_retry
+SBUX,Starbucks Corporation,2018,https://stories.starbucks.com/uploads/2019/08/2018-Global-Social-Impact-Report.pdf,stories.starbucks.com,http_error,True,False,gpt_retry
+SBUX,Starbucks Corporation,2022,https://stories.starbucks.com/uploads/2023/06/Starbucks-2022-Global-Environmental-and-Social-Impact-Report.pdf,stories.starbucks.com,http_error,True,False,gpt_retry
+SBUX,Starbucks Corporation,2024,https://about.starbucks.com/uploads/2025/05/Starbucks-Fiscal-2024-Global-Impact-Report.pdf,about.starbucks.com,http_error,True,False,gpt_retry
+GNW,GENWORTH FINANCIAL INC,2024,https://d1io3yog0oux5.cloudfront.net/_d365ec57a0ce981c72d8a1451140dbbd/genworth/db/2390/22717/pdf/665101E-GNW2024SustainabilityReport_final_v2.pdf,d1io3yog0oux5.cloudfront.net,http_error,False,False,gpt_retry
+HPQ,HP Inc.,2021,https://www8.hp.com/h20195/v2/GetPDF.aspx/c08228880.pdf,www8.hp.com,blocked_by_robots,False,False,gpt_retry
+HPQ,HP Inc.,2023,https://www8.hp.com/h20195/v2/GetPDF.aspx/c08980815.pdf,www8.hp.com,blocked_by_robots,False,False,gpt_retry
+BALL,Ball Corporation,2023,https://www.ball.com/getattachment/834325bd-2fa6-4612-bcf8-3ad844a28349/combined-report-04-02.pdf,www.ball.com,http_error,True,False,gpt_retry
+BALL,Ball Corporation,2025,https://www.ball.com/getattachment/6775c329-0728-4c12-ae9c-8e8dac7f2480/Ball_2025_Combined_Report.pdf,www.ball.com,http_error,True,False,gpt_retry
+KEY,KeyCorp,2018,https://www.key.com/content/dam/kco/documents/about/esg-reports/2018-cr-report.pdf,www.key.com,blocked_by_robots,False,False,gpt_retry
+HII,"Huntington Ingalls Industries, Inc.",2018,https://www.huntingtoningalls.com/wp-content/uploads/2019/05/2018-Report_to_the_Community_5-9-19.pdf,www.huntingtoningalls.com,http_error,True,False,gpt_retry
+IVZ,Invesco Ltd.,2016,https://www.invesco.co.uk/uk/dam/jcr%3Abb45eb25-ccf4-4e72-bd76-26b0c15ef96e/invesco-investment-stewardship-proxy-voting-report-2016.pdf,www.invesco.co.uk,not_pdf,True,False,gpt_retry
+IVZ,Invesco Ltd.,2018,https://me.invesco.com/insti-middle-east/dam/jcr%3Ac8e05eb2-fdba-4bec-8367-d529707100ad/Invesco%20Investment%20Stewardship%20%26%20Proxy%20Voting%20Report%202018.pdf,me.invesco.com,not_pdf,True,False,gpt_retry
+DAL,"Delta Air Lines, Inc.",2021,https://www.delta.com/content/dam/delta-www/about-delta/corporate-responsibility/2021-esg-report.pdf,www.delta.com,blocked_by_robots,True,False,gpt_retry
+HUBB,Hubbell Incorporated,2025,https://hubbellcdn.com/ohwassets/Hubbell/ESG/Documents/Hubbell-2026-Sustainability-Report.pdf,hubbellcdn.com,blocked_by_robots,True,False,gpt_retry
+HPE,Hewlett Packard Enterprise Company,2023,https://www.hpe.com/psnow/downloadDoc/Living%20Progress%20Report%20%E2%80%93%20Fiscal%20year%202023-a00140803enw.pdf?contentDisposition=attachment&deepLink=&form=false&hf=regular&id=a00140803enw&isFutureVersion=true&isLinearized=false&originalObjectName=&prelaunchSection=&preview=false&print=&r=&section=&softrollSection=&ver=5,www.hpe.com,blocked_by_robots,False,False,gpt_retry
+F,Ford Motor Company,2017,https://corporate.ford.com/microsites/sustainability-report-2020/assets/files/sr17.pdf,corporate.ford.com,http_error,True,False,gpt_retry
+F,Ford Motor Company,2019,https://corporate.ford.com/microsites/sustainability-report-2020/assets/files/sr20.pdf,corporate.ford.com,http_error,True,False,gpt_retry
+SEDG,"SOLAREDGE TECHNOLOGIES, INC.",2018,https://knowledge-center.solaredge.com/sites/kc/files/se_guide_to_corporate_responsibility_eng.pdf,knowledge-center.solaredge.com,http_error,True,False,gpt_retry
+BEN,"Franklin Resources, Inc.",2025,https://franklintempletonprod.widen.net/content/mxmjoqwvny/pdf/Franklin-Templeton-Corporate-TCFD-report.pdf,franklintempletonprod.widen.net,blocked_by_robots,True,False,gpt_retry
+WM,"Waste Management, Inc.",2018,https://www.wm.com/sustainability/pdfs/WasteManagement_SustainabilityReport_2018.pdf,www.wm.com,not_pdf,False,False,gpt_retry
+HIG,"The Hartford Insurance Group, Inc.",2017,https://assets.thehartford.com/image/upload/2017_sustainability_highlight_report.pdf,assets.thehartford.com,network_error,True,False,gpt_retry
+HIG,"The Hartford Insurance Group, Inc.",2018,https://assets.thehartford.com/image/upload/2018_sustainability_highlight_report.pdf,assets.thehartford.com,network_error,True,False,gpt_retry
+HIG,"The Hartford Insurance Group, Inc.",2019,https://assets.thehartford.com/image/upload/2019_sustainability_highlight_report.pdf,assets.thehartford.com,network_error,True,False,gpt_retry
+TDC,TERADATA CORP /DE/,2016,http://assets.teradata.com/resources/ebooks/EB5902-eBook/EB5902.pdf,assets.teradata.com,blocked_by_robots,True,False,gpt_retry
+QCOM,QUALCOMM Incorporated,2022,https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/2022-qualcomm-corporate-responsibility-report.pdf,www.qualcomm.com,not_pdf,True,False,gpt_retry
+QCOM,QUALCOMM Incorporated,2023,https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/2023-qualcomm-corporate-responsibility-report.pdf,www.qualcomm.com,not_pdf,True,False,gpt_retry
+LVS,Las Vegas Sands Corp.,2021,https://www.sands.com/content/uploads/2022/03/56101_LVSC_ESG-Report-2021_AW5_V6_singles.pdf,www.sands.com,http_error,True,False,gpt_retry
+LRCX,Lam Research Corporation,2018,https://www.lamresearch.com/wp-content/uploads/2019/07/Lam-Research-Corporate-Social-Responsibility-Report-2018.pdf,www.lamresearch.com,http_error,True,False,gpt_retry
+QRVO,"Qorvo, Inc.",2019,https://www.qorvo.com/-/media/files/qorvopublic/corporate/qorvo-corporate-social-responsibility-report-cy19.pdf,www.qorvo.com,http_error,True,False,gpt_retry

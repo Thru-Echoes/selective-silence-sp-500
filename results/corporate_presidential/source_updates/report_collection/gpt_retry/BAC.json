@@ -1,0 +1,39 @@
+{
+ "company_id": "BAC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.bankofamerica.com/en/making-an-impact/report-center"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://about.bankofamerica.com/content/dam/about/report-center/esg/2018/2019_CDP_Climate_Change_Submission_Secure.pdf",
+    "title": "CDP Climate Change Questionnaire 2019 — reporting year 2018 ([about.bankofamerica.com](https://about.bankofamerica.com/content/dam/about/report-center/esg/2018/2019_CDP_Climate_Change_Submission_Secure.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://about.bankofamerica.com/content/dam/about/report-center/esg/2019/task-force-climate-financial-disclosures-report.pdf",
+    "title": "Responsible Growth and a Low-Carbon Economy: TCFD Report ([about.bankofamerica.com](https://about.bankofamerica.com/content/dam/about/report-center/esg/2019/task-force-climate-financial-disclosures-report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://about.bankofamerica.com/content/dam/about/report-center/esg/2021/BofA-2021-CDP-Climate-Change-ORS-Export-03OCT2022-vF-no-supply-chain-module-clean.pdf",
+    "title": "CDP Climate Change Questionnaire 2021 ([about.bankofamerica.com](https://about.bankofamerica.com/content/dam/about/report-center/esg/2021/BofA-2021-CDP-Climate-Change-ORS-Export-03OCT2022-vF-no-supply-chain-module-clean.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://about.bankofamerica.com/content/dam/about/report-center/esg/2024/Sustainability_at_Bank_of_America_2024_Report.pdf",
+    "title": "2024 Sustainability at Bank of America ([about.bankofamerica.com](https://about.bankofamerica.com/content/dam/about/report-center/esg/2024/Sustainability_at_Bank_of_America_2024_Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 78593,
+  "output_tokens": 2896,
+  "web_search_calls": 12
+ },
+ "seconds": 73.3,
+ "error": "",
+ "at": "2026-11-19T10:31:07+00:00"
+}

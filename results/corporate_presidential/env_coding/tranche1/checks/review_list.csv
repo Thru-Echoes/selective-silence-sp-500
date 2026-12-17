@@ -1,0 +1,159 @@
+id,other_reader,environmental,energy,stance,concept_terra,concept_other,part,term,matched
+rep-ed68de7f89|pg47|s90,sol,True/True,False/False,pro_environmental/neutral,Improving environmental impact reporting,GRI-aligned reporting on environmental impacts,reports,obama,True
+dcpd-DCPD-201300782|u1|s7,sol,True/False,True/True,pro_environmental/neutral,Energy efficiency and vehicle fuel economy,Fuel economy standards and energy upgrades lower costs,pres_speech,obama,True
+rep-719bd81a70|pg5|s7,sol,False/False,False/True,none/neutral,,Cobalt sourcing for battery cell production,reports,trump_1,True
+rep-50fad9efe6|pg58|s207,sol,False/True,False/False,none/pro_environmental,,Promoting organic farming to expand ingredient supply,reports,obama,False
+rep-6d1fd0e9e8|pg14|s23,sol,False/True,False/False,none/neutral,,Scope and reporting of corporate sustainability goals,reports,trump_1,False
+rep-dbd38537ee|pg61|s181,sol,False/True,False/False,none/neutral,,Monitoring the risk of accidental toxic material releases,reports,obama,True
+fool_transcripts|3474|t13|s21,sol,True/False,True/True,neutral/neutral,Data center interest in renewable energy,Data-center demand for renewables and the pace of contracting,calls,trump_2,True
+rep-e72e4ea4de|pg127|s470,sol,False/True,False/False,none/neutral,,Classification of spills excluded from reporting,reports,trump_2,True
+rep-c2946f31c0|pg4|s13,sol,False/True,False/False,none/neutral,,Transparency and verification in sustainability reporting,reports,obama,False
+rep-aa08ab18e0|pg62|s195,sol,False/True,False/False,none/neutral,,Use of GRI standards for corporate sustainability reporting,reports,trump_1,True
+rep-97aa3119d5|pg13|s35,sol,False/True,False/False,none/neutral,,Reported value and annual volume of green investments,reports,obama,True
+sp500_call_turns|ADM|2024|2.0|t3|s7,sol,True/False,True/True,neutral/neutral,Renewable fuel margins and low-carbon fuel credits,Renewable diesel and biodiesel margins under changing feedstock and credit markets,calls,biden,True
+dcpd-DCPD-201500123|s3,sol,False/True,False/False,none/pro_environmental,,Honouliuli Gulch’s landscape and its role in the historic internment site,pres_written,obama,False
+rep-4d45e9e0bb|pg11|s24,sol,False/True,False/False,none/pro_environmental,,Food recovery for hunger relief,reports,obama,True
+rep-ad44d79822|pg11|s20,sol,True/True,False/True,neutral/neutral,Operational greenhouse gas footprint and accounting boundaries,Operational greenhouse gas accounting under the GHG Protocol,reports,biden,True
+dcpd-DCPD-201300064|u0|s0,sol,False/True,True/True,neutral/pro_environmental,Energy independence,Gulf oil spill response and progress toward energy independence,pres_speech,obama,True
+rep-91c4a25890|pg68|s124,sol,True/True,False/True,neutral/neutral,Modeling emissions from waste materials,Modeling carbon and energy impacts of waste materials,reports,trump_1,True
+sp500_call_turns|AEP|2020|4.0|t34|s42,sol,False/False,False/True,none/neutral,,Utility financing for storm-related costs,calls,biden,False
+rep-990c1d0b95|pg33|s92,sol,True/True,False/True,pro_environmental/pro_environmental,Oil-equivalent spill reduction and prevention,Fewer oil-equivalent spills and stronger spill prevention,reports,biden,True
+rep-a43aca1b0d|pg44|s94,sol,False/True,False/False,none/pro_environmental,,Conservation and mitigation options for species and rare forest ecosystems,reports,biden,True
+rep-ca80b95e78|pg16|s43,sol,True/True,False/False,neutral/pro_environmental,Airline weather risks under emissions scenarios,Airline adaptation to extreme temperatures and winter storms,reports,trump_2,True
+rep-74a99bc294|pg41|s98,sol,True/True,False/False,pro_environmental/neutral,Endorsement of sustainability and net zero reporting standards,"Endorsement of sustainability reporting, management, and net-zero standards",reports,trump_2,True
+rep-b5bdcf890b|pg49|s100,sol,True/True,False/False,pro_environmental/neutral,Environmental product rating and independent verification,Voluntary environmental product ratings and compliance verification,reports,obama,True
+rep-a6da2d9441|pg55|s120,sol,True/False,False/False,pro_environmental/none,Sustainable chicken sourcing,,reports,obama,True
+rep-66c3f41c5b|pg138|s273,sol,False/True,False/True,none/neutral,,Corporate materiality rankings for environmental and energy issues,reports,biden,True
+rep-07aa5890f1|pg21|s63,sol,True/True,True/True,neutral/pro_environmental,Biogenic carbon emissions decrease from reduced wood energy use,Lower biogenic carbon dioxide emissions from reduced wood fuel use,reports,biden,True
+rep-da54f2fa84|pg82|s361,sol,False/True,False/False,none/neutral,,Organization of ESG issues by topic rather than priority,reports,biden,True
+rep-6d3597bac2|pg12|s34,sol,True/True,True/True,pro_environmental/neutral,Renewable fuel and emissions offset futures,"Futures for electric vehicle materials, renewable fuels, and carbon offsets",reports,trump_1,True
+rep-1743d5714c|pg8|s13,sol,True/True,False/False,neutral/pro_environmental,Sustainability approach and progress reporting,Sustainable office design and corporate sustainability reporting,reports,biden,True
+rep-3daf896de2|pg42|s152,sol,False/True,False/False,none/neutral,,EPA requirements for chemical safety documentation,reports,trump_2,True
+rep-d36f706f26|pg26|s61,sol,True/True,True/False,pro_environmental/pro_environmental,Drinking water filtration and wastewater treatment,Drinking water filtration and wastewater reclamation technologies,reports,obama,True
+dcpd-DCPD-201700922|s0,sol,True/True,False/False,non_environmental_framing/neutral,Critical minerals recycling for supply security,Critical mineral recycling and reprocessing to reduce import dependence,pres_written,trump_1,True
+rep-53f340ca9b|pg93|s309,sol,True/False,False/False,neutral/none,Supplier sustainability audits,,reports,trump_2,True
+fool_transcripts|7033|t14|s25,sol,False/False,False/True,none/neutral,,Small-scale power segment growth and implications for interconnection sales,calls,trump_2,True
+dcpd-DCPD-202500153|u175|s187,sol,False/False,True/True,neutral/non_environmental_framing,"Energy policy, drilling and inflation","Energy policy framed around inflation, drilling, and revenue",pres_speech,trump_2,True
+rep-6747ce4e99|pg3|s6,sol,True/True,False/False,pro_environmental/neutral,ESG integration and portfolio company climate ambitions,ESG integration in investment decisions and portfolio climate priorities,reports,biden,True
+rep-d2f08c52ab|pg46|s160,sol,False/False,False/True,none/neutral,,Fuel contract and hedging adjustments to financial results,reports,obama,True
+rep-75ff042fe3|pg47|s118,sol,True/True,False/False,pro_environmental/neutral,Product recycling and supplier greenhouse gas certification,Recycling standards gap assessment and supplier emissions verification,reports,obama,True
+rep-77bdb32bf8|pg34|s83,sol,True/True,True/False,pro_environmental/neutral,Environmental impacts management and regulatory compliance,Environmental impact management and permit compliance assurance,reports,trump_1,True
+sp500_call_turns|AES|2013|2.0|t44|s51,sol,False/True,True/True,neutral/neutral,Thermal power generation and gas supply,Gas-fired generation to help restore reservoir levels,calls,obama,True
+sp500_call_turns|EIX|2014|1.0|t13|s16,sol,False/False,False/True,none/neutral,,Bonus depreciation and electric utility cash flow,calls,obama,True
+dcpd-DCPD-202300312|u2|s45,sol,False/False,True/True,neutral/non_environmental_framing,Oil industry profits and proposed subsidy cuts,Ending oil industry subsidies to save taxpayers money,pres_speech,biden,True
+dcpd-DCPD-202600617|s9,sol,True/True,False/False,neutral/pro_environmental,Fishery management and sport fish restoration funding,Fishery depredation reporting and faster disbursement of fish restoration funds,pres_written,trump_2,True
+dcpd-DCPD-202000676|u3|s9,sol,True/True,False/False,non_environmental_framing/anti_environmental,Forest management and international climate responsibility in wildfire response,Downplaying climate attribution for wildfires in favor of forest management,pres_speech,trump_1,True
+dcpd-DCPD-202501129|u0|s30,sol,False/False,True/True,neutral/non_environmental_framing,Gasoline prices and increased oil and gas production,Promoting oil and gas drilling as a way to lower costs,pres_speech,trump_2,True
+dcpd-DCPD-202300319|s31,sol,False/True,False/False,none/neutral,,Adding cabinet officials to the Environmental Justice Interagency Council,pres_written,biden,True
+sp500_call_turns|WRK|2019|1.0|t2|s2,sol,True/False,True/True,neutral/neutral,"Recycling operations, natural gas prices, and hurricane damage",Natural gas price spike raises operating costs,calls,trump_1,True
+sp500_call_turns|GE|2016|1.0|t65|s75,sol,False/False,False/True,none/neutral,,Alstom acquisition extends gas turbine competitive advantage,calls,obama,True
+dcpd-DCPD-202600460|s0,sol,True/True,True/True,neutral/anti_environmental,Monument designation and boundary changes affecting coal development,Monument boundary rollback and limits on coal development,pres_written,trump_2,True
+sp500_call_turns|EIX|2014|1.0|t40|s42,sol,False/False,False/True,none/neutral,,Investment and growth opportunities within and outside the utility,calls,obama,True
+dcpd-DCPD-201700558|s1,sol,False/False,False/True,none/neutral,,Signing a sanctions bill that includes energy restrictions,pres_written,trump_1,True
+dcpd-DCPD-202200899|s0,sol,True/False,True/True,pro_environmental/neutral,Investment in electric vehicle and battery manufacturing,Domestic investment in electric vehicle and battery manufacturing,pres_written,biden,True
+dcpd-DCPD-201600596|s5,sol,True/True,False/False,neutral/pro_environmental,Seamount and canyon biodiversity and marine habitats,Marine biodiversity and habitat in the New England seamounts,pres_written,obama,True
+dcpd-DCPD-202500934|u6|s31,sol,False/False,True/True,neutral/non_environmental_framing,Reduction in oil and gas leases,Criticizing cuts to oil and gas leasing,pres_speech,trump_2,True
+sp500_call_turns|EIX|2021|1.0|t53|s64,sol,False/False,False/True,none/neutral,,Electric utility financing under an authorized capital structure,calls,biden,True
+sp500_call_turns|AOS|2014|1.0|t80|s80,sol,True/True,True/True,pro_environmental/neutral,Growth in renewable energy products and water treatment,Growth in renewable energy products and entry into water treatment,calls,obama,True
+dcpd-DCPD-202500805|u82|s84,sol,True/True,True/True,non_environmental_framing/anti_environmental,Opposition to wind turbines over cost and bird deaths,Attacking wind power while favoring oil extraction,pres_speech,trump_2,True
+dcpd-DCPD-201500168|s0,sol,False/False,False/True,none/neutral,,Consolidation of Iran sanctions that include petroleum restrictions,pres_written,obama,True
+dcpd-DCPD-201500549|u0|s13,sol,False/False,False/True,none/neutral,,Time limits on restrictions to Iran’s civilian nuclear program,pres_speech,obama,True
+dcpd-DCPD-201700130|u0|s6,sol,False/False,True/True,neutral/non_environmental_framing,Oil pipeline construction and domestic pipe manufacturing,Pipeline construction promoted for jobs and domestic steel production,pres_speech,trump_1,True
+dcpd-DCPD-202100672|s0,sol,False/False,False/True,none/neutral,,Asset blocking under sanctions targeting Russian gas export pipelines,pres_written,biden,True
+dcpd-DCPD-201900302|s0,sol,True/True,False/True,pro_environmental/pro_environmental,Increased funding for Everglades and Great Lakes,Everglades and Great Lakes funding alongside carrier refueling funding,pres_written,trump_1,True
+dcpd-DCPD-201300791|u14|s36,sol,False/False,False/True,none/neutral,,Maintaining oil sanctions during nuclear diplomacy,pres_speech,obama,True
+sp500_call_turns|TSLA|2024|3.0|t100|s112,sol,False/False,False/True,none/neutral,,Power requirements of inference hardware versus training GPUs,calls,biden,True
+dcpd-DCPD-202200142|u1|s17,sol,False/False,False/True,none/neutral,,Domestic procurement preference for advanced batteries,pres_speech,biden,True
+dcpd-DCPD-201800178|u0|s9,sol,True/True,True/True,non_environmental_framing/anti_environmental,Pipeline approvals framed as jobs and environmentally friendly,"Celebrating regulatory rollbacks, pipeline approvals, and support for coal",pres_speech,trump_1,True
+dcpd-DCPD-202000519|u0|s15,sol,True/True,False/False,pro_environmental/non_environmental_framing,Infrastructure review reform and environmental process,Faster concurrent environmental reviews for infrastructure permits,pres_speech,trump_1,True
+dcpd-DCPD-202500290|u4|s20,sol,True/True,True/True,neutral/non_environmental_framing,Coordinating drilling and land access with environmental safeguards,Coordinating federal land access and drilling with broad environmental assurances,pres_speech,trump_2,True
+sp500_call_turns|FE|2024|4.0|t27|s36,sol,False/False,False/True,none/neutral,,Expected adjudication of an Ohio electric utility rate case,calls,trump_2,True
+dcpd-DCPD-201700027|s4,sol,False/False,False/True,none/neutral,,Conditional revocation of Sudan petroleum-sector sanctions,pres_written,obama,True
+sp500_call_turns|C|2022|1.0|t2|s1,sol,False/False,False/True,none/neutral,,Energy rising as a strategic priority for clients,calls,biden,True
+dcpd-DCPD-201500473|u41|s41,sol,False/True,False/False,none/pro_environmental,,Extinguishing campfires to prevent wildfires,pres_speech,obama,True
+sp500_call_turns|CME|2018|4.0|t43|s44,sol,False/False,False/True,none/neutral,,Request to explain declining open interest in energy markets,calls,trump_1,True
+sp500_call_turns|EIX|2014|1.0|t31|s33,sol,False/False,False/True,none/neutral,,Power reserve margin and energy procurement cost implications,calls,obama,True
+dcpd-DCPD-202200192|u0|s3,sol,False/True,False/True,none/pro_environmental,,Infrastructure investment sustaining clean energy manufacturing jobs,pres_speech,biden,True
+sp500_call_turns|DLR|2021|3.0|t1|s1,sol,True/True,False/False,pro_environmental/neutral,Green bond financing,Raising capital through green bonds,calls,biden,True
+sp500_call_turns|EMR|2020|1.0|t90|s100,sol,False/False,False/True,none/neutral,,Plant restarts as a signal of energy-sector service demand,calls,trump_1,True
+dcpd-DCPD-202000380|u3|s11,sol,True/True,False/False,pro_environmental/anti_environmental,Maintaining environmental protection while cutting regulations,Broad regulatory cuts extending to the EPA,pres_speech,trump_1,True
+dcpd-DCPD-201600532|s6,sol,False/True,False/False,none/pro_environmental,,Geological and fossil features of Katahdin Woods and Waters,pres_written,obama,True
+sp500_call_turns|EXC|2015|4.0|t54|s57,sol,False/False,False/True,none/neutral,,Electric utility dividend policy and investment in regulated operations,calls,obama,True
+dcpd-DCPD-202200136|s0,sol,False/False,False/True,none/neutral,,Continuation of the emergency underlying Iranian petroleum development sanctions,pres_written,biden,True
+dcpd-DCPD-201600781|s1,sol,False/False,False/True,none/neutral,,Continued monitoring after lifting restrictions on Iranian crude oil sales,pres_written,obama,True
+dcpd-DCPD-201800244|u6|s12,sol,True/True,False/False,pro_environmental/non_environmental_framing,Faster project approvals while protecting air and water,Faster project approvals justified by jobs with air and water safeguards,pres_speech,trump_1,True
+dcpd-DCPD-202500054|s8,sol,False/True,False/False,none/pro_environmental,,Historical uses of springs and desert landscapes within the monument,pres_written,biden,True
+dcpd-DCPD-202400191|s1,sol,False/False,False/True,none/neutral,,Prior executive actions revoking and reimposing Iranian energy sanctions,pres_written,biden,True
+dcpd-DCPD-201600424|s4,sol,False/True,False/False,none/pro_environmental,,Historic urban landscape protected by the Stonewall monument,pres_written,obama,True
+sp500_call_turns|ETR|2021|1.0|t29|s37,sol,False/False,False/True,none/neutral,,Utility capital spending amid rate pressure and storm impacts,calls,biden,True
+sp500_call_turns|AEP|2018|3.0|t62|s70,sol,False/False,False/True,none/neutral,,Electric utility rate design and recovery of capital investment,calls,trump_1,True
+dcpd-DCPD-201600786|s14,sol,True/True,False/False,neutral/pro_environmental,Community engagement on environmental issues,Community outreach to address local environmental issues,pres_written,obama,True
+sp500_call_turns|CNX|2013|1.0|t61|s59,sol,False/False,False/True,none/neutral,,Coal shipment volumes and ash content as a product specification,calls,obama,True
+dcpd-DCPD-202600658|u12|s20,sol,False/False,True/True,neutral/non_environmental_framing,Alaska energy project jobs and household savings,Alaska energy project promoted for jobs and household savings,pres_speech,trump_2,True
+dcpd-DCPD-202100016|s0,sol,False/False,True/True,neutral/non_environmental_framing,Nuclear energy development and national security,Nuclear energy development justified by national security,pres_written,trump_1,True
+dcpd-DCPD-202500296|u0|s3,sol,False/False,False/True,none/neutral,,Administration officials pursuing energy development,pres_speech,trump_2,True
+dcpd-DCPD-201400096|u1|s1,sol,False/False,True/True,neutral/non_environmental_framing,Reducing dependence on foreign oil,Economic growth and reduced reliance on foreign oil,pres_speech,obama,True
+dcpd-DCPD-201900162|u6|s24,sol,False/False,True/True,neutral/non_environmental_framing,US crude oil and natural gas production,U.S. oil and gas production leadership,pres_speech,trump_1,True
+sp500_call_turns|AEP|2018|3.0|t4|s3,sol,False/False,False/True,none/neutral,,Regulated utility rate cases and returns on equity,calls,trump_1,True
+fool_transcripts|7596|t6|s17,sol,False/False,False/True,none/neutral,,Power contract negotiations for hyperscale data centers,calls,trump_2,True
+sp500_call_turns|SLB|2022|1.0|t11|s19,sol,False/False,False/True,none/neutral,,Offshore oilfield contract awards and project timing,calls,biden,True
+dcpd-DCPD-202100672|s1,sol,False/False,False/True,none/neutral,,Implementation and waiver of pipeline-related sanctions,pres_written,biden,True
+dcpd-DCPD-202000275|u53|s92,sol,False/False,True/True,neutral/non_environmental_framing,Energy-state jobs and international producer agreement,European pipeline opposition and OPEC Plus deal to protect energy jobs,pres_speech,trump_1,True
+dcpd-DCPD-202000519|u0|s14,sol,False/True,False/False,none/non_environmental_framing,,Shortening environmental reviews to speed highway and infrastructure approvals,pres_speech,trump_1,True
+dcpd-DCPD-202500541|u9|s15,sol,False/False,False/True,none/neutral,,Support for businesses generating their own electricity,pres_speech,trump_2,True
+dcpd-DCPD-202200800|s5,sol,False/False,False/True,none/neutral,,Energy supply chains considered in foreign investment security reviews,pres_written,biden,True
+dcpd-DCPD-202500115|s13,sol,False/True,False/True,none/anti_environmental,,Revocation of the clean cars and trucks executive order,pres_written,trump_2,True
+dcpd-DCPD-201800018|u0|s1,sol,False/True,True/True,neutral/anti_environmental,Approval of oil exploration and drilling in ANWR,Opening the Arctic National Wildlife Refuge to oil exploration and drilling,pres_speech,trump_1,True
+dcpd-DCPD-202300215|s12,sol,False/True,False/False,none/pro_environmental,,Historic mining and Indigenous heritage in a protected landscape,pres_written,biden,True
+dcpd-DCPD-202200278|s0,sol,False/False,False/True,none/neutral,,Continuation of emergency measures including Russian energy sanctions,pres_written,biden,True
+dcpd-DCPD-202600578|s3,sol,True/True,False/False,neutral/anti_environmental,Wolf removal authorization criteria,Potential loosening of criteria for lethal wolf removal,pres_written,trump_2,True
+dcpd-DCPD-202400742|u11|s31,sol,False/False,False/True,none/neutral,,Historical coal miners’ treatment and dignity at work,pres_speech,biden,True
+rep-dbd38537ee|pg83|s264,sol,True/True,False/False,pro_environmental/neutral,Sustainable supplier operations and awards,Supplier recognition for sustainability,reports,obama,True
+rep-3ff4e5ed87|pg88|s255,sol,False/True,False/False,none/neutral,,Environmental performance assessment at third-party facilities,reports,trump_1,True
+dcpd-DCPD-202500635|s5,sol,False/True,True/True,neutral/neutral,Reprocessing surplus plutonium for advanced nuclear fuel,Replacing surplus plutonium disposal with reuse as reactor fuel,pres_written,trump_2,True
+sp500_call_turns|LIN|2020|1.0|t62|s68,sol,True/True,True/True,pro_environmental/neutral,Decarbonization and hydrogen opportunities,Business opportunities in decarbonization and hydrogen,calls,trump_1,True
+sp500_call_turns|VMC|2019|1.0|t111|s107,sol,False/False,False/True,none/neutral,,Asphalt costs and downstream profit expectations,calls,trump_1,True
+rep-202d7767eb|pg28|s87,claude,True/True,True/False,pro_environmental/pro_environmental,Lower-carbon IT solutions and sustainability reporting,green IT framework to cut the carbon footprint of IT services,reports,trump_2,True
+rep-50fad9efe6|pg58|s207,claude,False/True,False/False,none/pro_environmental,,growing organic sourcing and promoting organic farming,reports,obama,False
+dcpd-DCPD-201900622|u10|s11,claude,False/False,True/True,neutral/non_environmental_framing,Domestic oil production and energy independence,"US as top energy producer, independent of oil shocks",pres_speech,trump_1,True
+rep-9924bfc3cc|pg79|s229,claude,False/False,True/False,neutral/none,Electric bill payment and utility customer service,,reports,trump_1,True
+rep-97aa3119d5|pg13|s35,claude,False/True,False/False,none/neutral,,impact investment table including green investments,reports,obama,True
+rep-1b5f9bac42|pg20|s48,claude,True/True,True/False,pro_environmental/pro_environmental,Water consumption reduction and reuse,water management plans and water reduction at stressed sites,reports,trump_1,True
+rep-984377bbd4|pg46|s104,claude,True/True,True/False,pro_environmental/pro_environmental,"Circular drill bit reuse, recycling and packaging",circular reuse and recycling of drill bits and packaging,reports,trump_1,True
+rep-91c4a25890|pg68|s124,claude,True/True,False/False,neutral/pro_environmental,Modeling emissions from waste materials,sustainability forum with an EPA waste emissions model,reports,trump_1,True
+rep-ca80b95e78|pg16|s43,claude,True/False,False/False,neutral/none,Airline weather risks under emissions scenarios,,reports,trump_2,True
+rep-ed6c186700|pg8|s27,claude,True/False,False/False,pro_environmental/none,Stakeholder collaboration on environmental sustainability goals,,reports,trump_2,True
+rep-4031853862|pg38|s65,claude,True/True,False/False,pro_environmental/neutral,Supplier environmental management and regulatory compliance,environmental management system and hazardous-substance compliance for suppliers,reports,biden,True
+rep-4031853862|pg166|s444,claude,True/False,True/False,pro_environmental/none,Products supporting clean technology innovation,,reports,biden,True
+rep-42f218e112|pg19|s44,claude,True/True,False/False,pro_environmental/neutral,Climate and adverse weather risks to agriculture and communities,climate change risks to agriculture and food systems,reports,trump_2,True
+rep-0923c58126|pg15|s41,claude,True/True,False/False,pro_environmental/neutral,Climate-driven extreme weather risks and operational resilience,climate-driven storms and floods as operational risk; climate resilience,reports,trump_2,True
+rep-a71c968c80|pg12|s24,claude,True/False,False/False,neutral/none,Board accountability for environmental matters,,reports,trump_2,True
+rep-74a99bc294|pg33|s78,claude,True/False,False/False,neutral/none,Board committee oversight of environmental responsibility,,reports,trump_2,True
+dcpd-DCPD-202500153|u175|s187,claude,False/False,True/True,neutral/non_environmental_framing,"Energy policy, drilling and inflation",energy as the main inflation driver; drilling to make money,pres_speech,trump_2,True
+sp500_call_turns|EIX|2014|1.0|t13|s16,claude,False/False,False/True,none/neutral,,bonus depreciation as cash for a utility's capital budget,calls,obama,True
+dcpd-DCPD-202300319|s31,claude,False/True,False/False,none/pro_environmental,,amending membership of the Environmental Justice Interagency Council,pres_written,biden,True
+dcpd-DCPD-201600596|s17,claude,True/True,False/False,neutral/pro_environmental,Emergency and military exceptions to conservation prohibitions,exceptions in a marine monument proclamation for emergencies and the military,pres_written,obama,True
+dcpd-DCPD-202500805|u82|s84,claude,True/True,True/True,non_environmental_framing/anti_environmental,Opposition to wind turbines over cost and bird deaths,"windmills as ugly, bird-killing, subsidized bad energy; drilling blocked",pres_speech,trump_2,True
+dcpd-DCPD-202000826|s10,claude,False/False,True/True,neutral/non_environmental_framing,Reviewing regulatory effects on energy supply and prices,requiring statements of energy effects for regulations that affect energy supply,pres_written,trump_1,True
+dcpd-DCPD-201500549|u0|s8,claude,False/False,True/False,neutral/none,Iranian access to peaceful nuclear energy,,pres_speech,obama,True
+dcpd-DCPD-202500179|s4,claude,True/True,False/False,neutral/non_environmental_framing,Review of land management and water supply programs,reviewing California water and land policies for reliable supply and disaster prevention,pres_written,trump_2,True
+dcpd-DCPD-201800436|s1,claude,True/True,False/False,pro_environmental/neutral,Ocean and Great Lakes management for environmental benefits,"ocean policy coordination for economic, security and environmental benefits",pres_written,trump_1,True
+dcpd-DCPD-201300185|s6,claude,True/False,False/False,pro_environmental/none,Buffalo Soldiers' stewardship of national parks,,pres_written,obama,True
+sp500_call_turns|IPGP|2022|3.0|t2|s1,claude,True/True,True/True,pro_environmental/neutral,"Lasers for renewable energy, electric batteries and reduced material use","laser sales growing with e-mobility, sustainability and renewable energy trends",calls,biden,True
+sp500_call_turns|FE|2024|4.0|t27|s36,claude,False/False,False/True,none/neutral,,utility rate case adjudication,calls,trump_2,True
+dcpd-DCPD-202500563|u18|s23,claude,True/True,True/True,anti_environmental/non_environmental_framing,Reopening Arctic National Wildlife Refuge for energy development,abundant US energy and the reopening of ANWR,pres_speech,trump_2,True
+sp500_call_turns|EIX|2018|2.0|t59|s65,claude,False/False,False/True,none/neutral,,utility's incremental wildfire-related costs,calls,trump_1,True
+dcpd-DCPD-201300402|s9,claude,True/False,True/True,neutral/neutral,Environmental reviews and planning for energy corridors,assessments of Western energy corridors,pres_written,obama,True
+dcpd-DCPD-201800244|u6|s12,claude,True/True,False/False,pro_environmental/non_environmental_framing,Faster project approvals while protecting air and water,cutting approval times while claiming environmental safeguards,pres_speech,trump_1,True
+dcpd-DCPD-201800146|u0|s4,claude,False/False,True/False,neutral/none,Solar panel trade action,,pres_speech,trump_1,True
+dcpd-DCPD-202500179|s6,claude,True/True,False/False,pro_environmental/neutral,Removal of contaminated wildfire debris and fire preparedness,expediting removal of contaminated wildfire debris,pres_written,trump_2,True
+sp500_call_turns|RSG|2018|4.0|t42|s46,claude,True/True,False/False,pro_environmental/neutral,Ethical recycling of collected materials,recycling handled ethically after export changes,calls,trump_1,True
+dcpd-DCPD-201800661|u1|s2,claude,False/False,True/False,neutral/none,Electrical contractors and their work on electrical equipment,,pres_speech,trump_1,True
+dcpd-DCPD-202500177|u141|s166,claude,True/False,False/False,neutral/none,Water shortages in fire hydrants,,pres_speech,trump_2,True
+dcpd-DCPD-202000424|s10,claude,True/True,False/False,neutral/non_environmental_framing,Reporting actions subject to endangered species emergency consultations,using emergency Endangered Species Act consultations for economic recovery,pres_written,trump_1,True
+dcpd-DCPD-202000339|u33|s41,claude,False/False,True/False,neutral/none,Retaining Syrian oil,,pres_speech,trump_1,True
+dcpd-DCPD-202600578|s3,claude,True/True,False/False,neutral/anti_environmental,Wolf removal authorization criteria,loosening rules for lethal removal of protected wolves,pres_written,trump_2,True
+fool_transcripts|3442|t16|s24,claude,False/False,True/False,neutral/none,Energizing data center capacity,,calls,trump_2,True
+rep-178f87e741|pg92|s187,claude,True/False,False/False,neutral/none,Sustainability accounting reporting standard,,reports,trump_2,True
+dcpd-DCPD-202200243|s0,claude,False/False,True/False,neutral/none,Fuel ship access under Yemen truce,,pres_written,biden,True
+dcpd-DCPD-201800436|s7,claude,True/False,False/False,neutral/none,Funding and administrative support for ocean-resource committee,,pres_written,trump_1,True

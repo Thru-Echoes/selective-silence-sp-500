@@ -1,0 +1,75 @@
+{
+ "company_id": "AEP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.aep.com/sustainability/reports/",
+   "https://www.aep.com/investors/financial/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://docs.aep.com/docs/sustainability/2026-AEP-Impact-Report.pdf",
+    "title": "2026 Impact Report ([aep.com](https://www.aep.com/sustainability/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://docs.aep.com/docs/sustainability/2025-AEP-Sustainability-Report.pdf",
+    "title": "2025 Corporate Sustainability Report ([docs.aep.com](https://docs.aep.com/docs/sustainability/2025-AEP-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://docs.aep.com/docs/sustainability/2024-AEP-Sustainability-Report.pdf",
+    "title": "2024 Corporate Sustainability Report ([docs.aep.com](https://docs.aep.com/docs/sustainability/2024-AEP-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://docs.aep.com/docs/sustainability/2023-AEP-Sustainability-Report.pdf",
+    "title": "2023 Corporate Sustainability Report ([docs.aep.com](https://docs.aep.com/docs/sustainability/2023-AEP-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://docs.aep.com/docs/sustainability/2022_AEP-Sustainability-Report.pdf",
+    "title": "2022 Corporate Sustainability Report ([financialfilings.com](https://financialfilings.com/filings/american-electric-power-co-inc/environmental-social-information/2022/74270476/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://docs.aep.com/docs/sustainability/AEP_2021_Corporate_Sustainability_Report.pdf",
+    "title": "2021 Corporate Accountability Report ([docs.aep.com](https://docs.aep.com/docs/sustainability/AEP_2021_Corporate_Sustainability_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://docs.aep.com/docs/sustainability/2020-AEP-Corporate-Accountability-Report.pdf",
+    "title": "2020 Corporate Accountability Report ([docs.aep.com](https://docs.aep.com/docs/sustainability/2020-AEP-Corporate-Accountability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_AEP_2019.pdf",
+    "title": "2019 Corporate Accountability Report — third-party-hosted copy ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_AEP_2019.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://docs.aep.com/docs/sustainability/2018-AEP-Corporate-Accountability-Report.pdf",
+    "title": "2018 Corporate Accountability Report ([docs.aep.com](https://docs.aep.com/docs/sustainability/2018-AEP-Corporate-Accountability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://docs.aep.com/docs/sustainability/AEP-2017-Corporate-Accountability-Report.pdf",
+    "title": "2017 Corporate Accountability Report ([docs.aep.com](https://docs.aep.com/docs/sustainability/AEP-2017-Corporate-Accountability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://docs.aep.com/docs/sustainability/2016-AEP-Corp-Accountability-Report.pdf",
+    "title": "2016 Corporate Accountability Report ([docs.aep.com](https://docs.aep.com/docs/sustainability/2016-AEP-Corp-Accountability-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50120,
+  "output_tokens": 1771,
+  "web_search_calls": 6
+ },
+ "seconds": 34.9,
+ "error": "",
+ "at": "2026-11-19T04:18:37+00:00"
+}

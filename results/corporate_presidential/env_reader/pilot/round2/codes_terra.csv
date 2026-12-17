@@ -1,0 +1,123 @@
+id,environmental,subtopics,energy,stance,disaster_weather,concept,outside_codebook,uses_context,reader
+dcpd-DCPD-201300303|u4|s12,False,,True,neutral,False,Clean energy development,,False,terra
+dcpd-DCPD-201300424|u1|s6,False,,False,none,False,,,False,terra
+dcpd-DCPD-201400820|u23|s51,True,climate,True,neutral,False,Keystone pipeline review and climate impacts,,True,terra
+dcpd-DCPD-201500580|u0|s2,True,climate;water;land_nature,True,neutral,True,Arctic climate change and impacts on communities and ecosystems,,False,terra
+dcpd-DCPD-201500102|u0|s4,False,,False,none,False,,,False,terra
+dcpd-DCPD-201600373|u0|s8,False,,False,none,False,,,False,terra
+dcpd-DCPD-201700879|u1|s7,True,land_nature,False,anti_environmental,False,Criticism of public land restrictions under the Antiquities Act,,False,terra
+dcpd-DCPD-201700805|u4|s7,False,,False,none,False,,,False,terra
+dcpd-DCPD-201800713|u3|s7,False,,False,none,False,,,False,terra
+dcpd-DCPD-201900855|u52|s62,False,,False,none,False,,,False,terra
+dcpd-DCPD-201900653|u0|s0,False,,False,none,False,,,False,terra
+dcpd-DCPD-202000456|u4|s11,False,,False,none,True,,,False,terra
+dcpd-DCPD-202100158|u8|s11,False,,False,none,False,,,False,terra
+dcpd-DCPD-202100255|u0|s0,False,,False,none,False,,,False,terra
+dcpd-DCPD-202200706|u0|s0,False,,True,neutral,False,Energy prices excluded from core inflation,,False,terra
+dcpd-DCPD-202300728|u2|s17,False,,False,none,True,,,False,terra
+dcpd-DCPD-202300777|u0|s6,False,,False,none,False,,,False,terra
+dcpd-DCPD-202400467|u5|s16,False,,False,none,False,,,False,terra
+dcpd-DCPD-202500157|u51|s73,False,,False,none,False,,,False,terra
+dcpd-DCPD-202500870|u23|s45,False,,False,none,False,,,False,terra
+dcpd-DCPD-202600392|u11|s23,False,,False,none,False,,,False,terra
+dcpd-DCPD-201300421|s10,False,,False,none,False,,,False,terra
+dcpd-DCPD-201300197|s0,False,,False,none,False,,,False,terra
+dcpd-DCPD-201400336|s0,False,,False,none,False,,,False,terra
+dcpd-DCPD-201500034|s3,True,climate;regulation_compliance,False,neutral,False,Infrastructure environmental review and climate resilience assessment,,False,terra
+dcpd-DCPD-201500668|s1,False,,False,none,False,,,False,terra
+dcpd-DCPD-201600596|s6,True,land_nature,False,neutral,False,Marine ecosystem research and monument authority,,False,terra
+dcpd-DCPD-201700204|s14,True,climate;regulation_compliance,True,anti_environmental,False,Potential rescission of oil and gas emission regulations,,False,terra
+dcpd-DCPD-201700207|s0,False,,False,none,False,,,False,terra
+dcpd-DCPD-201800308|s3,False,,False,none,False,,,False,terra
+dcpd-DCPD-201900238|s1,False,,False,none,False,,,False,terra
+dcpd-DCPD-201900531|s2,False,,False,none,False,,,False,terra
+dcpd-DCPD-202000487|s12,False,,False,none,False,,,False,terra
+dcpd-DCPD-202100813|s1,False,,False,none,False,,,False,terra
+dcpd-DCPD-202100765|s16,False,,False,none,False,,,False,terra
+dcpd-DCPD-202200916|s0,False,,False,none,False,,,False,terra
+dcpd-DCPD-202300558|s1,False,,False,none,False,,,False,terra
+dcpd-DCPD-202301155|s0,False,,False,none,False,,,False,terra
+dcpd-DCPD-202400527|s9,False,,False,none,False,,,False,terra
+dcpd-DCPD-202500021|s3,False,,False,none,False,,,False,terra
+dcpd-DCPD-202500119|s5,False,,False,none,False,,,False,terra
+dcpd-DCPD-202600612|s1,True,water;land_nature;regulation_compliance,False,anti_environmental,False,Chesapeake Bay restoration and revocation of protective order,,False,terra
+sp500_call_turns|ALB|2013|3.0|t4|s7,False,,False,none,False,,,False,terra
+sp500_call_turns|LEN|2013|1.0|t6|s12,False,,False,none,False,,,False,terra
+sp500_call_turns|OXY|2014|3.0|t4|s3,False,,True,neutral,False,Oil and gas production and prices,,False,terra
+sp500_call_turns|RL|2015|3.0|t5|s11,False,,False,none,False,,,False,terra
+sp500_call_turns|UHS|2015|3.0|t3|s0,False,,False,none,False,,,False,terra
+sp500_call_turns|COP|2016|1.0|t6|s13,False,,True,neutral,False,Oil and gas production and project development,,False,terra
+sp500_call_turns|OKE|2016|4.0|t6|s12,False,,True,neutral,False,Natural gas pipeline construction and takeaway capacity,,False,terra
+sp500_call_turns|BR|2017|3.0|t5|s13,False,,False,none,False,,,False,terra
+sp500_call_turns|NOV|2018|1.0|t5|s18,True,sustainability_esg,True,pro_environmental,False,Sustainable technology for offshore exploration,,False,terra
+sp500_call_turns|REG|2019|3.0|t5|s8,False,,False,none,False,,,False,terra
+sp500_call_turns|EQR|2018|4.0|t5|s18,False,,False,none,False,,,False,terra
+sp500_call_turns|FMC|2020|3.0|t2|s5,True,waste_toxics_cleanup,False,neutral,False,Demand for insecticides and herbicides,,False,terra
+sp500_call_turns|TGT|2021|3.0|t5|s35,False,,False,none,False,,,False,terra
+sp500_call_turns|CSGP|2021|2.0|t2|s5,False,,False,none,False,,,False,terra
+sp500_call_turns|SMCI|2022|3.0|t3|s9,False,,False,none,False,,,False,terra
+sp500_call_turns|STZ|2023|3.0|t3|s20,False,,True,neutral,False,Higher fuel costs in logistics,,False,terra
+sp500_call_turns|DXC|2023|3.0|t3|s7,False,,False,none,False,,,False,terra
+sp500_call_turns|CSGP|2023|4.0|t2|s7,False,,False,none,False,,,False,terra
+sp500_call_turns|PM|2024|4.0|t11|s27,False,,False,none,False,,,False,terra
+sp500_call_turns|CPT|2025|1.0|t0|s1,False,,False,none,False,,,False,terra
+fool_transcripts|7398|t2|s20,False,,False,none,False,,,False,terra
+sp500_call_turns|URBN|2014|1.0|t18|s22,False,,False,none,False,,,False,terra
+sp500_call_turns|DHI|2013|4.0|t49|s43,False,,False,none,False,,,False,terra
+sp500_call_turns|CLX|2014|3.0|t22|s33,False,,False,none,False,,,False,terra
+sp500_call_turns|KEY|2015|1.0|t125|s117,False,,True,neutral,False,Energy portfolio clients' financing and price changes,,True,terra
+sp500_call_turns|DHI|2015|3.0|t36|s32,False,,False,none,False,,,False,terra
+sp500_call_turns|FCX|2016|2.0|t20|s42,True,sustainability_esg,False,pro_environmental,False,Maintaining environmental program standards,,False,terra
+sp500_call_turns|PRGO|2016|4.0|t25|s35,False,,False,none,False,,,False,terra
+sp500_call_turns|APD|2017|4.0|t26|s39,False,,False,none,False,,,False,terra
+sp500_call_turns|OXY|2018|1.0|t22|s27,False,,True,neutral,False,Flexible oil and gas field development plans,,True,terra
+sp500_call_turns|AMG|2019|2.0|t27|s35,False,,False,none,False,,,False,terra
+sp500_call_turns|ELV|2019|2.0|t23|s30,False,,False,none,False,,,False,terra
+sp500_call_turns|ES|2019|4.0|t25|s43,False,,True,neutral,False,Wind project costs and expected returns,,True,terra
+sp500_call_turns|MSI|2020|4.0|t46|s49,False,,False,none,False,,,False,terra
+sp500_call_turns|BALL|2021|2.0|t15|s23,False,,False,none,False,,,False,terra
+sp500_call_turns|MS|2022|2.0|t28|s36,False,,False,none,False,,,False,terra
+sp500_call_turns|TT|2023|1.0|t82|s82,False,,False,none,False,,,False,terra
+sp500_call_turns|SMCI|2023|2.0|t16|s24,False,,False,none,False,,,False,terra
+sp500_call_turns|HBAN|2024|3.0|t19|s29,False,,False,none,False,,,False,terra
+sp500_call_turns|ITW|2024|4.0|t43|s50,False,,False,none,False,,,False,terra
+sp500_call_turns|VTRS|2024|4.0|t32|s41,False,,False,none,False,,,False,terra
+fool_transcripts|7720|t23|s25,False,,False,none,False,,,False,terra
+sp500_call_turns|BWA|2012|4.0|t17|s25,False,,True,neutral,False,Fuel economy testing and vehicle technology value,,False,terra
+sp500_call_turns|XYL|2012|4.0|t51|s62,False,,False,none,False,,,False,terra
+sp500_call_turns|CAT|2014|1.0|t25|s29,False,,True,neutral,False,Coal production and equipment demand,,False,terra
+sp500_call_turns|URI|2015|1.0|t53|s59,False,,True,neutral,False,Rental rates in energy-exposed markets,,False,terra
+sp500_call_turns|MET|2015|1.0|t57|s61,False,,False,none,False,,,False,terra
+sp500_call_turns|BLDR|2016|3.0|t93|s98,False,,False,none,False,,,False,terra
+sp500_call_turns|RF|2017|3.0|t75|s78,False,,False,none,False,,,False,terra
+sp500_call_turns|SO|2017|2.0|t250|s244,False,,False,none,False,,,False,terra
+sp500_call_turns|AES|2018|2.0|t37|s39,False,,True,neutral,False,Investment in global renewable energy,,False,terra
+sp500_call_turns|ADSK|2020|1.0|t13|s21,False,,False,none,False,,,False,terra
+sp500_call_turns|EFX|2019|3.0|t55|s73,False,,False,none,False,,,False,terra
+sp500_call_turns|DUK|2020|1.0|t27|s36,False,,True,neutral,False,North Carolina energy plan progress,,False,terra
+sp500_call_turns|PTC|2021|4.0|t26|s48,False,,False,none,False,,,False,terra
+sp500_call_turns|SBAC|2020|4.0|t15|s14,False,,False,none,False,,,False,terra
+sp500_call_turns|ILMN|2021|4.0|t29|s38,False,,False,none,False,,,False,terra
+sp500_call_turns|STZ|2023|4.0|t9|s26,False,,False,none,False,,,False,terra
+sp500_call_turns|WDC|2023|4.0|t78|s76,False,,False,none,False,,,False,terra
+sp500_call_turns|XYL|2024|2.0|t12|s18,True,waste_toxics_cleanup;regulation_compliance,False,neutral,False,Effects of Chevron ruling on federal PFAS remediation,,False,terra
+sp500_call_turns|PCG|2024|4.0|t29|s45,False,,True,neutral,True,Wildfire risk and undergrounding investment,,False,terra
+sp500_call_turns|HSIC|2025|1.0|t43|s49,False,,False,none,False,,,False,terra
+fool_transcripts|4245|t39|s37,False,,False,none,True,,,False,terra
+rep-b0655db9d2|pg22|s43,False,,False,none,False,,,False,terra
+rep-c7f4feee65|pg48|s95,False,,False,none,False,,,False,terra
+rep-ac80cb12ee|pg37|s103,True,sustainability_esg,False,neutral,False,Assurance of sustainable development reporting framework,,False,terra
+rep-2cb9aba60b|pg12|s25,False,,False,none,False,,,False,terra
+rep-fb995e8269|pg5|s6,False,,False,none,False,,,False,terra
+rep-4e15b6c3c0|pg94|s273,False,,False,none,False,,,False,terra
+rep-4449eadcdc|pg89|s212,False,,False,none,True,,,False,terra
+rep-0b649f427d|pg124|s385,False,,False,none,False,,,False,terra
+rep-d6c90cc5b2|pg55|s144,False,,False,none,False,,,False,terra
+rep-b4fa479e25|pg75|s160,True,waste_toxics_cleanup;regulation_compliance,False,pro_environmental,False,Managing product chemical impacts and recycling medical devices,,False,terra
+rep-a19341986d|pg56|s116,False,,False,none,False,,,False,terra
+rep-8d59c4c62e|pg34|s111,False,,False,none,False,,,False,terra
+rep-23587d106c|pg19|s52,False,,False,none,False,,,False,terra
+rep-540f288e0a|pg27|s51,False,,False,none,False,,,False,terra
+rep-a5cdb10ff0|pg26|s110,False,,False,none,False,,,False,terra
+rep-1a22f28509|pg42|s94,True,climate,False,neutral,False,Greenhouse gas emissions data verification,,False,terra
+rep-79c1bb51ed|pg47|s140,False,,False,none,False,,,False,terra

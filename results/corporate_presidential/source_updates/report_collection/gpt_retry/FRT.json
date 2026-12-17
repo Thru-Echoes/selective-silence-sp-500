@@ -1,0 +1,45 @@
+{
+ "company_id": "FRT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.federalrealty.com/sustainability/",
+   "https://www.federalrealty.com/about/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://www.federalrealty.com/wp-content/uploads/2020/04/Federal-2019-Corporate-Responsibility-Report.pdf",
+    "title": "2019 Corporate Responsibility Report ([federalrealty.com](https://www.federalrealty.com/wp-content/uploads/2020/04/Federal-2019-Corporate-Responsibility-Report.pdf?x81170=))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.federalrealty.com/esg-report-2022",
+    "title": "2022 Environmental, Social and Governance Report (company link redirects to Issuu) ([issuu.com](https://issuu.com/federalrealty/docs/federal_realty_2022_esg_report?fr=sZDNiOTYwNTM0Njk))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.federalrealty.com/wp-content/uploads/2024/05/Federal-Realty-2023-Sustainability-Report.pdf",
+    "title": "2023 Sustainability Report ([]())"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.federalrealty.com/sustainability-report-2024",
+    "title": "2024 Sustainability Report ([federalrealty.com](https://www.federalrealty.com/sustainability-report-2024?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.federalrealty.com/sustainability-report-2025",
+    "title": "2025 Sustainability Report ([federalrealty.com](https://www.federalrealty.com/sustainability/))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50618,
+  "output_tokens": 1800,
+  "web_search_calls": 7
+ },
+ "seconds": 36.6,
+ "error": "",
+ "at": "2026-11-19T10:27:23+00:00"
+}

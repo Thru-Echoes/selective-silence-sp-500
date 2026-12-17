@@ -1,0 +1,192 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "PL",
+  "run_id": "corporate_presidential/call_pilot/pl_sets",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "da49618c77f07efacb5adec141480370b3939082",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "p0_registry",
+      "path": "results/corporate_presidential/call_pilot/p0_registry/registry.csv.gz",
+      "sha256": "6f8c4cac308182b41582815860c52a57b61d9d6cc39e8dd3c5d872e3a94102ae",
+      "n_rows": null
+    },
+    {
+      "role": "p0_sample",
+      "path": "results/corporate_presidential/call_pilot/p0_sample_company/sample.csv",
+      "sha256": "c6704b24df88e50896eab1d9de38dc18c6bac2e5e9cf12e3dac29f9828976fe8",
+      "n_rows": null
+    },
+    {
+      "role": "existing_reserve_split",
+      "path": "results/corporate_presidential/label_exploration/e0_reserve/split.json",
+      "sha256": "c327e692e1170ba1d5b5e92790d6d28be2d90a74ff9005f0624d91bab1b12ec4",
+      "n_rows": null
+    },
+    {
+      "role": "passage_pool",
+      "path": "results/corporate_presidential/label_discovery/d0_passage_pool/pool.jsonl.gz",
+      "sha256": "3e64e77bdf91a33ece305b92f902368996a09aee1873f68b458add4d6c6944ff",
+      "n_rows": null
+    },
+    {
+      "role": "discovery_ids",
+      "path": "results/corporate_presidential/label_discovery/d1_discovery_sample/discovery_ids.txt",
+      "sha256": "6b6a4e511eba0bce29072f15d94a9b3e5478213c67bfb3529c4e23138b50f64a",
+      "n_rows": null
+    },
+    {
+      "role": "codebook_v0",
+      "path": "results/corporate_presidential/call_pilot/pl_labels/codebook_v0.json",
+      "sha256": "5b1eb316b60771fff77c8e400706e4b111dfe920f9433011bc23eae70c25c602",
+      "n_rows": null
+    },
+    {
+      "role": "call_text:sp500_call_turns",
+      "path": "external_datasets:zcyeee__sp500-earnings-call-turns/data/train-00001-of-00004.parquet",
+      "sha256": "69ac7096a51dd37f66213245701a4d67c52459fe7bc4d3c5c39cb0b24acbf853",
+      "n_rows": null
+    },
+    {
+      "role": "call_text:sp500_call_turns",
+      "path": "external_datasets:zcyeee__sp500-earnings-call-turns/data/train-00002-of-00004.parquet",
+      "sha256": "24701da9e3bb74a80257ebd84301e05531fa4f2fb15d37333e793fc6cec55a88",
+      "n_rows": null
+    },
+    {
+      "role": "call_text:sp500_call_turns",
+      "path": "external_datasets:zcyeee__sp500-earnings-call-turns/data/train-00003-of-00004.parquet",
+      "sha256": "c0a1107eae8150c25e5dd416fe033e7202dfc20a1ea5930cc08ec98d86c1d27b",
+      "n_rows": null
+    }
+  ],
+  "outputs": [
+    {
+      "role": "sets",
+      "path": "results/corporate_presidential/call_pilot/pl_sets/sets.csv",
+      "sha256": "67bff83683fd8e0462d4111eaae5abd7637b4abbd1062fc9a6569857eff71c44",
+      "n_rows": 440
+    },
+    {
+      "role": "call_checks",
+      "path": "results/corporate_presidential/call_pilot/pl_sets/call_checks.csv",
+      "sha256": "0f0b2d95135fcd073ced2988e586e92f686c51b66c501d00bc37b7e43e283a99",
+      "n_rows": 515
+    },
+    {
+      "role": "summary",
+      "path": "results/corporate_presidential/call_pilot/pl_sets/summary.json",
+      "sha256": "7f0ed11d3985470c8a2b073d6da414f18b74a5666e41e519feae73b58ff8b1b6",
+      "n_rows": null
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/pl_sets/README.md",
+      "sha256": "57e58c1ab90ea48e8ec5bc471c681d03345a35cf5a694eb437401502544127c5",
+      "n_rows": null
+    },
+    {
+      "role": "passages_outside_repository",
+      "path": "reap_data:call_pilot/pl_v0/passages.jsonl",
+      "sha256": "908b2415a74dfd11d24409d622e3981cad094803a2a55ac572d0040da14bc1fe",
+      "n_rows": 440
+    }
+  ],
+  "config": {
+    "quotas": {
+      "generation": {
+        "presidential": 30,
+        "call": 40
+      },
+      "labelling": {
+        "presidential": 25,
+        "call": {
+          "true": [
+            17,
+            17,
+            16
+          ],
+          "false": [
+            17,
+            17,
+            16
+          ]
+        }
+      }
+    },
+    "max_per_parent": 3,
+    "ngram": 8,
+    "chunking_rule": {
+      "rule_id": "cp-chunk-v1",
+      "max_words": 250,
+      "max_paragraphs": 3,
+      "min_words": 40,
+      "heading_max_words": 8
+    },
+    "aliases": {
+      "DD": [
+        "dupont",
+        "du pont",
+        "dowdupont"
+      ],
+      "ITW": [
+        "illinois tool works",
+        "itw"
+      ],
+      "DE": [
+        "deere"
+      ],
+      "XRX": [
+        "xerox"
+      ],
+      "D": [
+        "dominion"
+      ],
+      "VTR": [
+        "ventas"
+      ],
+      "TSLA": [
+        "tesla"
+      ],
+      "SNPS": [
+        "synopsys"
+      ],
+      "PEP": [
+        "pepsico",
+        "pepsi"
+      ],
+      "UBER": [
+        "uber"
+      ]
+    },
+    "stage": 10,
+    "salts": [
+      "pl-parent-v0",
+      "pl-order-v0",
+      "pl-author-v0",
+      "pl-neutral-v0"
+    ]
+  },
+  "seeds": [],
+  "models": [],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T01:48:32.065843Z",
+  "finished_at": "2026-11-20T01:48:41.248343Z"
+}

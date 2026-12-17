@@ -1,0 +1,3284 @@
+{
+ "families": [
+  {
+   "family": "Climate and carbon language",
+   "concept": "Names anthropogenic climate change, heat-trapping pollution, its drivers, or its impacts without assigning a stance from the term alone.",
+   "polarity": "mixed",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "climate change",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Organizational climate change in HR literature"
+    },
+    {
+     "term": "global warming",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate crisis",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "changing climate",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Changing political or business climate"
+    },
+    {
+     "term": "climate disruption",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "greenhouse gas",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "GHG",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Unrelated company or stock identifiers"
+    },
+    {
+     "term": "carbon pollution",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "carbon dioxide",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Industrial feedstock, beverage carbonation, medical use"
+    },
+    {
+     "term": "CO2",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Feedstock, merchant gas, enhanced oil recovery with no storage or emissions claim"
+    },
+    {
+     "term": "carbon output",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Production of carbon materials"
+    },
+    {
+     "term": "heat-trapping gases",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "global warming potential",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "sea level rise",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Local relative sea-level changes can have nonclimatic causes"
+    }
+   ]
+  },
+  {
+   "family": "Climate goals and transition",
+   "concept": "Finds mitigation goals, emissions reductions, and industrial or power-system transitions presented as cutting carbon.",
+   "polarity": "pro_environmental",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "climate action",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "protect our planet",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Asteroid defense or planetary protection in space missions"
+    },
+    {
+     "term": "carbon reduction",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Carbon content or a chemical reduction process"
+    },
+    {
+     "term": "CO2 reduction",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Electrochemical conversion or process research without a stated environmental claim"
+    },
+    {
+     "term": "emissions intensity",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Radiation or signal emissions in technical documents"
+    },
+    {
+     "term": "avoided emissions",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "decarboniz*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Metallurgical decarburization in loose stemming"
+    },
+    {
+     "term": "decarb",
+     "where": "corporate",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Decarboxylation in chemistry or food production"
+    },
+    {
+     "term": "net zero",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Net-zero financial impact, net-zero energy buildings or water targets are not necessarily net-zero emissions"
+    },
+    {
+     "term": "carbon neutral",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "science-based target",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Targets in other scientific domains; nature targets are environmental but not necessarily climate"
+    },
+    {
+     "term": "2-degree scenario",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Engineering or weather temperature ranges if proximity is widened"
+    },
+    {
+     "term": "1.5-degree-C goal",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "transition away from fossil fuels",
+     "where": "both",
+     "eras": [
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "climate investment",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Do not substitute bare investment climate, which means business conditions"
+    }
+   ]
+  },
+  {
+   "family": "Climate inventories and assurance",
+   "concept": "Finds emissions accounting, reporting boundaries, assurance, and methods for calculating corporate or government inventories.",
+   "polarity": "neutral_descriptive",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "CO2e",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "CO2 equivalent",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Scope 1",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Project scope or numbered scope of work; prefer an emissions table or heading"
+    },
+    {
+     "term": "Scope 2",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Project scope; prefer emissions context"
+    },
+    {
+     "term": "Scope 3",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Project scope; prefer value-chain or emissions context"
+    },
+    {
+     "term": "emission factor",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Physical emission coefficients outside pollution accounting"
+    },
+    {
+     "term": "market-based emissions",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "location-based emissions",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "biogenic emissions",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "financed emissions",
+     "where": "corporate",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Greenhouse Gas Protocol",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "ISO 14064",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "GHG verification",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Greenhouse Gas Reporting Program",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "40 CFR Part 98",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "limited assurance NEAR/15 emissions",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Assurance statement may cover selected indicators only"
+    }
+   ]
+  },
+  {
+   "family": "Climate diplomacy and named federal agendas",
+   "concept": "Finds agreements, pledges, and US climate and clean-energy agendas, including later references opposing them.",
+   "polarity": "mixed",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "Paris Agreement",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Historical or diplomatic agreements unrelated to climate"
+    },
+    {
+     "term": "Paris climate accord",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "UNFCCC",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "COP21 | COP26 | COP27 | COP28 | COP29 | COP30 | COP31",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Other treaty conferences and model codes; check conference topic"
+    },
+    {
+     "term": "nationally determined contribution",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Kigali Amendment",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Global Methane Pledge",
+     "where": "both",
+     "eras": [
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Climate Action Plan",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Can be a state, municipal, or company plan rather than the Obama plan"
+    },
+    {
+     "term": "American Jobs Plan",
+     "where": "presidential",
+     "eras": [
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Nonenvironmental infrastructure and labor provisions"
+    },
+    {
+     "term": "Inflation Reduction Act | IRA",
+     "where": "both",
+     "eras": [
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Retirement accounts, Irish Republican Army, and the act’s health and tax provisions"
+    },
+    {
+     "term": "Bipartisan Infrastructure Law | Infrastructure Investment and Jobs Act | IIJA",
+     "where": "both",
+     "eras": [
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Roads, broadband, and other nonenvironmental provisions"
+    },
+    {
+     "term": "Federal Sustainability Plan | Federal Clean Electricity and Vehicle Procurement",
+     "where": "both",
+     "eras": [
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Planning for Federal Sustainability in the Next Decade | Efficient Federal Operations",
+     "where": "presidential",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Federal operations language can also concern administrative efficiency"
+    },
+    {
+     "term": "Green New Deal",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Nonenvironmental provisions or generic campaign references with no specific claim"
+    }
+   ]
+  },
+  {
+   "family": "Denial, mockery, and attacks on climate or green politics",
+   "concept": "Retrieves language used to disparage climate science, policy, activists, or green investment; quotations and rebuttals require attribution.",
+   "polarity": "anti_environmental",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "climate hoax | global warming hoax | climate scam",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "May quote or rebut the charge"
+    },
+    {
+     "term": "green new scam | green scam | green new hoax",
+     "where": "presidential",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "May be cited as someone else's language"
+    },
+    {
+     "term": "global cooling | global cool",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Historical climate discussion or legitimate research; not inherently denial"
+    },
+    {
+     "term": "climate alarmism | climate alarmists | climate hysteria | climate cult",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "May quote or rebut the charge"
+    },
+    {
+     "term": "climate change NEAR/20 (fake | wrong | hoax | invented | scam)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Negation, discussion of misinformation, or criticism of a specific claim"
+    },
+    {
+     "term": "(global warming | climate change) NEAR/35 (forecast | snow | freezing | can't tell us)",
+     "where": "presidential",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Legitimate discussion of weather and climate science"
+    },
+    {
+     "term": "RCP 8.5 | Representative Concentration Pathway",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Routine use of scenarios is environmental but does not indicate skepticism or opposition"
+    },
+    {
+     "term": "Paris NEAR/15 (one-sided | unfair | withdraw* | rip-off)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "City references, unrelated deals, or criticism of withdrawal"
+    },
+    {
+     "term": "do nothing for the environment",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "May criticize weak policy from a pro-environmental position"
+    },
+    {
+     "term": "radical environmentalists | radical environmental agenda | climate zealots",
+     "where": "presidential",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Quoted characterization need not be the speaker's view"
+    }
+   ]
+  },
+  {
+   "family": "Climate risk and adaptation",
+   "concept": "Finds climate exposures, risk models, forecasts, and measures to anticipate or withstand changing physical conditions.",
+   "polarity": "mixed",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "climate risk | climate-related risk | climate exposure",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "physical risk NEAR/20 (climate | flood* | wildfire* | transition risk)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Other types of physical risk can be discussed in the same paragraph"
+    },
+    {
+     "term": "transition risk",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Mergers, technology migrations, political transitions"
+    },
+    {
+     "term": "climate resilience | climate resiliency | climate adaptation | climate preparedness",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "National Climate Assessment | U.S. Global Change Research Program",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Council on Climate Preparedness and Resilience | Preparing the United States for the Impacts of Climate Change",
+     "where": "presidential",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Climate Change and National Security",
+     "where": "presidential",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "extreme weather NEAR/25 (resilien* | adapt* | harden* | withstand | risk | trend*)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Routine emergency recovery or ordinary weather variability; no attribution implied"
+    },
+    {
+     "term": "(storm surge | heat wave | supertyphoon | coastal flooding) NEAR/30 (adapt* | resilien* | withstand | sea level | climate | infrastructure)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Natural disasters and response with no human impact or adaptation claim"
+    },
+    {
+     "term": "climate scenario analysis | climate stress test | climate vulnerability assessment",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "SSP5-8.5 | Shared Socioeconomic Pathway",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "Wildfire and utility ignition prevention",
+   "concept": "Finds land and forest fire prevention, utility-caused ignition risk, and fire-focused grid hardening without assuming climate attribution.",
+   "polarity": "mixed",
+   "subtopic": "land_nature",
+   "terms": [
+    {
+     "term": "wildfire risk | wildfire mitigation | wildfire prevention | wildfire season",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Discussion may be limited to operating disruption or emergency response"
+    },
+    {
+     "term": "conservation planning NEAR/25 (fire | forest | watershed)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "fire season NEAR/35 (shutoff | shut-off | utilities | power lines | forest management)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Public Safety Power Shutoff | PSPS",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Unrelated acronym uses outside utilities"
+    },
+    {
+     "term": "Enhanced Powerline Safety Settings | EPSS",
+     "where": "corporate",
+     "eras": [
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Other software or engineering acronyms"
+    },
+    {
+     "term": "high-fire threat | fire threat district | fire weather",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Weather forecasts without mitigation or a human link"
+    },
+    {
+     "term": "vegetation management | enhanced vegetation management",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Routine right-of-way mowing or grounds maintenance"
+    },
+    {
+     "term": "(system hardening | undergrounding | smart meters | downed lines) NEAR/35 (wildfire* | ignition* | fire risk | brush | fires)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Infrastructure discussion may address restoration only"
+    },
+    {
+     "term": "prescribed burn* | hazardous fuels reduction | forest thinning | defensible space",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Thinning or defensible space can be unrelated if searched alone"
+    },
+    {
+     "term": "30 Trees Under 30 Feet | right tree right place | low-growing trees",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Ornamental planting with no demonstrated conservation or utility impact"
+    },
+    {
+     "term": "Moody's RMS model NEAR/35 (ignition* | wildfire* | transmission)",
+     "where": "corporate",
+     "eras": [
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "RMS also models other catastrophe risks"
+    }
+   ]
+  },
+  {
+   "family": "Air pollution and control technology",
+   "concept": "Finds ambient air pollution, sources, pollutant inventories, and combustion or process controls.",
+   "polarity": "mixed",
+   "subtopic": "air",
+   "terms": [
+    {
+     "term": "air pollution | air quality | clean air | cleanest air",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Indoor HVAC marketing, compressed-air purity, and clean-air claims used to rebut climate action"
+    },
+    {
+     "term": "smog | soot | acid rain",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Soot may appear in engine maintenance without a release claim"
+    },
+    {
+     "term": "particulate matter | fine particles | PM2.5 | PM10",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Cleanroom or product contamination testing"
+    },
+    {
+     "term": "NOx | nitrogen oxides | NO2",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Biochemical or process uses of specific compounds"
+    },
+    {
+     "term": "SO2 | sulfur dioxide | sulfur oxides | SOx",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Process chemicals, preservatives; SOX also means Sarbanes-Oxley"
+    },
+    {
+     "term": "VOC | VOCs | volatile organic compounds",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Voice of customer in earnings calls"
+    },
+    {
+     "term": "air toxics | hazardous air pollutants | HAPs | benzene emissions",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "HAP may be an unrelated acronym"
+    },
+    {
+     "term": "mercury emissions | lead emissions | diesel particulate",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "scrubber | flue gas desulfurization | selective catalytic reduction | electrostatic precipitator",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Scrubber can mean cleaning equipment or software; some equipment sales have no environmental claim in the excerpt"
+    },
+    {
+     "term": "exhaust gas recirculation | diesel particulate filter | exhaust aftertreatment",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Mechanical performance or service discussion alone"
+    },
+    {
+     "term": "ozone depletion | ozone layer | CFCs | HCFCs | HFCs | refrigerant leak* | low-GWP refrigerant*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Refrigerant production or service discussion may concern product performance alone"
+    },
+    {
+     "term": "leaded fuel | leaded gasoline | ground-level ozone | carbon monoxide",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Carbon monoxide can be a process feedstock or an indoor exposure"
+    },
+    {
+     "term": "fenceline monitoring | fugitive dust | criteria pollutants",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    }
+   ]
+  },
+  {
+   "family": "Methane, leaks, and flaring",
+   "concept": "Finds methane and combustion releases from oil and gas, agriculture, and landfills, and measures or rules to control them.",
+   "polarity": "mixed",
+   "subtopic": "climate",
+   "terms": [
+    {
+     "term": "methane emissions | methane intensity | methane leak* | fugitive emissions",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "leak detection and repair | LDAR",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Water or other equipment leaks unless tied to source or pollutant"
+    },
+    {
+     "term": "flaring compliance | routine flaring | gas flaring | flaring reduction | gas capture target",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Bare flaring also describes flames, fittings, and symptoms"
+    },
+    {
+     "term": "(venting | liquids unloading | pneumatic controllers | tank vapors) NEAR/25 (well* | methane | emissions | gas capture)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Equipment operations may be discussed with no release or control statement"
+    },
+    {
+     "term": "Methane Waste Prevention Rule | Waste Prevention Rule | methane fee | Waste Emissions Charge",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Verify exact jurisdiction for shorthand waste prevention rule"
+    },
+    {
+     "term": "OOOO | OOOOa | OOOOb | OOOOc",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "OCR noise, strings of zeroes, model identifiers; require rule or oil-and-gas context"
+    },
+    {
+     "term": "Climate Action Plan Strategy to Reduce Methane Emissions | Methane Emissions Reduction Program",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "enteric methane | landfill methane | methane capture | vapor recovery unit",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Equipment sales may not describe a particular emissions outcome"
+    }
+   ]
+  },
+  {
+   "family": "Water quality, water use, and drought",
+   "concept": "Finds surface water and groundwater protection, industrial water balances, safe drinking water, reuse, and water stress responses.",
+   "polarity": "mixed",
+   "subtopic": "water",
+   "terms": [
+    {
+     "term": "water quality | clean water | cleanest water | safe drinking water",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Product marketing can lack any specific contaminant, water use, or treatment claim"
+    },
+    {
+     "term": "water withdrawal | water consumption | water intensity | water footprint",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Household consumption benchmarks with no industrial or policy angle can still describe resource use"
+    },
+    {
+     "term": "water stress | water scarcity | water stewardship | water conservation",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Water stress can describe plant physiology without a human driver"
+    },
+    {
+     "term": "recycled water | reclaimed water | water reuse | desalination | closed-loop water",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Technology sales may not describe actual resource or pollution effects"
+    },
+    {
+     "term": "wastewater | effluent | stormwater runoff | process water discharge | sewage treatment",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Effluent can refer to process streams that are not released"
+    },
+    {
+     "term": "watershed protection | watershed restoration | riparian buffer | nutrient runoff | harmful algal bloom",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "total maximum daily load | TMDL | dissolved oxygen | biological oxygen demand",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Dissolved oxygen also applies to process, aquaculture, and laboratory controls"
+    },
+    {
+     "term": "lead service lines | drinking water standards | lead and copper rule | groundwater contamination",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "National Integrated Drought Information System | NIDIS | National Drought Resilience Partnership",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "drought NEAR/25 (resilien* | warning | water management | conservation | climate | crop insurance)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Short-term weather or disaster relief without longer-term water management"
+    },
+    {
+     "term": "(water access | waterwise | eliminate water | water issue) NEAR/30 (frac* | completions | wells | disposal)",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Purely operational supply or production-water issue; review the earlier exchange"
+    },
+    {
+     "term": "produced water | flowback water | saltwater gathering | salt water disposal | saltwater disposal | SWD wells",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Infrastructure bookings alone; bare SWD has other industry meanings"
+    },
+    {
+     "term": "(wet cooling | once-through cooling | cooling water intake) NEAR/25 (withdraw* | discharge | 316(b) | fish | water use)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Plant performance discussion may omit the environmental effect"
+    }
+   ]
+  },
+  {
+   "family": "Waste, materials, and circularity",
+   "concept": "Finds material conservation, reuse and recycling, disposal, landfill diversion, and waste treatment including waste-to-energy.",
+   "polarity": "mixed",
+   "subtopic": "waste_toxics_cleanup",
+   "terms": [
+    {
+     "term": "solid waste | municipal solid waste | MSW | special waste",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "MSW is also a degree or job title"
+    },
+    {
+     "term": "landfill* | waste diversion | zero waste to landfill",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Landfill can appear as a site or segment name only"
+    },
+    {
+     "term": "waste-to-energy | energy from waste | power from waste | incineration with energy recovery",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "recycl* NEAR/15 (waste | plastic* | materials | packaging | commodity | paper | metals)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Distinguish actual reprocessing from claims about recyclability"
+    },
+    {
+     "term": "recycled content | post-consumer resin | recycled input materials",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "circular economy | circularity | materials recovery facility | MRF",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Mathematical circularity, unrelated MRF acronyms"
+    },
+    {
+     "term": "single-use plastic* | plastic pollution | packaging waste | source reduction",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Source reduction can describe nonenvironmental process redesign"
+    },
+    {
+     "term": "reuse NEAR/15 (packaging | cylinder* | byproduct* | materials | waste)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Product reuse with no waste or material context can be routine use"
+    },
+    {
+     "term": "refurbish* NEAR/25 (scrap* | waste | reuse | life extension)",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Routine maintenance or resale with no material-saving claim"
+    },
+    {
+     "term": "compost* | food waste | organic waste | anaerobic digestion",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "A compost or digester product name alone"
+    },
+    {
+     "term": "extended producer responsibility | bottle deposit | take-back program",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Drug take-back can be a public-safety program; check disposal discussion"
+    },
+    {
+     "term": "e-waste | electronic waste | battery recycling | blade recycling",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "deep well inject* | waste disposed | hazardous waste manifest",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Deep well injection can involve carbon storage or other non-waste fluids"
+    }
+   ]
+  },
+  {
+   "family": "Toxics, spills, and cleanup",
+   "concept": "Finds contamination, hazardous substances and disposal, remediation liabilities, and cleanup of pollution or disaster debris.",
+   "polarity": "mixed",
+   "subtopic": "waste_toxics_cleanup",
+   "terms": [
+    {
+     "term": "environmental remediation | contaminated site | contaminated soil | brownfield*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Brownfield can mean existing IT or industrial infrastructure without contamination"
+    },
+    {
+     "term": "Superfund | CERCLA | National Priorities List",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "hazardous waste | hazardous substance release | RCRA | Resource Conservation and Recovery Act",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Check whether a hazardous substance is stored, used, spilled, or only listed"
+    },
+    {
+     "term": "coal ash | coal combustion residuals | ash pond | ash basin | CCR investments",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Bare CCR has finance and other senses; ash pond names may be purely locational"
+    },
+    {
+     "term": "(CCR | ELG) NEAR/25 (coal | ash | generating unit | retirement | investment*)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "CCR can mean counterparty credit risk; check issuer and sector"
+    },
+    {
+     "term": "PFAS | PFOA | PFOS | forever chemicals",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "May identify product ingredients rather than a release or mitigation"
+    },
+    {
+     "term": "PCBs NEAR/25 (contaminat* | sediment | transformer | remediation | biphenyl*)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Printed circuit boards"
+    },
+    {
+     "term": "oil spill | spill prevention | spill response | reportable spill | SPCC",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Indoor spill response may be only an occupational issue; check material and pathway"
+    },
+    {
+     "term": "tailings dam | acid mine drainage | mine reclamation | abandoned mine | phosphogypsum",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Bare tailings, sulfur, and mineral names can be commodity discussions"
+    },
+    {
+     "term": "(wildfire | hurricane | flood) NEAR/15 (cleanup | debris removal | hazardous debris)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Humanitarian or property cleanup may have no environmental disposal component"
+    },
+    {
+     "term": "spent nuclear fuel | radioactive waste | dry cask storage | uranium mill tailings",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "toxic release inventory | Toxics Release Inventory | Toxic Substances Control Act | TSCA",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Chemical registration may be routine compliance; bare TRI is ambiguous"
+    }
+   ]
+  },
+  {
+   "family": "Land, wildlife, and resource stewardship",
+   "concept": "Finds conservation and development impacts, land designations, habitat management, agricultural practices, and biodiversity measures.",
+   "polarity": "mixed",
+   "subtopic": "land_nature",
+   "terms": [
+    {
+     "term": "national monument | Antiquities Act | monument boundaries | reserved Federal lands",
+     "where": "presidential",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Historical or commemorative designations without a natural-resource component"
+    },
+    {
+     "term": "(withdraw* | reserv*) NEAR/20 (mineral leasing | mining laws | public land laws | geothermal leasing)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Permitting, lease administration, or title transfers can have no conservation purpose"
+    },
+    {
+     "term": "conservation easement | conservation planning | land conservation | public lands protection",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Conservation can also refer to buildings, art, or records"
+    },
+    {
+     "term": "habitat restoration | habitat conservation | critical habitat | wildlife corridor | wildlife management",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Endangered Species Act | ESA consultation | biological opinion | incidental take",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Bare ESA can be the European Space Agency or a financial agreement; incidental take can be an agency finding without a new action"
+    },
+    {
+     "term": "(Fish and Wildlife Service | National Marine Fisheries Service | NMFS) NEAR/25 (consult* | species | habitat | permit | rule)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Agency lists or unrelated personnel news"
+    },
+    {
+     "term": "marine protected area | marine national monument | Marine Mammal Protection Act | right whale",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Species references may be biological descriptions or metaphors without an impact or response"
+    },
+    {
+     "term": "biodiversity | ecosystem services | nature positive | nature-related risk | natural capital",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Natural capital can occur only in navigation and index entries"
+    },
+    {
+     "term": "deforestation | forest degradation | reforestation | forest restoration | land degradation",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "regenerative agriculture | cover crops | soil carbon | soil health | no-till",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Yield or agronomy discussion without a soil, water, or carbon claim"
+    },
+    {
+     "term": "Conservation Reserve Program | Environmental Quality Incentives Program | EQIP | Working Lands for Wildlife",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "(mining | extraction | logging) NEAR/20 (environmentally | reclamation | habitat loss | restoration | land disturbance)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Data mining, biological extraction, and computer log processing if other filters are loose"
+    },
+    {
+     "term": "wetlands restoration | wetland mitigation | mitigation banking | compensatory mitigation",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Financial or risk mitigation if searched without a resource anchor"
+    }
+   ]
+  },
+  {
+   "family": "Environmental review, permits, and compliance",
+   "concept": "Finds review and approval procedures, legal authorities, corporate compliance costs and liabilities, and program implementation.",
+   "polarity": "neutral_descriptive",
+   "subtopic": "regulation_compliance",
+   "terms": [
+    {
+     "term": "National Environmental Policy Act | NEPA",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Council on Environmental Quality | CEQ",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Chemical or carbon equivalents and unrelated acronyms; agency lists may be administrative only"
+    },
+    {
+     "term": "Environmental Protection Agency | EPA",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Eicosapentaenoic acid, economic partnership agreement, product rating shorthand, or agency mention with no substantive claim"
+    },
+    {
+     "term": "environmental impact statement | environmental assessment | environmental review",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Use environmental context for EIS and EA abbreviations"
+    },
+    {
+     "term": "categorical exclusion | finding of no significant impact | FONSI",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Other categories of exclusion if not tied to permitting or NEPA"
+    },
+    {
+     "term": "environmental permit | air permit | discharge permit | Title V permit | NPDES",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Title V alone occurs in many statutes"
+    },
+    {
+     "term": "Clean Water Act | Waters of the United States | WOTUS | Section 404 permit | Section 401 certification",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Other statutes and retirement provisions if section numbers are unqualified"
+    },
+    {
+     "term": "Clean Air Act | National Ambient Air Quality Standards | NAAQS | nonattainment",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Nonattainment alone may refer to goals outside air regulation"
+    },
+    {
+     "term": "Mercury and Air Toxics Standards | MATS | Cross-State Air Pollution Rule | CSAPR | Good Neighbor Plan",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Mats are floor coverings; good neighbor is also diplomacy and community relations"
+    },
+    {
+     "term": "effluent limitations guidelines | steam electric effluent | cooling water intake structures",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "environmental compliance | environmental CapEx | environmental capital expenditures | environmental liabilities",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "(regulatory compliance | consent decree | settlement | capital spend*) NEAR/25 (ash | emissions | refining | remediation | wastewater | EPA)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Business context may contain both environmental and unrelated compliance expenditures"
+    },
+    {
+     "term": "state implementation plan | federal implementation plan | state air plan",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "State plans for health, education, or other programs; SIP is also finance or telecommunications"
+    },
+    {
+     "term": "Clean Power Plan | Affordable Clean Energy Rule | Power Sector Carbon Pollution Standards | 111(d)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "CPP, ACE, and bare section numbers need industry or rule context"
+    },
+    {
+     "term": "(CPP | section 111 | 111(b)) NEAR/25 (power plant | EPA | coal | emissions | compliance | state plan)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Other statutory sections and acronyms; confirm rule under discussion"
+    },
+    {
+     "term": "(permitting | licensing | notice and comment) NEAR/25 (Army Corps | wetland* | EPA | NEPA | hydroelectric | wildlife)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Some licensing is power-market, safety, or commercial regulation rather than environmental review"
+    },
+    {
+     "term": "ISO 14001 | environmental management system | environmental audit",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Generic management-system certification when the standard is omitted"
+    },
+    {
+     "term": "environmental justice | Justice40 | environmental burden | cumulative exposure",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Cumulative exposure can be financial or medical; pair with pollutants, industry, or communities"
+    },
+    {
+     "term": "(nuclear facilities | nuclear materials | nuclear fuel) NEAR/25 (environmental concerns | waste | contamination | decommissioning | environmental review)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Decommissioning and safety can concern financial, security, or occupational issues only"
+    }
+   ]
+  },
+  {
+   "family": "Rollbacks, exemptions, and attacks on environmental regulation",
+   "concept": "Finds operative revocations and reconsiderations as well as rhetoric that environmental rules cost jobs, raise prices, or obstruct production.",
+   "polarity": "anti_environmental",
+   "subtopic": "regulation_compliance",
+   "terms": [
+    {
+     "term": "(rescind* | revok* | rollback | repeal* | suspend* | reconsider*) NEAR/30 (climate | emissions | methane | environmental | NEPA | CEQ | EPA)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "May repeal a deregulatory rule or report a proposal without endorsing it"
+    },
+    {
+     "term": "(job-killing | burdensome | costly | unnecessary | crippl*) NEAR/20 (environmental regulation* | emissions standard* | EPA rule* | climate rule* | green mandate*)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "May be quoted, rebutted, or used about one provision rather than all regulation"
+    },
+    {
+     "term": "regulatory burdens NEAR/30 (coal | pipeline* | water | emissions | NEPA | energy project*)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "May facilitate recycling, clean energy, or other beneficial activity; direction requires review"
+    },
+    {
+     "term": "Promoting Energy Independence and Economic Growth | Executive Order 13783",
+     "where": "presidential",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Unleashing American Energy | Executive Order 14154",
+     "where": "both",
+     "eras": [
+      "trump_2"
+     ],
+     "false_senses": "Can also be a slogan without an operative regulatory provision"
+    },
+    {
+     "term": "Declaring a National Energy Emergency | Executive Order 14156",
+     "where": "both",
+     "eras": [
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "emergency Army Corps permitting provisions | ESA emergency consultation | ESA's emergency regulations",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "May be used for disaster response rather than energy expansion"
+    },
+    {
+     "term": "expedited Federal lands projects | environmental review NEAR/20 (expedit* | streamlin* | fast-track*)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Speeding a process does not establish reduced protections"
+    },
+    {
+     "term": "social cost of carbon | social cost of greenhouse gases | endangerment finding | Cause or Contribute Findings",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "These terms also retrieve adoption and defense of the policy; require a rollback cue for this polarity"
+    },
+    {
+     "term": "OMB Circular A-4 NEAR/35 (greenhouse gas | discount rate | carbon | Clean Air Act)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "General regulatory analysis; a change in discounting alone is not evidence of opposition"
+    },
+    {
+     "term": "(congressional disapproval | Congressional Review Act) NEAR/40 (California | EPA | emissions | climate | energy efficiency)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "May concern an unrelated rule or reversal of a rollback"
+    },
+    {
+     "term": "(waiver of preemption | California waiver) NEAR/30 (withdraw* | revok* | disapprov* | emission* | truck*)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Granting or defending the waiver is a different stance"
+    },
+    {
+     "term": "kill American energy | war on coal | war on American energy | keep it in the ground",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "May quote an opponent; keep it in the ground can advocate conservation"
+    },
+    {
+     "term": "(cripple American industry | put our companies out of business | raise energy prices) NEAR/45 (climate | standard* | emissions | Paris | environmental)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Economic objections may be reported and rejected"
+    }
+   ]
+  },
+  {
+   "family": "Carbon pricing, credits, and fiscal incentives",
+   "concept": "Finds carbon markets, offset accounting, and policy incentives and costs affecting environmental investment and compliance.",
+   "polarity": "mixed",
+   "subtopic": "regulation_compliance",
+   "terms": [
+    {
+     "term": "carbon tax | carbon price | carbon pricing | emissions trading | cap-and-trade",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Carbon price can mean commodity pricing if quoted for a material"
+    },
+    {
+     "term": "EU ETS | Emissions Trading System | RGGI | Regional Greenhouse Gas Initiative",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Other ETS expansions if searched without EU or emissions"
+    },
+    {
+     "term": "carbon border adjustment | CBAM | carbon border tariff",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "CBAM also names a computer-vision attention module"
+    },
+    {
+     "term": "voluntary carbon market | carbon offset | carbon credit | carbon allowance",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Credits and offsets vary in type and do not by themselves establish real reductions"
+    },
+    {
+     "term": "(credit stacking | stackable | the voluntary) NEAR/35 (carbon | 45Z | offset* | fuel credit*)",
+     "where": "corporate",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Financial, insurance, or other benefits stacking"
+    },
+    {
+     "term": "LCFS | Low Carbon Fuel Standard | clean fuel standard | carbon intensity score",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Check state and credit type; bare fuel standard can refer to quality or safety"
+    },
+    {
+     "term": "RINs | Renewable Identification Number | Renewable Fuel Standard | RFS compliance",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "RIN can be a regulatory identification number; bare RFS has other meanings"
+    },
+    {
+     "term": "(small refinery exemption | blending obligation | renewable volume obligation)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "renewable energy credit | renewable energy certificate | renewable obligation certificate | renewable obligation credit",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Bare REC can mean recreation or recording; ROC can mean return on capital or receiver operating characteristic"
+    },
+    {
+     "term": "zero emission credit | zero emission certificate | ZEC payment | zero emission energy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Clarify nuclear credit versus vehicle or other programs; bare ZEC is also a cryptocurrency ticker"
+    },
+    {
+     "term": "renewable portfolio standard | clean energy standard | Class 1 renewable | Class I renewable",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Bare RPS can mean revolutions per second or other industry terms"
+    },
+    {
+     "term": "45Q | 45V | 45Z | 45Y | 48E | 30D | 45W | 25C | 25D | 48C",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Model, engineering, or section numbers without tax or statutory context; not all sections existed in all eras"
+    },
+    {
+     "term": "(production tax credit | investment tax credit | PTC | ITC) NEAR/25 (wind | solar | renewable | storage | nuclear | clean energy)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "ITC can be International Trade Commission; PTC can mean positive train control"
+    },
+    {
+     "term": "(One Big Beautiful Bill | OBBBA | Public Law 119-21) NEAR/35 (wind | solar | clean energy | electric vehicle* | tax credit*)",
+     "where": "both",
+     "eras": [
+      "trump_2"
+     ],
+     "false_senses": "The law also has numerous nonenvironmental provisions"
+    }
+   ]
+  },
+  {
+   "family": "Energy transition and cleaner generation",
+   "concept": "Finds renewable and lower-emission supply, investment, procurement, and generation shifts; technology references are candidates, not verified environmental outcomes.",
+   "polarity": "mixed",
+   "subtopic": "energy",
+   "terms": [
+    {
+     "term": "clean energy | cleaner energy | clean power | green energy | sustainable energy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Brand names; clean may refer to no air emissions while omitting other impacts"
+    },
+    {
+     "term": "renewable energy | renewable electricity | renewables | alternative energy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Some generic business commentary gives no environmental objective"
+    },
+    {
+     "term": "solar power | solar panel* | photovoltaics | onsite solar | bifacial modules | microinverter*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Solar trade, manufacturing, and sales can be technology-only; solar flares are not solar power"
+    },
+    {
+     "term": "wind turbine* | offshore wind | onshore wind | wind farm* | windmill* | wind production",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Decorative or historic windmills, project sales with no impact claim"
+    },
+    {
+     "term": "(power | generation | electricity) NEAR/12 (from wind | from the sun | from waste)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Power can be figurative in speeches if the span crosses unrelated sentences"
+    },
+    {
+     "term": "hydropower | hydroelectric | Northern Pass",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Operational licensing or local project news without a specific environmental claim"
+    },
+    {
+     "term": "emission-free baseload | clean firm power | zero-carbon dispatchable | zero-emission generation",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Usually describes operational emissions, not full life-cycle impacts"
+    },
+    {
+     "term": "(advanced nuclear | small modular reactor* | nuclear license renewal) NEAR/30 (clean | carbon | emission* | climate | environmental)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Research, security, medical, or efficiency references with no relevant connection"
+    },
+    {
+     "term": "(coal | fossil plant | coal-fired) NEAR/15 (retir* | phaseout | phase out | closure | repower* | conversion | remain open)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Closure or retention can be motivated entirely by cost, age, or adequacy"
+    },
+    {
+     "term": "(fuel switching | coal-to-gas | switching to oil) NEAR/25 (emissions | carbon | cleaner | pollution | coal)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Recall candidate only if an actual pollution comparison is absent"
+    },
+    {
+     "term": "(transmission | interconnection | grid modernization | energy storage) NEAR/25 (renewable* | clean energy | decarboniz* | zero carbon)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Most grid work is not intrinsically a climate claim"
+    },
+    {
+     "term": "clean energy RFP | renewable power purchase agreement | clean electricity procurement",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Bare RFP and PPA have many unrelated meanings"
+    }
+   ]
+  },
+  {
+   "family": "Clean fuels and carbon management",
+   "concept": "Finds alternative fuels, lower-carbon process changes, carbon capture and storage, and associated infrastructure or investments.",
+   "polarity": "mixed",
+   "subtopic": "energy",
+   "terms": [
+    {
+     "term": "low carbon fuel* | clean fuels | zero-carbon fuel* | low carbon resources initiative",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Clean fuels can mean local air-quality improvement rather than lower life-cycle GHG emissions"
+    },
+    {
+     "term": "green hydrogen | clean hydrogen | low-carbon hydrogen | blue hydrogen | renewable hydrogen",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Labels do not establish lifecycle intensity"
+    },
+    {
+     "term": "(hydrogen | ammonia | synthetic fuel* | electrolysis) NEAR/20 (clean | low carbon | renewable | decarboniz* | emissions | 45V)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Ordinary feedstock, fertilizer, and equipment discussions"
+    },
+    {
+     "term": "biofuel* | biodiesel | cellulosic ethanol | renewable diesel | sustainable aviation fuel",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Sales, feedstock, or production news may not state any environmental outcome"
+    },
+    {
+     "term": "renewable natural gas | biomethane | landfill gas | digester gas",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Bare RNG can mean random number generator; volumes and margins may be the only stated facts"
+    },
+    {
+     "term": "carbon capture | carbon sequestration | carbon storage | CCUS",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Capture is not storage; sequestration alone can mean budget cuts or legal isolation"
+    },
+    {
+     "term": "direct air capture | carbon dioxide removal | durable carbon removal | geological storage of CO2",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Bare DAC and CDR have many engineering and financial meanings"
+    },
+    {
+     "term": "(CCS | Class VI well | CO2 pipeline) NEAR/25 (storage | inject* | sequestration | capture | 45Q)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "CCS can mean Combined Charging System; CO2 pipelines also transport merchant gas for oil recovery"
+    },
+    {
+     "term": "(enhanced oil recovery | EOR) NEAR/25 (permanent storage | sequestration | emissions | 45Q)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Ordinary CO2 purchases and EOR volumes are not storage claims"
+    },
+    {
+     "term": "carbon cap NEAR/25 (hydrogen | clean fuels | capture | storage | subsidy | emissions)",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Can mean a legal emissions cap, a shortened or mistranscribed capture reference, or unrelated capitalization"
+    }
+   ]
+  },
+  {
+   "family": "Energy dominance, affordability, and reliability counter-frames",
+   "concept": "Finds energy supply, cost, reliability, jobs, or security arguments used instead of or in response to environmental concerns.",
+   "polarity": "non_environmental_energy",
+   "subtopic": "energy",
+   "terms": [
+    {
+     "term": "all-of-the-above energy | all-of-the-above strategy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "May integrate environmental action rather than displace it"
+    },
+    {
+     "term": "energy independence | energy dominance | unleash American energy",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Can be paired with clean energy, or be an ordinary security claim without environmental contrast"
+    },
+    {
+     "term": "drill, baby, drill | drill baby drill | drilling like crazy",
+     "where": "presidential",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Quoting or opposing the slogan is not an endorsement"
+    },
+    {
+     "term": "clean coal | beautiful clean coal | Reinvigorating America's Beautiful Clean Coal Industry",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Can describe pollution controls, carbon capture, a policy title, or unsupported branding"
+    },
+    {
+     "term": "(energy security | energy affordability | affordable and reliable | reliable and affordable) NEAR/35 (climate | coal | wind | solar | clean energy | emissions)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Ordinary cost or security commentary; also part of pro-environmental framing"
+    },
+    {
+     "term": "(energy prices | electricity bills | price at the pump | energy jobs) NEAR/35 (climate | emissions | fossil fuels | clean energy | mandates)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Price and jobs claims may support or oppose environmental measures"
+    },
+    {
+     "term": "(intermittent generation | intermittency | if the wind doesn't blow | when the wind goes off | sun doesn't shine)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Legitimate system planning, or literal weather observation; not necessarily anti-renewable"
+    },
+    {
+     "term": "(firm natural gas supplies | dispatchable capacity | resource adequacy | baseload) NEAR/40 (wind | solar | retire* | renewables | climate | emissions)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Routine power procurement or capacity modeling without an environmental contrast"
+    },
+    {
+     "term": "Keystone XL | Dakota Access Pipeline | Kingston Fossil Plant | Northern Access Pipeline",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Named project mentions can be commercial, local, or purely operational"
+    },
+    {
+     "term": "(LNG exports | natural gas infrastructure | domestic oil production | oil and gas leases) NEAR/35 (energy security | national security | jobs | climate | green | emissions)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Ordinary energy trade or strategy coverage without any response to environmental concerns"
+    }
+   ]
+  },
+  {
+   "family": "Opposition to wind and vehicle electrification",
+   "concept": "Finds restrictions and criticisms directed at wind development or vehicle electrification, including arguments invoking other environmental harms.",
+   "polarity": "anti_environmental",
+   "subtopic": "energy",
+   "terms": [
+    {
+     "term": "Federal Wind Leasing and Permitting Practices | Temporary Cessation NEAR/15 wind",
+     "where": "both",
+     "eras": [
+      "trump_2"
+     ],
+     "false_senses": "May quote or challenge the decision"
+    },
+    {
+     "term": "(windmill* | wind turbine* | offshore wind) NEAR/35 (kill* | bird* | whale* | marine mammals | sight lines | viewshed)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Legitimate wildlife impact assessment, mitigation, or rebuttal rather than opposition"
+    },
+    {
+     "term": "(offshore wind | wind lease*) NEAR/25 (halt* | moratorium | paus* | cancel* | stop-work | withdraw*)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Projects can be paused for financing, safety, or construction constraints"
+    },
+    {
+     "term": "electric vehicle mandate | EV mandate | electric car mandate | forced electrification | gas car ban",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "May quote opponents or refer to the alleged effects of a performance standard rather than a statutory mandate"
+    },
+    {
+     "term": "(gas stove* | gas appliance*) NEAR/25 (ban | mandate | prohibit* | emissions | efficiency standard*)",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Product recalls, fire safety, indoor air research, and counterarguments to ban rhetoric"
+    }
+   ]
+  },
+  {
+   "family": "Vehicle and engine standards and electrification",
+   "concept": "Finds mobile-source emissions controls, fuel-economy standards, and technologies or infrastructure that change transport energy and emissions.",
+   "polarity": "mixed",
+   "subtopic": "efficiency",
+   "terms": [
+    {
+     "term": "fuel economy | fuel efficiency | fuel-efficient | mileage standard | tailpipe emissions",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Performance or user cost may be the only stated concern"
+    },
+    {
+     "term": "CAFE standards | Corporate Average Fuel Economy | harmonized national program",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Bare cafe matches restaurants; national program alone is not specific"
+    },
+    {
+     "term": "SAFE Vehicles Rule | Safer Affordable Fuel-Efficient Vehicles",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "Advanced Clean Trucks | Advanced Clean Cars | Advanced Clean Fleets | Zero Emission Airport Shuttle",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Check rule name, state, and version rather than assuming every reference has the same legal effect"
+    },
+    {
+     "term": "(CARB | California Air Resources Board) NEAR/25 (waiver | standard* | emission* | truck* | fleet*)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Carb can refer to carbohydrates, carburetors, or informal shorthand for carbon"
+    },
+    {
+     "term": "California State Motor Vehicle and Engine Pollution Control Standards | H.J. Res. 87 | Zero-Emission Power Train Certification",
+     "where": "both",
+     "eras": [
+      "trump_2"
+     ],
+     "false_senses": "Resolution number repeats across Congresses"
+    },
+    {
+     "term": "tier 4 locomotive standard* | Tier 4 emissions | engine emission* | emissions specs",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Tier 4 alone can describe data centers, fire zones, finance, or other classification levels"
+    },
+    {
+     "term": "electric vehicle* | zero-emission vehicle* | plug-in hybrid* | battery electric | fuel cell vehicle*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Product margins, unit deliveries, and conventional hybrid uses are not necessarily environmental claims"
+    },
+    {
+     "term": "(EV | BEV | PHEV | ZEV | ICE vehicle*) NEAR/25 (fleet | charg* | standard* | emissions | transition | vehicle*)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "EV can mean enterprise value; ICE can mean Immigration and Customs Enforcement or Intercontinental Exchange"
+    },
+    {
+     "term": "charging station* | EV charging | Supercharger locations | Supercharging network | NEVI",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Device charging, mechanical superchargers, or charging-network metrics without an impact claim"
+    },
+    {
+     "term": "emission credit | vehicle regulatory credit | fleet CO2 | CO2 efficient",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Credit type can differ across vehicle, power, and carbon markets"
+    }
+   ]
+  },
+  {
+   "family": "Energy use, efficiency, and demand flexibility",
+   "concept": "Finds energy savings and resource efficiency, including technical equipment and demand-side programs that may need a harm or resource-use link.",
+   "polarity": "mixed",
+   "subtopic": "efficiency",
+   "terms": [
+    {
+     "term": "energy efficiency | energy-efficient | energy conservation | reduce energy consumption",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Cost savings alone need not imply a stated environmental benefit"
+    },
+    {
+     "term": "energy use intensity | energy intensity | energy consumption within the organization | fuel consumption per asset type",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Fuel metrics may serve only as input costs outside an environmental inventory"
+    },
+    {
+     "term": "ENERGY STAR | appliance efficiency standard* | energy conservation standard* | building energy code*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Product certification or standards may be mentioned without a performance claim"
+    },
+    {
+     "term": "weatherization | energy retrofit | deep retrofit | high-efficiency HVAC | condensing boiler*",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Equipment revenues, home improvements, or routine heating replacement"
+    },
+    {
+     "term": "heat pump* NEAR/25 (electrification | efficient | emissions | decarboniz* | retrofit | rebate)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Refrigeration and HVAC equipment sales without a stated impact"
+    },
+    {
+     "term": "waste heat recovery | heat reuse | combined heat and power | reuses heat",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Process optimization may be reported with no stated reduction in total energy use"
+    },
+    {
+     "term": "peak load reduction | Peak Day Pricing | demand response | demand-side management",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Load shifting and tariff savings do not necessarily reduce energy consumption or emissions"
+    },
+    {
+     "term": "negawatt* | avoided generation | avoided fuel use | electricity savings",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Electricity savings can mean lower bills rather than fewer kWh"
+    },
+    {
+     "term": "(smart meters | distributed energy resources | station service | auxiliary load) NEAR/25 (energy saving* | consumption | carbon reduction | demand response | environmental performance)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Billing modernization, grid reliability, or own-use accounting without a conservation claim"
+    },
+    {
+     "term": "resource efficiency | material efficiency | energy productivity",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Labor, capital, pricing, or production efficiency unless physical resource use is clear"
+    }
+   ]
+  },
+  {
+   "family": "Sustainability, environmental management, and disclosure",
+   "concept": "Finds umbrella and reporting language including ESG, environmental programs, footprinting, portfolio risk, and product life-cycle assessment.",
+   "polarity": "mixed",
+   "subtopic": "sustainability_esg",
+   "terms": [
+    {
+     "term": "sustainability | sustainable operations | environmental sustainability",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Financial, fiscal, debt, growth, or pension sustainability; report running heads"
+    },
+    {
+     "term": "ESG | environmental social and governance",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Governance or labor alone; the E is not necessarily discussed in every occurrence"
+    },
+    {
+     "term": "corporate citizenship | corporate responsibility | corporate social responsibility | CSR report",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Philanthropy, employment, community relations, or customer-service representative"
+    },
+    {
+     "term": "environmental footprint | environmental performance | environmental impact | environmental stewardship",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Section headers, boilerplate, or computing environment if environmental context is loose"
+    },
+    {
+     "term": "environmentally friendly | environmentally sensitive | environmentally responsible | eco-friendly",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "General product claims with no specified mechanism or outcome"
+    },
+    {
+     "term": "life cycle assessment | life-cycle analysis | product carbon footprint | cradle to grave | cradle to gate",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Product lifecycle and total cost alone are not environmental; bare LCA has medical and financial meanings"
+    },
+    {
+     "term": "environmental product declaration | embodied carbon | embodied energy | Product Attribute to Impact Algorithm",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Bare EPD has finance and engineering senses"
+    },
+    {
+     "term": "GRI | Global Reporting Initiative | SASB | Sustainability Accounting Standards Board",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Index hits can point to nonenvironmental disclosures; bare codes and acronyms are ambiguous"
+    },
+    {
+     "term": "GRI 301 | GRI 302 | GRI 303 | GRI 304 | GRI 305 | GRI 306 | GRI 101",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "GRI 101 can denote the older Foundation standard rather than the newer Biodiversity standard; verify version"
+    },
+    {
+     "term": "TCFD | TNFD | CDP climate | CDP water | CDP forests | Carbon Disclosure Project",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Bare CDP can mean customer data platform or census-designated place; index entries alone are not assertions"
+    },
+    {
+     "term": "ISSB | IFRS S2 | climate-related disclosure* | SEC climate disclosure",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Bare S2 or SEC can have many unrelated senses; ISSB also spans broader sustainability"
+    },
+    {
+     "term": "CSRD | ESRS E1 | ESRS E2 | ESRS E3 | ESRS E4 | ESRS E5 | double materiality",
+     "where": "both",
+     "eras": [
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Double materiality can address exclusively social or economic topics in a given passage"
+    },
+    {
+     "term": "SBTi | Science Based Targets initiative | UN SDGs",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Many SDGs have nonenvironmental subject matter"
+    },
+    {
+     "term": "(retirement plan fiduciaries | ERISA | prudent investment) NEAR/45 (ESG | climate risk | climate change | physical risks)",
+     "where": "both",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Fiduciary and retirement return language alone is not environmental"
+    },
+    {
+     "term": "anti-ESG | ESG backlash | woke capitalism | greenwashing",
+     "where": "both",
+     "eras": [
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Greenwashing criticism may favor stronger protections; attacks may address only social or governance issues"
+    },
+    {
+     "term": "可持续性 | 环境影响 | 环境管理 | 气候变化",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "可持续性 may refer to financial sustainability; report headers need surrounding text"
+    },
+    {
+     "term": "温室气体排放 | 二氧化碳当量 | 净零排放 | 碳抵消 | 温室气体核算体系",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": ""
+    },
+    {
+     "term": "能源消耗量 | 可再生电力 | 可再生能源信用额度 | 节能减排",
+     "where": "corporate",
+     "eras": [
+      "obama",
+      "trump_1",
+      "biden",
+      "trump_2"
+     ],
+     "false_senses": "Energy amounts can be operating metrics rather than an impact claim"
+    }
+   ]
+  }
+ ],
+ "notes": "Use this as a high-recall retrieval vocabulary, not a word-based classifier or a guarantee of exhaustiveness. Passage terms are verbatim substrings of text, not of context_before; they are retrieval cues, sometimes requiring combination or context, not proof of inclusion. An empty array means no useful local cue, either because the topic is absent or because the referent is supplied only by context. The named energy and technology cases, such as p020, p025, p035, p075 and p110, are useful review candidates, not automatic counts of environmental statements. Operational water cases such as p048, p083, p093 and p098 likewise require checking what is being sourced, reused, discharged, or merely mentioned. The ordinary weather, space weather, electricity security, nuclear output, commodity CO2, utility reliability, and commercial fuel-market examples marked none do not become environmental from those words alone. Neither a report title nor a company selling clean technology makes all its text environmental. In particular, waste, fraud, and abuse is fiscal language, Gulf Coast capture in p100 is a refining margin measure, and p118's report title and preceding climate material do not establish a climate claim in its AI table. Treat routine reliability, availability, output, security, jobs and prices as the requested counter-frame only when the speaker uses them to answer, replace, or contrast with an identifiable environmental concern. Evidence may be in the question, heading, previous paragraph, or named policy, not just the sentence. Retain source and speaker roles: a president's answer can inherit the topic without adopting the reporter's premise, an analyst's question is not management's view, a quote is not its speaker's endorsement, and a bracketed legislative title is an editorial record of an action rather than spoken language. Record direction separately from topic. A repeal can restore protections, procedural streamlining need not weaken them, a whale-impact assessment need not oppose renewables, and criticism of RCP 8.5 is not by itself denial of climate change. Emissions reductions, fuel-switching benefits, and comparative claims about technologies should be coded as claims, not accepted as verified outcomes. Polarity is a family-level retrieval guide, not assigned by the presence of a term. Search notation: | means OR, parentheses group alternatives, NEAR/n means unordered proximity within n tokens, and * means a word suffix wildcard. Other entries are case-insensitive phrase candidates; for acronyms use token boundaries, plus case or context where useful. Expand singulars, plurals, inflections and US/UK spelling; normalize Unicode subscripts, ampersands, smart quotes, accents, dashes, hyphens, spacing, and number forms (CO₂/CO2, Scope 1/scope-1, net-zero/net zero, onsite/on-site, 111(d)/section 111(d), 1.5°C/1.5 degrees C), preserving raw text and offsets. Keep a punctuation-sensitive path for legal and tax citations. Normalize OCR letter spacing (p111), remove running heads without discarding true section headings, deduplicate repeated boilerplate, and reconstruct table rows with headers and footnotes (p113). Search localized editions as well as English; expand translations using actual corpus text. Retrieve by sentence or clause with adjoining turns and sections, cascading from high-specificity phrases to contextual queries and then document/section inheritance. Bare environment, footprint, capture, water, clean, efficiency, emissions, permit, transition, or green should generally be reviewed with nearby anchors rather than used as standalone inclusion rules. Complement the vocabulary with source-specific dictionaries of executive-order and proclamation titles, docket and rule identifiers, facility/project names, acronyms and their expansions, and report metrics; mine missed terms from surrounding passages and validate recall on stratified samples and near-miss controls for each source and era. Era arrays are search priorities, not assertions that a term or program appeared in every listed administration; include later references to earlier policies and distinguish document date from enactment, report coverage period, and publication date. Assign presidential eras by officeholder and exact document date, not calendar year alone: pre-inauguration January 2025 Biden documents, including the Chuckwalla designation reflected in p034 if matched to that proclamation, belong to Biden. Set an explicit 2026 corpus cutoff and mark that term as partial."
+}

@@ -1,0 +1,34 @@
+{
+ "company_id": "KVUE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.kenvue.com/our-commitments"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://www.kenvue.com/hlm-report-2023",
+    "title": "Kenvue Healthy Lives Mission 2023 Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.kenvue.com/our-commitments/healthy-lives-mission-report-2024",
+    "title": "Kenvue Healthy Lives Mission 2024 Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.kenvue.com/our-commitments/healthy-lives-mission-report-2025",
+    "title": "Kenvue Healthy Lives Mission 2025 Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29891,
+  "output_tokens": 750,
+  "web_search_calls": 3
+ },
+ "seconds": 17.7,
+ "error": "",
+ "at": "2026-11-19T10:13:20+00:00"
+}

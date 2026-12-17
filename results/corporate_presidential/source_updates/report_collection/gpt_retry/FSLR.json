@@ -1,0 +1,24 @@
+{
+ "company_id": "FSLR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.firstsolar.com/en-AU/Responsible-Solar/Governance"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://www.firstsolar.com/-/media/First-Solar/Sustainability-Documents/FirstSolar_SustainabilityReport_Web_2018.pdf",
+    "title": "First Solar Sustainability Report 2018"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42363,
+  "output_tokens": 811,
+  "web_search_calls": 5
+ },
+ "seconds": 23.9,
+ "error": "",
+ "at": "2026-11-19T10:18:27+00:00"
+}

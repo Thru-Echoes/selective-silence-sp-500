@@ -1,0 +1,74 @@
+{
+ "company_id": "NEM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.newmont.com/sustainability/Disclosure-and-Transparency-Hub/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s24.q4cdn.com/382246808/files/doc_downloads/sustainability/2026/2025-Annual-Sustainability-Report.pdf",
+    "title": "2025 Sustainability Report — newest available; published April 30, 2026 ([newmont.com](https://www.newmont.com/investors/news-release/news-details/2026/Newmont-Publishes-2025-Sustainability-and-Taxes--Royalties-Contribution-Reports-2026-9kmWUOVdXC/default.aspx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s24.q4cdn.com/382246808/files/doc_downloads/sustainability/2025/05/Newmont-2024-sustainability-report.pdf",
+    "title": "2024 Sustainability Report ([eiti.org](https://eiti.org/supporters/newmont?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s24.q4cdn.com/382246808/files/doc_downloads/2023/sustainability/newmont-2023-sustainability-report.pdf",
+    "title": "2023 Sustainability Report ([newmont.com](https://www.newmont.com/sustainability/Disclosure-and-Transparency-Hub/default.aspx))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s24.q4cdn.com/382246808/files/doc_downloads/2022/sustainability/newmont-2022-Annual-Sustainability-Report.pdf",
+    "title": "2022 Sustainability Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s24.q4cdn.com/382246808/files/doc_downloads/sustainability/2021-report/newmont-2021-sustainability-report.pdf",
+    "title": "2021 Sustainability Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s24.q4cdn.com/382246808/files/doc_downloads/2022/sustainability/Newmont-2020-sustainability-report.pdf",
+    "title": "2020 Sustainability Report ([s24.q4cdn.com](https://s24.q4cdn.com/382246808/files/doc_downloads/2022/sustainability/Newmont-2020-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://s24.q4cdn.com/382246808/files/doc_downloads/2022/sustainability/Newmont-2019-sustainability-report.pdf",
+    "title": "2019 Beyond the Mine Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://s24.q4cdn.com/382246808/files/doc_downloads/2022/sustainability/Newmont_2018_Beyond_the_Mine_%E2%80%93_Full_Report.pdf",
+    "title": "Beyond the Mine: 2018 Social and Environmental Performance Report ([s24.q4cdn.com](https://s24.q4cdn.com/382246808/files/doc_downloads/2022/sustainability/Newmont_2018_Beyond_the_Mine_%E2%80%93_Full_Report.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.newmont.com/files/doc_downloads/newmont_archive/Newmont_2017-Beyond-the-Mine-Full-Report.pdf",
+    "title": "Beyond the Mine: 2017 Sustainability Report ([newmont.com](https://www.newmont.com/files/doc_downloads/newmont_archive/Newmont_2017-Beyond-the-Mine-Full-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.newmont.com/files/doc_downloads/newmont_archive/Newmont_2016-Beyond-the-Mine-Full-Report.pdf",
+    "title": "Beyond the Mine: Our 2016 Social and Environmental Performance ([newmont.com](https://www.newmont.com/files/doc_downloads/newmont_archive/Newmont_2016-Beyond-the-Mine-Full-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.newmont.com/files/doc_downloads/newmont_archive/Newmont_2015-Beyond-the-Mine-Full-Report.pdf",
+    "title": "Beyond the Mine: Our 2015 Social and Environmental Performance ([newmont.com](https://www.newmont.com/files/doc_downloads/newmont_archive/Newmont_2015-Beyond-the-Mine-Full-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 52326,
+  "output_tokens": 2055,
+  "web_search_calls": 8
+ },
+ "seconds": 45.8,
+ "error": "",
+ "at": "2026-11-19T06:12:20+00:00"
+}

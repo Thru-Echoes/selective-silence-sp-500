@@ -1,0 +1,60 @@
+{
+ "company_id": "WDAY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.workday.com/latest-global-impact-report/",
+   "https://www.workday.com/en-us/company/corporate-responsibility/overview.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://www.workday.com/content/dam/web/en-us/documents/other/workday-global-impact-report.pdf",
+    "title": "2026 Global Impact Report — FY26; newest available. ([workday.com](https://www.workday.com/content/dam/web/en-us/documents/other/workday-global-impact-report.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://s21.q4cdn.com/950027458/files/doc_downloads/workday-global-impact-report.pdf",
+    "title": "2025 Global Impact Report — FY25. ([s21.q4cdn.com](https://s21.q4cdn.com/950027458/files/doc_downloads/workday-global-impact-report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.sustainabilityreports.com/workday/2024/global-impact-report",
+    "title": "2024 Global Impact Report — FY24; third-party full-report download page. ([sustainabilityreports.com](https://www.sustainabilityreports.com/workday/2024/global-impact-report))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://filecache.investorroom.com/mr5ir_workday/254/workday-global-impact-report.pdf",
+    "title": "2023 Global Impact Report — FY22–FY23. ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_workday/254/workday-global-impact-report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.workday.com/content/dam/web/en-us/documents/other/workday-2021-global-impact-report.pdf?v2=",
+    "title": "2021 Global Impact Report — FY20–FY21. ([workday.com](https://www.workday.com/content/dam/web/en-us/documents/other/workday-2021-global-impact-report.pdf?v2=))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.sustainabilityreports.com/workday/2019/global-impact-report",
+    "title": "2019 Global Impact Report — FY18–FY19; third-party full-report download page. ([sustainabilityreports.com](https://www.sustainabilityreports.com/workday/2019/global-impact-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sustainabilityreports.com/workday/2017/global-impact-report",
+    "title": "2017 Global Impact Report — FY16–FY17; third-party full-report download page. ([sustainabilityreports.com](https://www.sustainabilityreports.com/workday/2017/global-impact-report))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sustainabilityreports.com/workday/2015/global-impact-report",
+    "title": "2015 Global Impact Report — FY14–FY15; third-party full-report download page. ([sustainabilityreports.com](https://www.sustainabilityreports.com/workday/2015/global-impact-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 74703,
+  "output_tokens": 2252,
+  "web_search_calls": 11
+ },
+ "seconds": 53.4,
+ "error": "",
+ "at": "2026-11-19T06:21:24+00:00"
+}

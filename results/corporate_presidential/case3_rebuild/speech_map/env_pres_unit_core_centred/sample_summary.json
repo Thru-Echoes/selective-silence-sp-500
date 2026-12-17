@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "name": "env_pres_unit_core",
+ "label_source": "env_pres_unit_core",
+ "per_group_and_subject": 750,
+ "min_words": 25,
+ "salt_position": 36,
+ "pool": {
+  "pres_speech|climate": 1017,
+  "pres_speech|environmental_other": 442,
+  "pres_written|climate": 199,
+  "pres_written|environmental_other": 516
+ },
+ "sample": {
+  "pres_speech|climate": 1017,
+  "pres_speech|environmental_other": 442,
+  "pres_written|climate": 199,
+  "pres_written|environmental_other": 516
+ },
+ "sample_by_term": {
+  "pres_speech|biden": 767,
+  "pres_speech|obama": 402,
+  "pres_speech|trump_1": 167,
+  "pres_speech|trump_2": 123,
+  "pres_written|biden": 323,
+  "pres_written|obama": 196,
+  "pres_written|trump_1": 74,
+  "pres_written|trump_2": 122
+ },
+ "documents": {
+  "pres_speech": 525,
+  "pres_written": 167
+ },
+ "companies": {
+  "pres_speech": 1,
+  "pres_written": 1
+ },
+ "table_built_at_utc": "2026-11-22T08:25:39+00:00",
+ "built_at_utc": "2026-11-23T22:18:18+00:00",
+ "code_commit": "7a1c729367f46b270d824429a4977750ed4b1bd2"
+}

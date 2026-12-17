@@ -1,0 +1,39 @@
+{
+ "company_id": "VRTX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.vrtx.com/responsibility/reports-position-statements-and-programs/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.vrtx.com/sites/en-au/files/2022_Vertex_Corporate_Responsibility_Report.pdf",
+    "title": "2022 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.vrtx.com/sites/default/files/2023_Vertex_Corporate_Responsibility_Report.pdf",
+    "title": "2023 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.vrtx.com/sites/default/files/2024_Vertex_Corporate_Responsibility_Report.pdf",
+    "title": "2024 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.vrtx.com/sites/default/files/2025_Vertex_Corporate_Responsibility_Report.pdf",
+    "title": "2025 Corporate Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 53580,
+  "output_tokens": 1988,
+  "web_search_calls": 10
+ },
+ "seconds": 49.3,
+ "error": "",
+ "at": "2026-11-19T10:14:43+00:00"
+}

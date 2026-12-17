@@ -1,0 +1,74 @@
+{
+ "company_id": "VTR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ventas-inc.com/corporate-sustainability-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.ventas-inc.com/csr2026",
+    "title": "2025–2026 Corporate Sustainability Report (newest available; data generally as of December 31, 2025) ([ventas-inc.com](https://www.ventas-inc.com/csr2026))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.ventasreit.com/sites/default/files/esg-reports/Ventas_CSR_2025.pdf",
+    "title": "2024–2025 Corporate Sustainability Report ([ventasreit.com](https://www.ventasreit.com/sites/default/files/esg-reports/Ventas_CSR_2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.ventasreit.com/sites/default/files/esg-reports/Ventas_CSR_2024.pdf",
+    "title": "2023–2024 Corporate Sustainability Report ([ventasreit.com](https://www.ventasreit.com/sites/default/files/esg-reports/Ventas_CSR_2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.ventasreit.com/sites/default/files/pdf/VentasCSR_2023.pdf",
+    "title": "2022–2023 Corporate Sustainability Report ([ventasreit.com](https://www.ventasreit.com/sites/default/files/pdf/VentasCSR_2023.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.ventasreit.com/sites/default/files/pdf/VentasCSR_2022_vD.pdf",
+    "title": "2021–2022 Corporate Sustainability Report ([ventasreit.com](https://www.ventasreit.com/sites/default/files/pdf/VentasCSR_2022_vD.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.ventas-inc.com/csr2021",
+    "title": "2020–2021 Corporate Sustainability Report ([ventas-inc.com](https://www.ventas-inc.com/corporate-sustainability-reports))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.ventas-inc.com/csr2020",
+    "title": "2019–2020 Corporate Sustainability Report ([ventas-inc.com](https://www.ventas-inc.com/corporate-sustainability-reports))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.ventas-inc.com/sites/default/files/pdf/VentasCSROct2019.pdf",
+    "title": "2018–2019 Corporate Sustainability Report ([ventas-inc.com](https://www.ventas-inc.com/corporate-sustainability-reports))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.ventas-inc.com/sites/default/files/pdf/VentasCSROct2018.pdf",
+    "title": "2017–2018 Corporate Sustainability Report (inaugural report) ([ir.ventasreit.com](https://ir.ventasreit.com/news/news-details/2018/Ventas-Inc-Launches-Inaugural-Corporate-Social-Responsibility-Report/default.aspx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.ventas-inc.com/sites/default/files/pdf/CDP_2017_Report.pdf",
+    "title": "CDP Climate Change 2017 disclosure (reports 2016 data) ([ventas-inc.com](https://www.ventas-inc.com/sites/default/files/pdf/CDP_2017_Report.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.ventas-inc.com/sites/default/files/pdf/CDP_2016_Report.pdf",
+    "title": "CDP Climate Change 2016 disclosure (reports 2015 data) ([ventas-inc.com](https://www.ventas-inc.com/sites/default/files/pdf/CDP_2016_Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 43575,
+  "output_tokens": 1966,
+  "web_search_calls": 8
+ },
+ "seconds": 39.4,
+ "error": "",
+ "at": "2026-11-19T06:27:11+00:00"
+}

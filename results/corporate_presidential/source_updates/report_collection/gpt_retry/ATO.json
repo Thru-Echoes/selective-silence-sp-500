@@ -1,0 +1,29 @@
+{
+ "company_id": "ATO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.atmosenergy.com/company/corporate-responsibility-reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://www.atmosenergy.com/reports/2020_Corporate_Responsibility_and_Sustainability_Report/index.html?page=1",
+    "title": "2020 Corporate Responsibility and Sustainability Report — historical online report link; current availability could not be verified. ([southerngas.org](https://southerngas.org/wp-content/uploads/2021/07/Environmental_-Social_-_-Governance-Award-Packet-SGA-Awards-2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.atmosenergy.com/sustainability/overview/",
+    "title": "2023 Corporate Responsibility and Sustainability Report — online report. ([atmosenergy.com](https://www.atmosenergy.com/sustainability/overview/))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54190,
+  "output_tokens": 1647,
+  "web_search_calls": 7
+ },
+ "seconds": 42.4,
+ "error": "",
+ "at": "2026-11-19T10:08:32+00:00"
+}

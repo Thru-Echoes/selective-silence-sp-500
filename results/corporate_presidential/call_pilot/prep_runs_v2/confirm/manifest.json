@@ -1,0 +1,18 @@
+{
+  "entries": [
+    {
+      "attempts": 1,
+      "file": "reap_data:call_pilot/prep_review_v2/runs/confirm/review.json",
+      "finish_reasons": [
+        "stop"
+      ],
+      "job": "confirm",
+      "model": "gpt-6.2-sol",
+      "sha256": "4fc117703ef86e250378b7ae60c3216649e28b0db700af7eda20ba12dd947959",
+      "status": "done",
+      "tokens": 155716
+    }
+  ],
+  "stage": "confirm",
+  "tokens_spent": 155716
+}

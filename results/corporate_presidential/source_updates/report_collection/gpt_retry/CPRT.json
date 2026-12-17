@@ -1,0 +1,24 @@
+{
+ "company_id": "CPRT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.copart.com/content/us/en/landing-page/community-environmental-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://www.copart.com/content/copart-esg-report-2023.pdf",
+    "title": "Moving Forward Responsibly & Sustainably: Environmental, Social & Governance Interim Report ([copart.com](https://www.copart.com/content/copart-esg-report-2023.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 25605,
+  "output_tokens": 694,
+  "web_search_calls": 3
+ },
+ "seconds": 20.6,
+ "error": "",
+ "at": "2026-11-19T17:01:38+00:00"
+}

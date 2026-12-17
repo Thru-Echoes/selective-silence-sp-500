@@ -1,0 +1,40 @@
+{
+ "company_id": "RCL",
+ "model": "gpt-6.2-sol",
+ "answer": {
+  "archive_pages": [
+   "https://www.royalcaribbeangroup.com/corporateresponsibility/reporting",
+   "https://careers.royalcaribbeangroup.com/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sustainabilityreports.com/royal-caribbean-cruises/2016/sustainability-report",
+    "title": "2016 Sustainability Report (third-party download page)"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sustainabilityreports.com/royal-caribbean-cruises/2017/sustainability-report",
+    "title": "2017 Sustainability Report (third-party download page)"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://companiesmarketcap.com/sustainability-reports/354.sar.en.2024.pdf",
+    "title": "2024 Seastainability Report (PDF mirror)"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://companiesmarketcap.com/sustainability-reports/354.sar.en.2025.pdf",
+    "title": "2025 Seastainability Report (PDF mirror)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 118310,
+  "output_tokens": 4068,
+  "web_search_calls": 17
+ },
+ "seconds": 101.9,
+ "error": "",
+ "at": "2026-11-19T05:33:48+00:00"
+}

@@ -1,0 +1,39 @@
+{
+ "company_id": "DHI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.drhorton.com/sustainability/sustainability-reporting"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://investor.drhorton.com/~/media/Files/D/D-R-Horton-IR/documents/d-r-horton-inc-fy2025-sustainability-report.pdf",
+    "title": "2025 Sustainability Report. ([investor.drhorton.com](https://investor.drhorton.com/~/media/Files/D/D-R-Horton-IR/documents/d-r-horton-inc-fy2025-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://investor.drhorton.com/~/media/Files/D/D-R-Horton-IR/documents/d-r-horton-inc-fy2024-sustainability-report.pdf",
+    "title": "2024 Sustainability Report. ([investor.drhorton.com](https://investor.drhorton.com/~/media/Files/D/D-R-Horton-IR/documents/d-r-horton-inc-fy2024-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://investor.drhorton.com/~/media/Files/D/D-R-Horton-IR/documents/fy23-dr-horton-inc-esg-report.pdf",
+    "title": "2023 ESG Report. ([investor.drhorton.com](https://investor.drhorton.com/~/media/Files/D/D-R-Horton-IR/documents/fy23-dr-horton-inc-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://investor.drhorton.com/~/media/Files/D/D-R-Horton-IR/documents/fy22-dr-horton-inc-esg-report-final.pdf",
+    "title": "2022 ESG Report. ([investor.drhorton.com](https://investor.drhorton.com/~/media/Files/D/D-R-Horton-IR/documents/fy22-dr-horton-inc-esg-report-final.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30023,
+  "output_tokens": 916,
+  "web_search_calls": 4
+ },
+ "seconds": 20.0,
+ "error": "",
+ "at": "2026-11-19T06:33:37+00:00"
+}

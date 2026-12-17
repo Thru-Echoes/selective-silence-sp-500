@@ -1,0 +1,34 @@
+{
+ "company_id": "DISCK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.wbd.com/impact/resources"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://static-wbd-cdn.wbd.com/s3_assets/docs/2026-04/wbd_2025_impact_disclosures_designed_tcfd_report.pdf",
+    "title": "2025 Task Force on Climate-related Financial Disclosures Report — climate-specific; listed by the company as its TCFD Index ([static-wbd-cdn.wbd.com](https://static-wbd-cdn.wbd.com/s3_assets/docs/2026-04/wbd_2025_impact_disclosures_designed_tcfd_report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://static-wbd-cdn.wbd.com/s3_assets/docs/2025-06/wbd_2024_impact_report.pdf",
+    "title": "2024 Impact Report ([static-wbd-cdn.wbd.com](https://static-wbd-cdn.wbd.com/s3_assets/docs/2025-06/wbd_2024_impact_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://static-wbd-cdn.wbd.com/s3_assets/wp-content/uploads/2024/04/FINAL-WBD-2023-Sustainability-Report.pdf",
+    "title": "2023 Sustainability Report ([static-wbd-cdn.wbd.com](https://static-wbd-cdn.wbd.com/s3_assets/wp-content/uploads/2024/04/FINAL-WBD-2023-Sustainability-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46609,
+  "output_tokens": 1187,
+  "web_search_calls": 5
+ },
+ "seconds": 31.6,
+ "error": "",
+ "at": "2026-11-19T06:44:55+00:00"
+}

@@ -1,0 +1,24 @@
+{
+ "company_id": "FANG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.diamondbackenergy.com/about/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://www.diamondbackenergy.com/static-files/faf5ab25-5ab5-4404-8c04-c7bd387ae418",
+    "title": "2025 Corporate Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 55397,
+  "output_tokens": 2084,
+  "web_search_calls": 9
+ },
+ "seconds": 47.6,
+ "error": "",
+ "at": "2026-11-19T10:20:24+00:00"
+}

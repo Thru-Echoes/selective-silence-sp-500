@@ -1,0 +1,24 @@
+{
+ "company_id": "SE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.sea.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://cdn.sea.com/webmain/static/resource/seagroup/Sustainability/Social%20Impact%20reports/Sea%20Sustainability%20Report%202020.pdf",
+    "title": "Sea Sustainability Report 2020"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30038,
+  "output_tokens": 514,
+  "web_search_calls": 3
+ },
+ "seconds": 13.9,
+ "error": "",
+ "at": "2026-11-19T10:28:21+00:00"
+}

@@ -1,0 +1,66 @@
+{
+  "call_events_chosen": 6222,
+  "calls_by_dataset": {
+    "fool_transcripts": 422,
+    "sp500_call_turns": 5856,
+    "sp500_transcripts": 4040
+  },
+  "chosen_by_dataset": {
+    "fool_transcripts": 262,
+    "sp500_call_turns": 5732,
+    "sp500_transcripts": 228
+  },
+  "companies": 100,
+  "failed_name_by_dataset": {
+    "sp500_call_turns": 110,
+    "sp500_transcripts": 50
+  },
+  "failed_turns_or_coverage_by_dataset": {
+    "fool_transcripts": 1,
+    "sp500_call_turns": 14,
+    "sp500_transcripts": 358
+  },
+  "passed_by_dataset": {
+    "fool_transcripts": 420,
+    "sp500_call_turns": 5732,
+    "sp500_transcripts": 3632
+  },
+  "qa_found_share_by_dataset": {
+    "fool_transcripts": 0.9218,
+    "sp500_call_turns": 0.9978,
+    "sp500_transcripts": 0.8814
+  },
+  "role_agreement": {
+    "fool_transcripts": {
+      "agree": 8655,
+      "calls_compared": 158,
+      "compared": 8726,
+      "ref_analyst": 3640,
+      "ref_analyst_agree": 3571,
+      "ref_management": 5086,
+      "ref_management_agree": 5084,
+      "share_agree": 0.9919,
+      "share_analyst_agree": 0.981,
+      "share_management_agree": 0.9996
+    },
+    "sp500_transcripts": {
+      "agree": 180759,
+      "calls_compared": 3768,
+      "compared": 190428,
+      "ref_analyst": 79108,
+      "ref_analyst_agree": 70607,
+      "ref_management": 111320,
+      "ref_management_agree": 110152,
+      "share_agree": 0.9492,
+      "share_analyst_agree": 0.8925,
+      "share_management_agree": 0.9895
+    }
+  },
+  "role_gate": {
+    "passed": {
+      "fool_transcripts": true,
+      "sp500_transcripts": true
+    },
+    "threshold": 0.9
+  }
+}

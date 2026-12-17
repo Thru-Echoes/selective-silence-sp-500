@@ -1,0 +1,59 @@
+{
+ "company_id": "MDLZ",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.mondelezinternational.com/snacking-made-right/reporting-and-disclosure/reporting-archive/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "http://www.mondelezinternational.com/~/media/MondelezCorporate/uploads/downloads/cfwbprogressreport.pdf",
+    "title": "Call for Well-being 2015 Progress Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.mondelezinternational.com/~/media/MondelezCorporate/uploads/downloads/MDLZ2016_progress_report.pdf",
+    "title": "2016 Impact for Growth Progress Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.mondelezinternational.com/assets/Snacking-Made-Right/Impact-Reporting/Measuring-Our-Progress/Additional-Resources-1/2018_Impact_Progress_Report.pdf",
+    "title": "2018 Impact Progress Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.mondelezinternational.com/-/media/Mondelez/Snacking-Made-Right/SMR-Report/2019_MDLZ_Snacking_Made_Right_Report.pdf",
+    "title": "Snacking Made Right 2019 Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.mondelezinternational.com/assets/Snacking-Made-Right/SMR-Report/2022/2022-MDLZ-Snacking-Made-Right-ESG-Report.pdf",
+    "title": "2022 Snacking Made Right Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.mondelezinternational.com/assets/Snacking-Made-Right/SMR-Report/2023/2023-MDLZ-Snacking-Made-Right-ESG-Report.pdf",
+    "title": "2023 Snacking Made Right Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.mondelezinternational.com/assets/Snacking-Made-Right/SMR-Report/2024/2024-MDLZ-Snacking-Made-Right-ESG-Report.pdf",
+    "title": "2024 Snacking Made Right Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.mondelezinternational.com/assets/Snacking-Made-Right/SMR-Report/2025/2025-MDLZ-Snacking-Made-Right-Report.pdf",
+    "title": "2025 Snacking Made Right Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57278,
+  "output_tokens": 2359,
+  "web_search_calls": 8
+ },
+ "seconds": 44.6,
+ "error": "",
+ "at": "2026-11-19T10:03:07+00:00"
+}

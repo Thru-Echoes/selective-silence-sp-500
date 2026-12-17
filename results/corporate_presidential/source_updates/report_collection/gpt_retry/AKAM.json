@@ -1,0 +1,30 @@
+{
+ "company_id": "AKAM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://akamaisustainability.com/governance/disclosures/",
+   "https://www.akamai.com/company/corporate-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.akamai.com/content/dam/sdl-content/us/en/multimedia/documents/sustainability/environmental-sustainability-at-akamai.pdf",
+    "title": "Sustainability at Akamai ([akamai.com](https://www.akamai.com/content/dam/sdl-content/us/en/multimedia/documents/sustainability/environmental-sustainability-at-akamai.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.akamai.com/site/en/documents/akamai/2023/akamai-2022-esg-impact-report.pdf",
+    "title": "Akamai 2022 ESG Impact Report ([akamai.com](https://www.akamai.com/site/en/documents/akamai/2023/akamai-2022-esg-impact-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 67182,
+  "output_tokens": 1895,
+  "web_search_calls": 9
+ },
+ "seconds": 55.1,
+ "error": "",
+ "at": "2026-11-19T16:42:00+00:00"
+}

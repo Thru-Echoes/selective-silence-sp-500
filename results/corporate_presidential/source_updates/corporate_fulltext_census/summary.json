@@ -1,0 +1,136 @@
+{
+  "status_counts": {
+    "ok": 1012
+  },
+  "all_ok": {
+    "reports": 1012,
+    "companies": 739,
+    "passages": 357042,
+    "kept": 83805,
+    "kept_two_ids": 45839
+  },
+  "in_pool": {
+    "reports": 333,
+    "companies": 166,
+    "passages": 155982,
+    "kept": 30602,
+    "kept_two_ids": 16664
+  },
+  "not_in_pool": {
+    "reports": 679,
+    "companies": 606,
+    "passages": 201060,
+    "kept": 53203,
+    "kept_two_ids": 29175
+  },
+  "by_side": {
+    "explore": {
+      "reports": 616,
+      "companies": 460,
+      "passages": 217117,
+      "kept": 49083,
+      "kept_two_ids": 26759
+    },
+    "reserve": {
+      "reports": 396,
+      "companies": 317,
+      "passages": 139925,
+      "kept": 34722,
+      "kept_two_ids": 19080
+    }
+  },
+  "by_year": {
+    "2012": {
+      "reports": 2,
+      "companies": 2,
+      "passages": 387,
+      "kept": 88,
+      "kept_two_ids": 46
+    },
+    "2014": {
+      "reports": 1,
+      "companies": 1,
+      "passages": 457,
+      "kept": 104,
+      "kept_two_ids": 57
+    },
+    "2015": {
+      "reports": 20,
+      "companies": 20,
+      "passages": 7871,
+      "kept": 1152,
+      "kept_two_ids": 522
+    },
+    "2016": {
+      "reports": 22,
+      "companies": 22,
+      "passages": 9315,
+      "kept": 1293,
+      "kept_two_ids": 616
+    },
+    "2017": {
+      "reports": 22,
+      "companies": 22,
+      "passages": 10892,
+      "kept": 1512,
+      "kept_two_ids": 755
+    },
+    "2018": {
+      "reports": 22,
+      "companies": 22,
+      "passages": 11357,
+      "kept": 1599,
+      "kept_two_ids": 831
+    },
+    "2019": {
+      "reports": 28,
+      "companies": 28,
+      "passages": 12350,
+      "kept": 1710,
+      "kept_two_ids": 878
+    },
+    "2020": {
+      "reports": 30,
+      "companies": 30,
+      "passages": 15606,
+      "kept": 2219,
+      "kept_two_ids": 1232
+    },
+    "2021": {
+      "reports": 30,
+      "companies": 30,
+      "passages": 17065,
+      "kept": 2397,
+      "kept_two_ids": 1241
+    },
+    "2022": {
+      "reports": 31,
+      "companies": 31,
+      "passages": 19268,
+      "kept": 2304,
+      "kept_two_ids": 1310
+    },
+    "2023": {
+      "reports": 35,
+      "companies": 35,
+      "passages": 22386,
+      "kept": 3165,
+      "kept_two_ids": 1833
+    },
+    "2024": {
+      "reports": 35,
+      "companies": 35,
+      "passages": 21934,
+      "kept": 4112,
+      "kept_two_ids": 2436
+    },
+    "2025": {
+      "reports": 734,
+      "companies": 729,
+      "passages": 208154,
+      "kept": 62150,
+      "kept_two_ids": 34082
+    }
+  },
+  "companies_with_two_or_more_years": 37
+}

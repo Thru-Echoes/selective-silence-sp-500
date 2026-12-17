@@ -1,0 +1,6 @@
+id,first_reader,environmental,energy,stance,concept_first,concept_sol
+sp500_call_turns|SLB|2016|4.0|t45|s50,terra,False/False,False/True,none/neutral,,Margin outlook for Cameron’s oilfield equipment business
+dcpd-DCPD-201600535|s5,claude,True/True,False/False,pro_environmental/neutral,marine monument protecting a unique ocean ecosystem,"Marine monument ecology, species formation, and endemism"
+dcpd-DCPD-202300678|s12,claude,True/True,False/False,pro_environmental/neutral,"monument protecting aquifers, springs and biodiverse habitat",Groundwater supporting Colorado Plateau habitats and communities
+sp500_call_turns|AEP|2018|4.0|t39|s52,claude,False/False,False/True,none/neutral,,Scope of Ohio renewable spending under a consumer protection plan
+rep-ce1f4abc2a|pg18|s36,claude,False/True,False/True,none/neutral,,Water and wastewater treatment equipment and utility metering products

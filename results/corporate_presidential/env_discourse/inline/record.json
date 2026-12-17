@@ -1,0 +1,45 @@
+{
+ "codebook": "env-discourse-v1.1",
+ "coder": "Claude (AI model), inline, blind to term, company and cluster while coding",
+ "passages": 2313,
+ "strata": {
+  "company_panel_census3": 425,
+  "company_panel_reports": 336,
+  "company_panel_census2": 307,
+  "company_panel_census": 248,
+  "company_panel_calls": 225,
+  "term_source": 96,
+  "trump2_biden_calls": 96,
+  "obama_trump1_calls": 96,
+  "trump1_trump2_calls": 67,
+  "obama_biden_calls": 65,
+  "reports_by_term": 64,
+  "passing_cluster_by_term": 64,
+  "reports_by_term_2": 64,
+  "reports_by_term_3": 64,
+  "prepared_by_term": 64,
+  "passing_cluster": 16,
+  "substantive_cluster": 16
+ },
+ "draw": {
+  "term_source": "6 per source and presidential term from the core map's placement pool, salt env-discourse-v1.1-inline",
+  "cheap_talk": "8 per stratum and source (reports, prepared remarks) placed in the all-units map's passing-mention two-level clusters 9, 10, 11, 16, 23, 27, or in its other clusters; salt env-discourse-v1.1-cheaptalk"
+ },
+ "words_shown": 100,
+ "notes": [
+  "two passages are filed under a management source but read as an analyst speaking (one answer, one prepared remarks); both are coded by their source label",
+  "batch 8 (65 call passages, Obama and Biden terms, 12 per source and term, fewer where the Obama question pool is short, salt env-discourse-v1.1-batch8) was coded after two blind re-code checks; in it analysts' questions keep the earlier convention of specificity none and agency none",
+  "Biden call census (stratum company_panel_census3, salt env-discourse-v1.1-panel-census3): every remaining uncoded out-of-sample Biden call passage",
+  "Obama and Trump I call census (stratum company_panel_census2, salt env-discourse-v1.1-panel-census2): every uncoded out-of-sample Obama and Trump I call passage",
+  "Trump II call census with matched Biden calls (stratum company_panel_census, salt env-discourse-v1.1-panel-census): every uncoded out-of-sample Trump II call passage, plus Biden call passages from the same companies, up to as many per company as it has Trump II passages in the draw",
+  "company panel of reports (salt env-discourse-v1.1-panel-reports): the 84 companies with report passages in all four terms, 1 uncoded report passage per company and term, coded in chunks",
+  "company panel of calls (salt env-discourse-v1.1-panel-calls): the 36 companies with out-of-sample call passages in all four terms, up to 2 uncoded call passages per company and term, coded in chunks",
+  "batch 10 (64 prepared-remarks passages, 16 per term, salt env-discourse-v1.1-batch10)",
+  "batch 9 (64 report passages, 16 per term, salt env-discourse-v1.1-batch9) is a third draw of reports by term",
+  "batch 2 (96 call passages, Biden and Trump II terms, 16 per source and term, salt env-discourse-v1.1-batch2) was coded after batch 1",
+  "some coded passages had been read earlier in cluster reading packs that showed their term; the count is in shares.json",
+  "time_frame future_target was applied to forward-looking plans and questions, not only stated targets (most carry no target year); read it as forward-looking and use target_year for stated targets",
+  "hedging (almost always none) and assured_or_audited (one passage) carry little information in this coding"
+ ],
+ "status": "EXPLORATORY; one coder, no reliability check, small cells"
+}

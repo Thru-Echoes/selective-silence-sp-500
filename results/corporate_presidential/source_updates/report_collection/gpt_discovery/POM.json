@@ -1,0 +1,74 @@
+{
+ "company_id": "POM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.exeloncorp.com/sustainability/interactive-sustainability-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.exeloncorp.com/sustainability/interactive-sustainability-report",
+    "title": "Exelon Sustainability Report 2025 — newest available; interactive report ([exeloncorp.com](https://www.exeloncorp.com/sustainability))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www-stg.exeloncorp.com/sustainability/interactive-csr/Documents/2024/Exelon%20Sustainability%20Report%202025.pdf",
+    "title": "Exelon Sustainability Report 2024 — PDF; despite the filename, the report covers 2024 ([www-stg.exeloncorp.com](https://www-stg.exeloncorp.com/sustainability/interactive-csr/Documents/2024/Exelon%20Sustainability%20Report%202025.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.exeloncorp.com/content/dam/exelon/sustainability/interactive-csr/Documents/2023/esr-year-2023.pdf",
+    "title": "Exelon Sustainability Report 2023 — PDF ([exeloncorp.com](https://www.exeloncorp.com/content/dam/exelon/sustainability/interactive-csr/Documents/2023/esr-year-2023.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.exeloncorp.com/sustainability/interactive-sustainability-report?page=72&year=2022",
+    "title": "Exelon Sustainability Report 2022 — interactive report ([exeloncorp.com](https://www.exeloncorp.com/sustainability/interactive-sustainability-report?page=72&year=2022&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.sustainabilityreports.com/exelon/2021/sustainability-report",
+    "title": "Exelon Sustainability Report 2021 — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/exelon/2021/sustainability-report))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://netzerotracker.ai/download/supporting_docs/general/Exelon_2020_sustainability_report.pdf",
+    "title": "Exelon Corporation Sustainability Report 2020 — third-party PDF ([netzerotracker.ai](https://netzerotracker.ai/corporates.html/Exelon/))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.sustainabilityreports.com/exelon/2019/sustainability-report",
+    "title": "Exelon Corporation Sustainability Report 2019 — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/exelon/2019/sustainability-report))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sustainabilityreports.com/exelon/2018/sustainability-report",
+    "title": "Exelon Corporation Sustainability Report 2018 — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/exelon/2018/sustainability-report))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.lacp.com/201718vision/pdf/13036.pdf",
+    "title": "Exelon Corporation Sustainability Report 2017 — third-party PDF ([lacp.com](https://www.lacp.com/201718vision/pdf/13036.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sustainabilityreports.com/exelon/2016/sustainability-report",
+    "title": "Exelon Corporation Sustainability Report 2016 — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/exelon/2016/sustainability-report))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://doczz.net/doc/1507324/exelon-corporation-sustainability-report-2015",
+    "title": "Exelon Corporation Sustainability Report 2015 — third-party transcription ([doczz.net](https://doczz.net/doc/1507324/exelon-corporation-sustainability-report-2015))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 77614,
+  "output_tokens": 3261,
+  "web_search_calls": 14
+ },
+ "seconds": 80.0,
+ "error": "",
+ "at": "2026-11-19T06:09:03+00:00"
+}

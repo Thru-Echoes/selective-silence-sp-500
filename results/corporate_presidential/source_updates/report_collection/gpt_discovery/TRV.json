@@ -1,0 +1,60 @@
+{
+ "company_id": "TRV",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://sustainability.travelers.com/resources/past-reports",
+   "https://sustainability.travelers.com/about"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://asset.trvstatic.com/download/assets/Travelers_SustainabilityReport2025.pdf/51a5627831b911f193f70634db0fb850",
+    "title": "Travelers Sustainability Report 2025 ([asset.trvstatic.com](https://asset.trvstatic.com/download/assets/Travelers_SustainabilityReport2025.pdf/51a5627831b911f193f70634db0fb850))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://asset.trvstatic.com/download/assets/Travelers_SustainabilityReport2024.pdf/dd9536f6147211f0b1567e3dc6af4176",
+    "title": "Travelers Sustainability Report 2024 ([sustainability.travelers.com](https://sustainability.travelers.com/resources/past-reports))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://asset.trvstatic.com/download/assets/Travelers_SustainabilityReport2023.pdf/771eec12b97011efae339a32c8c5b2ab",
+    "title": "Travelers Sustainability Report 2023 ([asset.trvstatic.com](https://asset.trvstatic.com/download/assets/travelers_sustainabilityreport2023.pdf/771eec12b97011efae339a32c8c5b2ab?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://asset.trvstatic.com/download/assets/Travelers_SustainabilityReport2022.pdf/70726d44b97011efa27baa19fbd8ff95",
+    "title": "Travelers Sustainability Report 2022 ([asset.trvstatic.com](https://asset.trvstatic.com/download/assets/Travelers_SustainabilityReport2022.pdf/70726d44b97011efa27baa19fbd8ff95))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://asset.trvstatic.com/download/assets/Travelers_SustainabilityReport2021.pdf/710cb26eb97011efa5e28e42e80f1a8f",
+    "title": "Travelers Sustainability Report 2021 ([asset.trvstatic.com](https://asset.trvstatic.com/download/assets/Travelers_SustainabilityReport2021.pdf/710cb26eb97011efa5e28e42e80f1a8f))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://asset.trvstatic.com/download/assets/Travelers_SustainabilityReport2020.pdf/7190de9ab97011ef9bf08e42e80f1a8f",
+    "title": "Travelers Sustainability Report 2020 ([asset.trvstatic.com](https://asset.trvstatic.com/download/assets/Travelers_SustainabilityReport2020.pdf/7190de9ab97011ef9bf08e42e80f1a8f))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://asset.trvstatic.com/download/assets/Travelers_SustainabilityReport2019.pdf/7314eedcb97011ef9833be9c826b7e85",
+    "title": "Travelers Sustainability Report 2019 ([asset.trvstatic.com](https://asset.trvstatic.com/download/assets/Travelers_SustainabilityReport2019.pdf/7314eedcb97011ef9833be9c826b7e85))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://asset.trvstatic.com/download/assets/Travelers_SustainabilityReport2018.pdf/76dd2b60b97011efb610aa19fbd8ff95",
+    "title": "Travelers Sustainability Report 2018 ([asset.trvstatic.com](https://asset.trvstatic.com/download/assets/Travelers_SustainabilityReport2018.pdf/76dd2b60b97011efb610aa19fbd8ff95))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29868,
+  "output_tokens": 1354,
+  "web_search_calls": 4
+ },
+ "seconds": 25.6,
+ "error": "",
+ "at": "2026-11-19T07:28:32+00:00"
+}

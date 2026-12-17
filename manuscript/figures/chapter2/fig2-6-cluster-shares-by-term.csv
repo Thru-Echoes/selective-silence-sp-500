@@ -1,0 +1,41 @@
+source,term,cluster,label,passages,passages_of_source_in_term,companies,companies_of_source_in_term,share,share_low,share_high,name
+calls,obama,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",41,164,25,59,0.25,0.1867449799196787,0.3082297480128529,Clean-energy investment and jobs
+calls,obama,1,"Unscripted talk on the environment, mostly Trump's",61,164,33,59,0.3719512195121951,0.2727118119975263,0.4834694171362756,Unscripted talk on the environment
+calls,obama,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",32,164,20,59,0.1951219512195122,0.1336420946782178,0.2562582236842105,Climate change as a global problem
+calls,obama,4,"Conservation and public lands: parks, forests, stewardship",5,164,4,59,0.0304878048780487,0.0060966371027346,0.062184261658031,Conservation and public lands
+calls,obama,5,Executive-order and regulatory language,10,164,10,59,0.0609756097560975,0.0292386989371238,0.0982682649483559,Executive-order and regulatory language
+calls,trump_1,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",73,352,33,86,0.2073863636363636,0.1551231196746028,0.2590712635930172,Clean-energy investment and jobs
+calls,trump_1,1,"Unscripted talk on the environment, mostly Trump's",99,352,39,86,0.28125,0.2066075713143162,0.3517729911110235,Unscripted talk on the environment
+calls,trump_1,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",116,352,49,86,0.3295454545454545,0.2592384519350811,0.4076251003978557,Climate change as a global problem
+calls,trump_1,4,"Conservation and public lands: parks, forests, stewardship",8,352,8,86,0.0227272727272727,0.008570211038961,0.0391595839551559,Conservation and public lands
+calls,trump_1,5,Executive-order and regulatory language,36,352,24,86,0.1022727272727272,0.0660247234873129,0.1443352188060699,Executive-order and regulatory language
+calls,biden,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",151,599,71,141,0.2520868113522537,0.2066112115472911,0.3027411975102192,Clean-energy investment and jobs
+calls,biden,1,"Unscripted talk on the environment, mostly Trump's",69,599,45,141,0.1151919866444073,0.0884804716655194,0.1416812996741278,Unscripted talk on the environment
+calls,biden,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",288,599,98,141,0.4808013355592654,0.4273682981505698,0.5375540955631398,Climate change as a global problem
+calls,biden,4,"Conservation and public lands: parks, forests, stewardship",27,599,21,141,0.0450751252086811,0.0266874673369335,0.0679971098510852,Conservation and public lands
+calls,biden,5,Executive-order and regulatory language,35,599,25,141,0.0584307178631051,0.0379907166660563,0.0808960146856697,Executive-order and regulatory language
+calls,trump_2,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",66,250,37,82,0.264,0.1969029469029469,0.3400051546391752,Clean-energy investment and jobs
+calls,trump_2,1,"Unscripted talk on the environment, mostly Trump's",59,250,34,82,0.236,0.1710484676882078,0.3041670627376425,Unscripted talk on the environment
+calls,trump_2,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",75,250,37,82,0.3,0.2199147767921018,0.3817551546804658,Climate change as a global problem
+calls,trump_2,4,"Conservation and public lands: parks, forests, stewardship",12,250,11,82,0.048,0.0222912243453644,0.0803221815834767,Conservation and public lands
+calls,trump_2,5,Executive-order and regulatory language,15,250,13,82,0.06,0.0326506881822496,0.0909090909090909,Executive-order and regulatory language
+reports,obama,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",252,1017,80,118,0.247787610619469,0.202670956522657,0.2944549114792042,Clean-energy investment and jobs
+reports,obama,1,"Unscripted talk on the environment, mostly Trump's",251,1017,83,118,0.2468043264503441,0.2167627788033774,0.2782369969728402,Unscripted talk on the environment
+reports,obama,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",201,1017,80,118,0.1976401179941003,0.1676003220866994,0.2286797257131002,Climate change as a global problem
+reports,obama,4,"Conservation and public lands: parks, forests, stewardship",68,1017,40,118,0.0668633235004916,0.0495239349691404,0.0843136686386882,Conservation and public lands
+reports,obama,5,Executive-order and regulatory language,125,1017,63,118,0.1229105211406096,0.099786068422817,0.149217566768867,Executive-order and regulatory language
+reports,trump_1,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",554,2294,178,270,0.2414995640802092,0.2105256933725041,0.2726850854598087,Clean-energy investment and jobs
+reports,trump_1,1,"Unscripted talk on the environment, mostly Trump's",403,2294,159,270,0.1756756756756756,0.1584913163257511,0.1930120363453201,Unscripted talk on the environment
+reports,trump_1,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",547,2294,196,270,0.2384481255448997,0.2145557738691902,0.2638703939515847,Climate change as a global problem
+reports,trump_1,4,"Conservation and public lands: parks, forests, stewardship",230,2294,119,270,0.1002615518744551,0.0841657776900847,0.1178090416052349,Conservation and public lands
+reports,trump_1,5,Executive-order and regulatory language,344,2294,153,270,0.1499564080209241,0.1340336859641493,0.1665265186575207,Executive-order and regulatory language
+reports,biden,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",849,3778,260,342,0.2247220751720487,0.2051931759318951,0.2460633578678387,Clean-energy investment and jobs
+reports,biden,1,"Unscripted talk on the environment, mostly Trump's",558,3778,212,342,0.1476971942826892,0.1348515289793218,0.1618524928487495,Unscripted talk on the environment
+reports,biden,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",1033,3778,282,342,0.2734250926416093,0.2545823152857931,0.2940868312773146,Climate change as a global problem
+reports,biden,4,"Conservation and public lands: parks, forests, stewardship",274,3778,135,342,0.0725251455796717,0.0609861870066788,0.0839652082870485,Conservation and public lands
+reports,biden,5,Executive-order and regulatory language,740,3778,257,342,0.1958708311275807,0.1795201268863363,0.2116594618448971,Executive-order and regulatory language
+reports,trump_2,0,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",553,2764,183,265,0.2000723589001447,0.175540815152692,0.2261278563382714,Clean-energy investment and jobs
+reports,trump_2,1,"Unscripted talk on the environment, mostly Trump's",392,2764,158,265,0.1418234442836468,0.1261640639512719,0.1584926876234513,Unscripted talk on the environment
+reports,trump_2,2,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",726,2764,211,265,0.2626628075253256,0.2403524587506888,0.2871995761917579,Climate change as a global problem
+reports,trump_2,4,"Conservation and public lands: parks, forests, stewardship",188,2764,100,265,0.0680173661360347,0.0563410430113711,0.0804921471531228,Conservation and public lands
+reports,trump_2,5,Executive-order and regulatory language,665,2764,201,265,0.2405933429811866,0.2191271500048509,0.2659550171348478,Executive-order and regulatory language

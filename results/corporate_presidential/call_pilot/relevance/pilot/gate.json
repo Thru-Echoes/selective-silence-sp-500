@@ -1,0 +1,8 @@
+{
+  "agreement_binary": 0.9067,
+  "agreement_gate": 0.9,
+  "failed_batches": 0,
+  "passed": true,
+  "projected_full_tokens": 6856949,
+  "token_gate": 15000000
+}

@@ -1,0 +1,18 @@
+{
+ "company_id": "CXO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.concho.com/sustainability"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 34046,
+  "output_tokens": 1008,
+  "web_search_calls": 5
+ },
+ "seconds": 26.8,
+ "error": "",
+ "at": "2026-11-19T06:27:50+00:00"
+}

@@ -1,0 +1,24 @@
+{
+ "company_id": "FE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.firstenergycorp.com/about/corporate-responsibility/reports-and-resources.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.fecorporateresponsibility.com/content/dam/fecorporateresponsibility/files/reports-resources/crreport/FECorporateResponsibilityReport2021.pdf",
+    "title": "2021 Corporate Responsibility Report: Energy to Light the Way ([fecorporateresponsibility.com](https://www.fecorporateresponsibility.com/content/dam/fecorporateresponsibility/files/reports-resources/crreport/FECorporateResponsibilityReport2021.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 73804,
+  "output_tokens": 1940,
+  "web_search_calls": 10
+ },
+ "seconds": 53.2,
+ "error": "",
+ "at": "2026-11-19T10:32:54+00:00"
+}

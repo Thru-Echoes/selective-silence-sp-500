@@ -1,0 +1,35 @@
+{
+ "company_id": "UHS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://uhs.com/about-universal-health-services/our-impact/",
+   "https://ir.uhs.com/financial-information/annual-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://uhs.com/wp-content/uploads/2022/04/UHS-Annual-Report-ESG.pdf",
+    "title": "2021 Environmental, Social and Governance Profile: Commitment to Our Communities ([uhs.com](https://uhs.com/wp-content/uploads/2022/04/UHS-Annual-Report-ESG.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.uhs.com/wp-content/uploads/2023/04/231562953-CORP-PR-1613827-2022-UHS-Overview-and-ESG-Profile-BKLT_FNL_WEB.pdf",
+    "title": "2022 Company Overview and ESG Profile: An Expanding Network of Care ([uhs.com](https://www.uhs.com/wp-content/uploads/2023/04/231562953-CORP-PR-1613827-2022-UHS-Overview-and-ESG-Profile-BKLT_FNL_WEB.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://uhs.com/wp-content/uploads/2024/04/242214159-PR-2269832-2023-Sustainability-Report-BKLT_FNL.pdf",
+    "title": "2023 UHS Sustainability Report ([uhs.com](https://uhs.com/wp-content/uploads/2024/04/242214159-PR-2269832-2023-Sustainability-Report-BKLT_FNL.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 58666,
+  "output_tokens": 1764,
+  "web_search_calls": 7
+ },
+ "seconds": 42.7,
+ "error": "",
+ "at": "2026-11-19T10:38:22+00:00"
+}

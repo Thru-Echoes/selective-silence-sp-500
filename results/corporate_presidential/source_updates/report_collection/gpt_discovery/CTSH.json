@@ -1,0 +1,50 @@
+{
+ "company_id": "CTSH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cognizant.com/us/en/about-cognizant/sustainability-corporate-citizenship",
+   "https://investors.cognizant.com/financials/annual-reports/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cognizant.q4cdn.com/123993165/files/doc_financials/2025/ar/cognizant-2025-sustainability-report.pdf",
+    "title": "2025 Sustainability and Corporate Citizenship Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.cognizant.com/en_us/about/documents/cognizant-2024-sustainability-report.pdf",
+    "title": "2024 Sustainability and Corporate Citizenship Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.cognizant.com/en_us/about/documents/cognizant-2023-sustainability-report.pdf",
+    "title": "2023 Sustainability and Corporate Citizenship Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.cognizant.com/en_us/about/documents/2022-esg-report.pdf",
+    "title": "2022 ESG Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.cognizant.com/en_us/about/documents/esg-report-2021.pdf",
+    "title": "2021 ESG Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.cognizant.com/en_us/about/documents/2020-cognizant-esg-report.pdf",
+    "title": "2020 ESG Report: Living Our Purpose"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 52960,
+  "output_tokens": 1786,
+  "web_search_calls": 7
+ },
+ "seconds": 40.2,
+ "error": "",
+ "at": "2026-11-19T06:18:56+00:00"
+}

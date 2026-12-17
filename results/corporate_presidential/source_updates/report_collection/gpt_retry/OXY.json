@@ -1,0 +1,19 @@
+{
+ "company_id": "OXY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.oxy.com/news/publications/",
+   "https://www.oxy.com/news/publications/publications-archive/"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 50619,
+  "output_tokens": 1368,
+  "web_search_calls": 6
+ },
+ "seconds": 36.7,
+ "error": "",
+ "at": "2026-11-19T10:16:12+00:00"
+}

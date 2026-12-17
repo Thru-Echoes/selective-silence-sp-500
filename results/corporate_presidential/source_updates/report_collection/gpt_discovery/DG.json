@@ -1,0 +1,54 @@
+{
+ "company_id": "DG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.dollargeneral.com/about-us/corporate-social-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.dollargeneral.com/content/dam/dg/assets/landing-pages/public-relations/corporate-social-responsibility/documents/Serving-Others-Report-FY25.pdf",
+    "title": "Serving Others: 2025 Corporate Social Responsibility & Sustainability Report (newest available) ([dollargeneral.com](https://www.dollargeneral.com/about-us/corporate-social-responsibility?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.dollargeneral.com/content/dam/dg/assets/landing-pages/public-relations/corporate-social-responsibility/ServingOthersReportFinalApril2025R.pdf",
+    "title": "Serving Others: 2024 Corporate Social Responsibility and Sustainability Report ([dollargeneral.com](https://www.dollargeneral.com/content/dam/dg/assets/landing-pages/public-relations/corporate-social-responsibility/ServingOthersReportFinalApril2025R.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.dollargeneral.com/content/dam/dg/assets/landing-pages/public-relations/corporate-social-responsibility/FY23_Serving_Others_ESG_Report.pdf",
+    "title": "2023 Serving Others Environmental, Social and Governance Report ([dollargeneral.com](https://www.dollargeneral.com/content/dam/dg/assets/landing-pages/public-relations/corporate-social-responsibility/FY23_Serving_Others_ESG_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.dollargeneral.com/content/dam/dg/assets/landing-pages/public-relations/corporate-social-responsibility/DG_ServingOthers_FY2022_Final.pdf",
+    "title": "2022 Serving Others Environmental, Social and Governance Report ([dollargeneral.com](https://www.dollargeneral.com/content/dam/dg/assets/landing-pages/public-relations/corporate-social-responsibility/DG_ServingOthers_FY2022_Final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://business-integrity.ethics.org/wp-content/uploads/2023/04/Serving-Others-FY2021.pdf",
+    "title": "2021 Serving Others Environmental, Social and Governance Report (third-party PDF) ([business-integrity.ethics.org](https://business-integrity.ethics.org/wp-content/uploads/2023/04/Serving-Others-FY2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.dollargeneral.com/content/dam/footer-images/Serving-Others-Report-2020.pdf",
+    "title": "2020 Serving Others Report ([dollargeneral.com](https://www.dollargeneral.com/content/dam/footer-images/Serving-Others-Report-2020.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.dollargeneral.com/content/dam/footer-images/DG-Serving-Others-Report.pdf",
+    "title": "Serving Others Report (fiscal 2019) ([dollargeneral.com](https://www.dollargeneral.com/content/dam/footer-images/DG-Serving-Others-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 58351,
+  "output_tokens": 1857,
+  "web_search_calls": 7
+ },
+ "seconds": 43.4,
+ "error": "",
+ "at": "2026-11-19T06:31:10+00:00"
+}

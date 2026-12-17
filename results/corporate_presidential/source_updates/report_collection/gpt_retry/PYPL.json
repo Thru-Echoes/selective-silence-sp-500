@@ -1,0 +1,24 @@
+{
+ "company_id": "PYPL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.pypl.com/how-we-work/reporting/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://s205.q4cdn.com/210152132/files/doc_downloads/global-impact/PayPal-2021-Global-Impact-Report.pdf",
+    "title": "2021 Global Impact Report ([s205.q4cdn.com](https://s205.q4cdn.com/210152132/files/doc_downloads/global-impact/PayPal-2021-Global-Impact-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29854,
+  "output_tokens": 746,
+  "web_search_calls": 3
+ },
+ "seconds": 21.7,
+ "error": "",
+ "at": "2026-11-19T10:27:08+00:00"
+}

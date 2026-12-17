@@ -1,0 +1,34 @@
+{
+ "company_id": "PRU",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.prudential.com/links/about/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://news.prudential.com/files/doc_news/2021/11/PRU_ESG21.pdf",
+    "title": "2021 ESG Report ([news.prudential.com](https://news.prudential.com/files/doc_news/2021/11/PRU_ESG21.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://prudential.scene7.com/is/content/prudential/2024-Sustainability-Report-v2",
+    "title": "2024 Sustainability Report ([prudential.scene7.com](https://prudential.scene7.com/is/content/prudential/2024-Sustainability-Report-v2?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://prudential.scene7.com/is/content/prudential/2025-Sustainability-Report",
+    "title": "2025 Sustainability Report ([prudential.scene7.com](https://prudential.scene7.com/is/content/prudential/2025-Sustainability-Report?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 71442,
+  "output_tokens": 2728,
+  "web_search_calls": 10
+ },
+ "seconds": 78.6,
+ "error": "",
+ "at": "2026-11-19T10:19:22+00:00"
+}

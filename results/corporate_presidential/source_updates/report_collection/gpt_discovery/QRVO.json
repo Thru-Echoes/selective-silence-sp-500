@@ -1,0 +1,49 @@
+{
+ "company_id": "QRVO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.qorvo.com/about/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://www.qorvo.com/qorvo-sustainability-report-fy26",
+    "title": "FY26 Sustainability Report — newest available ([qorvo.com](https://www.qorvo.com/about/sustainability))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.qorvo.com/-/media/files/qorvopublic/corporate/qorvo-sustainability-report-fy25.pdf",
+    "title": "FY25 Sustainability Report ([qorvo.com](https://www.qorvo.com/-/media/files/qorvopublic/corporate/qorvo-sustainability-report-fy25.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.qorvo.com/-/media/files/qorvopublic/corporate/qorvo-sustainability-report-fy-2024.pdf",
+    "title": "FY24 Sustainability Report ([qorvo.com](https://www.qorvo.com/-/media/files/qorvopublic/corporate/qorvo-sustainability-report-fy-2024.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/339.sar.en.2022-2023.pdf",
+    "title": "FY23 Sustainability Report ([companiesmarketcap.com](https://www.companiesmarketcap.com/aud/qorvo/sustainability-reports/))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/339.sar.en.2021-2022.pdf",
+    "title": "FY22 Sustainability Report ([companiesmarketcap.com](https://www.companiesmarketcap.com/sustainability-reports/339.sar.en.2021-2022.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.qorvo.com/resources/d/qorvo-corporate-social-responsibility-report",
+    "title": "FY21 Sustainability Report ([qorvo.com](https://www.qorvo.com/resources/d/qorvo-corporate-social-responsibility-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 67674,
+  "output_tokens": 2071,
+  "web_search_calls": 10
+ },
+ "seconds": 45.5,
+ "error": "",
+ "at": "2026-11-19T07:32:52+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "record_format": "source-census-record/1.0",
+  "status": "EXPLORATORY",
+  "script": "scripts/audit_case_study_data.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "db8572579fbc1a42ae62ae9b57211a9d00691381",
+    "scripts_dirty": false
+  },
+  "created_at": "2026-11-19T00:45:09+00:00",
+  "inputs": {
+    "manifest_db_sha256": "e3eb0d41e54ecb2b35c469a53a210b998180c38881e6485dbe73c4416e0e0b36",
+    "census_reports_sha256": "63d4e4af2e3b78e8e1d375ef28aa31577fbf3d989333ea518572e7eb3333f231",
+    "pool_sha256": "3e64e77bdf91a33ece305b92f902368996a09aee1873f68b458add4d6c6944ff",
+    "official_documents_sha256": "e54bf02227e93f378a556908debc9f079bfd79d966c2efa6545733a6a6ceb3a0"
+  },
+  "rules": {
+    "report_kind": "file-name heuristic, see get_report_kind",
+    "words": "whitespace tokens",
+    "tree_end": "2025-09-24"
+  },
+  "outputs": {
+    "corporate_by_year.csv": "82616e36eb95878a11be7db05b854e9d04b2824c8ea5207ec2bce2950147f427",
+    "multi_year_companies.csv": "11574a36e13f5c08b953850714c7b680d40f904366899fce7b23109c5ab2df28",
+    "presidential_by_year.csv": "2d81e1e31d8b6d9f5691c4a9034dc9da813ad69155e3dd6dfc06855cdbae7e78",
+    "report_types.csv": "427d8e9730d474aa350f2ab23f726a6ab6f26ca016e77820618bc3e25b1e1a96",
+    "summary.json": "dd90299520f2220b313f025d93b0322dcf3d3446dba4bea6dec8bdd0a874b8f1"
+  },
+  "environment": {
+    "python": "3.12.13",
+    "platform": "macOS-26.5.1-arm64-arm-64bit"
+  }
+}

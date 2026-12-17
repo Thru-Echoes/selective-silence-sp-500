@@ -1,0 +1,74 @@
+{
+ "company_id": "AWK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.amwater.com/sustainability/data-disclosures/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2026/2025-Sustainability-Report.pdf",
+    "title": "2025 Sustainability Report — newest available ([ir.amwater.com](https://ir.amwater.com/sustainability/data-disclosures/default.aspx))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2025/2024-Sustainability-Report.pdf",
+    "title": "2024 Sustainability Report ([s26.q4cdn.com](https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2025/2024-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2024/2023-Sustainability-Report.pdf",
+    "title": "2023 Sustainability Report ([s26.q4cdn.com](https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2024/2023-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2023/2021-2022-Sustainability-Report.pdf",
+    "title": "2021–2022 Sustainability Report ([s26.q4cdn.com](https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2023/2021-2022-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2023/2021-2022-Sustainability-Report.pdf",
+    "title": "2021–2022 Sustainability Report ([s26.q4cdn.com](https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2023/2021-2022-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2021/2019-2020-Sustainability-Report-%281%29.pdf",
+    "title": "2019–2020 Sustainability Report ([s26.q4cdn.com](https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2021/2019-2020-Sustainability-Report-(1).pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2021/2019-2020-Sustainability-Report-%281%29.pdf",
+    "title": "2019–2020 Sustainability Report ([s26.q4cdn.com](https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2021/2019-2020-Sustainability-Report-(1).pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/American_Water_2017-2018_Sustainability_Report.pdf",
+    "title": "2017–2018 Sustainability Report ([s26.q4cdn.com](https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/American_Water_2017-2018_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/American_Water_2017-2018_Sustainability_Report.pdf",
+    "title": "2017–2018 Sustainability Report ([s26.q4cdn.com](https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/American_Water_2017-2018_Sustainability_Report.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2015-16-CR-Report.pdf",
+    "title": "2015–2016 Corporate Responsibility Report ([s26.q4cdn.com](https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2015-16-CR-Report.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2015-16-CR-Report.pdf",
+    "title": "2015–2016 Corporate Responsibility Report ([s26.q4cdn.com](https://s26.q4cdn.com/750150140/files/doc_downloads/esg_docs/2015-16-CR-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 23584,
+  "output_tokens": 1783,
+  "web_search_calls": 4
+ },
+ "seconds": 32.6,
+ "error": "",
+ "at": "2026-11-19T06:31:25+00:00"
+}

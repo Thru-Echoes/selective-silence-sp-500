@@ -1,0 +1,29 @@
+{
+ "company_id": "COTY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.coty.com/sustainability/esg-reporting-hub"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://www.coty.com/sites/default/files/coty_sustainability_report_fy20.pdf",
+    "title": "Beauty That Lasts: Sustainability Report 2020 ([coty.com](https://www.coty.com/sites/default/files/coty_sustainability_report_fy20.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://assets.contentstack.io/v3/assets/blted39bd312054daca/bltc780e8345e65c4dd/62a9bbc6e75cbf5ab6769eb2/coty_sustainability_report_2021.pdf",
+    "title": "Beauty That Lasts: Sustainability Report 2021 ([assets.contentstack.io](https://assets.contentstack.io/v3/assets/blted39bd312054daca/bltc780e8345e65c4dd/62a9bbc6e75cbf5ab6769eb2/coty_sustainability_report_2021.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42317,
+  "output_tokens": 1017,
+  "web_search_calls": 5
+ },
+ "seconds": 25.5,
+ "error": "",
+ "at": "2026-11-19T10:22:34+00:00"
+}

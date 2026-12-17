@@ -1,0 +1,1 @@
+seed_set,metric,direction,reference,comparator,n,ref_mean,ref_ci_lower,ref_ci_upper,mean_diff,median_diff,wilcoxon_W,wilcoxon_p_raw,wilcoxon_p_holm,wilcoxon_p_bh,cohens_d,cliffs_delta

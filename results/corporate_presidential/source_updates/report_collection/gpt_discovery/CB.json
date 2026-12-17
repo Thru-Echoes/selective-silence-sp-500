@@ -1,0 +1,55 @@
+{
+ "company_id": "CB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.chubb.com/citizenship/reports.html",
+   "https://investors.chubb.com/financials/annual-reports/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/chubb-2025-sustainability-report.pdf",
+    "title": "Chubb 2025 Sustainability Report ([chubb.com](https://www.chubb.com/content/dam/annual-corporate-governance/2026/a-chubb-limited/chubb-2025-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.chubb.com/content/dam/annual-corporate-governance/2025/a--chubb-limited/chubb-2024-sustainability-report.pdf",
+    "title": "Chubb 2024 Sustainability Report ([chubb.com](https://www.chubb.com/content/dam/annual-corporate-governance/2025/a--chubb-limited/chubb-2024-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.chubb.com/content/dam/annual-corporate-governance/2024/a--chubb-limited/14_chubb_2023_sustainability_report.pdf",
+    "title": "Chubb 2023 Sustainability Report ([chubb.com](https://www.chubb.com/content/dam/annual-corporate-governance/2024/a--chubb-limited/14_chubb_2023_sustainability_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.chubb.com/content/dam/chubb-sites/chubb/about-chubb/citizenship/environment/pdf/chubb_2022_climate-related_financial_disclosure_report.pdf",
+    "title": "Chubb 2022 Climate-Related Financial Disclosure ([chubb.com](https://www.chubb.com/content/dam/chubb-sites/chubb/about-chubb/citizenship/environment/pdf/chubb_2022_climate-related_financial_disclosure_report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.chubb.com/content/dam/annual-corporate-governance/2022/Chubb%202021%20Climate%E2%80%93Related%20Financial%20Disclosure%20and%20Environmental%20Report.pdf",
+    "title": "Chubb 2021 Climate-Related Financial Disclosure and Environmental Report ([chubb.com](https://www.chubb.com/content/dam/annual-corporate-governance/2022/Chubb%202021%20Climate%E2%80%93Related%20Financial%20Disclosure%20and%20Environmental%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/au-en/about-chubb/chubb-corporate-social-responsibility/documents/pdf/chubb-environmental-report.pdf",
+    "title": "Chubb 2019 Environmental Report ([chubb.com](https://www.chubb.com/content/dam/chubb-sites/chubb-com/au-en/about-chubb/chubb-corporate-social-responsibility/documents/pdf/chubb-environmental-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://cloudfront.bernews.com/wp-content/uploads/2019/01/chubb-environmental-report.pdf",
+    "title": "Chubb 2017 Environmental Report ([cloudfront.bernews.com](https://cloudfront.bernews.com/wp-content/uploads/2019/01/chubb-environmental-report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59631,
+  "output_tokens": 1984,
+  "web_search_calls": 10
+ },
+ "seconds": 42.8,
+ "error": "",
+ "at": "2026-11-19T06:41:53+00:00"
+}

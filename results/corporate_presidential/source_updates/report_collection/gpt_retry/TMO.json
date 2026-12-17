@@ -1,0 +1,29 @@
+{
+ "company_id": "TMO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.thermofisher.com/csr/csr-report/csr-reporting-hub"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/Thermo-Fisher-Scientific-2025-CDP-Disclosure.pdf",
+    "title": "2025 CDP Corporate Questionnaire — reporting year 2024"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/Thermo-Fisher-Scientific-2026-CDP-Disclosure.pdf",
+    "title": "2026 Climate Change and Water Security CDP Report — reporting year 2025"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 45485,
+  "output_tokens": 1129,
+  "web_search_calls": 6
+ },
+ "seconds": 32.4,
+ "error": "",
+ "at": "2026-11-19T16:43:40+00:00"
+}

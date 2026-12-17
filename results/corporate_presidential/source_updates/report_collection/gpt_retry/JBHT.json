@@ -1,0 +1,19 @@
+{
+ "company_id": "JBHT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.jbhunt.com/governance/sustainability-reports",
+   "https://www.jbhunt.com/our-company/esg/data-tables-and-resources"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 43955,
+  "output_tokens": 1186,
+  "web_search_calls": 7
+ },
+ "seconds": 38.1,
+ "error": "",
+ "at": "2026-11-19T16:49:52+00:00"
+}

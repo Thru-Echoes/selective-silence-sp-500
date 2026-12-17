@@ -1,0 +1,27 @@
+{
+ "company_id": "CTRA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://coterra.com/wp-content/uploads/2021/09/Cabot-2020-SASB-Report.pdf",
+    "title": "Cabot Oil and Gas Corporation 2020 SASB Report (full-year 2019 data). ([coterra.com](https://coterra.com/wp-content/uploads/2021/09/Cabot-2020-SASB-Report.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.coterra.com/wp-content/uploads/2025/08/Coterra-2025-Sustainability-Report.pdf",
+    "title": "Coterra 2025 Sustainability Report (primarily 2024 performance data). ([financialfilings.com](https://financialfilings.com/filings/coterra-energy-inc/environmental-social-information/2025/74200031/?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59603,
+  "output_tokens": 1707,
+  "web_search_calls": 8
+ },
+ "seconds": 44.6,
+ "error": "",
+ "at": "2026-11-19T10:30:38+00:00"
+}

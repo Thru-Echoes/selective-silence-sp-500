@@ -1,0 +1,44 @@
+{
+ "company_id": "ADBE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.adobe.com/corporate-responsibility/corporate-responsibility-reports.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.adobe.com/content/dam/acom/en/corporate-responsibility/pdfs/adobe-cr-report-2015.pdf",
+    "title": "Adobe Corporate Responsibility Report 2015 ([adobe.com](https://www.adobe.com/content/dam/acom/en/corporate-responsibility/pdfs/adobe-cr-report-2015.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.adobe.com/content/dam/cc/en/corporate-responsibility/pdfs/Adobe-SSI-Report-2017.pdf",
+    "title": "2017 Sustainability & Social Impact Report ([adobe.com](https://www.adobe.com/content/dam/cc/en/corporate-responsibility/pdfs/Adobe-SSI-Report-2017.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.adobe.com/content/dam/cc/en/corporate-responsibility/pdfs/Adobe-CSR-Report-FY2019.pdf",
+    "title": "2019 Adobe Corporate Social Responsibility Report ([adobe.com](https://www.adobe.com/content/dam/cc/en/corporate-responsibility/pdfs/Adobe-CSR-Report-FY2019.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.adobe.com/cc-shared/assets/pdf/corporate-responsibility/adbe-2025-cdp-response.pdf",
+    "title": "2025 CDP Corporate Questionnaire ([adobe.com](https://www.adobe.com/cc-shared/assets/pdf/corporate-responsibility/adbe-2025-cdp-response.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.adobe.com/cc-shared/assets/pdf/corporate-responsibility/adobe-2026-cdp-final.pdf",
+    "title": "CDP Corporate Questionnaire 2026 ([adobe.com](https://www.adobe.com/cc-shared/assets/pdf/corporate-responsibility/adobe-2026-cdp-final.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 41873,
+  "output_tokens": 1705,
+  "web_search_calls": 5
+ },
+ "seconds": 42.6,
+ "error": "",
+ "at": "2026-11-19T17:00:10+00:00"
+}

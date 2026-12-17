@@ -1,0 +1,39 @@
+{
+ "company_id": "CVS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cvshealth.com/impact/reporting-and-governance.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://s2.q4cdn.com/447711729/files/doc_downloads/company_documents/2017-csr-full-report.pdf",
+    "title": "2017 Corporate Social Responsibility Report ([s2.q4cdn.com](https://s2.q4cdn.com/447711729/files/doc_downloads/company_documents/2017-csr-full-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://s2.q4cdn.com/447711729/files/doc_downloads/2020/05/2019_CSR_Report.pdf",
+    "title": "2019 Corporate Social Responsibility Report ([s2.q4cdn.com](https://s2.q4cdn.com/447711729/files/doc_downloads/2020/05/2019_CSR_Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://cvshealth.com/sites/default/files/2020-csr-report.pdf",
+    "title": "2020 Corporate Social Responsibility Report — original company PDF link; current accessibility could not be verified ([document.rspo.org](https://document.rspo.org/2020/CVS_Health_Corporation_ACOP2020.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.cvshealth.com/impact",
+    "title": "2025 Impact Report — online report ([investors.cvshealth.com](https://investors.cvshealth.com/overview/default.aspx))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51124,
+  "output_tokens": 1891,
+  "web_search_calls": 6
+ },
+ "seconds": 45.5,
+ "error": "",
+ "at": "2026-11-19T16:42:41+00:00"
+}

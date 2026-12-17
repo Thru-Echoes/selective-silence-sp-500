@@ -1,0 +1,49 @@
+{
+ "company_id": "MCO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.moodys.com/web/en/us/about-us/sustainability/sustainability-related-disclosures.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://www.moodys.com/web/en/us/hosted-assets/sustainability/2024-Moodys-Climate-related-Risks-Opportunities-Assessment.pdf",
+    "title": "Moody’s Climate-related Risks and Opportunities Assessment — newest qualifying full report found ([moodys.com](https://www.moodys.com/web/en/us/hosted-assets/sustainability/2024-Moodys-Climate-related-Risks-Opportunities-Assessment.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/29895/2024/SR/29895_sr_2024-07-24_ecd480f8-8b85-4dd1-be20-df74f51d8902.pdf",
+    "title": "Moody’s Climate-related Risks and Opportunities Assessment — third-party copy ([financialfilings.com](https://financialfilings.com/filings/moodys-corp-de/environmental-social-information/2024/75596934/))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.moodys.com/sites/products/ProductAttachments/Sustainability/2022-stakeholder-sustainability.pdf",
+    "title": "2022 Stakeholder Sustainability Report — company link found, but inaccessible in this search ([ir.moodys.com](https://ir.moodys.com/press-releases/news-details/2023/Moodys-Highlights-its-Sustainability-Performance-in-New-Reports/default.aspx))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.moodys.com/sites/products/ProductAttachments/Sustainability/2021-stakeholder-sustainability.pdf",
+    "title": "2021 Stakeholder Sustainability Report — company link found, but returned 403 in this search ([ir.moodys.com](https://ir.moodys.com/press-releases/news-details/2022/Moodys-Spotlights-Its-Sustainability-Commitments-in-New-Reports/default.aspx))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s203.q4cdn.com/694693571/files/doc_downloads/esg/TCFD-Report-2020.pdf",
+    "title": "2020 Task Force on Climate-related Financial Disclosures Report ([s203.q4cdn.com](https://s203.q4cdn.com/694693571/files/doc_downloads/esg/TCFD-Report-2020.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://assets.website-files.com/5a54fd01e519160001e4bbb9/5cc707970871f7c2df2d950b_Moody%27s%202018%20CSR%20Report.pdf",
+    "title": "2018 Corporate Social Responsibility Report — third-party copy ([assets.website-files.com](https://assets.website-files.com/5a54fd01e519160001e4bbb9/5cc707970871f7c2df2d950b_Moody%27s%202018%20CSR%20Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 83243,
+  "output_tokens": 2465,
+  "web_search_calls": 11
+ },
+ "seconds": 66.7,
+ "error": "",
+ "at": "2026-11-19T06:45:04+00:00"
+}

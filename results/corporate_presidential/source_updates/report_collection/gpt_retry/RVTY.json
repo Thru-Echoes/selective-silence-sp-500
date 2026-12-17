@@ -1,0 +1,29 @@
+{
+ "company_id": "RVTY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.revvity.com/resource-center"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://s202.q4cdn.com/560601150/files/doc_financials/2020/ar/perkinelmer-2020-corporate-social-responsibility-report.pdf",
+    "title": "PerkinElmer 2020 Corporate Social Responsibility Report — includes 2019 environmental and community data ([device.report](https://device.report/m/48f2595af6de8f4654618a32e01ba73dac72202c9be0e6f010f3c3490d85ea59?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://resources.revvity.com/pdfs/2025-impact-report.pdf",
+    "title": "Revvity 2025 Impact Report — reflects calendar-year 2024 data ([s202.q4cdn.com](https://s202.q4cdn.com/561573250/files/doc_downloads/2025/10/2025-Impact-Report_vFinal.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 59956,
+  "output_tokens": 2234,
+  "web_search_calls": 8
+ },
+ "seconds": 51.8,
+ "error": "",
+ "at": "2026-11-19T10:13:54+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "company_id": "BX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2023/11/2022_TCFD_Report_Blackstone.pdf",
+    "title": "2022 Climate-related Financial Disclosures Report ([blackstone.com](https://www.blackstone.com/wp-content/uploads/sites/2/2023/11/2022_TCFD_Report_Blackstone.pdf?v=1718227059&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2024/06/2023-BX-TCFD-Report.pdf",
+    "title": "2023 Climate-related Financial Disclosures ([blackstone.com](https://www.blackstone.com/wp-content/uploads/sites/2/2024/06/2023-BX-TCFD-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s23.q4cdn.com/714267708/files/doc_downloads/2025/Blackstone-2024-Sustainability-Report.pdf",
+    "title": "2024 Sustainability Report ([s23.q4cdn.com](https://s23.q4cdn.com/714267708/files/doc_downloads/2025/Blackstone-2024-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.blackstone.com/blackstone-2025-sustainability-report/",
+    "title": "2025 Sustainability Report ([blackstone.com](https://www.blackstone.com/blackstone-2025-sustainability-report/))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 61134,
+  "output_tokens": 1667,
+  "web_search_calls": 8
+ },
+ "seconds": 48.7,
+ "error": "",
+ "at": "2026-11-19T16:43:56+00:00"
+}

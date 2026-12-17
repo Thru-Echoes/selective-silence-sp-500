@@ -1,0 +1,49 @@
+{
+ "company_id": "NOW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.servicenow.com/company/global-impact.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.servicenow.com/standard/other-documents/servicenow-corporate-sustainability-report-2026.html",
+    "title": "Corporate Sustainability Report 2025 (listed by ServiceNow under 2026 reports; HTML) ([servicenow.com](https://www.servicenow.com/standard/other-documents/servicenow-corporate-sustainability-report-2026.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.servicenow.com/standard/other-documents/servicenow-global-impact-report-2025.html",
+    "title": "Global Impact Report 2025 (HTML) ([servicenow.com](https://www.servicenow.com/standard/other-documents/servicenow-global-impact-report-2025.html))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/other-document/servicenow-global-impact-report-2024.pdf",
+    "title": "Global Impact Report 2024 (PDF) ([servicenow.com](https://www.servicenow.com/es/standard/other-documents/servicenow-global-impact-report-2024.html))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.servicenow.com/standard/other-documents/servicenow-global-impact-report-2023.html",
+    "title": "Global Impact Report 2023 (HTML) ([servicenow.com](https://www.servicenow.com/standard/other-documents/servicenow-global-impact-report-2023.html))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/public-document/servicenow-global-impact-report-2022.pdf",
+    "title": "Global Impact Report 2022 (PDF) ([servicenow.com](https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/public-document/servicenow-global-impact-report-2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/other-document/servicenow-global-impact-report-2021.pdf",
+    "title": "Global Impact Report 2021 (PDF). ServiceNow describes this as its first comprehensive ESG report; no qualifying reports were located for 2015–2019. ([servicenow.com](https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/other-document/servicenow-global-impact-report-2021.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 58657,
+  "output_tokens": 2230,
+  "web_search_calls": 9
+ },
+ "seconds": 46.9,
+ "error": "",
+ "at": "2026-11-19T06:33:25+00:00"
+}

@@ -1,0 +1,70 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "P1",
+  "run_id": "corporate_presidential/call_pilot/p1_inspection",
+  "citability": "exploratory",
+  "script": "scripts/write_p1_inspection.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "b1e90b125303039f0cc37a1322a40e83077fca59",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "p1_call_checks",
+      "path": "results/corporate_presidential/call_pilot/p1_parse/call_checks.csv.gz",
+      "sha256": "557e121480f73817bb50a92952cdf58fac8f4e8160cebfc4d0e0edb541247402",
+      "n_rows": null
+    }
+  ],
+  "outputs": [
+    {
+      "role": "inspection",
+      "path": "results/corporate_presidential/call_pilot/p1_inspection/inspection.csv",
+      "sha256": "70060481c476b8b53996d8a3159d98daf416ba0d92ef6459f22bdefba4c600d6",
+      "n_rows": 30
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/p1_inspection/README.md",
+      "sha256": "adb920ab5d8178d19c2ebb566503d18afa479ac7f68d8e7d9d0be255c0de8ddb",
+      "n_rows": null
+    }
+  ],
+  "config": {
+    "salt": "p1-inspect-v0",
+    "per_dataset": 10
+  },
+  "seeds": [],
+  "models": [
+    {
+      "provider": "anthropic-inline",
+      "requested_model": "claude-opus-5-5",
+      "reported_models": [
+        "claude-opus-5-5"
+      ],
+      "settings": {
+        "task": "read parse summaries and judge roles and sections"
+      },
+      "n_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "reasoning_tokens": 0
+    }
+  ],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T06:09:04.995644Z",
+  "finished_at": "2026-11-20T06:09:05.092261Z"
+}

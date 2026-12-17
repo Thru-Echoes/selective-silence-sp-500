@@ -1,0 +1,34 @@
+{
+ "company_id": "AXP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.americanexpress.com/governance-and-corporate-responsibility/reporting-and-resources/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://www.americanexpress.com/content/dam/amex/en-us/newsroom/pdfs/American-Express-2019-2020-ESG-Report.pdf",
+    "title": "2019–2020 Environmental, Social and Governance Report ([americanexpress.com](https://www.americanexpress.com/content/dam/amex/en-us/newsroom/pdfs/American-Express-2019-2020-ESG-Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.americanexpress.com/content/dam/amex/en-us/newsroom/pdfs/AXP_2022-2023_ESG_Report.pdf",
+    "title": "2022–2023 Environmental, Social, and Governance Report ([americanexpress.com](https://www.americanexpress.com/content/dam/amex/en-us/newsroom/pdfs/AXP_2022-2023_ESG_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.americanexpress.com/content/dam/amex/en-us/newsroom/pdfs/AXP_2023_2024_ESG_Report.pdf",
+    "title": "2023–2024 Environmental, Social, and Governance Report ([americanexpress.com](https://www.americanexpress.com/content/dam/amex/en-us/newsroom/pdfs/AXP_2023_2024_ESG_Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 80747,
+  "output_tokens": 2707,
+  "web_search_calls": 11
+ },
+ "seconds": 62.3,
+ "error": "",
+ "at": "2026-11-19T10:05:58+00:00"
+}

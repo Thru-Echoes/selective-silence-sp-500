@@ -1,0 +1,32 @@
+[
+ {
+  "missing": [
+   "Conservation finance through sovereign debt relief (p007).",
+   "Environmental antimicrobial resistance and agricultural pharmaceutical residues (p012).",
+   "Energy policy instruments such as pipeline sanctions and nuclear safety oversight (p016, p020)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Specify when an unnamed wildfire is sufficiently clear from the passage or context (p003, p008).",
+   "Clarify whether a broad quotation inherits the specific subjects of the report it summarizes (p006).",
+   "Distinguish substantive statutory authority from a legal citation incidental to conservation (p011).",
+   "Clarify when implementing sanctions by statutory cross-reference counts as acting on an energy item (p016, p018).",
+   "Clarify the environmental framing threshold for bioenergy research, renewable-sector demand, low-power electronics, and heat pumps (p017, p027, p029, p040).",
+   "Distinguish a procedural speaker handoff from a substantive follow-up that inherits its subject (p033)."
+  ]
+ },
+ {
+  "missing": [
+   "Distinguish disaster preparedness and loss mitigation from statements about disaster events (p015).",
+   "Critical-material sourcing and supply risk without a stated environmental impact (p020)."
+  ],
+  "remove_or_merge": [],
+  "unclear": [
+   "Clarify when basin names and industry shorthand establish an energy statement without an explicit fuel reference (p004, p006).",
+   "Clarify whether biofuel policy is climate-related when discussed only as a source of feedstock demand (p009).",
+   "Distinguish neutral reporting of environmental mandates as one operational challenge from opposition to those mandates (p011).",
+   "Clarify whether a cover-page claim of conformity to a named ESG framework overrides the header exclusion (p016).",
+   "Clarify whether unqualified corporate emissions reductions default to climate when no pollutant is specified (p019)."
+  ]
+ }
+]

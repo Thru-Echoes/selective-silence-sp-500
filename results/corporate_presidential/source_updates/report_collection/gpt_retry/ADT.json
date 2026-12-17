@@ -1,0 +1,30 @@
+{
+ "company_id": "ADT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://newsroom.adt.com/sustainability",
+   "https://investor.adt.com/sustainability/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.adt.com/content/dam/adt-core/pdf/SUS_REPORT_16.pdf",
+    "title": "ADT Sustainability Report 2015 ([adt.com](https://www.adt.com/content/dam/adt-core/pdf/SUS_REPORT_16.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://newsroom-editor.adt.com/wp-content/uploads/2023/05/2022-ESG-Report.pdf",
+    "title": "2022 ESG Report ([newsroom-editor.adt.com](https://newsroom-editor.adt.com/wp-content/uploads/2023/05/2022-ESG-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38000,
+  "output_tokens": 1054,
+  "web_search_calls": 4
+ },
+ "seconds": 23.5,
+ "error": "",
+ "at": "2026-11-19T10:30:46+00:00"
+}

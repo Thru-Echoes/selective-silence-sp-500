@@ -1,0 +1,74 @@
+{
+ "company_id": "EMR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.emerson.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://ir.emerson.com/_assets/_8ff8c1c954093027e220320e611344af/emerson/db/1060/9800/document/Emerson%2B2025%2BSustainability%2BReport.pdf",
+    "title": "2025 Sustainability Report — newest available ([ir.emerson.com](https://ir.emerson.com/news-events/press-releases/detail/634/emerson-releases-2025-sustainability-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://ir.emerson.com/_assets/_cfa35740afd1742c57ca1e3e17e0fb58/emerson/db/1060/9800/document/Emerson%2B2024%2BSustainability%2BReport.pdf",
+    "title": "2024 Sustainability Report ([ir.emerson.com](https://ir.emerson.com/_assets/_cfa35740afd1742c57ca1e3e17e0fb58/emerson/db/1060/9800/document/Emerson%2B2024%2BSustainability%2BReport.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.emerson.com/is/content/emerson/en/corporate/esg/2023-report/documents/download-2023-sustainability-report-open-in-new-tab.pdf",
+    "title": "2023 Sustainability Report ([emerson.com](https://www.emerson.com/is/content/emerson/en/corporate/esg/2023-report/documents/download-2023-sustainability-report-open-in-new-tab.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.emerson.com/is/content/emerson/en/corporate/shared-assets/documents/environment-social-and-governance-esg-report.pdf",
+    "title": "2022 Environmental, Social and Governance Report ([emerson.com](https://www.emerson.com/is/content/emerson/en/corporate/shared-assets/documents/environment-social-and-governance-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.emerson.com/is/content/emerson/en/corporate/shared-assets/documents/esg-report-2021.pdf",
+    "title": "2021 Environmental, Social and Governance Report ([emerson.com](https://www.emerson.com/is/content/emerson/en/corporate/shared-assets/documents/esg-report-2021.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.emerson.com/is/content/emerson/en/corporate/esg/documents/download-2020-esg-report.pdf",
+    "title": "2020 Environmental, Social and Governance Report ([emerson.com](https://www.emerson.com/is/content/emerson/en/corporate/esg/documents/download-2020-esg-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.emerson.cn/documents/corporate/2019-emerson-corporate-social-responsibility-report-en-cn-6774400.pdf",
+    "title": "2019 Corporate Social Responsibility Report ([emerson.cn](https://www.emerson.cn/documents/corporate/2019-emerson-corporate-social-responsibility-report-en-cn-6774400.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.emerson.com/is/content/emerson/en/corporate/esg/documents/download-2018-csr-report.pdf",
+    "title": "2018 Corporate Social Responsibility Report ([emerson.com](https://www.emerson.com/is/content/emerson/en/corporate/esg/documents/download-2018-csr-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sustainabilityreports.com/emerson-electric/2017/corporate-social-responsibility-report",
+    "title": "2017 Corporate Social Responsibility Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/emerson-electric/2017/corporate-social-responsibility-report))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sustainabilityreports.com/emerson-electric/2016/corporate-social-responsibility-report",
+    "title": "2016 Corporate Social Responsibility Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/emerson-electric/2016/corporate-social-responsibility-report))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sustainabilityreports.com/emerson-electric/2015/corporate-social-responsibility-report",
+    "title": "2015 Corporate Social Responsibility Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/emerson-electric/2015/corporate-social-responsibility-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 64923,
+  "output_tokens": 2141,
+  "web_search_calls": 8
+ },
+ "seconds": 51.0,
+ "error": "",
+ "at": "2026-11-19T06:00:05+00:00"
+}

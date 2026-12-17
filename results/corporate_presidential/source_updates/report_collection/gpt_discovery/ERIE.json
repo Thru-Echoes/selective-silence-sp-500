@@ -1,0 +1,16 @@
+{
+ "company_id": "ERIE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 29372,
+  "output_tokens": 385,
+  "web_search_calls": 3
+ },
+ "seconds": 11.6,
+ "error": "",
+ "at": "2026-11-19T06:44:45+00:00"
+}

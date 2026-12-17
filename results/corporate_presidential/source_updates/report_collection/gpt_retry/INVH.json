@@ -1,0 +1,24 @@
+{
+ "company_id": "INVH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.invitationhomes.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://invh-marketing-documents.s3.amazonaws.com/INVH_ESG_FINAL.pdf",
+    "title": "Bringing Sustainability Home: An Invitation to Engage"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 36136,
+  "output_tokens": 670,
+  "web_search_calls": 4
+ },
+ "seconds": 20.8,
+ "error": "",
+ "at": "2026-11-19T10:28:48+00:00"
+}

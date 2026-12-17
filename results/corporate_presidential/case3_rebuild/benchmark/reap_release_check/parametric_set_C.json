@@ -1,0 +1,78 @@
+{
+ "schema_version": "1.0",
+ "stage": "parametric",
+ "seed_set": "C",
+ "methods": [
+  "parametric_umap"
+ ],
+ "identical": true,
+ "cells": {
+  "parametric_umap": {
+   "files": {
+    "consensus_labels.npy": {
+     "identical": true,
+     "max_abs_difference": 0.0
+    },
+    "consensus_embedding.npy": {
+     "identical": true,
+     "max_abs_difference": 0.0
+    },
+    "seed_labels.npy": {
+     "identical": true,
+     "max_abs_difference": 0.0
+    },
+    "per_seed.csv": {
+     "identical": true,
+     "max_abs_difference": 0.0,
+     "timing_columns_ignored": []
+    },
+    "s2s_ari.csv": {
+     "identical": true,
+     "max_abs_difference": 0.0,
+     "timing_columns_ignored": []
+    },
+    "s2c.csv": {
+     "identical": true,
+     "max_abs_difference": 0.0,
+     "timing_columns_ignored": []
+    }
+   },
+   "identical": true
+  }
+ },
+ "timing": {
+  "seconds": 342.8,
+  "peak_memory_mb": 1031.2,
+  "methods": [
+   "parametric_umap"
+  ],
+  "seeds": 30
+ },
+ "reap_commit": "ebef80d422e0641ef204ff6c6c3385ed2be1e756",
+ "reap_branch": "main",
+ "research_commit": "f2d86c3ac0d43a119824c8affc58257984e6c595",
+ "reap_release": "v0.2.0",
+ "committed_reap_commit": "c81e08406344cd99efe64ea1babcd77ba33ee82b",
+ "environment": {
+  "python": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "scikit-learn": "1.8.0",
+  "sentence-transformers": "5.4.0",
+  "torch": "2.11.0",
+  "openai": "2.31.0",
+  "pydantic": "2.12.5",
+  "umap-learn": "0.5.12",
+  "numba": "0.65.0",
+  "pynndescent": "0.6.0",
+  "scipy": "1.17.1",
+  "hdbscan": "0.8.42",
+  "bertopic": "0.17.4",
+  "tensorflow": "2.21.0",
+  "gensim": "4.4.0",
+  "blas": "accelerate unknown"
+ },
+ "created_at_utc": "2026-11-26T03:50:41+00:00",
+ "script": "scripts/check_case3_reap_release.py"
+}

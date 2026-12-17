@@ -1,0 +1,55 @@
+{
+ "company_id": "EXE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.expandenergy.com/investors/company-reports/sustainability-reports/",
+   "https://www.expandenergy.com/investors/company-reports/climate-reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.expandenergy.com/download/2025-sustainability-report/?refresh=6afcc777e6dd41794951031&wpdmdl=18256",
+    "title": "2025 Sustainability Report ([expandenergy.com](https://www.expandenergy.com/2026/06/17/expand-energy-releases-2025-sustainability-report/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.expandenergy.com/download/2024/?refresh=6afcc777e8b5a1794951031&wpdmdl=17082",
+    "title": "2024 Sustainability Report ([expandenergy.com](https://www.expandenergy.com/investors/company-reports/sustainability-reports/))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.expandenergy.com/download/2023-sustainability-report/?refresh=6afcc777e9cf11794951031&wpdmdl=14034",
+    "title": "2023 Sustainability Report ([expandenergy.com](https://www.expandenergy.com/2024/06/11/chesapeake-energy-corporation-releases-2023-sustainability-report/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.expandenergy.com/download/2022-responsibility-report/?refresh=698275724bdac1770157426&wpdmdl=7908",
+    "title": "2022 Sustainability Report ([expandenergy.com](https://www.expandenergy.com/download/2022-responsibility-report/?refresh=698275724bdac1770157426&wpdmdl=7908&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.expandenergy.com/download/2021-responsibility-report/?refresh=698b93c0e8d3d1770755008&wpdmdl=7920",
+    "title": "2021 Sustainability Report ([expandenergy.com](https://www.expandenergy.com/download/2021-responsibility-report/?refresh=698b93c0e8d3d1770755008&wpdmdl=7920&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.expandenergy.com/download/2020-responsibility-report/?refresh=6a0441b5d16961778663861&wpdmdl=7922",
+    "title": "2020 ESG Report ([expandenergy.com](https://www.expandenergy.com/download/2020-responsibility-report/?refresh=6a0441b5d16961778663861&wpdmdl=7922&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.expandenergy.com/download/2018-2/?refresh=6984e1609855f1770316128&wpdmdl=7938",
+    "title": "2018 Climate-Related Risk Analysis ([expandenergy.com](https://www.expandenergy.com/download/2018-2/?refresh=6984e1609855f1770316128&wpdmdl=7938&utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 52290,
+  "output_tokens": 1753,
+  "web_search_calls": 8
+ },
+ "seconds": 43.6,
+ "error": "",
+ "at": "2026-11-19T06:27:15+00:00"
+}

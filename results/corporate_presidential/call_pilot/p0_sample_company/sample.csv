@@ -1,0 +1,51 @@
+company_unit,stratum,order,stage,sector,high_exposure,events,events_ambiguous,events_fool_overlap,events_after_15_may_2025,reports,report_years,side_company_option,reason_company_option,explore_events_event_option,explore_fool_overlap_event_option,events_obama,explore_events_obama_event_option,events_trump1,explore_events_trump1_event_option,events_biden,explore_events_biden_event_option,events_trump2,explore_events_trump2_event_option,events_with_sp500_call_turns,events_with_sp500_transcripts,events_with_fool_transcripts,terms_with_calls,explore_terms_event_option,eligible_company_option,eligible_event_option,sector_source,eligible_sample
+DD,high_exposure,0,10,Basic Materials,True,47,0,0,2,7,2017;2019;2021;2022;2023;2024;2025,explore,hash,19,0,11,4,16,5,16,7,4,3,25,43,2,4,4,True,True,collection,True
+ITW,high_exposure,1,10,Industrials,True,71,0,4,1,11,2015;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025,explore,hash,37,3,16,8,16,7,16,11,3,2,70,43,5,4,4,True,True,collection,True
+DE,high_exposure,2,10,Industrials,True,73,0,2,1,6,2018;2019;2021;2023;2024;2025,explore,hash,38,1,16,7,16,11,16,7,3,1,72,44,3,4,4,True,True,collection,True
+XRX,high_exposure,3,10,Industrials,True,64,0,0,2,10,2015;2016;2017;2019;2020;2021;2022;2023;2024;2025,explore,hash,32,0,16,11,15,9,5,3,2,0,62,0,2,4,3,True,True,collection,True
+D,high_exposure,4,10,Utilities,True,77,0,5,3,4,2019;2022;2023;2024,explore,hash,47,3,15,10,15,8,16,12,5,3,74,41,8,4,4,True,True,collection,True
+VTR,other,0,10,Real Estate,False,67,0,0,2,6,2019;2021;2022;2023;2024;2025,explore,hash,30,0,16,5,16,7,16,11,4,3,65,43,2,4,4,True,True,collection,True
+TSLA,other,1,10,Consumer Cyclical,False,49,0,4,4,4,2018;2019;2020;2021,explore,hash,28,3,11,7,16,8,16,9,6,4,21,44,8,4,4,True,True,collection,True
+SNPS,other,2,10,Technology,False,46,0,0,1,5,2021;2022;2023;2024;2025,explore,hash,23,0,12,7,16,9,16,6,2,1,33,44,1,4,4,True,True,collection,True
+PEP,other,3,10,Consumer Defensive,False,74,0,2,2,7,2015;2016;2017;2018;2019;2024;2025,explore,hash,40,2,15,4,16,8,16,9,4,4,72,43,4,4,4,True,True,collection,True
+UBER,other,4,10,Technology,False,28,0,4,3,5,2019;2020;2022;2024;2025,explore,hash,14,2,0,0,7,3,16,9,5,2,21,23,7,3,3,True,True,collection,True
+GNRC,high_exposure,5,50,Industrials,True,49,0,0,4,3,2023;2024;2025,explore,hash,21,0,11,3,16,7,16,7,6,4,21,43,4,4,4,True,True,collection,True
+CMI,high_exposure,6,50,Industrials,True,32,0,0,3,11,2015;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025,explore,hash,15,0,1,0,5,3,11,6,5,2,29,16,3,4,3,True,True,collection,True
+LMT,high_exposure,7,50,Industrials,True,69,0,4,4,7,2016;2018;2020;2021;2022;2024;2025,explore,hash,40,2,16,9,16,9,16,9,6,2,65,44,8,4,4,True,True,collection,True
+SRE,high_exposure,8,50,Utilities,True,73,0,0,4,5,2015;2016;2023;2024;2025,explore,hash,39,0,16,9,16,9,16,6,6,3,69,43,4,4,4,True,True,collection,True
+ALB,high_exposure,9,50,Basic Materials,True,64,0,4,1,10,2016;2017;2018;2019;2020;2021;2022;2023;2024;2025,explore,forced_explore,35,3,16,12,16,9,16,6,3,3,63,43,5,4,4,True,True,collection,True
+WMB,high_exposure,10,50,Energy,True,74,0,0,3,6,2019;2020;2021;2022;2023;2024,explore,hash,37,0,14,8,16,8,13,5,5,2,71,38,3,4,4,True,True,collection,True
+DUK,high_exposure,11,50,Utilities,True,67,0,0,2,4,2018;2022;2024;2025,explore,hash,24,0,15,4,16,5,16,7,4,1,65,43,2,4,4,True,True,collection,True
+NRG,high_exposure,12,50,Utilities,True,56,0,0,2,9,2015;2016;2017;2019;2020;2021;2022;2023;2025,explore,forced_explore,30,0,16,9,13,6,13,8,4,2,54,37,2,4,4,True,True,collection,True
+DTE,high_exposure,13,50,Utilities,True,71,0,0,2,8,2016;2018;2019;2021;2022;2023;2024;2025,explore,forced_explore,43,0,16,11,16,5,16,11,4,3,69,43,2,4,4,True,True,collection,True
+AAL,high_exposure,14,50,Industrials,True,55,0,0,1,10,2015;2016;2017;2018;2019;2021;2022;2023;2024;2025,explore,hash,22,0,12,5,16,5,16,6,2,1,54,0,1,4,4,True,True,collection,True
+LYB,high_exposure,15,50,Basic Materials,True,56,0,0,3,8,2017;2018;2020;2021;2022;2023;2024;2025,explore,hash,26,0,16,5,16,8,16,9,5,4,53,44,3,4,4,True,True,collection,True
+VMC,high_exposure,16,50,Basic Materials,True,66,0,0,4,7,2019;2020;2021;2022;2023;2024;2025,explore,hash,26,0,13,5,11,4,16,4,6,3,62,37,4,4,4,True,True,collection,True
+NEM,high_exposure,17,50,Basic Materials,True,66,0,0,3,11,2015;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025,explore,hash,34,0,7,3,14,9,16,9,5,2,63,37,3,4,4,True,True,collection,True
+GE,high_exposure,18,50,Industrials,True,77,0,3,2,6,2020;2021;2022;2023;2024;2025,explore,hash,38,2,15,8,16,2,16,9,4,2,75,44,5,4,4,True,True,collection,True
+AEE,high_exposure,19,50,Utilities,True,69,0,0,2,5,2020;2022;2023;2024;2025,explore,hash,33,0,16,6,16,9,16,8,4,4,67,42,2,4,4,True,True,collection,True
+VRSK,high_exposure,20,50,Industrials,True,48,0,0,3,11,2015;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025,explore,hash,29,0,11,8,16,9,16,10,5,2,41,43,3,4,4,True,True,collection,True
+XYL,high_exposure,21,50,Industrials,True,56,0,0,3,11,2015;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025,explore,forced_explore,28,0,16,7,16,8,16,9,5,2,53,43,3,4,4,True,True,collection,True
+LHX,high_exposure,22,50,Industrials,True,47,0,0,3,4,2020;2021;2023;2025,explore,hash,23,0,13,9,13,4,16,9,5,1,24,43,3,4,4,True,True,collection,True
+ES,high_exposure,23,50,Utilities,True,60,0,0,3,11,2015;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025,explore,hash,29,0,15,7,16,7,16,8,5,1,57,43,3,4,4,True,True,collection,True
+GD,high_exposure,24,50,Industrials,True,74,0,3,3,5,2017;2020;2022;2024;2025,explore,hash,38,0,16,10,16,8,16,6,5,2,70,43,7,4,4,True,True,collection,True
+ULTA,other,5,50,Consumer Cyclical,False,45,0,5,1,6,2020;2021;2022;2023;2024;2025,explore,hash,15,1,11,3,16,6,16,6,2,0,36,43,6,4,3,True,True,collection,True
+CTSH,other,6,50,Technology,False,80,0,0,3,5,2021;2022;2023;2024;2025,explore,hash,39,0,16,8,16,8,16,9,5,1,77,43,3,4,4,True,True,collection,True
+TPR,other,7,50,Consumer Cyclical,False,80,0,0,2,7,2019;2020;2021;2022;2023;2024;2025,explore,hash,46,0,16,9,16,10,16,10,4,2,78,45,2,4,4,True,True,collection,True
+LOW,other,8,50,Consumer Cyclical,False,71,0,5,2,11,2015;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025,explore,hash,31,3,16,6,16,6,14,8,3,1,69,40,7,4,4,True,True,collection,True
+AXP,other,9,50,Financial Services,False,76,0,4,4,3,2021;2024;2025,explore,hash,44,1,16,11,15,10,16,5,6,4,72,44,8,4,4,True,True,collection,True
+A,other,10,50,Healthcare,False,77,0,0,2,6,2015;2016;2017;2023;2024;2025,explore,hash,29,0,16,3,16,5,16,8,3,1,75,44,2,4,4,True,True,collection,True
+BK,other,11,50,Financial Services,False,75,0,0,3,11,2015;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025,explore,hash,35,0,16,10,15,5,17,11,4,2,72,43,3,4,4,True,True,collection,True
+CHD,other,12,50,Consumer Defensive,False,48,0,0,3,6,2015;2016;2022;2023;2024;2025,explore,hash,28,0,11,7,16,10,16,8,5,3,41,43,3,4,4,True,True,collection,True
+AVB,other,13,50,Real Estate,False,68,0,0,1,11,2015;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025,explore,hash,32,0,16,9,16,7,16,8,3,1,67,43,1,4,4,True,True,collection,True
+DIS,other,14,50,Communication Services,False,71,0,4,2,7,2017;2020;2021;2022;2023;2024;2025,explore,hash,40,0,15,10,16,12,16,5,4,1,69,44,6,4,4,True,True,collection,True
+ARE,other,15,50,Real Estate,False,71,0,0,3,9,2017;2018;2019;2020;2021;2022;2023;2024;2025,explore,hash,30,0,16,5,16,6,16,9,5,3,68,44,3,4,4,True,True,collection,True
+AVGO,other,16,50,Technology,False,52,0,5,4,4,2015;2020;2022;2023,explore,hash,18,2,11,6,16,2,16,7,5,1,48,40,9,4,4,True,True,collection,True
+ADI,other,17,50,Technology,False,51,0,0,2,3,2019;2020;2024,explore,hash,28,0,8,3,16,8,16,10,3,2,49,40,2,4,4,True,True,collection,True
+ADSK,other,18,50,Technology,False,75,0,4,2,10,2015;2017;2018;2019;2020;2021;2022;2023;2024;2025,explore,hash,45,0,16,11,16,11,16,8,3,2,72,44,7,4,4,True,True,collection,True
+CCL,other,19,50,Consumer Cyclical,False,69,0,5,2,11,2015;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025,explore,hash,41,3,16,10,14,9,16,5,3,3,67,42,7,4,4,True,True,collection,True
+USB,other,20,50,Financial Services,False,72,0,0,2,7,2018;2020;2021;2022;2023;2024;2025,explore,hash,39,0,16,10,15,9,17,7,3,0,70,44,2,4,3,True,True,collection,True
+MDLZ,other,21,50,Consumer Defensive,False,76,0,0,4,3,2017;2020;2021,explore,hash,37,0,16,8,16,8,16,5,6,4,72,43,4,4,4,True,True,collection,True
+STX,other,22,50,Technology,False,60,0,4,5,10,2015;2017;2018;2019;2020;2021;2022;2023;2024;2025,explore,hash,24,2,16,10,16,7,16,5,7,1,55,45,9,4,4,True,True,collection,True
+GEN,other,23,50,Technology,False,68,0,0,2,7,2017;2018;2019;2020;2021;2022;2023,explore,hash,32,0,16,10,16,8,14,5,4,2,66,43,2,4,4,True,True,collection,True
+EXPE,other,24,50,Consumer Cyclical,False,75,0,4,2,5,2020;2021;2023;2024;2025,explore,hash,31,1,16,7,16,7,16,5,4,2,73,43,6,4,4,True,True,collection,True

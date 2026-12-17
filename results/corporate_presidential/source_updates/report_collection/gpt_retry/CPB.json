@@ -1,0 +1,29 @@
+{
+ "company_id": "CPB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.thecampbellscompany.com/our-impact/reports-and-policies/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.thecampbellscompany.com/wp-content/uploads/2022/03/2022-Corporate-Responsibility-Report.pdf",
+    "title": "2022 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.thecampbellscompany.com/wp-content/uploads/2024/04/2024-Corporate-Responsibility-Report.pdf",
+    "title": "2024 Corporate Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 18091,
+  "output_tokens": 604,
+  "web_search_calls": 3
+ },
+ "seconds": 13.6,
+ "error": "",
+ "at": "2026-11-19T10:01:39+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "company_id": "DD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.dupont.com/about/sustainability/resources-downloads.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://www.dupont.com.tr/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/DuPont%20GRI_Report_2018i.pdf",
+    "title": "2018 Global Reporting Initiative Report — historical DuPont company ([dupont.com.tr](https://www.dupont.com.tr/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/DuPont%20GRI_Report_2018i.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/Dupont%202021%20GRI%20Index.pdf",
+    "title": "2021 Sustainability Report — GRI report ([dupont.com](https://www.dupont.com/content/dam/dupont/amer/us/en/corporate/about-us/Sustainability/Dupont%202021%20GRI%20Index.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 79883,
+  "output_tokens": 2140,
+  "web_search_calls": 12
+ },
+ "seconds": 65.2,
+ "error": "",
+ "at": "2026-11-19T10:21:31+00:00"
+}

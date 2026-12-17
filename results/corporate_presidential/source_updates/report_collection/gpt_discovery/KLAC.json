@@ -1,0 +1,59 @@
+{
+ "company_id": "KLAC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.kla.com/company/environmental-social-governance"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.kla.com/wp-content/uploads/kla-global-impact-report-2025.pdf",
+    "title": "2025 Global Impact Report — newest available ([reportscout.app](https://www.reportscout.app/companies/kla))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.kla.com/wp-content/uploads/2024-KLA-Global-Impact-Report.pdf",
+    "title": "Global Impact Report 2024 ([kla.com](https://www.kla.com/wp-content/uploads/2024-KLA-Global-Impact-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.kla.com/wp-content/uploads/KLA-2023-Global-Impact-Report-1.pdf",
+    "title": "Global Impact Report 2023 ([kla.com](https://www.kla.com/wp-content/uploads/KLA-2023-Global-Impact-Report-1.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.kla.com/documents/2022/2022_Global_Impact_Report.pdf",
+    "title": "Global Impact Report 2022 ([kla.com](https://www.kla.com/documents/2022/2022_Global_Impact_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.kla.com/wp-content/uploads/KLA_2021_Global_Impact_Report.pdf",
+    "title": "Global Impact Report 2021 ([kla.com](https://www.kla.com/wp-content/uploads/KLA_2021_Global_Impact_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.kla.com/documents/2021/KLA_2019-2020%20Global%20Impact%20Report_Final.pdf",
+    "title": "2019–2020 Global Impact Report — covers both years ([kla.com](https://www.kla.com/documents/2021/KLA_2019-2020%20Global%20Impact%20Report_Final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.kla.com/documents/KLA_Report_CSR_2018.pdf",
+    "title": "Corporate Social Responsibility Report 2018 ([kla.com](https://www.kla.com/documents/KLA_Report_CSR_2018.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.kla.com/documents/KLAT_Report_CSR_1118_v6.pdf",
+    "title": "Corporate Social Responsibility Report 2017 ([kla.com](https://www.kla.com/documents/KLAT_Report_CSR_1118_v6.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 62616,
+  "output_tokens": 1918,
+  "web_search_calls": 7
+ },
+ "seconds": 39.0,
+ "error": "",
+ "at": "2026-11-19T06:38:33+00:00"
+}

@@ -1,0 +1,24 @@
+{
+ "company_id": "BKR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.bakerhughes.com/company/reports-and-policies?page=4"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://public.bakerhughes.com/ebrochure-files/2015_Baker_Hughes_HSE_Annual_Report.zip",
+    "title": "2015 Baker Hughes HSE Annual Report — original ZIP link; unavailable when checked ([ungpreporting.org](https://www.ungpreporting.org/database-analysis/explore-disclosures/companies-page/))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51241,
+  "output_tokens": 1782,
+  "web_search_calls": 6
+ },
+ "seconds": 39.3,
+ "error": "",
+ "at": "2026-11-19T10:33:09+00:00"
+}

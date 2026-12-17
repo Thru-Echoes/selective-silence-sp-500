@@ -1,0 +1,25 @@
+{
+ "company_id": "FL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.footlocker-inc.com/impactreport",
+   "https://investors.footlocker-inc.com/esg/overview"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://investors.footlocker-inc.com/21impactreport",
+    "title": "Fiscal Year 2021 Impact Report ([fliphtml5.com](https://fliphtml5.com/jeezl/hpel/_Footlocker_Impact_Report_v48-compressed/11/?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 96511,
+  "output_tokens": 2563,
+  "web_search_calls": 18
+ },
+ "seconds": 78.3,
+ "error": "",
+ "at": "2026-11-19T10:10:36+00:00"
+}

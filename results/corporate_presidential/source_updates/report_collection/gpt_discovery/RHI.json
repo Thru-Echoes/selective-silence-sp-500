@@ -1,0 +1,44 @@
+{
+ "company_id": "RHI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.roberthalf.com/us/en/about/corporate-responsibility/resources"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.roberthalf.com/content/dam/roberthalf/documents/us/en/non-indexed/esg/Robert_Half_Corporate_Responsibility_Report_2025.pdf",
+    "title": "Leading With Integrity: Corporate Responsibility Report 2025 — newest available; company PDF ([roberthalf.com](https://www.roberthalf.com/us/en/about/corporate-responsibility/resources))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/31266/2025/SR/31266_sr_2025-05-19_c50ba417-11cb-46c2-804a-7618ac408a04.pdf",
+    "title": "Leading With Integrity: Corporate Responsibility Report 2024 — third-party PDF mirror ([financialfilings.com](https://financialfilings.com/filings/robert-half-inc/environmental-social-information/2025/76174770/))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://financialfilings.com/filings/robert-half-inc/environmental-social-information/2024/76174763/",
+    "title": "Leading With Integrity: 2023 ESG Report — third-party report page ([financialfilings.com](https://financialfilings.com/filings/robert-half-inc/environmental-social-information/2024/76174763/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://financialfilings.com/filings/robert-half-inc/environmental-social-information/2023/76174758/",
+    "title": "Leading With Integrity: 2022 ESG Report — third-party report page ([financialfilings.com](https://financialfilings.com/filings/robert-half-inc/environmental-social-information/2023/76174758/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sustainabilityreports.com/robert-half/2020/corporate-citizenship-report",
+    "title": "Corporate Citizenship Report 2020 — covers 2019–2020; third-party report page ([sustainabilityreports.com](https://www.sustainabilityreports.com/robert-half/2020/corporate-citizenship-report?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 71374,
+  "output_tokens": 2167,
+  "web_search_calls": 11
+ },
+ "seconds": 64.3,
+ "error": "",
+ "at": "2026-11-19T06:38:40+00:00"
+}

@@ -1,0 +1,44 @@
+{
+ "company_id": "NTRS",
+ "model": "gpt-6.2-sol",
+ "answer": {
+  "archive_pages": [
+   "https://www.northerntrust.com/united-states/about-us/corporate-social-responsibility/policy"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://www.northerntrust.com/content/dam/northerntrust/pws/nt/documents/about-us/csr-annual-report-2017.pdf",
+    "title": "Northern Trust 2017 Corporate Social Responsibility Report: Achieve Greater"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://cdn.northerntrust.com/pws/nt/documents/about-us/csr-annual-report-2018.pdf",
+    "title": "Northern Trust 2018 Corporate Social Responsibility Report: Achieve Greater"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://insights.northerntrust.com/story/2020-csr/page/1",
+    "title": "2020 Corporate Social Responsibility Report: Achieve Greater"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://insights.northerntrust.com/story/sustainability-report-2021/page/1",
+    "title": "2021 Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://insights.northerntrust.com/story/sustainability-report-2022/page/1",
+    "title": "2022 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 49710,
+  "output_tokens": 1659,
+  "web_search_calls": 8
+ },
+ "seconds": 35.8,
+ "error": "",
+ "at": "2026-11-19T05:42:37+00:00"
+}

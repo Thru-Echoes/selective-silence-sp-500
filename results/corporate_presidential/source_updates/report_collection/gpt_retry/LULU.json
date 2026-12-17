@@ -1,0 +1,24 @@
+{
+ "company_id": "LULU",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.lululemon.com/our-impact/reporting-and-governance/reporting-and-disclosure"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://corporate.lululemon.com/~/media/Files/L/Lululemon/our-impact/2020-full-impact-report.pdf",
+    "title": "lululemon Impact Report 2020"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33960,
+  "output_tokens": 922,
+  "web_search_calls": 4
+ },
+ "seconds": 20.9,
+ "error": "",
+ "at": "2026-11-19T10:32:22+00:00"
+}

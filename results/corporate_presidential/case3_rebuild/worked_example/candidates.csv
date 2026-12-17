@@ -1,0 +1,7 @@
+cluster,role,row,score,score_kind,label,id,group,term,year,source_threshold,vote,head
+0,reference,1329,1.0198067426681519,distance to the cluster's centre on the map,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",dcpd-DCPD-202300550|u2|s30,pres_speech,biden,,,,
+0,kept,2730,0.0272,background comparison margin,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",rep-15263e8168|pg15|s32,reports,biden,2024.0,-0.0502,0.0,0.0
+0,flagged,285,-0.1053,background comparison margin,"Clean-energy investment and jobs: tax credits, electric vehicles, solar",sp500_call_turns|APTV|2018|4.0|t3|s10,calls_prepared,trump_1,2019.0,-0.0793,0.0,-1.0
+2,reference,1201,1.022593379020691,distance to the cluster's centre on the map,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",dcpd-DCPD-202100762|u0|s3,pres_speech,biden,,,,
+2,kept,10240,0.04,background comparison margin,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",rep-a5317c2f7a|pg37|s112,reports,trump_2,2025.0,-0.0502,2.0,2.0
+2,flagged,10205,-0.1069,background comparison margin,"Climate change as a global problem: Paris, Glasgow, carbon, other countries",rep-a43c6413e8|pg67|s168,reports,trump_2,2025.0,-0.0502,2.0,-1.0

@@ -1,0 +1,74 @@
+{
+ "company_id": "IFF",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.iff.com/sustainability/report-library/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.iff.com/wp-content/uploads/2026/06/IFF-Sustainability-Report-2025.pdf",
+    "title": "2025 Do More Good Report — newest available ([iff.com](https://www.iff.com/sustainabilityreport/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.iff.com/wp-content/uploads/2025/06/IFF_2024-Sustainability-Report.pdf",
+    "title": "2024 Do More Good Report ([iff.com](https://www.iff.com/wp-content/uploads/2025/06/IFF_2024-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.iff.com/wp-content/uploads/2024/12/2023DoMoreGoodReport.pdf",
+    "title": "Do More Good Report: IFF’s 2023 ESG+ Progress ([iff.com](https://www.iff.com/wp-content/uploads/2024/12/2023DoMoreGoodReport.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.iff.com/wp-content/uploads/2024/10/ESG-2022.pdf",
+    "title": "Do More Good Report: 2022 ESG+ Progress ([iff.com](https://www.iff.com/wp-content/uploads/2024/10/ESG-2022.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.iff.com/wp-content/uploads/2024/10/p8577-esg-report-2021-v5-reduced.pdf",
+    "title": "2021 ESG+ Report ([iff.com](https://www.iff.com/wp-content/uploads/2024/10/p8577-esg-report-2021-v5-reduced.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.iff.com/wp-content/uploads/2024/10/iff-sustainability-report-2020-052121-final-v2.pdf",
+    "title": "2020 Sustainability Report ([iff.com](https://www.iff.com/wp-content/uploads/2024/10/iff-sustainability-report-2020-052121-final-v2.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.iff.com/wp-content/uploads/2024/10/iff-sustainability-report-2019.pdf",
+    "title": "2019 Sustainability Report ([iff.com](https://www.iff.com/wp-content/uploads/2024/10/iff-sustainability-report-2019.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.iff.com/wp-content/uploads/2024/10/iff-sustainability-report-2018.pdf",
+    "title": "2018 Sustainability Report: Toward a Circular Future ([iff.com](https://www.iff.com/wp-content/uploads/2024/10/iff-sustainability-report-2018.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.iff.com/wp-content/uploads/2024/10/2017-iff-sustainability-report-04-12-18-updated_0.pdf",
+    "title": "2017 Sustainability Report ([iff.com](https://www.iff.com/wp-content/uploads/2023/12/2017-iff-sustainability-report-04-12-18-updated_0.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/419.sar.en.2016.pdf",
+    "title": "2016 Sustainability Report: Circular by Design — third-party-hosted copy ([companiesmarketcap.com](https://www.companiesmarketcap.com/sustainability-reports/419.sar.en.2016.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.iff.com/wp-content/uploads/2024/10/sustainability-report-2015.pdf",
+    "title": "2015 Sustainability Report ([iff.com](https://www.iff.com/wp-content/uploads/2024/10/sustainability-report-2015.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 37868,
+  "output_tokens": 1870,
+  "web_search_calls": 5
+ },
+ "seconds": 33.6,
+ "error": "",
+ "at": "2026-11-19T04:23:10+00:00"
+}

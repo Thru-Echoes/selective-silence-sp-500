@@ -1,0 +1,99 @@
+{
+  "companies": 6,
+  "companies_with_at_least": {
+    "1": 6,
+    "3": 6,
+    "6": 4,
+    "8": 2,
+    "10": 0
+  },
+  "company_years_covered": 37,
+  "accepted_reports_in_range": 43,
+  "by_reporting_year": {
+    "2015": 4,
+    "2016": 3,
+    "2017": 1,
+    "2018": 0,
+    "2019": 3,
+    "2020": 3,
+    "2021": 4,
+    "2022": 4,
+    "2023": 6,
+    "2024": 4,
+    "2025": 5
+  },
+  "by_method": {
+    "gpt_search": {
+      "pdf_links": 54,
+      "fetched": 44,
+      "accepted": 37
+    },
+    "page_harvest": {
+      "pdf_links": 208,
+      "fetched": 207,
+      "accepted": 27
+    },
+    "claude_search": {
+      "pdf_links": 11,
+      "fetched": 9,
+      "accepted": 7
+    },
+    "gpt_retry": {
+      "pdf_links": 14,
+      "fetched": 13,
+      "accepted": 2
+    }
+  },
+  "company_years_by_method": {
+    "claude_search": 7,
+    "gpt_retry": 2,
+    "gpt_search": 35,
+    "page_harvest": 16
+  },
+  "company_years_only_this_method": {
+    "claude_search": 0,
+    "gpt_retry": 0,
+    "gpt_search": 15,
+    "page_harvest": 1
+  },
+  "model_calls": {
+    "discover": {
+      "calls": 6,
+      "failed": 0,
+      "input_tokens": 344391,
+      "output_tokens": 12462,
+      "web_search_calls": 49,
+      "seconds": 265.1,
+      "token_cost_usd": 0.41
+    },
+    "retry": {
+      "calls": 6,
+      "failed": 0,
+      "input_tokens": 385008,
+      "output_tokens": 11955,
+      "web_search_calls": 60,
+      "seconds": 320.3,
+      "token_cost_usd": 0.89
+    },
+    "verify": {
+      "calls": 285,
+      "failed": 0,
+      "input_tokens": 670649,
+      "output_tokens": 40447,
+      "web_search_calls": 0,
+      "seconds": 813.1,
+      "token_cost_usd": 0.87
+    }
+  },
+  "estimated_token_cost_usd": 2.17,
+  "price_note": "token cost at listed prices per million tokens (gpt-6.1-terra 1 in / 5 out; gpt-6.1-sol and gpt-6.2-sol 2 in / 10 out, the latter assumed); web-search fees excluded",
+  "fetch_status": {
+    "ok": 241,
+    "blocked_by_robots": 9,
+    "http_error": 4
+  },
+  "fetch_via": {
+    "live": 236,
+    "wayback": 5
+  }
+}

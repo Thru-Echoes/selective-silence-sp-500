@@ -1,0 +1,330 @@
+{
+ "schema_version": "1.0",
+ "rules": {
+  "chunking": "c3-chunk-v2",
+  "held_back": "c3-holdout-v1",
+  "presidential_speakers": "c3-pres-speakers-v2",
+  "call_roles": "c3-call-roles-v1",
+  "keyword_list": "cp-keywords-v1",
+  "wider_list": "c3-wide-v1",
+  "cleaning": "cp-clean-v3"
+ },
+ "scope": "presidential documents and calls from 2013-01-20; reports of the call companies",
+ "presidential_documents_by_reason": {
+  "before_window": 30,
+  "ceremonial": 1896,
+  "excluded_category": 385,
+  "held_out": 2501,
+  "kept": 8171,
+  "no_passages": 1,
+  "no_president_turns": 8,
+  "out_of_scope": 713
+ },
+ "presidential_documents_not_on_disk": 33,
+ "presidential_speaker_repairs": {
+  "documents_repaired": 474,
+  "notes_in_kept": 61,
+  "paragraphs_dropped": 819,
+  "unmarked_labels": 608,
+  "unmarked_own_labels": 896
+ },
+ "calls": {
+  "before_window": 1383,
+  "in_scope": 4839,
+  "read": 6222,
+  "roles_no_analyst": 43,
+  "roles_no_management": 15,
+  "roles_ok": 4781
+ },
+ "call_role_repairs": {
+  "analysts_made_management": 39,
+  "calls_repaired": 77,
+  "split_turns": 589
+ },
+ "reports": {
+  "files": 696,
+  "companies": 100,
+  "with_file_date": 694,
+  "printed_year_after_year_covered": 222
+ },
+ "by_group": {
+  "calls_answers": {
+   "passages": 194173,
+   "words": 18752162,
+   "parents": 4758,
+   "under_40_words": 65231
+  },
+  "calls_other": {
+   "passages": 4148,
+   "words": 389405,
+   "parents": 157,
+   "under_40_words": 1496
+  },
+  "calls_prepared": {
+   "passages": 72622,
+   "words": 14677550,
+   "parents": 4781,
+   "under_40_words": 3383
+  },
+  "calls_questions": {
+   "passages": 139778,
+   "words": 7174642,
+   "parents": 4756,
+   "under_40_words": 61292
+  },
+  "pres_speech": {
+   "passages": 101946,
+   "words": 9048838,
+   "parents": 3892,
+   "under_40_words": 40155
+  },
+  "pres_written": {
+   "passages": 17898,
+   "words": 2410733,
+   "parents": 4279,
+   "under_40_words": 1695
+  },
+  "reports": {
+   "passages": 122998,
+   "words": 17815683,
+   "parents": 696,
+   "under_40_words": 8172
+  }
+ },
+ "by_group_term": {
+  "calls_answers|biden": {
+   "passages": 56633,
+   "words": 6096548,
+   "parents": 1533,
+   "under_40_words": 16254
+  },
+  "calls_answers|obama": {
+   "passages": 59008,
+   "words": 5135606,
+   "parents": 1316,
+   "under_40_words": 21804
+  },
+  "calls_answers|trump_1": {
+   "passages": 64527,
+   "words": 5932890,
+   "parents": 1506,
+   "under_40_words": 23713
+  },
+  "calls_answers|trump_2": {
+   "passages": 14005,
+   "words": 1587118,
+   "parents": 403,
+   "under_40_words": 3460
+  },
+  "calls_other|biden": {
+   "passages": 34,
+   "words": 1996,
+   "parents": 22,
+   "under_40_words": 12
+  },
+  "calls_other|obama": {
+   "passages": 633,
+   "words": 48241,
+   "parents": 49,
+   "under_40_words": 286
+  },
+  "calls_other|trump_1": {
+   "passages": 1068,
+   "words": 105751,
+   "parents": 55,
+   "under_40_words": 338
+  },
+  "calls_other|trump_2": {
+   "passages": 2413,
+   "words": 233417,
+   "parents": 31,
+   "under_40_words": 860
+  },
+  "calls_prepared|biden": {
+   "passages": 22915,
+   "words": 4577302,
+   "parents": 1533,
+   "under_40_words": 1145
+  },
+  "calls_prepared|obama": {
+   "passages": 20202,
+   "words": 4138693,
+   "parents": 1326,
+   "under_40_words": 884
+  },
+  "calls_prepared|trump_1": {
+   "passages": 23663,
+   "words": 4821189,
+   "parents": 1519,
+   "under_40_words": 1103
+  },
+  "calls_prepared|trump_2": {
+   "passages": 5842,
+   "words": 1140366,
+   "parents": 403,
+   "under_40_words": 251
+  },
+  "calls_questions|biden": {
+   "passages": 38927,
+   "words": 2222388,
+   "parents": 1533,
+   "under_40_words": 14740
+  },
+  "calls_questions|obama": {
+   "passages": 44675,
+   "words": 2112187,
+   "parents": 1312,
+   "under_40_words": 21357
+  },
+  "calls_questions|trump_1": {
+   "passages": 46598,
+   "words": 2285191,
+   "parents": 1508,
+   "under_40_words": 21719
+  },
+  "calls_questions|trump_2": {
+   "passages": 9578,
+   "words": 554876,
+   "parents": 403,
+   "under_40_words": 3476
+  },
+  "pres_speech|biden": {
+   "passages": 19128,
+   "words": 2035467,
+   "parents": 1105,
+   "under_40_words": 4006
+  },
+  "pres_speech|obama": {
+   "passages": 14107,
+   "words": 2189073,
+   "parents": 1009,
+   "under_40_words": 2144
+  },
+  "pres_speech|trump_1": {
+   "passages": 36392,
+   "words": 2738592,
+   "parents": 1199,
+   "under_40_words": 18039
+  },
+  "pres_speech|trump_2": {
+   "passages": 32319,
+   "words": 2085706,
+   "parents": 579,
+   "under_40_words": 15966
+  },
+  "pres_written|biden": {
+   "passages": 5595,
+   "words": 781647,
+   "parents": 1481,
+   "under_40_words": 518
+  },
+  "pres_written|obama": {
+   "passages": 3596,
+   "words": 472188,
+   "parents": 985,
+   "under_40_words": 415
+  },
+  "pres_written|trump_1": {
+   "passages": 4836,
+   "words": 633290,
+   "parents": 1120,
+   "under_40_words": 434
+  },
+  "pres_written|trump_2": {
+   "passages": 3871,
+   "words": 523608,
+   "parents": 693,
+   "under_40_words": 328
+  },
+  "reports|biden": {
+   "passages": 63675,
+   "words": 9338881,
+   "parents": 326,
+   "under_40_words": 4127
+  },
+  "reports|obama": {
+   "passages": 11750,
+   "words": 1638342,
+   "parents": 73,
+   "under_40_words": 817
+  },
+  "reports|trump_1": {
+   "passages": 34514,
+   "words": 4953737,
+   "parents": 219,
+   "under_40_words": 2342
+  },
+  "reports|trump_2": {
+   "passages": 13059,
+   "words": 1884723,
+   "parents": 78,
+   "under_40_words": 886
+  }
+ },
+ "tiers": {
+  "calls_answers": {
+   "no_route": 155247,
+   "keyword": 11027,
+   "wider_list": 20655,
+   "next_to_a_match": 4578,
+   "other_environment": 2666
+  },
+  "calls_other": {
+   "no_route": 3365,
+   "keyword": 195,
+   "wider_list": 485,
+   "next_to_a_match": 58,
+   "other_environment": 45
+  },
+  "calls_prepared": {
+   "no_route": 32861,
+   "keyword": 13742,
+   "wider_list": 21198,
+   "next_to_a_match": 3693,
+   "other_environment": 1128
+  },
+  "calls_questions": {
+   "no_route": 117575,
+   "keyword": 5091,
+   "wider_list": 11230,
+   "next_to_a_match": 4697,
+   "other_environment": 1185
+  },
+  "pres_speech": {
+   "no_route": 84768,
+   "keyword": 5567,
+   "wider_list": 6355,
+   "next_to_a_match": 4062,
+   "other_environment": 1194
+  },
+  "pres_written": {
+   "no_route": 13375,
+   "keyword": 1476,
+   "wider_list": 1653,
+   "next_to_a_match": 890,
+   "other_environment": 504
+  },
+  "reports": {
+   "no_route": 28558,
+   "keyword": 48097,
+   "wider_list": 37286,
+   "next_to_a_match": 6285,
+   "other_environment": 2772
+  }
+ },
+ "flags": {
+  "non_english": 744,
+  "roles_no_analyst": 3513,
+  "split_turn": 634
+ },
+ "inputs": {
+  "dcpd_documents": "82d5637819252820361d2e831767d18e3821d792addf19429e3ccc3f2c28f72d",
+  "chosen_turns": "53936c8e38d4b70026ac976a7093b7cafc81d4ab49178e1fb25b72ef1d72141d",
+  "report_registry": "f4c906c742441e0291d68945c6c2f08ca431a1d882a1e93e6b48df186eefed5e"
+ },
+ "seed_positions": {
+  "held_back_weeks": 33
+ },
+ "built_at_utc": "2026-11-21T22:11:48+00:00",
+ "code_commit": "610064512045c5f4895f6a6cf2dfe1fa14fff32e"
+}

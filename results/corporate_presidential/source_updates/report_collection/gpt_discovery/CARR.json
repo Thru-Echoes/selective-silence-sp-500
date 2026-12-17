@@ -1,0 +1,54 @@
+{
+ "company_id": "CARR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.carrier.com/us/en/sustainability-and-social-impact/impact-report/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://brandportal.carrier.com/asset/405c78a6-2d0f-4b99-b3bf-03bb3bea408e/sustainability-impact-full-report-2026.pdf",
+    "title": "2026 Sustainability and Impact Report — newest available ([carrier.com](https://www.carrier.com/us/en/sustainability-and-social-impact/impact-report/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://brandportal.carrier.com/m/69bcddca00b33908/original/sustainability-impact-full-report-2025.pdf",
+    "title": "2025 Sustainability and Impact Report ([brandportal.carrier.com](https://brandportal.carrier.com/m/69bcddca00b33908/original/sustainability-impact-full-report-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://brandportal.carrier.com/asset/c3e7ad7c-b075-465b-b26e-d4484f905899/corporate-carrier-2024-sir-report.pdf",
+    "title": "2024 Sustainability and Impact Report ([brandportal.carrier.com](https://brandportal.carrier.com/asset/c3e7ad7c-b075-465b-b26e-d4484f905899/corporate-carrier-2024-sir-report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://brandportal.carrier.com/asset/274a5324-fd52-418e-9280-f38a8bddfbc4/corporate-carrier-2023-esg-report.pdf",
+    "title": "2023 Environmental, Social & Governance Report ([brandportal.carrier.com](https://brandportal.carrier.com/asset/274a5324-fd52-418e-9280-f38a8bddfbc4/corporate-carrier-2023-esg-report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://brandportal.carrier.com/asset/c1f0a0a3-f1d8-4c86-92e8-241f54476718/corporate-carrier-2022-esg-report.pdf",
+    "title": "2022 ESG Report ([brandportal.carrier.com](https://brandportal.carrier.com/asset/c1f0a0a3-f1d8-4c86-92e8-241f54476718/corporate-carrier-2022-esg-report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://brandportal.carrier.com/asset/81be5236-437b-4f9b-acfb-113484f75208/corporate-carrier-2021-esg-report.pdf",
+    "title": "2021 Environmental, Social & Governance Report ([brandportal.carrier.com](https://brandportal.carrier.com/asset/81be5236-437b-4f9b-acfb-113484f75208/corporate-carrier-2021-esg-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://brandportal.carrier.com/asset/5e778cd7-3d39-4ffb-a8c9-b719d612037c/corporate-carrier-2020-esg-report.pdf",
+    "title": "2020 Environmental, Social & Governance Report — Carrier’s first standalone ESG report; no Carrier Global reports for 2015–2018 were found ([corporate.carrier.com](https://www.corporate.carrier.com/Images/Carrier-2020-ESG-Report_tcm558-84190.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 28183,
+  "output_tokens": 1327,
+  "web_search_calls": 4
+ },
+ "seconds": 26.2,
+ "error": "",
+ "at": "2026-11-19T06:47:37+00:00"
+}

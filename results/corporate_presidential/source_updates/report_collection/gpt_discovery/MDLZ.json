@@ -1,0 +1,74 @@
+{
+ "company_id": "MDLZ",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.mondelezinternational.com/snacking-made-right/reporting-and-disclosure/reporting-archive/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.mondelezinternational.com/assets/Snacking-Made-Right/SMR-Report/2025/2025-MDLZ-Snacking-Made-Right-Report.pdf",
+    "title": "2025 Snacking Made Right Report — newest available ([mondelezinternational.com](https://www.mondelezinternational.com/snacking-made-right/reporting-and-disclosure/reporting-archive/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.mondelezinternational.com/assets/Snacking-Made-Right/SMR-Report/2024/2024-MDLZ-Snacking-Made-Right-ESG-Report.pdf",
+    "title": "2024 Snacking Made Right Report ([mondelezinternational.com](https://www.mondelezinternational.com/snacking-made-right/reporting-and-disclosure/reporting-archive/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.mondelezinternational.com/assets/Snacking-Made-Right/SMR-Report/2023/2023-MDLZ-Snacking-Made-Right-ESG-Report.pdf",
+    "title": "2023 Snacking Made Right ESG Report ([mondelezinternational.com](https://www.mondelezinternational.com/snacking-made-right/reporting-and-disclosure/reporting-archive/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.mondelezinternational.com/assets/Snacking-Made-Right/SMR-Report/2022/2022-MDLZ-Snacking-Made-Right-ESG-Report.pdf",
+    "title": "2022 Snacking Made Right ESG Report ([mondelezinternational.com](https://www.mondelezinternational.com/snacking-made-right/reporting-and-disclosure/reporting-archive/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://cdn.uc.assets.prezly.com/7d5407ba-155b-4f8e-a7cc-0b7061decc87/-/inline/no/MDLZ%25202021%2520Snacking%2520Made%2520Right%2520Report.pdf",
+    "title": "2021 Snacking Made Right ESG Report ([cdn.uc.assets.prezly.com](https://cdn.uc.assets.prezly.com/7d5407ba-155b-4f8e-a7cc-0b7061decc87/-/inline/no/MDLZ%25202021%2520Snacking%2520Made%2520Right%2520Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://cdn.uc.assets.prezly.com/b2eae1c1-dd63-4c98-b44d-0b7c2220232f/-/inline/no/2020_MDLZ_Snacking_Made_Right_Report.pdf",
+    "title": "2020 Snacking Made Right ESG Report ([cdn.uc.assets.prezly.com](https://cdn.uc.assets.prezly.com/b2eae1c1-dd63-4c98-b44d-0b7c2220232f/-/inline/no/2020_MDLZ_Snacking_Made_Right_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.mondelezinternational.com/-/media/Mondelez/Snacking-Made-Right/SMR-Report/2019_MDLZ_Snacking_Made_Right_Report.pdf",
+    "title": "2019 Snacking Made Right Report — historical company link; download availability could not be verified ([financialfilings.com](https://financialfilings.com/filings/kent-gida-maddeleri-sanayii-ve-ticaret-as/environmental-social-information/2023/6759694/))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.mondelezinternational.com/assets/Snacking-Made-Right/Impact-Reporting/Measuring-Our-Progress/Additional-Resources-1/2018_Impact_Progress_Report.pdf",
+    "title": "2018 Impact Report ([mondelezinternational.com](https://www.mondelezinternational.com/snacking-made-right/reporting-and-disclosure/reporting-archive/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://cdn.assets.prezly.com/a2f97122-bf1b-4184-92b4-678684941fdc/-/inline/no/2017-%20Impact%20For%20Growth%20Progress%20Report.pdf",
+    "title": "2017 Impact For Growth Progress Report ([mondelez.prezly.com](https://mondelez.prezly.com/mondelez-international-sengage-a-rendre-tous-ses-emballages-recyclables-dici-2025))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "http://www.mondelezinternational.com/impact/our-progress/~/media/MondelezCorporate/uploads/downloads/MDLZ2016_progress_report.pdf",
+    "title": "2016 Impact for Growth Progress Report — historical company link; download availability could not be verified ([media.business-humanrights.org](https://media.business-humanrights.org/media/documents/files/KTC_2018_-_Mondelez_response_to_engagement_questions.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "http://www.mondelezinternational.com/~/media/mondelezcorporate/uploads/downloads/cfwbprogressreport.pdf",
+    "title": "2015 Call For Well-being Progress Report — historical company link; download availability could not be verified ([sec.gov](https://www.sec.gov/Archives/edgar/data/1103982/000119312517098665/d308532ddef14a.htm?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 62626,
+  "output_tokens": 2713,
+  "web_search_calls": 9
+ },
+ "seconds": 63.8,
+ "error": "",
+ "at": "2026-11-19T05:56:41+00:00"
+}

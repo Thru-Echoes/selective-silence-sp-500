@@ -1,0 +1,44 @@
+{
+ "company_id": "CSCO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cisco.com/c/m/en_us/about/purpose/reporting-hub/report-archive.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/csr-report-2020.pdf",
+    "title": "2020 Corporate Social Responsibility Impact Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/purpose-report-2022.pdf",
+    "title": "2022 Cisco Purpose Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/purpose-report-2023.pdf",
+    "title": "FY23 Purpose Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/purpose-report-2024.pdf",
+    "title": "FY24 Purpose Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/purpose-report-2025.pdf",
+    "title": "FY25 Purpose Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 22607,
+  "output_tokens": 634,
+  "web_search_calls": 4
+ },
+ "seconds": 18.7,
+ "error": "",
+ "at": "2026-11-19T10:37:16+00:00"
+}

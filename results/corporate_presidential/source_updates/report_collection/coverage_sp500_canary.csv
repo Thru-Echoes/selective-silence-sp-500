@@ -1,0 +1,11 @@
+company_id,name,sector,years_covered,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
+KSU,KANSAS CITY SOUTHERN,,0,0,0,0,0,0,0,0,0,0,0,0
+LIN,Linde plc,Basic Materials,9,0,0,1,1,1,1,1,1,1,1,1
+HRB,H&R BLOCK INC,Consumer Cyclical,3,0,0,0,0,0,1,0,1,1,0,0
+TSN,"Tyson Foods, Inc.",Consumer Defensive,0,0,0,0,0,0,0,0,0,0,0,0
+NE,Noble Corp,Energy,3,0,0,0,0,0,0,0,0,1,1,1
+C,Citigroup Inc.,Financial Services,9,0,1,1,0,1,2,2,2,2,2,1
+AMGN,Amgen Inc.,Healthcare,4,0,0,0,0,0,1,1,1,1,0,0
+LUV,Southwest Airlines Co.,Industrials,11,1,1,1,1,1,1,1,1,1,1,1
+EQIX,"Equinix, Inc.",Real Estate,4,1,1,1,0,0,0,0,0,0,0,1
+CMS,CMS Energy Corporation,Utilities,7,0,0,1,1,0,0,1,1,1,1,1

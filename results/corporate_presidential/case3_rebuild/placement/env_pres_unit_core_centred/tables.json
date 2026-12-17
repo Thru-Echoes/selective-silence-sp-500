@@ -1,0 +1,628 @@
+{
+ "schema_version": "1.0",
+ "map": "env_pres_unit_core_centred",
+ "calls_with_prepared_remarks_by_term": {
+  "obama": 5343,
+  "trump_1": 6030,
+  "biden": 6147,
+  "trump_2": 1659
+ },
+ "versions": {
+  "two_level": {
+   "clusters_by_kind": {
+    "presidents": 11,
+    "shared": 3,
+    "companies": 7
+   },
+   "president_of_the_cluster": {
+    "0": "biden",
+    "1": "biden",
+    "2": "biden",
+    "3": "biden",
+    "4": "trump",
+    "5": "trump",
+    "6": "trump",
+    "7": "trump",
+    "8": "obama",
+    "10": "biden",
+    "11": "trump",
+    "17": "biden",
+    "18": "biden",
+    "19": "biden"
+   },
+   "company_passages_by_call_term_and_president_of_the_cluster": {
+    "obama": {
+     "obama": 35,
+     "trump": 44,
+     "biden": 61,
+     "company cluster": 6
+    },
+    "trump_1": {
+     "obama": 117,
+     "trump": 59,
+     "biden": 90,
+     "company cluster": 31
+    },
+    "biden": {
+     "obama": 289,
+     "trump": 49,
+     "biden": 164,
+     "company cluster": 33
+    },
+    "trump_2": {
+     "obama": 84,
+     "trump": 44,
+     "biden": 81,
+     "company cluster": 22
+    }
+   },
+   "echo_note": "management passages (prepared remarks and answers) with a cluster, by the term of the call (rows) and by the president whose speech holds most of the presidential passages of the cluster they sit in (columns; the two Trump terms count as one president)",
+   "meeting_points": {
+    "1": {
+     "words": [
+      "clean",
+      "energy",
+      "clean energy",
+      "climate",
+      "jobs",
+      "communities",
+      "water"
+     ],
+     "presidential_by_term": {
+      "obama": 29,
+      "trump_1": 4,
+      "biden": 130,
+      "trump_2": 3
+     },
+     "company_by_term": {
+      "obama": 8,
+      "trump_1": 13,
+      "biden": 20,
+      "trump_2": 7
+     },
+     "company_by_sector": {
+      "Utilities": 31,
+      "Industrials": 8,
+      "Basic Materials": 5,
+      "Consumer Cyclical": 1,
+      "Financial Services": 1,
+      "Energy": 1
+     }
+    },
+    "11": {
+     "words": [
+      "forests",
+      "lands",
+      "trees",
+      "forest",
+      "national",
+      "america",
+      "nation"
+     ],
+     "presidential_by_term": {
+      "obama": 6,
+      "trump_1": 18,
+      "biden": 28,
+      "trump_2": 18
+     },
+     "company_by_term": {
+      "obama": 3,
+      "trump_1": 5,
+      "biden": 12,
+      "trump_2": 1
+     },
+     "company_by_sector": {
+      "Consumer Cyclical": 7,
+      "Industrials": 7,
+      "Utilities": 2,
+      "Technology": 1,
+      "Healthcare": 1,
+      "Basic Materials": 1
+     }
+    },
+    "19": {
+     "words": [
+      "pits",
+      "burn",
+      "burn pits",
+      "veterans",
+      "toxic",
+      "iraq",
+      "cancer"
+     ],
+     "presidential_by_term": {
+      "obama": 2,
+      "trump_1": 1,
+      "biden": 37,
+      "trump_2": 0
+     },
+     "company_by_term": {
+      "obama": 6,
+      "trump_1": 4,
+      "biden": 4,
+      "trump_2": 2
+     },
+     "company_by_sector": {
+      "Utilities": 5,
+      "Basic Materials": 3,
+      "Energy": 2,
+      "Industrials": 2,
+      "Financial Services": 2,
+      "Technology": 1
+     }
+    }
+   }
+  },
+  "islands": {
+   "clusters_by_kind": {
+    "presidents": 10,
+    "shared": 2,
+    "companies": 4
+   },
+   "president_of_the_cluster": {
+    "0": "biden",
+    "3": "biden",
+    "4": "obama",
+    "5": "biden",
+    "6": "biden",
+    "8": "trump",
+    "9": "biden",
+    "11": "biden",
+    "12": "trump",
+    "13": "trump",
+    "14": "biden",
+    "15": "biden"
+   },
+   "company_passages_by_call_term_and_president_of_the_cluster": {
+    "obama": {
+     "obama": 39,
+     "trump": 51,
+     "biden": 46,
+     "company cluster": 10
+    },
+    "trump_1": {
+     "obama": 121,
+     "trump": 60,
+     "biden": 90,
+     "company cluster": 26
+    },
+    "biden": {
+     "obama": 294,
+     "trump": 40,
+     "biden": 187,
+     "company cluster": 14
+    },
+    "trump_2": {
+     "obama": 84,
+     "trump": 45,
+     "biden": 79,
+     "company cluster": 23
+    }
+   },
+   "echo_note": "management passages (prepared remarks and answers) with a cluster, by the term of the call (rows) and by the president whose speech holds most of the presidential passages of the cluster they sit in (columns; the two Trump terms count as one president)",
+   "meeting_points": {
+    "3": {
+     "words": [
+      "national",
+      "lands",
+      "forests",
+      "protect",
+      "parks",
+      "today",
+      "conservation"
+     ],
+     "presidential_by_term": {
+      "obama": 38,
+      "trump_1": 32,
+      "biden": 112,
+      "trump_2": 22
+     },
+     "company_by_term": {
+      "obama": 8,
+      "trump_1": 12,
+      "biden": 30,
+      "trump_2": 15
+     },
+     "company_by_sector": {
+      "Consumer Cyclical": 14,
+      "Industrials": 11,
+      "Utilities": 11,
+      "Basic Materials": 7,
+      "Real Estate": 5,
+      "Energy": 5
+     }
+    },
+    "9": {
+     "words": [
+      "environmental",
+      "justice",
+      "environmental justice",
+      "federal",
+      "shall",
+      "order",
+      "climate"
+     ],
+     "presidential_by_term": {
+      "obama": 36,
+      "trump_1": 16,
+      "biden": 233,
+      "trump_2": 10
+     },
+     "company_by_term": {
+      "obama": 9,
+      "trump_1": 28,
+      "biden": 52,
+      "trump_2": 13
+     },
+     "company_by_sector": {
+      "Utilities": 53,
+      "Industrials": 21,
+      "Basic Materials": 7,
+      "Consumer Cyclical": 5,
+      "Real Estate": 4,
+      "Technology": 3
+     }
+    }
+   }
+  },
+  "rule_now": {
+   "clusters_by_kind": {
+    "presidents": 5,
+    "shared": 3,
+    "companies": 4
+   },
+   "president_of_the_cluster": {
+    "0": "biden",
+    "1": "trump",
+    "2": "obama",
+    "4": "biden",
+    "7": "biden",
+    "8": "biden",
+    "9": "biden",
+    "11": "obama"
+   },
+   "company_passages_by_call_term_and_president_of_the_cluster": {
+    "obama": {
+     "obama": 31,
+     "trump": 55,
+     "biden": 52,
+     "company cluster": 8
+    },
+    "trump_1": {
+     "obama": 104,
+     "trump": 76,
+     "biden": 84,
+     "company cluster": 33
+    },
+    "biden": {
+     "obama": 254,
+     "trump": 55,
+     "biden": 192,
+     "company cluster": 34
+    },
+    "trump_2": {
+     "obama": 71,
+     "trump": 51,
+     "biden": 87,
+     "company cluster": 22
+    }
+   },
+   "echo_note": "management passages (prepared remarks and answers) with a cluster, by the term of the call (rows) and by the president whose speech holds most of the presidential passages of the cluster they sit in (columns; the two Trump terms count as one president)",
+   "meeting_points": {
+    "0": {
+     "words": [
+      "energy",
+      "clean",
+      "electric",
+      "jobs",
+      "clean energy",
+      "climate",
+      "america"
+     ],
+     "presidential_by_term": {
+      "obama": 48,
+      "trump_1": 9,
+      "biden": 493,
+      "trump_2": 4
+     },
+     "company_by_term": {
+      "obama": 41,
+      "trump_1": 73,
+      "biden": 151,
+      "trump_2": 66
+     },
+     "company_by_sector": {
+      "Utilities": 158,
+      "Industrials": 76,
+      "Consumer Cyclical": 37,
+      "Basic Materials": 22,
+      "Energy": 13,
+      "Technology": 7
+     }
+    },
+    "4": {
+     "words": [
+      "national",
+      "lands",
+      "forests",
+      "protect",
+      "parks",
+      "today",
+      "nation"
+     ],
+     "presidential_by_term": {
+      "obama": 37,
+      "trump_1": 32,
+      "biden": 111,
+      "trump_2": 20
+     },
+     "company_by_term": {
+      "obama": 5,
+      "trump_1": 8,
+      "biden": 27,
+      "trump_2": 12
+     },
+     "company_by_sector": {
+      "Consumer Cyclical": 14,
+      "Utilities": 7,
+      "Industrials": 6,
+      "Basic Materials": 6,
+      "Real Estate": 5,
+      "Financial Services": 4
+     }
+    },
+    "9": {
+     "words": [
+      "pits",
+      "burn",
+      "burn pits",
+      "veterans",
+      "toxic",
+      "iraq",
+      "cancer"
+     ],
+     "presidential_by_term": {
+      "obama": 2,
+      "trump_1": 1,
+      "biden": 37,
+      "trump_2": 0
+     },
+     "company_by_term": {
+      "obama": 4,
+      "trump_1": 2,
+      "biden": 4,
+      "trump_2": 2
+     },
+     "company_by_sector": {
+      "Utilities": 4,
+      "Basic Materials": 2,
+      "Energy": 2,
+      "Financial Services": 2,
+      "Consumer Cyclical": 1,
+      "Industrials": 1
+     }
+    }
+   }
+  },
+  "islands_smaller": {
+   "clusters_by_kind": {
+    "presidents": 20,
+    "shared": 5,
+    "companies": 10
+   },
+   "president_of_the_cluster": {
+    "0": "biden",
+    "2": "biden",
+    "4": "biden",
+    "6": "trump",
+    "7": "biden",
+    "11": "obama",
+    "12": "biden",
+    "13": "biden",
+    "14": "trump",
+    "16": "biden",
+    "17": "biden",
+    "18": "obama",
+    "19": "trump",
+    "20": "biden",
+    "21": "biden",
+    "22": "obama",
+    "23": "biden",
+    "25": "obama",
+    "26": "obama",
+    "27": "trump",
+    "30": "biden",
+    "31": "obama",
+    "32": "biden",
+    "33": "trump",
+    "34": "trump"
+   },
+   "company_passages_by_call_term_and_president_of_the_cluster": {
+    "obama": {
+     "obama": 19,
+     "trump": 48,
+     "biden": 67,
+     "company cluster": 12
+    },
+    "trump_1": {
+     "obama": 69,
+     "trump": 62,
+     "biden": 124,
+     "company cluster": 42
+    },
+    "biden": {
+     "obama": 129,
+     "trump": 50,
+     "biden": 298,
+     "company cluster": 58
+    },
+    "trump_2": {
+     "obama": 39,
+     "trump": 43,
+     "biden": 123,
+     "company cluster": 26
+    }
+   },
+   "echo_note": "management passages (prepared remarks and answers) with a cluster, by the term of the call (rows) and by the president whose speech holds most of the presidential passages of the cluster they sit in (columns; the two Trump terms count as one president)",
+   "meeting_points": {
+    "0": {
+     "words": [
+      "pits",
+      "burn",
+      "burn pits",
+      "veterans",
+      "toxic",
+      "iraq",
+      "cancer"
+     ],
+     "presidential_by_term": {
+      "obama": 2,
+      "trump_1": 1,
+      "biden": 37,
+      "trump_2": 0
+     },
+     "company_by_term": {
+      "obama": 8,
+      "trump_1": 4,
+      "biden": 5,
+      "trump_2": 2
+     },
+     "company_by_sector": {
+      "Utilities": 9,
+      "Basic Materials": 2,
+      "Energy": 2,
+      "Industrials": 2,
+      "Financial Services": 2,
+      "Technology": 1
+     }
+    },
+    "4": {
+     "words": [
+      "national",
+      "lands",
+      "forests",
+      "protect",
+      "parks",
+      "today",
+      "conservation"
+     ],
+     "presidential_by_term": {
+      "obama": 41,
+      "trump_1": 32,
+      "biden": 112,
+      "trump_2": 22
+     },
+     "company_by_term": {
+      "obama": 9,
+      "trump_1": 22,
+      "biden": 47,
+      "trump_2": 22
+     },
+     "company_by_sector": {
+      "Consumer Cyclical": 24,
+      "Industrials": 16,
+      "Utilities": 15,
+      "Basic Materials": 8,
+      "Consumer Defensive": 8,
+      "Energy": 8
+     }
+    },
+    "23": {
+     "words": [
+      "energy",
+      "clean",
+      "clean energy",
+      "jobs",
+      "communities",
+      "infrastructure",
+      "america"
+     ],
+     "presidential_by_term": {
+      "obama": 25,
+      "trump_1": 4,
+      "biden": 130,
+      "trump_2": 2
+     },
+     "company_by_term": {
+      "obama": 6,
+      "trump_1": 10,
+      "biden": 30,
+      "trump_2": 10
+     },
+     "company_by_sector": {
+      "Utilities": 28,
+      "Industrials": 13,
+      "Basic Materials": 6,
+      "Technology": 2,
+      "Financial Services": 2,
+      "Consumer Cyclical": 2
+     }
+    },
+    "26": {
+     "words": [
+      "change",
+      "climate change",
+      "climate",
+      "antarctic",
+      "arctic",
+      "threat",
+      "changing"
+     ],
+     "presidential_by_term": {
+      "obama": 54,
+      "trump_1": 2,
+      "biden": 28,
+      "trump_2": 0
+     },
+     "company_by_term": {
+      "obama": 1,
+      "trump_1": 14,
+      "biden": 20,
+      "trump_2": 4
+     },
+     "company_by_sector": {
+      "Utilities": 12,
+      "Industrials": 8,
+      "Basic Materials": 5,
+      "Financial Services": 4,
+      "Consumer Cyclical": 3,
+      "Energy": 3
+     }
+    },
+    "32": {
+     "words": [
+      "africa",
+      "energy",
+      "countries",
+      "partnership",
+      "climate",
+      "infrastructure",
+      "global"
+     ],
+     "presidential_by_term": {
+      "obama": 29,
+      "trump_1": 2,
+      "biden": 63,
+      "trump_2": 1
+     },
+     "company_by_term": {
+      "obama": 4,
+      "trump_1": 10,
+      "biden": 30,
+      "trump_2": 8
+     },
+     "company_by_sector": {
+      "Industrials": 16,
+      "Financial Services": 13,
+      "Utilities": 9,
+      "Energy": 5,
+      "Consumer Cyclical": 3,
+      "Consumer Defensive": 2
+     }
+    }
+   }
+  }
+ },
+ "built_at_utc": "2026-11-24T03:29:18+00:00",
+ "code_commit": "365a1840facc9a8395e19871cd9e4f20be0cfa86"
+}

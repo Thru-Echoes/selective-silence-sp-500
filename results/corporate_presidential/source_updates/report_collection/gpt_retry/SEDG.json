@@ -1,0 +1,44 @@
+{
+ "company_id": "SEDG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.solaredge.com/en/sustainability/esg-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://knowledge-center.solaredge.com/sites/kc/files/se_guide_to_corporate_responsibility_eng.pdf",
+    "title": "A Guide to Corporate Social Responsibility"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://knowledge-center.solaredge.com/sites/kc/files/SolarEdge-2019-sustainability-report.pdf",
+    "title": "Sustainability Report 2019"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://knowledge-center.solaredge.com/sites/kc/files/annual_sustainability_report_2021.pdf",
+    "title": "Sustainability Report 2021"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://knowledge-center.solaredge.com/sites/kc/files/se-solaredge-2022-sustainability-report-nam.pdf",
+    "title": "Sustainability Report 2022"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://knowledge-center.solaredge.com/sites/kc/files/se-sustainability-report-2025.pdf",
+    "title": "Sustainability Report 2025"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30857,
+  "output_tokens": 890,
+  "web_search_calls": 4
+ },
+ "seconds": 22.2,
+ "error": "",
+ "at": "2026-11-19T16:57:55+00:00"
+}

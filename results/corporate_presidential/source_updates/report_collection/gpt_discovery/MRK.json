@@ -1,0 +1,49 @@
+{
+ "company_id": "MRK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.merck.com/company-overview/sustainability/sustainability-resources/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.merck.com/wp-content/uploads/sites/124/2026/08/PurposeforProgressMerckImpactReport2025-2026.pdf",
+    "title": "Purpose for Progress: Merck Impact Report 2025/2026 ([merck.com](https://www.merck.com/company-overview/sustainability/sustainability-resources/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.merck.com/wp-content/uploads/sites/124/2025/08/PurposeforProgressMerckImpactReport2024-2025.pdf",
+    "title": "Purpose for Progress: Merck Impact Report 2024/2025 ([merck.com](https://www.merck.com/wp-content/uploads/sites/124/2025/08/PurposeforProgressMerckImpactReport2024-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.merck.com/wp-content/uploads/sites/124/2024/08/Merck_ImpactReport_2023-2024.pdf",
+    "title": "Merck 2023/2024 Impact Report ([merck.com](https://www.merck.com/wp-content/uploads/sites/124/2024/08/Merck_ImpactReport_2023-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.merck.com/wp-content/uploads/sites/124/2023/08/Merck-Impact-Report-22-23.pdf",
+    "title": "Merck Impact Report 2022/2023 ([merck.com](https://www.merck.com/wp-content/uploads/sites/124/2023/08/Merck-Impact-Report-22-23.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.merck.com/wp-content/uploads/sites/124/2022/08/MRK-ESG-report-21-22.pdf",
+    "title": "Environmental, Social & Governance Progress Report 2021/2022 ([merck.com](https://www.merck.com/wp-content/uploads/sites/124/2022/08/MRK-ESG-report-21-22.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.merck.com/wp-content/uploads/sites/124/2021/09/Merck-ESG-Report.pdf",
+    "title": "Environmental, Social & Governance Progress Report 2020/2021 ([merck.com](https://www.merck.com/wp-content/uploads/sites/124/2021/09/Merck-ESG-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 64141,
+  "output_tokens": 2018,
+  "web_search_calls": 8
+ },
+ "seconds": 45.9,
+ "error": "",
+ "at": "2026-11-19T07:19:03+00:00"
+}

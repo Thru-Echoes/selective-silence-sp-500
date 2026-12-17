@@ -1,0 +1,25 @@
+{
+ "company_id": "NKE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.nike.com/en/resources/nike-inc-impact-report-archive",
+   "https://about.nike.com/en/resources/sustainability-data"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://nmp.about.nike.com/originals/about/prod/6cbd26ae-7222-45f8-ae29-885429852268/FY16-17-Nike-Sustainable-Business-Report_FINAL.pdf?dl=0&s=5c750ffd4ee32e4d24224f1bcde9934d04ba8b2017804d1c835e625f9a4d751d",
+    "title": "FY16/17 NIKE, Inc. Sustainable Business Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 22058,
+  "output_tokens": 684,
+  "web_search_calls": 2
+ },
+ "seconds": 17.2,
+ "error": "",
+ "at": "2026-11-19T16:46:04+00:00"
+}

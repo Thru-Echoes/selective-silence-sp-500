@@ -1,0 +1,38 @@
+{
+ "schema_version": "1.0",
+ "script": "scripts/run_chapter2_figure_three_cases.py",
+ "code_commit": "c82e1509fcd52239c840a64f0670ab8046d0627f",
+ "script_differs_from_commit": false,
+ "figure": {
+  "stem": "fig2-2-between-set-agreement-three-cases",
+  "files": [
+   "fig2-2-between-set-agreement-three-cases.png",
+   "fig2-2-between-set-agreement-three-cases.pdf",
+   "fig2-2-between-set-agreement-three-cases.svg"
+  ],
+  "width_in": 7.5,
+  "png_pixels": [
+   2247,
+   1030
+  ],
+  "smallest_text_pt_at_text_width": 7.8,
+  "inputs": [
+   {
+    "path": "results/ai_art/between_set_reliability.csv",
+    "sha256": "936d5767483d527775d7f1c6e3d63c07987215a1962dfadb70faef4931f97471"
+   },
+   {
+    "path": "results/korean_forest/between_set_reliability.csv",
+    "sha256": "b0e5e1af853a6d64bea5ce01a46182ce24747484ee96e6cc88ec3a0f1f54366b"
+   },
+   {
+    "path": "results/corporate_presidential/case3_rebuild/benchmark/full/presidential_env_core/between_set_reliability.csv",
+    "sha256": "0cf6e6d9b37fa9bf7f4bab269d39214a4827b3576dd39c2e200ad04b9a18ba51"
+   },
+   {
+    "path": "results/corporate_presidential/case3_rebuild/benchmark/tables/benchmark_between_set.csv",
+    "sha256": "2cc58b58160d7ce3883df17b2c4ca7b21a648a0a9cdbd74126488f6bec0488fa"
+   }
+  ]
+ }
+}

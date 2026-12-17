@@ -1,0 +1,16 @@
+{
+ "company_id": "AMG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 37984,
+  "output_tokens": 682,
+  "web_search_calls": 4
+ },
+ "seconds": 18.5,
+ "error": "",
+ "at": "2026-11-19T10:37:15+00:00"
+}

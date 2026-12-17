@@ -1,0 +1,74 @@
+{
+ "company_id": "NRG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.nrg.com/en/sustainability/reporting"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2025-sustainability-report.pdf",
+    "title": "2025 Sustainability Report — newest available ([nrg.com](https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2025-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2024-year-in-review.pdf",
+    "title": "2024 Year in Review ([nrg.com](https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2024-year-in-review.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.nrg.com/assets/documents/sustainability/2023-nrg-sustainability-report.pdf",
+    "title": "2023 Sustainability Report ([nrg.com](https://www.nrg.com/assets/documents/sustainability/2023-nrg-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2022-nrg-year-in-review.pdf",
+    "title": "2022 Year in Review ([nrg.com](https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2022-nrg-year-in-review.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2021-sustainability-report.pdf",
+    "title": "2021 Sustainability Report ([nrg.com](https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2021-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://mms.businesswire.com/media/20210623005518/en/887140/1/5109551_2020-nrg-sustainability.pdf",
+    "title": "2020 Sustainability Report — Business Wire-hosted copy ([mms.businesswire.com](https://mms.businesswire.com/media/20210623005518/en/887140/1/5109551_2020-nrg-sustainability.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2019-nrg-sustainability-report.pdf",
+    "title": "2019 Sustainability Report ([nrg.com](https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2019-nrg-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2018-nrg-sustainability-report.pdf",
+    "title": "2018 Sustainability Report ([nrg.com](https://www.nrg.com/en/sustainability/reporting))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2017-nrg-sustainability-report.pdf",
+    "title": "2017 NRG Sustainability Report ([nrg.com](https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2017-nrg-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.nrg.com/assets/documents/sustainability/2016-nrg-sustainability-report.pdf",
+    "title": "2016 Sustainability Report ([nrg.com](https://www.nrg.com/assets/documents/sustainability/2016-nrg-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2015-nrg-sustainability-report.pdf",
+    "title": "2015 Sustainability Report ([nrg.com](https://www.nrg.com/content/dam/nrg/web/en/multimedia/documents/pdfs/archive-pdf/2015-nrg-sustainability-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42990,
+  "output_tokens": 1948,
+  "web_search_calls": 6
+ },
+ "seconds": 41.1,
+ "error": "",
+ "at": "2026-11-19T04:20:57+00:00"
+}

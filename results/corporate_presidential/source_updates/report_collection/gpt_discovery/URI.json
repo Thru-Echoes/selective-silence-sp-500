@@ -1,0 +1,74 @@
+{
+ "company_id": "URI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.unitedrentals.com/our-company/corporate-responsibility-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.unitedrentals.com/sites/default/files/press-releases/UnitedRentals2025CorporateResponsibilityReport.pdf",
+    "title": "2025 Corporate Responsibility Report — newest available ([unitedrentals.com](https://www.unitedrentals.com/our-company/corporate-responsibility-report))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.unitedrentals.com/sites/default/files/press-releases/Corporate-Responsibility-Report-2024.pdf",
+    "title": "2024 Corporate Responsibility Report ([unitedrentals.com](https://www.unitedrentals.com/sites/default/files/press-releases/Corporate-Responsibility-Report-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.unitedrentals.com/sites/default/files/press-releases/UnitedRentalsCRReport2023.pdf",
+    "title": "2023 Corporate Responsibility Report ([unitedrentals.com](https://www.unitedrentals.com/sites/default/files/press-releases/UnitedRentalsCRReport2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.unitedrentals.com/sites/default/files/press-releases/2022_CRRPDF.pdf",
+    "title": "2022 Corporate Responsibility Report ([unitedrentals.com](https://www.unitedrentals.com/sites/default/files/press-releases/2022_CRRPDF.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.unitedrentals.com/sites/default/files/press-releases/United_Rentals_2021_Corporate_Responsibility_Report_FINAL.pdf",
+    "title": "2021 Corporate Responsibility Report ([unitedrentals.com](https://www.unitedrentals.com/sites/default/files/press-releases/United_Rentals_2021_Corporate_Responsibility_Report_FINAL.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.unitedrentals.com/sites/default/files/2021-10/UR_2020CR_report_final_0.pdf",
+    "title": "2020 Corporate Responsibility Report: Forward Together ([unitedrentals.com](https://www.unitedrentals.com/sites/default/files/2021-10/UR_2020CR_report_final_0.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.unitedrentals.com/sites/default/files/press-releases/2019%20CRR%20final.pdf",
+    "title": "2019 Corporate Responsibility Report ([unitedrentals.com](https://www.unitedrentals.com/sites/default/files/press-releases/2019%20CRR%20final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.unitedrentals.com/sites/default/files/2019-12/2018-UR-CSR.PDF",
+    "title": "2018 Corporate Responsibility Report ([unitedrentals.com](https://www.unitedrentals.com/sites/default/files/2019-12/2018-UR-CSR.PDF?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.unitedrentals.com/sites/default/files/press-releases/2017CSR.PDF",
+    "title": "2017 Corporate Responsibility Report ([unitedrentals.com](https://www.unitedrentals.com/sites/default/files/press-releases/2017CSR.PDF))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.unitedrentals.com/sites/default/files/2016%20CSR%20Report%20final.pdf",
+    "title": "2016 Corporate Responsibility Report: Built on Core Values ([unitedrentals.com](https://www.unitedrentals.com/sites/default/files/2016%20CSR%20Report%20final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.unitedrentals.com/sites/default/files/press-releases/2015CRR.pdf",
+    "title": "2015 Corporate Responsibility Report ([unitedrentals.com](https://www.unitedrentals.com/sites/default/files/press-releases/2015CRR.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 44963,
+  "output_tokens": 1610,
+  "web_search_calls": 5
+ },
+ "seconds": 30.0,
+ "error": "",
+ "at": "2026-11-19T06:30:56+00:00"
+}

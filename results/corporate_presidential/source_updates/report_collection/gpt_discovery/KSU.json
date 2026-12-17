@@ -1,0 +1,39 @@
+{
+ "company_id": "KSU",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cpkcr.com/en/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.cpkcr.com/content/dam/cpkc/sustainability/CPKC%202025%20Sustainability%20Data%20Report.pdf",
+    "title": "CPKC 2025 Sustainability Data Report ([cpkcr.com](https://www.cpkcr.com/content/dam/cpkc/sustainability/CPKC%202025%20Sustainability%20Data%20Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.cpkcr.com/content/dam/cpkc/sustainability/2025/CPKC%202024%20Sustainability%20Data%20Report.pdf",
+    "title": "CPKC 2024 Sustainability Data Report ([cpkcr.com](https://www.cpkcr.com/content/dam/cpkc/sustainability/2025/CPKC%202024%20Sustainability%20Data%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.cpkcr.com/content/dam/cpkc/sustainability/sustainability-pdfs-dec-2024/CPKC%202023%20Sustainability%20Data%20Report.pdf",
+    "title": "CPKC 2023 Sustainability Data Report ([cpkcr.com](https://www.cpkcr.com/content/dam/cpkc/sustainability/sustainability-pdfs-dec-2024/CPKC%202023%20Sustainability%20Data%20Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.cpkcr.com/content/dam/cpkc/sustainability/sustainability-pdfs-dec-2024/2022%20Sustainability%20Data%20Report.pdf",
+    "title": "CPKC 2022 Sustainability Data Report ([cpkcr.com](https://www.cpkcr.com/content/dam/cpkc/sustainability/sustainability-pdfs-dec-2024/2022%20Sustainability%20Data%20Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 66809,
+  "output_tokens": 1785,
+  "web_search_calls": 8
+ },
+ "seconds": 42.8,
+ "error": "",
+ "at": "2026-11-19T05:49:26+00:00"
+}

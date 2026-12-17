@@ -1,0 +1,64 @@
+{
+ "company_id": "LDOS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.leidos.com/company/responsibility-and-sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://leidos.widen.net/content/ohcp83njfm/original/Leidos_Holdings_Inc_CY2025_SB253_GHG_Emissions_Report.pdf?download=true&u=mfpowb",
+    "title": "California SB 253 Greenhouse Gas Emissions Report — climate-specific report ([leidos.com](https://www.leidos.com/company/responsibility-and-sustainability))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://leidos.widen.net/content/njlucodrfk/original/2025-cdp-corporate-questionnaire.pdf?download=true&u=vpg0xb",
+    "title": "2025 CDP Corporate Questionnaire — climate disclosure covering 2024 ([financialfilings.com](https://financialfilings.com/filings/leidos-holdings-inc/environmental-social-information/2025/74270389/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/277.sar.en.2023.pdf",
+    "title": "Annual Sustainability Report — third-party PDF copy ([leidos.com](https://www.leidos.com/insights/leidos-posts-15th-annual-sustainability-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/277.sar.en.2022.pdf",
+    "title": "Next Level Leidos Annual Sustainability Report — third-party PDF copy ([companiesmarketcap.com](https://www.companiesmarketcap.com/sustainability-reports/277.sar.en.2022.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/277.sar.en.2021.pdf",
+    "title": "Annual Sustainability Report — third-party PDF copy ([companiesmarketcap.com](https://www.companiesmarketcap.com/hkd/leidos/sustainability-reports/))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.leidos.com/sites/leidos/files/2022-03/REPORT-CR-Leidos-2020.pdf",
+    "title": "Corporate Responsibility Report ([leidos.com](https://www.leidos.com/sites/leidos/files/2022-03/REPORT-CR-Leidos-2020.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.leidos.com/sites/leidos/files/2021-03/REPORT-CR-Leidos-2019.pdf",
+    "title": "Corporate Responsibility Report ([leidos.com](https://www.leidos.com/sites/leidos/files/2021-03/REPORT-CR-Leidos-2019.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.leidos.com/sites/leidos/files/2020-07/REPORT-CR-Leidos-2018.pdf",
+    "title": "Corporate Responsibility Report ([leidos.com](https://www.leidos.com/sites/leidos/files/2020-07/REPORT-CR-Leidos-2018.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sustainabilityreports.com/leidos-holdings/2015/corporate-responsibility-report",
+    "title": "Corporate Responsibility Report — third-party report page; direct PDF link not found ([sustainabilityreports.com](https://www.sustainabilityreports.com/leidos-holdings/2015/corporate-responsibility-report?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 66934,
+  "output_tokens": 2276,
+  "web_search_calls": 9
+ },
+ "seconds": 52.9,
+ "error": "",
+ "at": "2026-11-19T07:19:56+00:00"
+}

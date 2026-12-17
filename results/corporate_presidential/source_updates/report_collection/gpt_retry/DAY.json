@@ -1,0 +1,44 @@
+{
+ "company_id": "DAY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.dayforce.com/who-we-are/sustainability/reporting-hub"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://www.dayforce.com/Ceridian/media/documents/esg%20reporting%20hub/Ceridian-ESG-Report-2021.pdf",
+    "title": "Ceridian 2021 ESG Report ([dayforce.com](https://www.dayforce.com/Ceridian/media/documents/esg%20reporting%20hub/Ceridian-ESG-Report-2021.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.dayforce.com/Ceridian/media/documents/esg%20reporting%20hub/Ceridian-ESG-Report-2022.pdf",
+    "title": "Building a Better Future: 2022 Ceridian ESG Report ([dayforce.com](https://www.dayforce.com/who-we-are/sustainability/reporting-hub))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.dayforce.com/Ceridian/media/documents/esg%20reporting%20hub/2023-ESG-Report.pdf",
+    "title": "2023 Ceridian ESG Report ([dayforce.com](https://www.dayforce.com/who-we-are/sustainability/reporting-hub))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.dayforce.com/Ceridian/media/documents/esg%20reporting%20hub/Dayforce-2024-ESG-Report.pdf",
+    "title": "Impact Through Innovation: 2024 Dayforce ESG Report ([dayforce.com](https://www.dayforce.com/_api/client/download?url=https%3A%2F%2Fwww.dayforce.com%2FCeridian%2Fmedia%2Fdocuments%2Fesg+reporting+hub%2FDayforce-2024-ESG-Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.dayforce.com/Ceridian/media/documents/esg%20reporting%20hub/Dayforce-2025-Sustainability-Report-Final.pdf",
+    "title": "2025 Dayforce Sustainability Report ([dayforce.com](https://www.dayforce.com/Ceridian/media/documents/esg%20reporting%20hub/Dayforce-2025-Sustainability-Report-Final.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42383,
+  "output_tokens": 1307,
+  "web_search_calls": 5
+ },
+ "seconds": 32.5,
+ "error": "",
+ "at": "2026-11-19T16:43:40+00:00"
+}

@@ -1,0 +1,140 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "PL",
+  "run_id": "corporate_presidential/call_pilot/pl_runs",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "4299a5af7e1a1454959ea850386d3cc1c5de4c65",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "pl_sets",
+      "path": "results/corporate_presidential/call_pilot/pl_sets/sets.csv",
+      "sha256": "67bff83683fd8e0462d4111eaae5abd7637b4abbd1062fc9a6569857eff71c44",
+      "n_rows": null
+    },
+    {
+      "role": "codebook_v0",
+      "path": "results/corporate_presidential/call_pilot/pl_labels/codebook_v0.json",
+      "sha256": "5b1eb316b60771fff77c8e400706e4b111dfe920f9433011bc23eae70c25c602",
+      "n_rows": null
+    },
+    {
+      "role": "passages_outside_repository",
+      "path": "reap_data:call_pilot/pl_v0/passages.jsonl",
+      "sha256": "908b2415a74dfd11d24409d622e3981cad094803a2a55ac572d0040da14bc1fe",
+      "n_rows": null
+    }
+  ],
+  "outputs": [
+    {
+      "role": "sealed_manifest",
+      "path": "results/corporate_presidential/call_pilot/pl_runs/sealed_manifest.json",
+      "sha256": "64427d4c53e587148e5983ffd650fa813d3a66eccd1a9ce54aef51ec9505a651",
+      "n_rows": null
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/pl_runs/README.md",
+      "sha256": "ac827cffc8de47a06b6b98474a573983377f9766853d937550ab0cf783a14c30",
+      "n_rows": null
+    }
+  ],
+  "config": {
+    "generation_jobs": [
+      [
+        "sol_taxonomy",
+        "gpt-6.1-sol",
+        "taxonomy"
+      ],
+      [
+        "sol_topic_direction",
+        "gpt-6.1-sol",
+        "topic_direction"
+      ],
+      [
+        "sol_minimal",
+        "gpt-6.1-sol",
+        "minimal"
+      ],
+      [
+        "terra_taxonomy",
+        "gpt-6.1-terra",
+        "taxonomy"
+      ]
+    ],
+    "ours_jobs": [
+      [
+        "sol_ours_a",
+        "gpt-6.1-sol",
+        "a"
+      ],
+      [
+        "sol_ours_b",
+        "gpt-6.1-sol",
+        "b"
+      ],
+      [
+        "terra_ours_a",
+        "gpt-6.1-terra",
+        "a"
+      ]
+    ],
+    "batch_size": 50,
+    "token_cap": 5000000,
+    "order_salts": "pl-gen-<job>, pl-lab-<job>, pl-ours-<a|b>"
+  },
+  "seeds": [],
+  "models": [
+    {
+      "provider": "openai",
+      "requested_model": "gpt-6.1-sol",
+      "reported_models": [
+        "gpt-6.1-sol"
+      ],
+      "settings": {
+        "reasoning_effort": "high",
+        "max_completion_tokens": "64000 (32000 for codebook batches)",
+        "response_format": "strict json_schema"
+      },
+      "n_calls": 14,
+      "prompt_tokens": 366862,
+      "completion_tokens": 232206,
+      "reasoning_tokens": 110949
+    },
+    {
+      "provider": "openai",
+      "requested_model": "gpt-6.1-terra",
+      "reported_models": [
+        "gpt-6.1-terra"
+      ],
+      "settings": {
+        "reasoning_effort": "high",
+        "max_completion_tokens": "64000 (32000 for codebook batches)",
+        "response_format": "strict json_schema"
+      },
+      "n_calls": 6,
+      "prompt_tokens": 139994,
+      "completion_tokens": 47014,
+      "reasoning_tokens": 17880
+    }
+  ],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T01:54:28.802451Z",
+  "finished_at": "2026-11-20T02:20:41.298503Z"
+}

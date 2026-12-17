@@ -1,0 +1,18 @@
+[
+ {
+  "missing": [
+   "data-center power capacity (megawatts energizing) as a business measure: energy or not (c494)",
+   "the index-line rule drops SASB indexes and materiality lists in which every topic is environmental (c048, c183); a reader may want them counted as reporting"
+  ],
+  "remove_or_merge": [
+   "regulation_compliance was needed only for distinct compliance content and could be a flag"
+  ],
+  "unclear": [
+   "stance of claims of a strong environmental record made while arguing against regulatory cost (c294)",
+   "stance of a program turning decommissioned oil platforms into reefs while excluding wind structures (c037)",
+   "stance of fast-tracked permitting framed as economic recovery (c408, c482)",
+   "energy as the main driver of inflation (c209): non_environmental_framing or neutral",
+   "climate link implied but not stated (Arctic change, c249)"
+  ]
+ }
+]

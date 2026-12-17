@@ -1,0 +1,75 @@
+{
+ "company_id": "LUV",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.southwest.com/citizenship/planet/",
+   "https://www.southwest.com/citizenship/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.southwest.com/swa-resources/pdfs/sustainability/SWA-Planet-Report-2025-2.pdf",
+    "title": "2025 Planet Report — newest available; environmental scope ([southwest.com](https://www.southwest.com/citizenship/planet/?clk=CITIZENSHIP-PLANET))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.southwest.com/swa-resources/pdfs/one-report/2024-One-Report-5-29-final.pdf",
+    "title": "2024 One Report ([southwest.com](https://www.southwest.com/swa-resources/pdfs/one-report/2024-One-Report-5-29-final.pdf?pubDate=20261109&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.southwest.com/swa-resources/pdfs/one-report/2023-One-Report_Online_Final.pdf",
+    "title": "2023 One Report ([free-lifestyle.com](https://free-lifestyle.com/aviation/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.southwest.com/swa-resources/pdfs/communications/one-reports/Southwest-Airlines-2022-One-Report.pdf",
+    "title": "2022 One Report ([southwest.com](https://www.southwest.com/swa-resources/pdfs/communications/one-reports/Southwest-Airlines-2022-One-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.southwest.com/swa-resources/pdfs/communications/one-reports/2021_Southwest_One_Report_2022-04-22.pdf",
+    "title": "2021 One Report ([southwest.com](https://www.southwest.com/swa-resources/pdfs/communications/one-reports/2021_Southwest_One_Report_2022-04-22.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.southwest.com/swa-resources/pdfs/communications/one-reports/SWA_2020OneReport_FullReport.pdf",
+    "title": "2020 One Report ([southwest.com](https://www.southwest.com/swa-resources/pdfs/communications/one-reports/SWA_2020OneReport_FullReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.southwest.com/swa-resources/pdfs/communications/one-reports/2019-Southwest-One-Report.pdf",
+    "title": "2019 One Report ([southwest.com](https://www.southwest.com/swa-resources/pdfs/communications/one-reports/2019-Southwest-One-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.southwest.com/swa-resources/pdfs/communications/one-reports/SWA0006_2018OneReport_FINAL.pdf?ref=WIFI",
+    "title": "2018 One Report ([southwest.com](https://www.southwest.com/swa-resources/pdfs/communications/one-reports/SWA0006_2018OneReport_FINAL.pdf?ref=WIFI&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.southwest.com/swa-resources/pdfs/communications/one-reports/2017_SouthwestAirlinesOneReport_Update_02042019.pdf",
+    "title": "2017 One Report ([southwest.com](https://www.southwest.com/swa-resources/pdfs/communications/one-reports/2017_SouthwestAirlinesOneReport_Update_02042019.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.southwest.com/swa-resources/pdfs/communications/one-reports/SWA0003_2016_OneReport_PDF.pdf",
+    "title": "2016 One Report ([southwest.com](https://www.southwest.com/swa-resources/pdfs/communications/one-reports/SWA0003_2016_OneReport_PDF.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.southwest.com/swa-resources/pdfs/communications/one-reports/2015_SouthwestAirlinesOneReport.pdf",
+    "title": "2015 One Report ([southwest.com](https://www.southwest.com/swa-resources/pdfs/communications/one-reports/2015_SouthwestAirlinesOneReport.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 64062,
+  "output_tokens": 2282,
+  "web_search_calls": 9
+ },
+ "seconds": 47.6,
+ "error": "",
+ "at": "2026-11-19T05:49:31+00:00"
+}

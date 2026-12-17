@@ -1,0 +1,24 @@
+{
+ "company_id": "AIV",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.aimco.com/corporate-responsibility/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://www.aimco.com/wp-content/uploads/2021/10/2020-21-Aimco-Corporate-Responsiblity-Report-Final-2.pdf",
+    "title": "2020–21 Corporate Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42754,
+  "output_tokens": 1116,
+  "web_search_calls": 6
+ },
+ "seconds": 26.5,
+ "error": "",
+ "at": "2026-11-19T10:18:30+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "companies": 100,
+  "parents_by_source": {
+    "call": 4353,
+    "presidential": 553
+  },
+  "passages_by_dataset": {
+    "fool_transcripts": 1271,
+    "sp500_call_turns": 35983,
+    "sp500_transcripts": 807,
+    "white_house": 1612
+  },
+  "passages_by_source": {
+    "call": 38061,
+    "presidential": 1612
+  },
+  "passages_by_stratum": {
+    "call|analyst_question": 5792,
+    "call|management_answer": 13647,
+    "call|management_prepared": 18622,
+    "presidential|biden": 815,
+    "presidential|obama": 546,
+    "presidential|trump_1": 121,
+    "presidential|trump_2": 130
+  },
+  "white_house": {
+    "documents": 597,
+    "documents_with_no_presidential_turn": 0,
+    "documents_without_labels": 76,
+    "share_of_characters_kept": 0.7607
+  }
+}

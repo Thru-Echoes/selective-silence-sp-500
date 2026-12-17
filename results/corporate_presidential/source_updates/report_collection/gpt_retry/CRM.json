@@ -1,0 +1,59 @@
+{
+ "company_id": "CRM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.salesforce.com/company/impact/reports-policies/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.salesforce.com/content/dam/web/en_us/www/assets/pdf/datasheets/sustainability-report-fy1516.pdf",
+    "title": "Sustainability Report FY15–FY16"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.salesforce.com/content/dam/web/en_us/www/assets/pdf/datasheets/sustainability-report-fy1516.pdf",
+    "title": "Sustainability Report FY15–FY16"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.salesforce.com/content/dam/web/en_us/www/documents/datasheets/sfdc-fy17-stakeholder-impact.pdf",
+    "title": "FY17 Stakeholder Impact Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.salesforce.com/content/dam/web/en_us/www/documents/reports/sustainability-FY18-stakeholder-impact-report.pdf",
+    "title": "FY18 Stakeholder Impact Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.salesforce.com/content/dam/web/en_us/www/documents/reports/sustainability-FY19-stakeholder-impact-report.pdf",
+    "title": "FY19 Stakeholder Impact Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.salesforce.com/content/dam/web/en_us/www/documents/white-papers/FY20-stakeholder-impact-report.pdf",
+    "title": "FY20 Stakeholder Impact Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/white-papers/salesforce-fy24-stakeholder-impact-report.pdf",
+    "title": "FY24 Stakeholder Impact Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://web.archive.org/web/20251019160559/https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/white-papers/salesforce-fy25-stakeholder-impact-report.pdf",
+    "title": "FY25 Stakeholder Impact Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54142,
+  "output_tokens": 2033,
+  "web_search_calls": 10
+ },
+ "seconds": 50.9,
+ "error": "",
+ "at": "2026-11-19T10:03:58+00:00"
+}

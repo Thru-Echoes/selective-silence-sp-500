@@ -1,0 +1,60 @@
+{
+ "company_id": "SEE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.sealedair.com/company/environmental-social-governance",
+   "https://www.sealedair.com/ap/company/environmental-social-governance"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://dam.sealedair.com/asset/1ef5379b-7318-49e1-831b-de9684f149af/Sealed-Air-Corporation-Consolidated-Climate-Risk-Report-2025.pdf",
+    "title": "Sealed Air Consolidated Climate Report ([dam.sealedair.com](https://dam.sealedair.com/asset/1ef5379b-7318-49e1-831b-de9684f149af/Sealed-Air-Corporation-Consolidated-Climate-Risk-Report-2025.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://dam.sealedair.com/asset/8ec1102a-f530-41cb-b0b5-fcf528d7b87d/sealedair-globalimpactreport.pdf",
+    "title": "2024 Global Impact Report ([dam.sealedair.com](https://dam.sealedair.com/asset/8ec1102a-f530-41cb-b0b5-fcf528d7b87d/sealedair-globalimpactreport.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://dam.sealedair.com/asset/94207c41-5e67-4102-a4e2-c7f0e64b6818/see-impact-report-pdf.pdf",
+    "title": "2023 Global Impact Report ([dam.sealedair.com](https://dam.sealedair.com/asset/94207c41-5e67-4102-a4e2-c7f0e64b6818/see-impact-report-pdf.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/31001/2023/RNS/31001_rns_2023-10-03_af47473d-72af-40c4-a575-a2654f1cca9e.pdf",
+    "title": "2022 The SEE Impact Report ([financialfilings.com](https://financialfilings.com/filings/sealed-air-corpde/environmental-social-information/2023/74273001/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://dam.sealedair.com/asset/c89ec1c7-daea-447a-97ed-b29f2dcd478f/see-global-impact-report-2021-pdf.pdf",
+    "title": "2021 Global Impact Report ([dam.sealedair.com](https://dam.sealedair.com/asset/c89ec1c7-daea-447a-97ed-b29f2dcd478f/see-global-impact-report-2021-pdf.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://dam.sealedair.com/asset/b235378e-32a4-4b11-80db-6c67f1fb71d1/2020_GlobalImpactReport-pdf.pdf",
+    "title": "2020 Global Impact Report ([dam.sealedair.com](https://dam.sealedair.com/asset/b235378e-32a4-4b11-80db-6c67f1fb71d1/2020_GlobalImpactReport-pdf.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://prod.sealedair.com/content/dam/marketing-/global-brand/sustainability/sustainability-hub/2019_SustainabilityReport.pdf",
+    "title": "Annual Sustainability Report, issued 2020 ([prod.sealedair.com](https://prod.sealedair.com/content/dam/marketing-/global-brand/sustainability/sustainability-hub/2019_SustainabilityReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/31001/2019/RNS/31001_rns_2019-10-23_d08e511d-fc19-4c3d-929b-5033e39002df.pdf",
+    "title": "Annual Sustainability Report, issued 2019 ([cdn.financialreports.eu](https://cdn.financialreports.eu/financialreports/media/filings/31001/2019/RNS/31001_rns_2019-10-23_d08e511d-fc19-4c3d-929b-5033e39002df.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 72848,
+  "output_tokens": 2087,
+  "web_search_calls": 10
+ },
+ "seconds": 55.7,
+ "error": "",
+ "at": "2026-11-19T07:21:44+00:00"
+}

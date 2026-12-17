@@ -1,0 +1,22 @@
+{
+ "company_id": "LM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/1056381/12676603.pdf",
+    "title": "2015 Corporate Social Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50156,
+  "output_tokens": 1074,
+  "web_search_calls": 6
+ },
+ "seconds": 29.8,
+ "error": "",
+ "at": "2026-11-19T07:22:13+00:00"
+}

@@ -1,0 +1,14 @@
+{
+ "seed_position": 56,
+ "seed_set": "rr-analysis-v2",
+ "passages": 486,
+ "lists": [
+  "claude_backwards_inline",
+  "claude_knowledge_inline",
+  "gpt_backwards_gpt-6.2-sol_high_20261122T230602",
+  "gpt_knowledge_gpt-6.2-sol_high_20261122T230618"
+ ],
+ "terms": 1386,
+ "code_commit": "f93e90284878e94534e47280baa7a2aed5a71b8b",
+ "finished_at_utc": "2026-11-22T23:42:37+00:00"
+}

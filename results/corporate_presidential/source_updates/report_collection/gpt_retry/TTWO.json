@@ -1,0 +1,32 @@
+{
+ "company_id": "TTWO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://ir.take2games.com/static-files/99702a7e-3d22-4da2-b7c8-54eb33f82533",
+    "title": "2021 ESG Report ([ir.take2games.com](https://ir.take2games.com/static-files/99702a7e-3d22-4da2-b7c8-54eb33f82533))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://ir.take2games.com/static-files/b5863f86-fadd-4232-9712-8b813817e444",
+    "title": "2024 Impact Report ([ir.take2games.com](https://ir.take2games.com/static-files/b5863f86-fadd-4232-9712-8b813817e444))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://ir.take2games.com/static-files/55276d07-cf12-4722-b766-d0069f9482ec",
+    "title": "2025 Impact Report — original company PDF link currently returns 404 ([gtg.benabraham.net](https://gtg.benabraham.net/bumper-gtg67/))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 65031,
+  "output_tokens": 2273,
+  "web_search_calls": 10
+ },
+ "seconds": 56.2,
+ "error": "",
+ "at": "2026-11-19T10:24:04+00:00"
+}

@@ -1,0 +1,13 @@
+group,stratum,reader,passages,environmental,energy,uses_context
+calls_answers,matched,claude,14,2,3,0
+calls_answers,matched,terra,14,0,5,1
+calls_prepared,matched,claude,14,1,4,0
+calls_prepared,matched,terra,14,2,6,1
+calls_questions,matched,claude,14,1,6,0
+calls_questions,matched,terra,14,0,4,0
+pres_speech,matched,claude,14,4,4,2
+pres_speech,matched,terra,14,2,1,1
+pres_written,matched,claude,14,2,1,0
+pres_written,matched,terra,14,2,3,0
+reports,matched,claude,11,6,2,1
+reports,matched,terra,11,8,1,0

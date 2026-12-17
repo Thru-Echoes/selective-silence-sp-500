@@ -1,0 +1,44 @@
+{
+ "company_id": "IPG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.interpublic.com/sustainability-reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://www.interpublic.com/wp-content/uploads/2025/03/IPG-2024-ESG-Report.pdf",
+    "title": "2024 ESG Report — newest IPG report found; primarily covers 2023 data, with some 2024 progress. IPG’s former reports page now redirects to Omnicom. ([interpublic.com](https://www.interpublic.com/wp-content/uploads/2025/03/IPG-2024-ESG-Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.interpublic.com/wp-content/uploads/2025/01/IPG-2023-ESG-Report.pdf",
+    "title": "2023 ESG Report ([interpublic.com](https://www.interpublic.com/wp-content/uploads/2025/01/IPG-2023-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.interpublic.com/wp-content/uploads/2024/03/IPG-2022-ESG-Report.pdf",
+    "title": "2022 ESG Report ([interpublic.com](https://www.interpublic.com/wp-content/uploads/2024/03/IPG-2022-ESG-Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.interpublic.com/wp-content/uploads/2023/11/IPG-2021-ESG-Report_Nov-2023.pdf",
+    "title": "2021 ESG Report ([interpublic.com](https://www.interpublic.com/wp-content/uploads/2023/11/IPG-2021-ESG-Report_Nov-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.interpublic.com/wp-content/uploads/2023/11/IPG-2020-GRI-Report_Nov-23.pdf",
+    "title": "2020 GRI Report ([interpublic.com](https://www.interpublic.com/wp-content/uploads/2023/11/IPG-2020-GRI-Report_Nov-23.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 69132,
+  "output_tokens": 2062,
+  "web_search_calls": 10
+ },
+ "seconds": 47.4,
+ "error": "",
+ "at": "2026-11-19T04:23:14+00:00"
+}

@@ -1,0 +1,65 @@
+{
+  "agreement": {
+    "binary": 0.9067,
+    "exact": 0.8867,
+    "n": 300,
+    "relevant_share_a": 0.5133,
+    "relevant_share_b": 0.5667
+  },
+  "agreement_by_dataset": {
+    "fool_transcripts": {
+      "binary": 0.92,
+      "exact": 0.9,
+      "n": 50,
+      "relevant_share_a": 0.62,
+      "relevant_share_b": 0.66
+    },
+    "sp500_call_turns": {
+      "binary": 0.93,
+      "exact": 0.9,
+      "n": 100,
+      "relevant_share_a": 0.59,
+      "relevant_share_b": 0.62
+    },
+    "sp500_transcripts": {
+      "binary": 0.84,
+      "exact": 0.84,
+      "n": 50,
+      "relevant_share_a": 0.34,
+      "relevant_share_b": 0.5
+    },
+    "white_house": {
+      "binary": 0.91,
+      "exact": 0.89,
+      "n": 100,
+      "relevant_share_a": 0.47,
+      "relevant_share_b": 0.5
+    }
+  },
+  "batches": 6,
+  "failed_batches": [],
+  "label_counts": {
+    "gpt-6.1-sol": {
+      "both": 14,
+      "climate": 16,
+      "energy": 140,
+      "neither": 130
+    },
+    "gpt-6.1-terra": {
+      "both": 7,
+      "cannot_tell": 3,
+      "climate": 17,
+      "energy": 130,
+      "neither": 143
+    }
+  },
+  "passages": 300,
+  "pool_size": 26132,
+  "projected_full_tokens": 6856949,
+  "seconds": 29.9,
+  "stage": "pilot",
+  "tokens": {
+    "gpt-6.1-sol": 78532,
+    "gpt-6.1-terra": 78719
+  }
+}

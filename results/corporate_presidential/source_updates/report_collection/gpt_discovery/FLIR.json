@@ -1,0 +1,59 @@
+{
+ "company_id": "FLIR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.flir.com/corporate/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://flir.netx.net/file/asset/76617/original/",
+    "title": "FLIR Systems AB Sustainability Report — final draft; newest available ([flir.netx.net](https://flir.netx.net/file/asset/76617/original/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://flir.netx.net/file/asset/73923/original/",
+    "title": "FLIR Systems AB Sustainability Report ([flir.netx.net](https://flir.netx.net/file/asset/73923/original/))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://flir.netx.net/file/asset/66675/original/",
+    "title": "FLIR Systems AB Sustainability Report ([flir.netx.net](https://flir.netx.net/file/asset/66675/original/))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.flir.com/globalassets/corporate/sustainability/2022-eng-flir-systems-ab-sustainability-report.pdf",
+    "title": "FLIR Systems AB Sustainability Report ([flir.com](https://www.flir.com/corporate/sustainability/))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://flir.netx.net/file/asset/67595/original/",
+    "title": "FLIR Systems AB Sustainability Report ([flir.netx.net](https://flir.netx.net/file/asset/67595/original/))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://device.report/m/9f5ba8e5016770b9e4d3e14da7721677ce0057d36e62023e5530c358b6e849de",
+    "title": "FLIR Systems AB Sustainability Report — third-party viewing page; its PDF download was blocked during checking ([device.report](https://device.report/m/9f5ba8e5016770b9e4d3e14da7721677ce0057d36e62023e5530c358b6e849de))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://device.report/m/1112a163897f6b432922a70d0cd728a7cfa406a10168e01956390c14c1cce64e.pdf",
+    "title": "FLIR Systems AB Sustainability Report — third-party PDF ([device.report](https://device.report/m/1112a163897f6b432922a70d0cd728a7cfa406a10168e01956390c14c1cce64e.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://manuals.plus/m/3aac5df3079c4de94ac6de4c99a8bd0726c564699a91173a6eb0f32183c2f4a7.pdf",
+    "title": "FLIR Systems AB Sustainability Report — Swedish; third-party PDF ([manuals.plus](https://manuals.plus/m/3aac5df3079c4de94ac6de4c99a8bd0726c564699a91173a6eb0f32183c2f4a7.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51986,
+  "output_tokens": 1920,
+  "web_search_calls": 8
+ },
+ "seconds": 42.6,
+ "error": "",
+ "at": "2026-11-19T07:19:36+00:00"
+}

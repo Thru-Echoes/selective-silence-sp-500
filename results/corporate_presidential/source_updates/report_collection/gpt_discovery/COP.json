@@ -1,0 +1,75 @@
+{
+ "company_id": "COP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.conocophillips.com/sustainability/custom-sustainability-report-builder/sustainability-report-regional-archives/",
+   "https://www.conocophillips.com/sustainability/custom-sustainability-report-builder/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://static.conocophillips.com/files/resources/conocophillips-2025-sustainability-report.pdf",
+    "title": "2025 Sustainability Report — newest available ([static.conocophillips.com](https://static.conocophillips.com/files/resources/conocophillips-2025-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://static.conocophillips.com/files/resources/2024-sustainability-report.pdf",
+    "title": "2024 Sustainability Report ([conocophillips.com](https://www.conocophillips.com/sustainability/custom-sustainability-report-builder/sustainability-report-regional-archives/))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://static.conocophillips.com/files/resources/conocophillips-2023-sustainability-report.pdf",
+    "title": "2023 Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://static.conocophillips.com/files/resources/conocophillips-2022-sustainability-report.pdf",
+    "title": "2022 Sustainability Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://static.conocophillips.com/files/resources/conocophillips-2021-sustainability-report.pdf",
+    "title": "2021 Sustainability Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://static.conocophillips.com/files/resources/conocophillips-2020-sustainability-report.pdf",
+    "title": "2020 Sustainability Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://static.conocophillips.com/files/resources/conocophillips-2019-sustainability-report.pdf",
+    "title": "2019 Sustainability Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://static.conocophillips.com/files/callouts/sustainability-report-2018-3.pdf",
+    "title": "2018 Sustainability Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://static.conocophillips.com/files/resources/18-0231-2017-sustainable-report.pdf",
+    "title": "2017 Sustainability Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://static.conocophillips.com/files/resources/17-0298_2016-sustainability-report.pdf",
+    "title": "2016 Sustainability Report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://static.conocophillips.com/files/resources/16-0310-sd-book.pdf",
+    "title": "2015 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26285,
+  "output_tokens": 1382,
+  "web_search_calls": 4
+ },
+ "seconds": 24.4,
+ "error": "",
+ "at": "2026-11-19T06:31:26+00:00"
+}

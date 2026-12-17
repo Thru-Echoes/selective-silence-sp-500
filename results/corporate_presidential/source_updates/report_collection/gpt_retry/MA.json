@@ -1,0 +1,45 @@
+{
+ "company_id": "MA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.mastercard.com/global/en/for-the-world/about-us/reports-policies-and-statements.html",
+   "https://investor.mastercard.com/Sustainability/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.mastercard.com/content/dam/mccom/global/aboutus/Sustainability/mastercard-sustainability-report-2018.pdf",
+    "title": "Mastercard Corporate Sustainability Report 2018 ([mastercard.com](https://www.mastercard.com/content/dam/mccom/global/aboutus/Sustainability/mastercard-sustainability-report-2018.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.mastercard.us/content/dam/mccom/global/aboutus/Sustainability/mastercard-sustainability-report-2019.pdf",
+    "title": "Mastercard Corporate Sustainability Report 2019 ([mastercard.us](https://www.mastercard.us/content/dam/mccom/global/aboutus/Sustainability/mastercard-sustainability-report-2019.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.mastercard.us/content/dam/public/mastercardcom/na/global-site/documents/mastercard-sustainability-report-2020.pdf",
+    "title": "Mastercard Corporate Sustainability Report 2020 ([mastercard.us](https://www.mastercard.us/content/dam/public/mastercardcom/na/global-site/documents/mastercard-sustainability-report-2020.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.mastercard.com/content/dam/mccom/shared/for-the-world/corporate-impact/pdfs/mastercard-esg-sustainabilty-report-2023.pdf",
+    "title": "Mastercard 2023 Environmental, Social and Governance Report ([mastercard.com](https://www.mastercard.com/content/dam/mccom/shared/for-the-world/corporate-impact/pdfs/mastercard-esg-sustainabilty-report-2023.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.mastercard.com/content/dam/mccom/shared/for-the-world/corporate-impact/pdfs/mastercard-2025-impact-report.pdf",
+    "title": "Mastercard 2025 Impact Report ([preview.mastercard.com](https://preview.mastercard.com/content/dam/mccom/shared/for-the-world/corporate-impact/pdfs/mastercard-2025-impact-report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 40405,
+  "output_tokens": 1301,
+  "web_search_calls": 5
+ },
+ "seconds": 28.4,
+ "error": "",
+ "at": "2026-11-19T10:32:29+00:00"
+}

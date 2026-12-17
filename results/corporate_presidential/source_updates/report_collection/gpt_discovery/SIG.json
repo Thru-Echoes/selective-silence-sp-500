@@ -1,0 +1,70 @@
+{
+ "company_id": "SIG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.signetjewelers.com/sustainability/report/default.aspx",
+   "https://signetjewelers.com/sustainability/report/previous-csr-reports/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://s26.q4cdn.com/755441662/files/doc_downloads/2026/Signet-Jewelers-Citizenship-Sustainability-Report-FY26-sized.pdf",
+    "title": "Fiscal 2026 Corporate Citizenship & Sustainability Report — newest available ([signetjewelers.com](https://www.signetjewelers.com/sustainability/report/default.aspx))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://s26.q4cdn.com/755441662/files/doc_downloads/2025/Signet_FY2025-Citizenship-and-Sustainability-Report.pdf",
+    "title": "Fiscal 2025 Corporate Citizenship & Sustainability Report ([s26.q4cdn.com](https://s26.q4cdn.com/755441662/files/doc_downloads/2025/Signet_FY2025-Citizenship-and-Sustainability-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s26.q4cdn.com/755441662/files/doc_downloads/2024/Signet-FY2024-Citizenship-Sustainability-Report.pdf",
+    "title": "Fiscal 2024 Corporate Citizenship and Sustainability Report ([s26.q4cdn.com](https://s26.q4cdn.com/755441662/files/doc_downloads/2024/Signet-FY2024-Citizenship-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://s26.q4cdn.com/755441662/files/doc_downloads/2023/Signet_2023_SustainabilityReport_062623.pdf",
+    "title": "Fiscal 2023 Corporate Citizenship and Sustainability Report ([signetjewelers.com](https://signetjewelers.com/sustainability/report/previous-csr-reports/default.aspx))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s26.q4cdn.com/755441662/files/doc_downloads/2022/Signet_FY2022_Sustainability_Report_060622.pdf",
+    "title": "Fiscal 2022 Corporate Citizenship and Sustainability Report ([s26.q4cdn.com](https://s26.q4cdn.com/755441662/files/doc_downloads/2022/Signet_FY2022_Sustainability_Report_060622.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s26.q4cdn.com/755441662/files/doc_downloads/2021/06/Signet_SustainabilityReport_June232021.pdf",
+    "title": "2020 Corporate Citizenship and Sustainability Report — calendar 2020, primarily Fiscal 2021 ([s26.q4cdn.com](https://s26.q4cdn.com/755441662/files/doc_downloads/Signet_ESGReport_June-2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.corporatereport.com/signet/2019/csr/_pdf/signet_2019_csr_update.pdf",
+    "title": "2019 Corporate Social Responsibility Update ([corporatereport.com](https://www.corporatereport.com/signet/2019/csr/_pdf/signet_2019_csr_update.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.corporatereport.com/signet/2018/csr/_pdf/SIG_2019_CSR.pdf",
+    "title": "2018 Corporate Social Responsibility Report ([corporatereport.com](https://www.corporatereport.com/signet/2018/csr/_pdf/SIG_2019_CSR.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://s26.q4cdn.com/755441662/files/doc_downloads/csr/2017/downloads/signet-2017-csr.pdf",
+    "title": "2017 Corporate Social Responsibility Report ([s26.q4cdn.com](https://s26.q4cdn.com/755441662/files/doc_downloads/csr/2017/index.html))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://respect.international/wp-content/uploads/2017/10/CSR-report.pdf",
+    "title": "2016 Corporate Social Responsibility Report — third-party copy of Signet's first formal CSR report ([respect.international](https://respect.international/wp-content/uploads/2017/10/CSR-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 45067,
+  "output_tokens": 2074,
+  "web_search_calls": 6
+ },
+ "seconds": 41.5,
+ "error": "",
+ "at": "2026-11-19T06:23:20+00:00"
+}

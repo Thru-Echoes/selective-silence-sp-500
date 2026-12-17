@@ -1,0 +1,61 @@
+{
+ "what": "coded passages in the term-table strata, core map, placed (pass the background comparison) or not; v1.2 codes",
+ "rows": [
+  {
+   "group": "calls_answers",
+   "placed": false,
+   "passages": 135,
+   "central": 0.059,
+   "passing": 0.733
+  },
+  {
+   "group": "calls_answers",
+   "placed": true,
+   "passages": 471,
+   "central": 0.359,
+   "passing": 0.414
+  },
+  {
+   "group": "calls_prepared",
+   "placed": false,
+   "passages": 158,
+   "central": 0.013,
+   "passing": 0.835
+  },
+  {
+   "group": "calls_prepared",
+   "placed": true,
+   "passages": 690,
+   "central": 0.214,
+   "passing": 0.442
+  },
+  {
+   "group": "calls_questions",
+   "placed": false,
+   "passages": 55,
+   "central": 0.164,
+   "passing": 0.782
+  },
+  {
+   "group": "calls_questions",
+   "placed": true,
+   "passages": 156,
+   "central": 0.487,
+   "passing": 0.449
+  },
+  {
+   "group": "reports",
+   "placed": false,
+   "passages": 159,
+   "central": 0.346,
+   "passing": 0.547
+  },
+  {
+   "group": "reports",
+   "placed": true,
+   "passages": 393,
+   "central": 0.794,
+   "passing": 0.112
+  }
+ ]
+}

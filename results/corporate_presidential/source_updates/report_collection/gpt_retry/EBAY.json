@@ -1,0 +1,24 @@
+{
+ "company_id": "EBAY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ebayinc.com/impact/policies-downloads/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://static.ebayinc.com/assets/Uploads/Documents/eBay-Impact-2017-Progress-Update.pdf",
+    "title": "eBay Impact 2017 Progress Update"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38038,
+  "output_tokens": 661,
+  "web_search_calls": 5
+ },
+ "seconds": 21.6,
+ "error": "",
+ "at": "2026-11-19T16:59:07+00:00"
+}

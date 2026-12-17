@@ -1,0 +1,59 @@
+{
+ "company_id": "ESS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.essexapartmenthomes.com/apartments/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://media.essexapartmenthomes.com/v1/media/edge/images/Project/EssexPropertyTrust/PDFs/ESG-Reports/2025-Essex-Sustainability-and-Impact-Report.pdf",
+    "title": "2025 Sustainability and Impact Report — newest available ([media.essexapartmenthomes.com](https://media.essexapartmenthomes.com/v1/media/edge/images/Project/EssexPropertyTrust/PDFs/ESG-Reports/2025-Essex-Sustainability-and-Impact-Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://media.essexapartmenthomes.com/v1/media/edge/images/Project/EssexPropertyTrust/PDFs/ESG-Reports/2024_Essex_Sustainability_and_Impact_Report.pdf",
+    "title": "2024 Sustainability and Impact Report ([media.essexapartmenthomes.com](https://media.essexapartmenthomes.com/v1/media/edge/images/Project/EssexPropertyTrust/PDFs/ESG-Reports/2024_Essex_Sustainability_and_Impact_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://media.essexapartmenthomes.com/v1/media/edge/images/Project/EssexPropertyTrust/PDFs/ESG-Reports/2023_Essex_ESG_Report.pdf",
+    "title": "2023 Environmental, Social and Governance Report ([media.essexapartmenthomes.com](https://media.essexapartmenthomes.com/v1/media/edge/images/Project/EssexPropertyTrust/PDFs/ESG-Reports/2023_Essex_ESG_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://media.essexapartmenthomes.com/v1/media/edge/images/Project/EssexPropertyTrust/PDFs/ESG-Reports/2022-Essex-ESG-Report-24.pdf",
+    "title": "2022 ESG Report ([media.essexapartmenthomes.com](https://media.essexapartmenthomes.com/v1/media/edge/images/Project/EssexPropertyTrust/PDFs/ESG-Reports/2022-Essex-ESG-Report-24.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://media.essexapartmenthomes.com/v1/media/edge/images/Project/EssexPropertyTrust/PDFs/ESG-Reports/2021-Essex-CSR-Report.pdf?sc_lang=en",
+    "title": "2021 Corporate Social Responsibility Report ([media.essexapartmenthomes.com](https://media.essexapartmenthomes.com/v1/media/edge/images/Project/EssexPropertyTrust/PDFs/ESG-Reports/2021-Essex-CSR-Report.pdf?sc_lang=en))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://media.essexapartmenthomes.com/v1/media/edge/images/Project/EssexPropertyTrust/PDFs/ESG-Reports/2020-Essex-CSR-Report.pdf?sc_lang=en",
+    "title": "2020 Corporate Social Responsibility Report ([essexapartmenthomes.com](https://www.essexapartmenthomes.com/apartments/sustainability))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://media.essexapartmenthomes.com/v1/media/edge/images/Project/EssexPropertyTrust/PDFs/ESG-Reports/2019-CSR-Report.pdf?sc_lang=en",
+    "title": "2019 Corporate Social Responsibility Report ([media.essexapartmenthomes.com](https://media.essexapartmenthomes.com/v1/media/edge/images/Project/EssexPropertyTrust/PDFs/ESG-Reports/2019-CSR-Report.pdf?sc_lang=en))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://media.essexapartmenthomes.com/v1/media/edge/images/Project/EssexPropertyTrust/PDFs/ESG-Reports/2018-CSR-Report.pdf?sc_lang=en",
+    "title": "Creating Better Communities: Corporate Social Responsibility Report — listed by Essex under 2018; its inaugural report, published in 2019. No reports for 2015–2017 were found. ([essexapartmenthomes.com](https://www.essexapartmenthomes.com/apartments/sustainability))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 43879,
+  "output_tokens": 1837,
+  "web_search_calls": 6
+ },
+ "seconds": 39.6,
+ "error": "",
+ "at": "2026-11-19T06:19:46+00:00"
+}

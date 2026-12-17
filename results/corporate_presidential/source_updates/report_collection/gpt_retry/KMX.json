@@ -1,0 +1,24 @@
+{
+ "company_id": "KMX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://socialresponsibility.carmax.com/responsibility-report.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://socialresponsibility.carmax.com/pdf/CarMax%202019%20Responsibility.pdf",
+    "title": "2019 Responsibility Report: What Drives Us"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29137,
+  "output_tokens": 485,
+  "web_search_calls": 3
+ },
+ "seconds": 19.4,
+ "error": "",
+ "at": "2026-11-19T16:45:23+00:00"
+}

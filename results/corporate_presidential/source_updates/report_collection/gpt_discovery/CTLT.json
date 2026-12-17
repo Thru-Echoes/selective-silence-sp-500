@@ -1,0 +1,34 @@
+{
+ "company_id": "CTLT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.catalent.com/about/corporate-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": null,
+    "url": "https://cdn.sanity.io/files/qgsjc35q/production/492df8f40f3319488d93c6718d053912488e8f82.pdf",
+    "title": "Climate-Related Financial Disclosures — listed by Catalent as its 2026 TCFD disclosure; reporting year not specified ([catalent.com](https://www.catalent.com/about/corporate-responsibility))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://cdn.catalent.com/files/cr/Catalent-Corporate-Responsibility-Report.pdf",
+    "title": "2023 Corporate Social Responsibility Report — fiscal 2023 ([cdn.catalent.com](https://cdn.catalent.com/files/cr/Catalent-Corporate-Responsibility-Report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://cdn.catalent.com/files/cr/2019-Catalent-Corporate-Responsibility-Report.pdf",
+    "title": "2019 Corporate Responsibility Report — fiscal 2019; Catalent’s first report ([cdn.catalent.com](https://cdn.catalent.com/files/cr/2019-Catalent-Corporate-Responsibility-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57042,
+  "output_tokens": 1539,
+  "web_search_calls": 7
+ },
+ "seconds": 36.2,
+ "error": "",
+ "at": "2026-11-19T06:40:25+00:00"
+}

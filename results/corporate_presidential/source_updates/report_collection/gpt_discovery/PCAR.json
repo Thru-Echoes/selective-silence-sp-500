@@ -1,0 +1,49 @@
+{
+ "company_id": "PCAR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.paccar.com/esg/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": null,
+    "url": "https://docs.publicnow.com/viewDoc?filename=22788%5CEXT%5CF56E1A6D9DE6B537CEDDBD5AC9619CD4F4320F17_2543AD78E7EDA4C017280725CB0BA204CBE84B15.PDF",
+    "title": "PACCAR IFRS-SASB-ESG Report 2026 — newest found. It includes 2025 results, but its stated reporting boundary is fiscal 2024, so the reporting year is unclear. ([docs.publicnow.com](https://docs.publicnow.com/viewDoc?filename=22788%5CEXT%5CF56E1A6D9DE6B537CEDDBD5AC9619CD4F4320F17_2543AD78E7EDA4C017280725CB0BA204CBE84B15.PDF))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://s202.q4cdn.com/173635405/files/doc_downloads/ESG/2025/04/IFRS-SASB-ESG-Combined-Report-April-2025.pdf",
+    "title": "PACCAR IFRS-SASB-ESG Report 2025 ([s202.q4cdn.com](https://s202.q4cdn.com/173635405/files/doc_downloads/ESG/2025/04/IFRS-SASB-ESG-Combined-Report-April-2025.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://paccar.com/media/3rabmysl/sasb-esg-combined-report-feb_2024.pdf",
+    "title": "PACCAR SASB-ESG Report 2024 ([financialfilings.com](https://financialfilings.com/filings/paccar-inc/environmental-social-information/2024/74236888/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://s202.q4cdn.com/173635405/files/doc_downloads/ESG/2023/sasb-esg-combined-report-july-2023-rev1.pdf",
+    "title": "PACCAR SASB-ESG Report 2023 ([s202.q4cdn.com](https://s202.q4cdn.com/173635405/files/doc_downloads/ESG/2023/sasb-esg-combined-report-july-2023-rev1.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s202.q4cdn.com/173635405/files/doc_downloads/ESG/TCFD-CDP-report-july-2023.pdf",
+    "title": "PACCAR TCFD-CDP Report — climate disclosure covering 2021 ([s202.q4cdn.com](https://s202.q4cdn.com/173635405/files/doc_downloads/ESG/TCFD-CDP-report-july-2023.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://device.report/m/cdba9c367f553f5d523444b53c4ac4fba54b0455ce499f317466021412e71f76.pdf",
+    "title": "PACCAR Environmental, Social and Governance Report, February 2021 — includes 2020 information. No qualifying PDF links for 2015–2019 were verified. ([device.report](https://device.report/m/cdba9c367f553f5d523444b53c4ac4fba54b0455ce499f317466021412e71f76.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 78738,
+  "output_tokens": 2300,
+  "web_search_calls": 10
+ },
+ "seconds": 56.7,
+ "error": "",
+ "at": "2026-11-19T05:57:38+00:00"
+}

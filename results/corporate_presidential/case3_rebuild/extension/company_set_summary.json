@@ -1,0 +1,59 @@
+{
+ "schema_version": "1.0",
+ "rule": "eligible: known sector and calls in at least 3 of the four presidential terms, on either side of the earlier split. Sealed: 20% of all eligible companies, drawn by hash from the held-back side only, at the same rate among energy-exposed and other companies of that side. No report is required.",
+ "seed_position": 41,
+ "company_units": 622,
+ "eligible": 538,
+ "in_use": 430,
+ "sealed": 108,
+ "by_status": {
+  "in_use_added_readable": 187,
+  "in_use_first_100": 100,
+  "in_use_opened": 143,
+  "not_eligible": 84,
+  "sealed": 108
+ },
+ "by_status_and_energy_exposed": {
+  "in_use_added_readable|False": 150,
+  "in_use_added_readable|True": 37,
+  "in_use_first_100|False": 50,
+  "in_use_first_100|True": 50,
+  "in_use_opened|False": 103,
+  "in_use_opened|True": 40,
+  "not_eligible|False": 73,
+  "not_eligible|True": 11,
+  "sealed|False": 78,
+  "sealed|True": 30
+ },
+ "by_status_and_earlier_side": {
+  "in_use_added_readable|explore": 187,
+  "in_use_first_100|explore": 100,
+  "in_use_opened|reserve": 143,
+  "not_eligible|explore": 43,
+  "not_eligible|reserve": 41,
+  "sealed|reserve": 108
+ },
+ "not_eligible_by_reason": {
+  "": 0,
+  "calls in fewer than 3 presidential terms": 60,
+  "sector unknown": 24
+ },
+ "call_events_by_status": {
+  "in_use_added_readable": 10478,
+  "in_use_first_100": 6392,
+  "in_use_opened": 8553,
+  "not_eligible": 2801,
+  "sealed": 6555
+ },
+ "energy_exposed_share": {
+  "in_use": 0.2953,
+  "sealed": 0.2778,
+  "first_100": 0.5
+ },
+ "inputs": {
+  "eligibility": "45bf2c91776628b44e541e430a4a64414d4f1d096f3f15a75d5f57a1c23f0a18",
+  "first_sample": "8a1b03c451431a35718414bacf210b78a4f037bb73fa523e822ed0837e11a125"
+ },
+ "built_at_utc": "2026-11-22T02:46:15+00:00",
+ "code_commit": "3e5484b609e5988d32da66c26a8323bbfe460083"
+}

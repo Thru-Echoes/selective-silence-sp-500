@@ -1,0 +1,39 @@
+{
+ "company_id": "R",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ryder.com/en-us/about-us/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.ryder.com/globalassets/media/documents/non-solution/about-us/about-us_ryder-cdp-climate-change-response-2017_ada.pdf",
+    "title": "CDP Climate Change 2017 Information Request — reporting period 2016 ([ryder.com](https://www.ryder.com/globalassets/media/documents/non-solution/about-us/about-us_ryder-cdp-climate-change-response-2017_ada.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.ryder.com/globalassets/media/documents/non-solution/about-us/about-us_ryder-2017-2018-corporate-sustainability-report.pdf",
+    "title": "2017–2018 Corporate Sustainability Report ([ryder.com](https://www.ryder.com/en-us/about-us/sustainability))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.ryder.com/globalassets/media/documents/non-solution/about-us/about-us_ryder-2017-2018-corporate-sustainability-report.pdf",
+    "title": "2017–2018 Corporate Sustainability Report ([ryder.com](https://www.ryder.com/en-us/about-us/sustainability))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.ryder.com/globalassets/media/documents/non-solution/about-us/about-us_ryder-2019-2020-corporate-sustainability-report.pdf",
+    "title": "2019–2020 Corporate Sustainability Report ([ryder.com](https://www.ryder.com/en-us/about-us/sustainability))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 48534,
+  "output_tokens": 1244,
+  "web_search_calls": 6
+ },
+ "seconds": 37.5,
+ "error": "",
+ "at": "2026-11-19T17:03:58+00:00"
+}

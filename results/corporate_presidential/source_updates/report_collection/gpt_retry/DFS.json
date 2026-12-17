@@ -1,0 +1,27 @@
+{
+ "company_id": "DFS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.discover.com/company/corporate-responsibility/Discover_Corporate_Responsibility.pdf",
+    "title": "2015 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.corporatereport.com/discover/2019/crr/discover_2019_crr.pdf",
+    "title": "2019 Corporate Responsibility Report: A Brighter Future"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51153,
+  "output_tokens": 1622,
+  "web_search_calls": 6
+ },
+ "seconds": 37.1,
+ "error": "",
+ "at": "2026-11-19T10:03:44+00:00"
+}

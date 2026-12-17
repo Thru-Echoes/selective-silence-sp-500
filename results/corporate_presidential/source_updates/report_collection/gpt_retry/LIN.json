@@ -1,0 +1,24 @@
+{
+ "company_id": "LIN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.linde.com/sustainability/reporting-center"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://assets.linde.com/-/media/global/corporate/corporate/documents/sustainable-development/2017_linde_corporate_responsibility_report.pdf",
+    "title": "The Linde Group Corporate Responsibility Report 2017"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51645,
+  "output_tokens": 1166,
+  "web_search_calls": 7
+ },
+ "seconds": 32.2,
+ "error": "",
+ "at": "2026-11-19T05:53:52+00:00"
+}

@@ -1,0 +1,113 @@
+{
+ "schema_version": "1.0",
+ "map": "env_pres_unit_core_centred",
+ "rules": [
+  "neighbour",
+  "reap_1024_256_d0.1"
+ ],
+ "cuts": {
+  "two_level": "two-level k-means, split cutoff 0.5, 21 clusters",
+  "fine": "two-level k-means, split cutoff 0.3, smallest cluster 1%, 26 clusters",
+  "islands": "HDBSCAN, smallest cluster 2%, 16 clusters"
+ },
+ "what": "every passage of the placement pool given a cluster under each cut of the map with the neighbour rule and with one projection head. A passage has a cluster only when it passes the placement's background comparison and one cluster holds at least half the vote. Map passages in no island are left out of the vote under both rules. EXPLORATORY.",
+ "vote_size": {
+  "neighbour": {
+   "two_level": 10,
+   "fine": 5,
+   "islands": 10
+  },
+  "head": 5
+ },
+ "checks": {
+  "neighbour__two_level": "reproduces head/<map>/placed_by_rule.csv.gz",
+  "reap_1024_256_d0.1__two_level": "reproduces head/<map>/placed_by_rule.csv.gz",
+  "neighbour__fine": "reproduces head/<map>/placed_by_rule.csv.gz",
+  "reap_1024_256_d0.1__fine": "reproduces head/<map>/placed_by_rule.csv.gz",
+  "neighbour__islands": "reproduces placement/<map>/placed.csv.gz"
+ },
+ "pool_passages": 18404,
+ "eligible_passages": 16004,
+ "results": {
+  "two_level": {
+   "clusters": 21,
+   "map_passages_in_no_cluster": 0,
+   "placed": {
+    "neighbour": {
+     "pres_speech": 651,
+     "pres_written": 165,
+     "calls_prepared": 738,
+     "calls_answers": 471,
+     "calls_questions": 156,
+     "reports": 9853
+    },
+    "reap_1024_256_d0.1": {
+     "pres_speech": 651,
+     "pres_written": 165,
+     "calls_prepared": 738,
+     "calls_answers": 471,
+     "calls_questions": 156,
+     "reports": 9853
+    }
+   },
+   "placed_by_both_rules": 12034,
+   "of_those_in_the_same_cluster": 3447,
+   "placed_by_the_neighbour_rule_only": 0,
+   "placed_by_the_head_only": 0
+  },
+  "fine": {
+   "clusters": 26,
+   "map_passages_in_no_cluster": 0,
+   "placed": {
+    "neighbour": {
+     "pres_speech": 651,
+     "pres_written": 165,
+     "calls_prepared": 738,
+     "calls_answers": 471,
+     "calls_questions": 156,
+     "reports": 9853
+    },
+    "reap_1024_256_d0.1": {
+     "pres_speech": 651,
+     "pres_written": 165,
+     "calls_prepared": 738,
+     "calls_answers": 471,
+     "calls_questions": 156,
+     "reports": 9853
+    }
+   },
+   "placed_by_both_rules": 12034,
+   "of_those_in_the_same_cluster": 2370,
+   "placed_by_the_neighbour_rule_only": 0,
+   "placed_by_the_head_only": 0
+  },
+  "islands": {
+   "clusters": 16,
+   "map_passages_in_no_cluster": 160,
+   "placed": {
+    "neighbour": {
+     "pres_speech": 651,
+     "pres_written": 165,
+     "calls_prepared": 738,
+     "calls_answers": 471,
+     "calls_questions": 156,
+     "reports": 9853
+    },
+    "reap_1024_256_d0.1": {
+     "pres_speech": 651,
+     "pres_written": 165,
+     "calls_prepared": 738,
+     "calls_answers": 471,
+     "calls_questions": 156,
+     "reports": 9853
+    }
+   },
+   "placed_by_both_rules": 12034,
+   "of_those_in_the_same_cluster": 4062,
+   "placed_by_the_neighbour_rule_only": 0,
+   "placed_by_the_head_only": 0
+  }
+ },
+ "built_at_utc": "2026-11-23T23:53:56+00:00",
+ "code_commit": "452aee93e2ad6ec82aaa9019811eeeb72d22bb8d"
+}

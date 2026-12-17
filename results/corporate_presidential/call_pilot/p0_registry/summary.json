@@ -1,0 +1,201 @@
+{
+  "call_events": 34779,
+  "call_events_after_15_may_2025": 1401,
+  "call_events_ambiguous": 24,
+  "call_events_by_datasets": {
+    "fool_transcripts": 1482,
+    "fool_transcripts;sp500_call_turns": 158,
+    "fool_transcripts;sp500_call_turns;sp500_transcripts": 605,
+    "sp500_call_turns": 13148,
+    "sp500_call_turns;sp500_transcripts": 17517,
+    "sp500_transcripts": 1869
+  },
+  "call_events_by_size": {
+    "1.0": 16499,
+    "2.0": 17651,
+    "3.0": 628,
+    "4.0": 1
+  },
+  "call_events_by_term": {
+    "before_window": 7628,
+    "biden": 8349,
+    "obama": 7888,
+    "trump1": 8581,
+    "trump2": 2333
+  },
+  "call_events_fool_overlap": 763,
+  "checks": {
+    "groups_split_across_reserve": {
+      "company": 0,
+      "event": 0
+    },
+    "passed": true,
+    "registry_problems": []
+  },
+  "citability": "exploratory",
+  "company_units": 622,
+  "excluded_by_reason": {
+    "fool_transcripts:identity_unverified": 4,
+    "fool_transcripts:same_date_copy": 189,
+    "sp500_call_turns:mixed_company_group": 2,
+    "sp500_call_turns:not_this_company": 852,
+    "sp500_call_turns:same_call_copy": 4,
+    "sp500_call_turns:same_date_copy": 191,
+    "sp500_call_turns:tiny_content": 120,
+    "sp500_transcripts:identity_unverified": 91,
+    "sp500_transcripts:mixed_company_group": 4,
+    "sp500_transcripts:no_date": 163,
+    "sp500_transcripts:other_company_call": 368,
+    "sp500_transcripts:same_date_copy": 63
+  },
+  "groups_split_across_reserve": {
+    "company": 0,
+    "event": 0
+  },
+  "merge_pairs": [
+    {
+      "same_name": false,
+      "shared_calls": 0,
+      "shared_reports": 4,
+      "ticker_a": "CTRA",
+      "ticker_b": "XEC"
+    },
+    {
+      "same_name": true,
+      "shared_calls": 36,
+      "shared_reports": 2,
+      "ticker_a": "DISCK",
+      "ticker_b": "WBD"
+    },
+    {
+      "same_name": false,
+      "shared_calls": 0,
+      "shared_reports": 2,
+      "ticker_a": "EXC",
+      "ticker_b": "POM"
+    },
+    {
+      "same_name": true,
+      "shared_calls": 45,
+      "shared_reports": 2,
+      "ticker_a": "GOOG",
+      "ticker_b": "GOOGL"
+    },
+    {
+      "same_name": false,
+      "shared_calls": 43,
+      "shared_reports": 4,
+      "ticker_a": "NWS",
+      "ticker_b": "NWSA"
+    },
+    {
+      "same_name": false,
+      "shared_calls": 0,
+      "shared_reports": 3,
+      "ticker_a": "PARA",
+      "ticker_b": "VIAB"
+    },
+    {
+      "same_name": false,
+      "shared_calls": 0,
+      "shared_reports": 7,
+      "ticker_a": "STI",
+      "ticker_b": "TFC"
+    },
+    {
+      "same_name": false,
+      "shared_calls": 0,
+      "shared_reports": 2,
+      "ticker_a": "SW",
+      "ticker_b": "WRK"
+    }
+  ],
+  "merged_units": [
+    "CTRA+XEC",
+    "DISCK+WBD",
+    "EXC+POM",
+    "GOOG+GOOGL",
+    "NWS+NWSA",
+    "PARA+VIAB",
+    "STI+TFC",
+    "SW+WRK"
+  ],
+  "no_call_text_read": true,
+  "overlap_definitions": {
+    "calendar_years_note": "companies with a report and a call in the same calendar year, in each of the three terms (years placed by year), recounted from calls_vs_reports_sp500.csv",
+    "calendar_years_recount": 252,
+    "term_dates_note": "companies with a report published in each of Trump's first term, Biden's term and Trump's second term (publication year) and a call dated in each (exact ticker-date duplicates dropped), from review_sp500.json",
+    "term_dates_review_sp500_json": 255
+  },
+  "registry_rows": 55740,
+  "registry_rows_by_dataset": {
+    "fool_transcripts": 2438,
+    "sp500_call_turns": 32621,
+    "sp500_transcripts": 20681
+  },
+  "reports": 3078,
+  "sector_sources": {
+    "call_turns": 1,
+    "collection": 566,
+    "none": 55
+  },
+  "source_rows": {
+    "fool_transcripts": 9069,
+    "sp500_call_turns": 33362,
+    "sp500_transcripts": 20681
+  },
+  "source_rows_outside_sample": {
+    "fool_transcripts": 6631,
+    "sp500_call_turns": 741,
+    "sp500_transcripts": 0
+  },
+  "split_company_option": {
+    "by_reason": {
+      "conflict": 3,
+      "forced_explore": 20,
+      "forced_reserve": 2,
+      "hash": 597
+    },
+    "by_side": {
+      "explore": 330,
+      "reserve": 292
+    },
+    "eligible_units_by_stratum": {
+      "high_exposure": 87,
+      "other": 200
+    },
+    "eligible_units_with_fool_overlap": 110,
+    "explore_call_events": 18458,
+    "explore_reports": 1730,
+    "explore_units_by_stratum": {
+      "high_exposure": 93,
+      "other": 237
+    },
+    "reserve_fraction": 0.5,
+    "rule_id": "cp-call-company-reserve-v1",
+    "unit_kind": "company unit",
+    "units": 622
+  },
+  "split_event_option": {
+    "by_reason": {
+      "forced_explore": 30,
+      "forced_reserve": 6,
+      "hash": 37795
+    },
+    "by_side": {
+      "explore": 18837,
+      "reserve": 18994
+    },
+    "eligible_units_by_stratum": {
+      "high_exposure": 149,
+      "other": 375
+    },
+    "eligible_units_with_fool_overlap": 175,
+    "explore_call_events": 17290,
+    "explore_reports": 1559,
+    "reserve_fraction": 0.5,
+    "rule_id": "cp-call-event-reserve-v1",
+    "unit_kind": "call event or report",
+    "units": 37831
+  }
+}

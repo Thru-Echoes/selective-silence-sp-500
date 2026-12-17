@@ -1,0 +1,55 @@
+{
+ "schema_version": "1.0",
+ "map": "env_pres_unit_core_centred",
+ "environment": {
+  "python": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "torch": "2.11.0",
+  "numpy": "2.4.4",
+  "scikit_learn": "1.8.0",
+  "pandas": "3.0.2",
+  "umap_learn": "0.5.12",
+  "reap_package": {
+   "version": "0.1.0",
+   "commit": "c81e08406344cd99efe64ea1babcd77ba33ee82b",
+   "source_tree_clean": true
+  },
+  "device": "cpu"
+ },
+ "training": {
+  "threads": 2,
+  "note": "each method ran as its own process with two threads; seeds by position in seeds/analysis_seed_manifest_v2.json: 45 the folds, 46 the training",
+  "fold_seed": 1883388804,
+  "training_seed": 773114125
+ },
+ "unit": {
+  "what": "median distance from a map passage to its nearest neighbour in the map's coordinates",
+  "value": 0.026347
+ },
+ "inputs": {
+  "map_text_vectors_sha256": "f81581bd74637f28b54ce8fa3b9d2e3addbd4c3f3c43bc34ea64b6f3bcc8d4e5",
+  "map_text_vectors": "centred e5-large-v2 vectors of the map's passages, kept in the local data folder (not committed)",
+  "map_coordinates_sha256": "5004334fc6828dcce0052d1001f702afb26aff4a833b87aa478d4f75b3aef147",
+  "map_passage_ids_sha256": "b3e18d73dbcf974b5cd53cc9fb1c4954b2263c293a0441c00c2a889ff86cd042",
+  "pool_passage_ids_sha256": "cc9f3ca1622018d52fb8360b57fdf5d69d950c600ecd2467ceba7956b8ee9754",
+  "pool_passages": 18404,
+  "pool_order": "the rows of placed_by_rule.csv.gz"
+ },
+ "files": {
+  "map_positions.npz": "arrays ids, consensus (the map's own coordinates), flat (the picture's coordinates), two_level, fine (clusters at the two cuts), fold (1 to 5), group (kind of speech), one row per map passage",
+  "heldout_positions.npz": "one array per method: the position predicted for each map passage by the model that did not train on its fold",
+  "heldout_by_passage.csv.gz": "per map passage and method: voted cluster at both cuts, vote share, miss, distance to the nearest training passage and from the centre of the map, all distances in units",
+  "pool_positions__<head>.npz": "array consensus: the head's position for every pool passage, rows as in placed_by_rule.csv.gz",
+  "models/<head>.pt and .json": "the head trained on the whole map and its record",
+  "model_probe.npz": "sixteen made-up unit vectors and each saved head's positions for them, to check a loaded head",
+  "centring_averages.npz": "one array per source: the average text vector that is removed from a passage of that source before it is placed (the map's own averages for the four kinds of speech, the pool's for written text)"
+ },
+ "pool_positions_sha256": {
+  "reap_128_64_d0.3": "7fa33b17cc3f4a41682735648c272869ed8aee870c3ebc005d3562b35a296220",
+  "reap_512_128_d0.3": "0d8935594ee7008f7420facee09d65cbe9fe6f847b659e9ba5d1e226de4aabba",
+  "reap_512_128_d0.1": "0701cafb1888a298694f58a9f0da77aea7fa295b46b47ac42a97b391256fbcfa",
+  "reap_1024_256_d0.1": "b3b476c8b120e4bb6be2fa4590632af767650da7cc3ef425dbce8a1465245a22"
+ },
+ "built_at_utc": "2026-11-23T23:53:48+00:00",
+ "code_commit": "452aee93e2ad6ec82aaa9019811eeeb72d22bb8d"
+}

@@ -1,0 +1,31 @@
+scope,term_of_year_covered,term_of_file_date,files
+all report files,obama,obama,93
+all report files,obama,trump_1,102
+all report files,obama,biden,2
+all report files,obama,trump_2,1
+all report files,obama,no_file_date,2
+all report files,trump_1,before_window,1
+all report files,trump_1,trump_1,470
+all report files,trump_1,biden,212
+all report files,trump_1,trump_2,5
+all report files,trump_1,no_file_date,4
+all report files,biden,trump_1,1
+all report files,biden,biden,811
+all report files,biden,trump_2,266
+all report files,biden,no_file_date,12
+all report files,trump_2,trump_2,272
+all report files,trump_2,no_file_date,4
+sampled reports,obama,obama,61
+sampled reports,obama,trump_1,62
+sampled reports,obama,biden,1
+sampled reports,obama,trump_2,1
+sampled reports,obama,no_file_date,1
+sampled reports,trump_1,before_window,1
+sampled reports,trump_1,trump_1,173
+sampled reports,trump_1,biden,105
+sampled reports,trump_1,trump_2,2
+sampled reports,biden,biden,266
+sampled reports,biden,trump_2,86
+sampled reports,biden,no_file_date,3
+sampled reports,trump_2,trump_2,271
+sampled reports,trump_2,no_file_date,4

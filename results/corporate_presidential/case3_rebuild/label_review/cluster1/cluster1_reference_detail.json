@@ -1,0 +1,20 @@
+{
+ "units": 364,
+ "stratum": {
+  "spoken_remarks": 278,
+  "interviews": 65,
+  "signing_remarks": 9,
+  "memoranda": 5,
+  "executive_orders": 4,
+  "bill_signings": 2,
+  "addresses_to_the_nation": 1
+ },
+ "group": {
+  "pres_speech": 353,
+  "pres_written": 11
+ },
+ "subject": {
+  "environmental_other": 211,
+  "climate": 153
+ }
+}

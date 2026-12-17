@@ -1,0 +1,75 @@
+{
+ "company_id": "UNM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.unumgroup.com/impact-sustainability",
+   "https://investors.unum.com/governance/governance-documents/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://forms.unum.com/streambynumber.aspx?strFormNumber=WS-3322",
+    "title": "Impact & Sustainability Report — latest available; company PDF viewer ([investors.unum.com](https://investors.unum.com/governance/governance-documents/default.aspx))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://forms.unum.com/streambynumber.aspx?strFormNumber=WS-3300",
+    "title": "Impact & Sustainability Report — company PDF viewer ([investors.unum.com](https://investors.unum.com/governance/governance-documents/default.aspx))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://investors.unum.com/files/gov_documents/gov_documents/2023-UnumGroup-Impact-Report.pdf",
+    "title": "Impact and Sustainability Report ([investors.unum.com](https://investors.unum.com/files/gov_documents/gov_documents/2023-UnumGroup-Impact-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://investors.unum.com/files/gov_documents/gov_documents/2022-UnumGroup-ESG-Report.pdf",
+    "title": "Environmental, Social and Governance Report ([investors.unum.com](https://investors.unum.com/files/gov_documents/gov_documents/2022-UnumGroup-ESG-Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://s201.q4cdn.com/630564768/files/gov_documents/gov_documents/2021-ESG-Report-Final.pdf",
+    "title": "ESG Report, including TCFD Report ([investors.unum.com](https://investors.unum.com/governance/governance-documents/default.aspx))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s201.q4cdn.com/630564768/files/gov_documents/gov_documents/2020-Unum-ESG-Report.pdf",
+    "title": "ESG Report ([s201.q4cdn.com](https://s201.q4cdn.com/630564768/files/gov_documents/gov_documents/2020-Unum-ESG-Report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://s201.q4cdn.com/630564768/files/gov_documents/gov_documents/2019-Unum-ESG-Report.pdf",
+    "title": "ESG Report ([s201.q4cdn.com](https://s201.q4cdn.com/630564768/files/gov_documents/gov_documents/2019-Unum-ESG-Report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sustainabilityreports.com/unum-group/2018/corporate-responsibility-report",
+    "title": "Corporate Responsibility Report — third-party report download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/unum-group/2018/corporate-responsibility-report))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sustainabilityreports.com/unum-group/2017/corporate-responsibility-report",
+    "title": "Corporate Responsibility Report — third-party report download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/unum-group/2017/corporate-responsibility-report))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sustainabilityreports.com/unum-group/2016/corporate-responsibility-report",
+    "title": "Corporate Responsibility Report — third-party report download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/unum-group/2016/corporate-responsibility-report))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sustainabilityreports.com/unum-group/2015/corporate-responsibility-report",
+    "title": "Corporate Responsibility Report — third-party report download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/unum-group/2015/corporate-responsibility-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 60439,
+  "output_tokens": 2138,
+  "web_search_calls": 9
+ },
+ "seconds": 45.5,
+ "error": "",
+ "at": "2026-11-19T07:19:03+00:00"
+}

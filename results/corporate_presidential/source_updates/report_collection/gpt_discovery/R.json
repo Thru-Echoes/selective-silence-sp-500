@@ -1,0 +1,59 @@
+{
+ "company_id": "R",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ryder.com/en-us/about-us/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.ryder.com/globalassets/media/documents/non-solution/about-us/corporate-sustainability-report-2025.pdf",
+    "title": "2025 Corporate Sustainability Report ([ryder.com](https://www.ryder.com/globalassets/media/documents/non-solution/about-us/corporate-sustainability-report-2025.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.ryder.com/globalassets/media/documents/non-solution/about-us/corporate-sustainability-report-2024.pdf",
+    "title": "2024 Corporate Sustainability Report ([ryder.com](https://www.ryder.com/globalassets/media/documents/non-solution/about-us/corporate-sustainability-report-2024.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.ryder.com/globalassets/media/documents/non-solution/about-us/corporate-sustainability-report-2023.pdf",
+    "title": "2023 Corporate Sustainability Report ([ryder.com](https://www.ryder.com/globalassets/media/documents/non-solution/about-us/corporate-sustainability-report-2023.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.ryder.com/globalassets/media/documents/non-solution/about-us/about-us_ryder-2022-corporate-sustainability-report.pdf",
+    "title": "2022 Corporate Sustainability Report ([ryder.com](https://www.ryder.com/en-us/about-us/sustainability))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.ryder.com/globalassets/media/documents/non-solution/about-us/about-us_ryder-2021-corporate-sustainability-report.pdf",
+    "title": "2021 Corporate Sustainability Report ([ryder.com](https://www.ryder.com/globalassets/media/documents/non-solution/about-us/about-us_ryder-2021-corporate-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.ryder.com/globalassets/media/documents/non-solution/about-us/about-us_ryder-2019-2020-corporate-sustainability-report.pdf",
+    "title": "2019–2020 Corporate Sustainability Report; covers both 2019 and 2020 ([ryder.com](https://www.ryder.com/globalassets/media/documents/non-solution/about-us/about-us_ryder-2019-2020-corporate-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.ryder.com/globalassets/media/documents/non-solution/about-us/about-us_ryder-2017-2018-corporate-sustainability-report.pdf",
+    "title": "2017–2018 Corporate Sustainability Report; covers both 2017 and 2018 ([ryder.com](https://www.ryder.com/en-us/about-us/sustainability))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.ryder.com/globalassets/media/documents/non-solution/about-us/about-us_ryder-cdp-climate-change-response-2017_ada.pdf",
+    "title": "2017 CDP Climate Change Response; covers 2016 ([ryder.com](https://www.ryder.com/globalassets/media/documents/non-solution/about-us/about-us_ryder-cdp-climate-change-response-2017_ada.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 47255,
+  "output_tokens": 1769,
+  "web_search_calls": 6
+ },
+ "seconds": 36.0,
+ "error": "",
+ "at": "2026-11-19T07:32:42+00:00"
+}

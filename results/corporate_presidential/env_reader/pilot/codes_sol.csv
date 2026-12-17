@@ -1,0 +1,97 @@
+id,environmental,subtopics,energy,stance,concept,outside_codebook,uses_context,reader
+dcpd-DCPD-201600270|u14|s18,False,,False,none,,,False,sol
+dcpd-DCPD-201700542|u3|s16,True,water;regulation_compliance,True,non_environmental_framing,Defense of Dakota Access Pipeline approval on investment and permitting grounds,,False,sol
+dcpd-DCPD-201700636|u8|s11,False,,False,none,,Emergency response to home losses without a stated environmental cause,False,sol
+dcpd-DCPD-201900729|u15|s32,False,,False,none,,,False,sol
+dcpd-DCPD-202000594|u0|s0,False,,False,none,,Water supplied as humanitarian relief without an identified water-system problem,False,sol
+dcpd-DCPD-202100906|u2|s6,True,climate,False,pro_environmental,Urgency of decisive international climate action,,False,sol
+dcpd-DCPD-202200079|u16|s25,False,,True,neutral,"Battery storage manufacturing, exports, and job creation",,False,sol
+dcpd-DCPD-202201033|u0|s19,True,climate,True,pro_environmental,"U.S. climate progress and a shift to clean, secure energy","Youth, civil society, and Indigenous participation in equitable climate action",True,sol
+dcpd-DCPD-202200492|u0|s8,False,,False,none,,,False,sol
+dcpd-DCPD-202300089|u2|s2,False,,False,none,,,False,sol
+dcpd-DCPD-202400078|u2|s20,True,climate,True,pro_environmental,Climate investment in electric vehicles and batteries,Support for veterans and families affected by toxic exposure,False,sol
+dcpd-DCPD-202400214|u0|s9,False,,True,neutral,Decline of Scranton's coal industry,Household relocation following the decline of a local energy industry,False,sol
+dcpd-DCPD-202400468|u2|s7,False,,False,none,,,False,sol
+dcpd-DCPD-202500008|u0|s3,False,,False,none,,,False,sol
+dcpd-DCPD-202600391|u83|s111,False,,True,neutral,U.S. acquisition of Venezuelan oil,Oil access presented as a benefit of military intervention,False,sol
+dcpd-DCPD-202600446|u9|s14,False,,True,neutral,U.S. acquisition of Venezuelan oil and payments to Venezuela,Oil proceeds invoked to claim that military intervention paid for itself,False,sol
+dcpd-DCPD-201300681|s11,True,climate,True,neutral,Energy and climate resilience expertise on an infrastructure advisory council,Cross-sector infrastructure security and resilience governance,False,sol
+dcpd-DCPD-201300858|s0,False,,False,none,,,False,sol
+dcpd-DCPD-201500340|s2,False,,False,none,,,False,sol
+dcpd-DCPD-201500903|s0,False,,False,none,,,False,sol
+dcpd-DCPD-201600414|s2,False,,False,none,,,False,sol
+dcpd-DCPD-201600535|s5,True,water;land_nature,False,neutral,"Marine monument ecology, species formation, and endemism",,True,sol
+dcpd-DCPD-201600350|s1,False,,False,none,,,False,sol
+dcpd-DCPD-201700015|s13,True,land_nature;regulation_compliance,True,pro_environmental,"Monument land withdrawal from disposition, mining, and geothermal leasing",,False,sol
+dcpd-DCPD-201700327|s21,False,,False,none,,,False,sol
+dcpd-DCPD-202000888|s2,False,,False,none,,,False,sol
+dcpd-DCPD-202000282|s1,True,climate;air;water;land_nature,False,pro_environmental,"U.S. progress on emissions, clean water, and conservation",,False,sol
+dcpd-DCPD-202000242|s10,False,,False,none,,,False,sol
+dcpd-DCPD-202200567|s1,False,,True,neutral,"U.S. ban on Russian oil, LNG, and coal imports",Energy import restrictions as a foreign-policy sanction,False,sol
+dcpd-DCPD-202300678|s12,True,water;land_nature,False,neutral,Groundwater supporting Colorado Plateau habitats and communities,,False,sol
+dcpd-DCPD-202400945|s10,False,,True,neutral,Electricity requirements of AI computing,,False,sol
+dcpd-DCPD-202500054|s19,True,land_nature;waste_toxics_cleanup;water;regulation_compliance,True,pro_environmental,Monument protections restricting mining and geothermal leasing while preserving water rights,,False,sol
+sp500_call_turns|APA|2013|1.0|t5|s11,False,,True,neutral,Oil and gas production growth and lower drilling costs,,False,sol
+sp500_call_turns|HAL|2013|1.0|t4|s1,False,,True,neutral,Oilfield services performance and horizontal drilling activity,,False,sol
+sp500_transcripts|TRGP|2016.0|2.0|2016-04-29|t3|s14,False,,True,neutral,Expansion of midstream processing and pipeline capacity,,False,sol
+sp500_call_turns|LNC|2017|4.0|t6|s16,False,,False,none,,,False,sol
+sp500_call_turns|APA|2019|1.0|t4|s13,False,,True,neutral,Gas production economics and upstream capital spending,,False,sol
+sp500_call_turns|FE|2020|1.0|t2|s1,False,,True,neutral,Maintaining electric utility service during the pandemic,Utility continuity and worker safety during a public health emergency,False,sol
+sp500_call_turns|ILMN|2020|3.0|t3|s10,False,,False,none,,,False,sol
+sp500_call_turns|TRGP|2021|1.0|t2|s3,False,,True,neutral,Fractionation and LPG export volumes after weather disruptions,Weather-related disruption of energy operations without climate attribution,False,sol
+sp500_call_turns|MCD|2020|4.0|t2|s9,False,,False,none,,,False,sol
+sp500_call_turns|ALB|2022|3.0|t1|s0,False,,False,none,,,False,sol
+sp500_call_turns|ALLE|2022|4.0|t3|s6,False,,False,none,,,False,sol
+sp500_call_turns|KEYS|2023|3.0|t3|s7,False,,False,none,,,False,sol
+sp500_call_turns|AES|2024|3.0|t2|s4,False,,True,neutral,Renewable power contracts and regulated utility investment,,False,sol
+sp500_call_turns|F|2025|1.0|t4|s7,False,,True,neutral,Ford’s electric vehicle growth and battery investment,,False,sol
+sp500_call_turns|PRU|2025|1.0|t2|s5,False,,False,none,,,False,sol
+fool_transcripts|4483|t1|s20,False,,False,none,,,False,sol
+sp500_call_turns|CNX|2014|3.0|t46|s55,False,,True,neutral,Adjusting drilling plans for commodity markets and production growth,,False,sol
+sp500_call_turns|VLO|2014|4.0|t44|s40,True,regulation_compliance,True,neutral,Renewable fuel mandate uncertainty and compliance market volatility,,True,sol
+sp500_call_turns|APA|2014|4.0|t113|s107,False,,True,neutral,Deferred well completions without higher oil price assumptions,,False,sol
+sp500_call_turns|CLX|2016|1.0|t14|s20,False,,False,none,,,False,sol
+sp500_call_turns|CPB|2015|2.0|t70|s73,False,,False,none,,,False,sol
+sp500_call_turns|D|2016|4.0|t88|s88,False,,True,neutral,Expected earnings contribution from solar investment tax credits,,True,sol
+sp500_transcripts|CPT|2017.0|3.0|2017-07-28|t42|s50,False,,False,none,,,False,sol
+sp500_call_turns|ES|2018|2.0|t13|s19,False,,True,neutral,Grid modernization plans and uncertainty about regulatory proceedings,,False,sol
+sp500_call_turns|AEP|2018|4.0|t39|s52,False,,True,neutral,Scope of Ohio renewable spending under a consumer protection plan,,True,sol
+sp500_call_turns|NCLH|2019|4.0|t63|s60,True,air,True,neutral,Marine fuel mix changes alongside exhaust scrubber deployment,,False,sol
+sp500_call_turns|MDLZ|2020|1.0|t11|s29,False,,False,none,,,False,sol
+sp500_call_turns|CNP|2020|4.0|t21|s39,False,,True,neutral,Gas utility cost recovery balanced against customer bill impacts,,False,sol
+sp500_call_turns|EOG|2022|1.0|t27|s38,False,,False,none,,,False,sol
+sp500_call_turns|WM|2023|3.0|t9|s17,True,waste_toxics_cleanup,False,neutral,Stable outlook for waste volumes,,True,sol
+sp500_call_turns|BBY|2024|3.0|t19|s37,False,,False,none,,,False,sol
+fool_transcripts|4480|t49|s52,False,,False,none,,,False,sol
+sp500_call_turns|VLO|2013|2.0|t68|s71,False,,True,neutral,Role of Louisiana Light Sweet crude in the Gulf Coast market,,False,sol
+sp500_call_turns|DUK|2013|3.0|t77|s84,False,,True,neutral,Demand and transaction structure for acquiring nuclear generation,,False,sol
+sp500_call_turns|VAL|2012|4.0|t45|s51,False,,False,none,,,False,sol
+sp500_call_turns|TRV|2015|4.0|t12|s24,False,,True,neutral,Impact of falling energy prices on investment income,,False,sol
+sp500_call_turns|SLB|2016|4.0|t45|s50,False,,True,neutral,Margin outlook for Cameron’s oilfield equipment business,,False,sol
+sp500_transcripts|VST|2018.0|3.0|2018-08-06|t67|s87,False,,False,none,,,False,sol
+sp500_call_turns|VMC|2018|4.0|t28|s32,False,,True,neutral,Offsetting rising diesel costs in aggregates operations,,False,sol
+sp500_call_turns|CMS|2018|4.0|t113|s120,False,,True,neutral,Earning a return on power purchase agreements versus owning generation,,False,sol
+sp500_call_turns|IT|2019|2.0|t38|s50,False,,False,none,,,False,sol
+sp500_call_turns|MAR|2019|2.0|t102|s105,False,,False,none,,,False,sol
+sp500_call_turns|MU|2020|2.0|t13|s26,False,,False,none,,,False,sol
+sp500_call_turns|SLB|2021|3.0|t44|s49,False,,True,neutral,Oil and gas exploration spending growth versus overall upstream spending,,False,sol
+sp500_call_turns|AON|2023|1.0|t62|s62,False,,False,none,,,False,sol
+sp500_call_turns|HLT|2023|3.0|t37|s42,False,,False,none,,,False,sol
+sp500_call_turns|SLB|2023|4.0|t36|s43,False,,True,neutral,Progress toward a new energy revenue target,,False,sol
+fool_transcripts|7696|t8|s14,False,,True,neutral,Power contract renewals and hyperscaler interest in gas generation,,False,sol
+rep-c7f4feee65|pg20|s35,False,,False,none,,Social and governance pillars of corporate responsibility,False,sol
+rep-0f5588e959|pg93|s214,True,sustainability_esg,False,neutral,Environmental management staffing and training at manufacturing sites,Integration of environmental management and occupational safety,True,sol
+rep-40a2bfda40|pg32|s105,True,air;water;waste_toxics_cleanup;regulation_compliance;efficiency;sustainability_esg,True,pro_environmental,Environmental compliance and voluntary programs to reduce operational impacts,,False,sol
+rep-1187aa0458|pg23|s66,False,,True,neutral,Replacing aging natural gas pipes for safety and reliability,Infrastructure safety as a distinct rationale for investment,False,sol
+rep-ce1f4abc2a|pg18|s36,True,water,True,neutral,Water and wastewater treatment equipment and utility metering products,,False,sol
+rep-7e55561491|pg24|s43,True,sustainability_esg,True,pro_environmental,Renewable energy financing for sustainability and affordable access,Equitable access to solar financing and affordable clean energy,False,sol
+rep-7e242a4510|pg55|s138,True,climate;sustainability_esg,False,neutral,"Disclosure of climate risks, emissions, metrics, and targets",,False,sol
+rep-830b23fd80|pg0|s0,False,,False,none,,,False,sol
+rep-2d36bcc010|pg20|s81,False,,False,none,,Economic empowerment through small-business financing and support for social entrepreneurs,False,sol
+rep-828a2121af|pg100|s191,False,,False,none,,Cross-country comparability of occupational health and safety metrics,False,sol
+rep-419da4ef18|pg30|s129,True,climate;sustainability_esg,True,neutral,Expanding financed emissions reporting to include renewable energy project finance,,False,sol
+rep-11818bac01|pg73|s149,False,,False,none,,,False,sol
+rep-597676e8b4|pg28|s83,True,climate;sustainability_esg,True,pro_environmental,Community solar funding for electricity access and environmental benefits,Electricity access for schools and clinics in communities with limited power infrastructure,True,sol
+rep-8c8a90b1ce|pg61|s148,False,,False,none,,,False,sol
+rep-7d08a39804|pg30|s73,True,climate;sustainability_esg,True,neutral,Geographic coverage of emissions reporting and international office electricity use,,True,sol
+rep-a367fc4e45|pg13|s28,False,,False,none,,,False,sol

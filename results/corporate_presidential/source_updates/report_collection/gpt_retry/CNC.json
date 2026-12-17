@@ -1,0 +1,20 @@
+{
+ "company_id": "CNC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.centene.com/who-we-are/corporate-facts-reports.html",
+   "https://www.centene.com/why-were-different/corporate-sustainability.html",
+   "https://investors.centene.com/sustainability"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 29916,
+  "output_tokens": 604,
+  "web_search_calls": 3
+ },
+ "seconds": 16.7,
+ "error": "",
+ "at": "2026-11-19T10:34:08+00:00"
+}

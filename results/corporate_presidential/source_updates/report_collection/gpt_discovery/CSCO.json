@@ -1,0 +1,74 @@
+{
+ "company_id": "CSCO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cisco.com/c/m/en_us/about/purpose/reporting-hub/report-archive.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/purpose-report-2025.pdf",
+    "title": "FY25 Purpose Report — newest available. ([cisco.com](https://www.cisco.com/c/m/en_us/about/purpose/reporting-hub/report-archive.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/purpose-report-2024.pdf",
+    "title": "FY24 Purpose Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/purpose-report-2023.pdf",
+    "title": "2023 Cisco Purpose Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/purpose-report-2022.pdf",
+    "title": "2022 Cisco Purpose Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/purpose-report-2021.pdf",
+    "title": "2021 Cisco Purpose Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/csr-report-2020.pdf",
+    "title": "2020 CSR Impact Report. ([cisco.com](https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/csr-report-2020.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.cisco.com/c/dam/m/en_us/about/csr/csr-report/2019/_pdf/csr-report-2019.pdf",
+    "title": "2019 Corporate Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.cisco.com/c/dam/assets/csr/pdf/CSR-Report-2018.pdf",
+    "title": "2018 CSR Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.cisco.com/c/dam/assets/csr/pdf/CSR-Report-2017.pdf",
+    "title": "2017 CSR Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.cisco.com/c/dam/assets/csr/pdf/CSR-Report-2016.pdf",
+    "title": "Corporate Social Responsibility 2016 Report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.cisco.com/c/dam/assets/csr/pdf/CSR_Report_2015.pdf",
+    "title": "2015 Cisco CSR Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 28558,
+  "output_tokens": 1609,
+  "web_search_calls": 5
+ },
+ "seconds": 29.8,
+ "error": "",
+ "at": "2026-11-19T06:39:47+00:00"
+}

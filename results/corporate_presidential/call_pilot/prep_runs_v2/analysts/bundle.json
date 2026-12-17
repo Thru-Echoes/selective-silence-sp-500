@@ -1,0 +1,78 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "PREP",
+  "run_id": "corporate_presidential/call_pilot/prep_runs_v2/analysts",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "745b32322ad49cecb46a415597e021290136e13f",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "prep_review_record",
+      "path": "results/corporate_presidential/call_pilot/prep_review_v2/bundle.json",
+      "sha256": "5de4b3679d356a68d7811b562cf44c8c799adf42ccbbb4114ca040b21d704940",
+      "n_rows": null
+    }
+  ],
+  "outputs": [
+    {
+      "role": "manifest",
+      "path": "results/corporate_presidential/call_pilot/prep_runs_v2/analysts/manifest.json",
+      "sha256": "26eb578647ded885c1892d5d51b0622ed7fa64dfaf54620c9c035c7ac2680e0b",
+      "n_rows": null
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/prep_runs_v2/analysts/README.md",
+      "sha256": "4ba96401306cfc1ff86a06e2fe7bb480704bdfb48cfa181d3fa954a78da97aa0",
+      "n_rows": null
+    }
+  ],
+  "config": {
+    "stage": "analysts",
+    "jobs": [
+      "noise",
+      "geometry",
+      "validity",
+      "encoder"
+    ],
+    "token_cap": 1000000
+  },
+  "seeds": [],
+  "models": [
+    {
+      "provider": "openai",
+      "requested_model": "gpt-6.2-sol",
+      "reported_models": [
+        "gpt-6.2-sol"
+      ],
+      "settings": {
+        "reasoning_effort": "high",
+        "max_completion_tokens": "64000",
+        "response_format": "strict json_schema"
+      },
+      "n_calls": 4,
+      "prompt_tokens": 372392,
+      "completion_tokens": 35923,
+      "reasoning_tokens": 5915
+    }
+  ],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T04:56:19.989816Z",
+  "finished_at": "2026-11-20T04:59:18.414463Z"
+}

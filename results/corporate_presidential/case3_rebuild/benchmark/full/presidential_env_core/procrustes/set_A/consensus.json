@@ -1,0 +1,39 @@
+{
+  "method": "procrustes",
+  "description": "Procrustes-align to first seed, then average coordinates",
+  "n_seeds": 30,
+  "runtime_seconds": 2811.6576926251873,
+  "peak_memory_mb": 9.11920166015625,
+  "consensus": {
+    "k": 9,
+    "silhouette_cell_D": 0.4628300964832306,
+    "trustworthiness": 0.9556248557434117,
+    "continuity": 0.9252349769638534,
+    "davies_bouldin": 0.8166224649072549,
+    "calinski_harabasz": 2049.252616295674
+  },
+  "headline_summary": {
+    "silhouette": 0.4628300964832306,
+    "silhouette_std": 0.0,
+    "trustworthiness": 0.9556248557434117,
+    "trustworthiness_std": 0.0,
+    "best_k": 9,
+    "best_k_std": 0.0
+  },
+  "s2s_summary": {
+    "ari_mean": 0.8307246178204348,
+    "ari_std": 0.08516014725549839,
+    "ami_mean": 0.8693121878737861,
+    "ami_std": 0.04963400375886019,
+    "nmi_mean": 0.8704459161460643,
+    "nmi_std": 0.049339552382715764
+  },
+  "s2c_summary": {
+    "ari_mean": 0.8563437411546718,
+    "ari_std": 0.06487120684527249,
+    "ami_mean": 0.8861223759487434,
+    "ami_std": 0.04254083474126102,
+    "nmi_mean": 0.8870469735554963,
+    "nmi_std": 0.04217742567105297
+  }
+}

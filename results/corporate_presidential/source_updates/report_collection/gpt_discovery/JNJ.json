@@ -1,0 +1,75 @@
+{
+ "company_id": "JNJ",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://healthforhumanityreport.jnj.com/2025/",
+   "https://www.jnj.co.jp/sustainability/csr/report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://healthforhumanityreport.jnj.com/2025/_assets/downloads/consolidated-2025-health-for-humanity-report-jnj.pdf?h=qt9wSHOx",
+    "title": "2025 Health for Humanity Report — Consolidated Report ([healthforhumanityreport.jnj.com](https://healthforhumanityreport.jnj.com/2025/_assets/downloads/consolidated-2025-health-for-humanity-report-jnj.pdf?h=qt9wSHOx))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.sustainabilityreports.com/johnson-and-johnson/2024/health-for-humanity-report",
+    "title": "2024 Health for Humanity Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/johnson-and-johnson/2024/health-for-humanity-report))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://esgdistrict.tijd.be/media/Johnson-Johnson-2023-ENG.pdf",
+    "title": "2023 Health for Humanity Report — third-party PDF ([esgdistrict.tijd.be](https://esgdistrict.tijd.be/media/Johnson-Johnson-2023-ENG.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.sustainabilityreports.com/johnson-and-johnson/2022/health-for-humanity-report",
+    "title": "2022 Health for Humanity Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/johnson-and-johnson/2022/health-for-humanity-report))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/13008987/33518639.pdf",
+    "title": "2021 Health for Humanity Report — third-party PDF ([wikirate-production-storage.fra1.cdn.digitaloceanspaces.com](https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/13008987/33518639.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sustainabilityreports.com/johnson-and-johnson/2020/health-for-humanity-report",
+    "title": "2020 Health for Humanity Report — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/johnson-and-johnson/2020/health-for-humanity-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.jnj.com/2019-health-for-humanity-report",
+    "title": "2019 Health for Humanity Report ([jnj.com](https://www.jnj.com/2019-health-for-humanity-report))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.jnj.com/2018-health-for-humanity-report",
+    "title": "2018 Health for Humanity Report ([jnj.com](https://www.jnj.com/2018-health-for-humanity-report))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.jnj.com/2017-health-for-humanity-report",
+    "title": "2017 Health for Humanity Report ([jnj.com](https://www.jnj.com/2017-health-for-humanity-report))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://jnj.brightspotcdn.com/9d/92/9416a85b4e0b8fcbd87a91328e55/health-for-humanity-2016-report-johnson-johnson.pdf",
+    "title": "2016 Health for Humanity Report ([jnj.brightspotcdn.com](https://jnj.brightspotcdn.com/9d/92/9416a85b4e0b8fcbd87a91328e55/health-for-humanity-2016-report-johnson-johnson.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://jnj.brightspotcdn.com/25/f7/b3172c104796b553e9ea35bac1d0/2015-jnj-citizenship-sustainability-report.pdf",
+    "title": "2015 Citizenship & Sustainability Report ([jnj.brightspotcdn.com](https://jnj.brightspotcdn.com/25/f7/b3172c104796b553e9ea35bac1d0/2015-jnj-citizenship-sustainability-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 73780,
+  "output_tokens": 3225,
+  "web_search_calls": 13
+ },
+ "seconds": 82.0,
+ "error": "",
+ "at": "2026-11-19T07:26:07+00:00"
+}

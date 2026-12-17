@@ -1,0 +1,114 @@
+{
+ "schema_id": "source-combinations-record/1.0",
+ "step": "chapter2_comparison",
+ "citability": "exploratory",
+ "script": "scripts/get_chapter2_comparison.py",
+ "code_commit": "1ec122bf8ebc6adefc01d1d1181fb3924fb227d4",
+ "code_dirty": false,
+ "inputs": [
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/case3_rebuild/cut_exploration/placed.csv.gz",
+   "sha256": "678d52a1c1738cca8bb108b120c49a5403a2943e22b81d7dee3a9edc8cc56f8d",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/corporate_presidential/case3_rebuild/speech_map/env_pres_unit_core_centred/clusters_by_rule.csv",
+   "sha256": "6491975771139bab22ce86556d56f52a5a04f096bc09f260cc7e4b48d30a2407",
+   "n_rows": null
+  },
+  {
+   "role": "input",
+   "path": "results/korean_forest_pledges/themes.csv",
+   "sha256": "ef5423bfe7ff501c723968630921fd648de51285ed8fd16b83d53994d8f0e097",
+   "n_rows": null
+  }
+ ],
+ "outputs": [
+  {
+   "role": "table",
+   "path": "results/chapter2_comparison/ai_art_between_sets.csv",
+   "sha256": "69b8d715fc97ef875ddacd72157c1c733444ae4a0744dc245841382c94fc947b",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_comparison/ai_art_by_seed_set.csv",
+   "sha256": "7ffaa4eba3e6decf97b23cc61b38696d23355682c80c4f3ab5a12526d48d4ece",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_comparison/ai_art_empty_topic_overlap.csv",
+   "sha256": "ceaba7603fba156d6afb65899a73874c36b312738e82aca5e20ac8044d806ac7",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_comparison/case3_between_sets.csv",
+   "sha256": "749d8feacac39674462769a697586057bccbd9659f05a7e160ded395b63a6f1c",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_comparison/case3_by_seed_set.csv",
+   "sha256": "969e02c771b4201547cb24dfc9a2b308d456a671e1ca51300ce1cca17d5e5134",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_comparison/case3_matched_shares_fixed_12.csv",
+   "sha256": "7fae30d1ff7eaba0f761890b2d72d4207cefc9c14f1479aa7ae8c342d2d35905",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_comparison/case3_placements_by_seed_set.csv.gz",
+   "sha256": "678dd727242f4ce7146e6d9f91ffca3f279cc56f229f347b83bb4ad272d2dd1f",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_comparison/three_cases_summary.csv",
+   "sha256": "6f31e3afc2f3bf7aa1be2d296ff308a2e8ac5cbae4828b0342855d877a57baf4",
+   "n_rows": null
+  },
+  {
+   "role": "table",
+   "path": "results/chapter2_comparison/where_words_sit_case3.csv",
+   "sha256": "d665ed67f1732036cc012dffb98f0dbdd70388f6a6e8651d842af3b052a22f06",
+   "n_rows": null
+  }
+ ],
+ "seeds": {
+  "manifest": "seeds/analysis_seed_manifest_v2.json",
+  "positions": {
+   "company_resampling": 73
+  }
+ },
+ "parameters": {
+  "resamples": 2000,
+  "status": {
+   "ai_art": "chapter benchmark pipeline",
+   "case3": "exploratory",
+   "korean": "computed for the chapter from the placement files of the Korean paper"
+  }
+ },
+ "environment": {
+  "python": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "scikit-learn": "1.8.0",
+  "sentence-transformers": "5.4.0",
+  "torch": "2.11.0",
+  "openai": "2.31.0",
+  "pydantic": "2.12.5"
+ },
+ "created_at_utc": "2026-11-25T21:07:27+00:00",
+ "notes": [
+  "AI-art rows come from the chapter benchmark pipeline (default projection head, K by the rule); not the paper's values: the paper used its own head and 20 topics.",
+  "Third case: the vote is re-run on each rebuilt map; the projection head is not retrained on rebuilt maps, because the case reports the vote and sets the head beside it on the chapter's own map (Supplement 2.B)."
+ ]
+}

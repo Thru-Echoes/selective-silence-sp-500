@@ -1,0 +1,7 @@
+company_id,name,sector,years_covered,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
+CSX,CSX Corporation,Industrials,9,1,1,0,0,1,1,1,1,1,1,2
+NRG,"NRG Energy, Inc.",Utilities,9,1,2,1,0,1,1,1,1,2,0,1
+AEP,"American Electric Power Company, Inc.",Utilities,6,1,0,0,0,0,1,0,2,1,1,1
+NTRS,Northern Trust Corporation,Financial Services,6,1,1,0,0,2,0,0,0,1,1,1
+CZR,"Caesars Entertainment, Inc.",Consumer Cyclical,4,0,0,0,0,0,0,1,0,1,1,1
+IPG,"The Interpublic Group of Companies, Inc.",,3,0,0,0,0,0,0,1,2,1,0,0

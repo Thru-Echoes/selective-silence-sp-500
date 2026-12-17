@@ -1,0 +1,25 @@
+{
+ "company_id": "CLX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.thecloroxcompany.com/financial-reporting/annual-reports/default.aspx",
+   "https://www.thecloroxcompany.com/responsibility/sustainability-data-hub/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://s204.q4cdn.com/178752512/files/doc_financials/2017/ar/CLX-2017-IAR-Final.pdf",
+    "title": "The Clorox Company 2017 Integrated Annual Report ([s204.q4cdn.com](https://s204.q4cdn.com/178752512/files/doc_financials/2017/ar/CLX-2017-IAR-Final.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 83981,
+  "output_tokens": 2506,
+  "web_search_calls": 15
+ },
+ "seconds": 68.1,
+ "error": "",
+ "at": "2026-11-19T10:35:16+00:00"
+}

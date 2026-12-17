@@ -1,0 +1,44 @@
+{
+ "company_id": "XLNX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.amd.com/en/corporate/corporate-responsibility/esg-disclosures.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://www.xilinx.com/content/dam/xilinx/publications/about/corporate-responsibility-2020.pdf",
+    "title": "FY2020 Corporate Responsibility Report — newest full Xilinx report found ([xilinx.com](https://www.xilinx.com/content/dam/xilinx/publications/about/corporate-responsibility-2020.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/corporate-responsibility-2019.pdf",
+    "title": "FY2019 Corporate Responsibility Report ([amd.com](https://www.amd.com/content/dam/amd/en/documents/corporate/cr/corporate-responsibility-2019.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/corporate-responsibility-2017.pdf",
+    "title": "FY2017 Corporate Responsibility Report ([amd.com](https://www.amd.com/content/dam/amd/en/documents/corporate/cr/corporate-responsibility-2017.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/corporate-responsibility-2016.pdf",
+    "title": "FY2016 Corporate Responsibility Report ([amd.com](https://www.amd.com/content/dam/amd/en/documents/corporate/cr/corporate-responsibility-2016.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/corporate-responsibility-2015.PDF",
+    "title": "FY2015 Corporate Responsibility Report ([amd.com](https://www.amd.com/content/dam/amd/en/documents/corporate/cr/corporate-responsibility-2015.PDF?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 35809,
+  "output_tokens": 1587,
+  "web_search_calls": 4
+ },
+ "seconds": 32.0,
+ "error": "",
+ "at": "2026-11-19T06:01:32+00:00"
+}

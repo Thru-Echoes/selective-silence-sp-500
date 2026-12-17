@@ -1,0 +1,24 @@
+{
+ "company_id": "LLY",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://sustainability.lilly.com/transparency/reports-policies/reporting-archives"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://sustainability.lilly.com/impactareas",
+    "title": "Sustainability Impact Areas Index — 2025 reporting cycle ([sustainability.lilly.com](https://sustainability.lilly.com/impactareas/about))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57448,
+  "output_tokens": 1995,
+  "web_search_calls": 8
+ },
+ "seconds": 49.0,
+ "error": "",
+ "at": "2026-11-19T10:36:06+00:00"
+}

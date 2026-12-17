@@ -1,0 +1,34 @@
+{
+ "company_id": "AYI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.acuityinc.com/download-center"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://www.acuitybrands.com/-/media/abl/acuitybrands/files/earthlight/earthlight-report-2022-single-pages.pdf?forcebehavior=open",
+    "title": "2022 EarthLIGHT Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://img.acuitybrands.com/general-site-storage/EarthLIGHT/earthlight-report-2023-english.pdf",
+    "title": "2023 EarthLIGHT Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://img.acuitybrands.com/general-site-storage/EarthLIGHT/earthlight-report-2024-english.pdf",
+    "title": "2024 EarthLIGHT Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38120,
+  "output_tokens": 727,
+  "web_search_calls": 4
+ },
+ "seconds": 20.0,
+ "error": "",
+ "at": "2026-11-19T10:32:59+00:00"
+}

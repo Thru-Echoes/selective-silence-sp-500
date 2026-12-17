@@ -1,0 +1,18 @@
+{
+ "company_id": "MNK",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.keenova.com/responsibility/"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 64354,
+  "output_tokens": 2290,
+  "web_search_calls": 11
+ },
+ "seconds": 51.5,
+ "error": "",
+ "at": "2026-11-19T10:24:00+00:00"
+}

@@ -1,0 +1,34 @@
+{
+ "company_id": "HD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.homedepot.com/page/resources-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://corporate.homedepot.com/sites/default/files/2019_Responsibility%20Report.pdf",
+    "title": "2019 Responsibility Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://corporate.homedepot.com/sites/default/files/2025-08/2025_Home%20Depot_Living_Our_Values.pdf",
+    "title": "Living Our Values Report FY24"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.homedepot.com/document/7724",
+    "title": "Living Our Values Report FY25"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 37696,
+  "output_tokens": 988,
+  "web_search_calls": 5
+ },
+ "seconds": 23.7,
+ "error": "",
+ "at": "2026-11-19T10:09:18+00:00"
+}

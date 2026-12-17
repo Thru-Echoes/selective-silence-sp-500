@@ -1,0 +1,24 @@
+{
+ "company_id": "DXC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://dxc.com/about-us/sustainability/disclosures"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://assets1.dxc.technology/cr/downloads/DXC_Technology_Corporate_Responsibility_Sustainability_Report_2018.pdf",
+    "title": "2018 Corporate Responsibility and Sustainability Report — original DXC link; current availability could not be verified. ([regnskaber.cvrapi.dk](https://regnskaber.cvrapi.dk/99513251/ZG9rdW1lbnRsYWdlcjovLzAzLzQ2L2UzLzE0LzM2LzMzYjktNGQ2Yy1iYjk3LTJiMzlkZDVjODIxZA.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 72952,
+  "output_tokens": 2376,
+  "web_search_calls": 9
+ },
+ "seconds": 52.1,
+ "error": "",
+ "at": "2026-11-19T10:34:22+00:00"
+}

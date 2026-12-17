@@ -1,0 +1,69 @@
+{
+ "company_id": "MAC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.macerich.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://assets.macerichepicenter.com/FileManager/Corporate/PageContent/CorporateResponsibility/Macerich_FY2025_Corporate_Responsibility_Report_Final.pdf",
+    "title": "Corporate Responsibility Report — newest available ([assets.macerichepicenter.com](https://assets.macerichepicenter.com/FileManager/Corporate/PageContent/CorporateResponsibility/Macerich_FY2025_Corporate_Responsibility_Report_Final.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://assets.macerichepicenter.com/FileManager/Corporate/PageContent/2024%20Macerich%20Corporate%20Responsibility%20Report.pdf",
+    "title": "Corporate Responsibility Report ([assets.macerichepicenter.com](https://assets.macerichepicenter.com/FileManager/Corporate/PageContent/2024%20Macerich%20Corporate%20Responsibility%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://assets.macerichepicenter.com/FileManager/Corporate/PageContent/CorporateResponsibility/MAC_ESG_Report_2023r.pdf",
+    "title": "Corporate Responsibility Report ([assets.macerichepicenter.com](https://assets.macerichepicenter.com/FileManager/Corporate/PageContent/CorporateResponsibility/MAC_ESG_Report_2023r.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://assets.macerichepicenter.com/FileManager/Corporate/PageContent/Sustainability/Macerich_CRR_2022.pdf",
+    "title": "Corporate Responsibility Report ([assets.macerichepicenter.com](https://assets.macerichepicenter.com/FileManager/Corporate/PageContent/Sustainability/Macerich_CRR_2022.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://assets.macerichepicenter.com/FileManager/Corporate/Sustainability/MACCorporateResponsibilityReport2020.pdf",
+    "title": "Corporate Responsibility Report ([assets.macerichepicenter.com](https://assets.macerichepicenter.com/FileManager/Corporate/Sustainability/MACCorporateResponsibilityReport2020.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://assets.macerichepicenter.com/FileManager/Corporate/PageContent/Sustainability/MAC%20ESG%20Report%202020.pdf",
+    "title": "Corporate Responsibility Report ([assets.macerichepicenter.com](https://assets.macerichepicenter.com/FileManager/Corporate/PageContent/Sustainability/MAC%20ESG%20Report%202020.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://assets.macerichepicenter.com/FileManager/Corporate/PageContent/Sustainability/MAC_SUSTAINABILITY_ReportComps_Book_201903_2.pdf",
+    "title": "Sustainability Report ([assets.macerichepicenter.com](https://assets.macerichepicenter.com/FileManager/Corporate/PageContent/Sustainability/MAC_SUSTAINABILITY_ReportComps_Book_201903_2.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/3244.sar.en.2017.pdf",
+    "title": "Sustainability Report ([companiesmarketcap.com](https://www.companiesmarketcap.com/sustainability-reports/3244.sar.en.2017.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.companiesmarketcap.com/sustainability-reports/3244.sar.en.2016.pdf",
+    "title": "Sustainability Report ([companiesmarketcap.com](https://www.companiesmarketcap.com/sustainability-reports/3244.sar.en.2016.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://assets.macerichepicenter.com/FileManager/Corporate/PageContent/Sustainability/Macerich%202015%20Sustainability%20Report.pdf",
+    "title": "Sustainability Report ([assets.macerichepicenter.com](https://assets.macerichepicenter.com/FileManager/Corporate/PageContent/Sustainability/Macerich%202015%20Sustainability%20Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 57285,
+  "output_tokens": 1948,
+  "web_search_calls": 8
+ },
+ "seconds": 42.1,
+ "error": "",
+ "at": "2026-11-19T06:04:27+00:00"
+}

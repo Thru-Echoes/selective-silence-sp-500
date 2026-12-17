@@ -1,0 +1,35 @@
+{
+ "company_id": "PBI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.pitneybowes.com/us/our-company/esg/past-reports.html",
+   "https://www.pitneybowes.com/us/our-company/esg/environmental-sustainability.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://www.pitneybowes.com/content/dam/pitneybowes/us/en/our-company/corporate-responsibility/19_mktc_01026_corporate_responsibility_report_pdf_us_final_web_5_2_2019.pdf",
+    "title": "2017 Corporate Responsibility Report ([pitneybowes.com](https://www.pitneybowes.com/content/dam/pitneybowes/us/en/our-company/corporate-responsibility/19_mktc_01026_corporate_responsibility_report_pdf_us_final_web_5_2_2019.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.pitneybowes.com/content/dam/pitneybowes/us/en/our-company/corporate-responsibility/22-corp-02249-esg-report-2021-final.pdf",
+    "title": "2021 ESG Report ([pitneybowes.com](https://www.pitneybowes.com/content/dam/pitneybowes/us/en/our-company/corporate-responsibility/22-corp-02249-esg-report-2021-final.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.pitneybowes.com/content/dam/pitneybowes/us/en/our-company/corporate-responsibility/environmental-progress-report-2023.pdf",
+    "title": "Environmental Progress Report 2023 ([pitneybowes.com](https://www.pitneybowes.com/content/dam/pitneybowes/us/en/our-company/corporate-responsibility/environmental-progress-report-2023.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 47078,
+  "output_tokens": 1189,
+  "web_search_calls": 5
+ },
+ "seconds": 30.6,
+ "error": "",
+ "at": "2026-11-19T16:57:08+00:00"
+}

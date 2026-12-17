@@ -1,0 +1,29 @@
+{
+ "company_id": "TGT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.target.com/sustainability-governance/governance-and-reporting/reporting-progress/archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://corporate.target.com/getmedia/2280ca61-697f-4593-84f1-6e5ab796c2ee/2019_Target_Corporate-Responsibility-Report.pdf",
+    "title": "2019 Target Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://corporate.target.com/getmedia/e2d80340-eb9f-43a7-a84c-219280aa5ba4/2024-Sustainability-and-Governance-Report.pdf",
+    "title": "2024 Target Sustainability and Governance Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 27949,
+  "output_tokens": 858,
+  "web_search_calls": 3
+ },
+ "seconds": 18.3,
+ "error": "",
+ "at": "2026-11-19T10:18:22+00:00"
+}

@@ -1,0 +1,65 @@
+{
+ "company_id": "KKR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.kkr.com/approach/sustainability/resource-center",
+   "https://www.kkr.com/approach/sustainability/reporting-suite"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.kkr.com/content/dam/kkr/sustainability/pdf/2025-sustainability-report.pdf",
+    "title": "2025 Sustainability Report ([kkr.com](https://www.kkr.com/content/dam/kkr/sustainability/pdf/2025-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.kkr.com/content/dam/kkr/sustainability/pdf/2024-sustainability-report.pdf",
+    "title": "2024 Sustainability Report ([kkr.com](https://www.kkr.com/content/dam/kkr/sustainability/pdf/2024-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.kkr.com/content/dam/kkr/sustainability/pdf/2023-sustainability-report.pdf",
+    "title": "2023 Sustainability Report ([kkr.com](https://www.kkr.com/content/dam/kkr/sustainability/pdf/2023-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.kkr.com/content/dam/kkr/sustainability/pdf/2022-sustainability-report.pdf",
+    "title": "2022 Sustainability Report ([kkr.com](https://www.kkr.com/approach/sustainability/resource-center))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.kkr.com/content/dam/kkr/sustainability/pdf/2021-sustainability-report.pdf",
+    "title": "2021 Sustainability Report ([kkr.com](https://www.kkr.com/content/dam/kkr/sustainability/pdf/2021-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/10262/2021/RNS/10262_rns_2021-08-14_ef567a32-e6a6-4ad7-ba70-d6e158800754.pdf",
+    "title": "2020 ESG, Impact, and Citizenship Report ([financialfilings.com](https://financialfilings.com/filings/kkr-co-inc/environmental-social-information/2021/74273070/))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.kkr.com/content/dam/kkr/sustainability/pdf/2018-esg-impact-and-citizenship-report.pdf",
+    "title": "2018 ESG, Impact, and Citizenship Report ([kkr.com](https://www.kkr.com/content/dam/kkr/sustainability/pdf/2018-esg-impact-and-citizenship-report.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.kkr.com/content/dam/kkr/sustainability/pdf/2017-esg-and-citizenship-report.pdf",
+    "title": "2017 ESG and Citizenship Report ([kkr.com](https://www.kkr.com/content/dam/kkr/sustainability/pdf/2017-esg-and-citizenship-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://csringreece.gr/files/reports/en/2015/KKR-2015-ESG-Report_LR7.pdf",
+    "title": "2015 ESG and Citizenship Report ([csringreece.gr](https://csringreece.gr/files/reports/en/2015/KKR-2015-ESG-Report_LR7.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54366,
+  "output_tokens": 2258,
+  "web_search_calls": 7
+ },
+ "seconds": 49.5,
+ "error": "",
+ "at": "2026-11-19T06:22:42+00:00"
+}

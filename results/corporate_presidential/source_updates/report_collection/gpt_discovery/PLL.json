@@ -1,0 +1,24 @@
+{
+ "company_id": "PLL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.danaher.com/resources-downloads"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2014,
+    "url": "https://www.pall.com/content/dam/pall/pall-corp/literature-library/non-gated/Pall_FY2014_Sustainability_Report.pdf",
+    "title": "Pall Corporation Sustainability Report, Fiscal Year 2014 — latest standalone Pall report found, outside the requested period. No standalone Pall reports for 2015–2025 were verified. Pall became a Danaher subsidiary in 2015. ([pall.com](https://www.pall.com/content/dam/pall/pall-corp/literature-library/non-gated/Pall_FY2014_Sustainability_Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 34190,
+  "output_tokens": 1370,
+  "web_search_calls": 4
+ },
+ "seconds": 30.0,
+ "error": "",
+ "at": "2026-11-19T06:03:40+00:00"
+}

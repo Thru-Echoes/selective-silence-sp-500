@@ -1,0 +1,70 @@
+{
+ "company_id": "AMGN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.amgen.com/responsibility/reporting-and-metrics",
+   "https://www.amgen.com/responsibility/reporting-and-metrics/archived-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/29819/2026/RNS/29819_rns_2026-05-11_35bc63af-1384-4eb5-a77c-15326c455b0a.pdf",
+    "title": "2025 Sustainability Highlights Report ([financialfilings.com](https://financialfilings.com/filings/amgen-inc/environmental-social-information/2026/74181432/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.amgen.com/responsibility/reporting-and-metrics/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/responsibility/amgen-2024-sustainability-highlights-report.pdf",
+    "title": "2024 Sustainability Highlights Report ([amgen.com](https://www.amgen.com/responsibility/reporting-and-metrics/archived-reports))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.amgen.com/responsibility/reporting-and-metrics/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/responsibility/amgen-2023-esg-report.pdf",
+    "title": "2023 Environmental, Social & Governance Report ([amgen.com](https://www.amgen.com/responsibility/reporting-and-metrics/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/responsibility/amgen-2023-esg-report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.amgen.com/responsibility/reporting-and-metrics/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/responsibility/amgen-2022-esg-report.pdf",
+    "title": "2022 Environmental, Social & Governance Report ([amgen.com](https://www.amgen.com/responsibility/reporting-and-metrics/archived-reports))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.amgen.com/responsibility/reporting-and-metrics/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/responsibility/amgen-2021-esg-report.pdf",
+    "title": "2021 Environmental, Social & Governance Report ([amgen.com](https://www.amgen.com/responsibility/reporting-and-metrics/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/responsibility/amgen-2021-esg-report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.amgen.com/responsibility/reporting-and-metrics/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/responsibility/amgen-2020-esg-report.pdf",
+    "title": "2020 Environmental, Social & Governance Report ([amgen.com](https://www.amgen.com/responsibility/reporting-and-metrics/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/responsibility/amgen-2020-esg-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.amgen.com/responsibility/reporting-and-metrics/archived-reports/2019-responsibility-highlights-report",
+    "title": "2019 Responsibility Highlights Report — company web report; PDF not found ([amgen.com](https://www.amgen.com/responsibility/reporting-and-metrics/archived-reports))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.amgen.com/responsibility/reporting-and-metrics/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/responsibility-report/amgen-2018-responsibility-highlights-report.pdf",
+    "title": "2018 Responsibility Highlights Report ([amgen.com](https://www.amgen.com/responsibility/reporting-and-metrics/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/responsibility-report/amgen-2018-responsibility-highlights-report.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.amgen.com/responsibility/reporting-and-metrics/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/responsibility-report/amgen-2017-responsibility-highlights-report.pdf",
+    "title": "2017 Responsibility Highlights Report ([amgen.com](https://www.amgen.com/responsibility/reporting-and-metrics/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/responsibility-report/amgen-2017-responsibility-highlights-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.amgen.com/responsibility/reporting-and-metrics/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/responsibility-report/amgen-2016-responsibility-highlights-report.pdf",
+    "title": "2016 Responsibility Highlights Report ([amgen.com](https://www.amgen.com/responsibility/reporting-and-metrics/-/media/Themes/CorporateAffairs/amgen-com/amgen-com/downloads/responsibility-report/amgen-2016-responsibility-highlights-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 58407,
+  "output_tokens": 2835,
+  "web_search_calls": 8
+ },
+ "seconds": 54.7,
+ "error": "",
+ "at": "2026-11-19T05:49:38+00:00"
+}

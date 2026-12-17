@@ -1,0 +1,29 @@
+{
+ "company_id": "HAL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.halliburton.com/financial-information/annual-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://ir.halliburton.com/static-files/208af9f9-12e8-4dde-9741-7f6001db89ce",
+    "title": "2024 Annual & Sustainability Report ([ir.halliburton.com](https://ir.halliburton.com/financial-information/annual-reports))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://ir.halliburton.com/static-files/7cd3e682-47a6-45d3-9dff-b64b33a489a2",
+    "title": "2025 Sustainability Report ([ir.halliburton.com](https://ir.halliburton.com/static-files/7cd3e682-47a6-45d3-9dff-b64b33a489a2))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 21267,
+  "output_tokens": 692,
+  "web_search_calls": 3
+ },
+ "seconds": 20.8,
+ "error": "",
+ "at": "2026-11-19T10:18:24+00:00"
+}

@@ -1,0 +1,34 @@
+{
+ "company_id": "INVH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.invitationhomes.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://invh-marketing-documents.s3.us-east-1.amazonaws.com/2025+Impact+Report_Invitation+Homes.pdf",
+    "title": "2025 Impact Report: Bringing Sustainability Home ([invitationhomes.com](https://www.invitationhomes.com/sustainability))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://invh-marketing-documents.s3.us-east-1.amazonaws.com/2024+Invitation+Homes+Impact+Report.pdf",
+    "title": "2024 Impact Report: Bringing Sustainability Home ([invitationhomes.com](https://www.invitationhomes.com/sustainability))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://invh-marketing-documents.s3.us-east-1.amazonaws.com/Sustainability+Report+Invitation+Homes_2024.pdf",
+    "title": "Bringing Sustainability Home: Sustainability Report ([invitationhomes.com](https://www.invitationhomes.com/sustainability))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 49147,
+  "output_tokens": 1378,
+  "web_search_calls": 7
+ },
+ "seconds": 35.9,
+ "error": "",
+ "at": "2026-11-19T06:27:36+00:00"
+}

@@ -1,0 +1,74 @@
+{
+ "company_id": "ADS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://sustainability.breadfinancial.com/resource-hub"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://investor.breadfinancial.com/static-files/f2e31ffb-5fa9-4f1a-af96-b4eb3dfa0e18",
+    "title": "2025 Sustainability Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://sustainability.breadfinancial.com/static-files/9bd1dcc6-167a-47cc-ad1a-f75d62660f52",
+    "title": "2024 Sustainability Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://sustainability.breadfinancial.com/static-files/e0d1839f-809f-4584-8ea0-8e8f9cff97a8",
+    "title": "2023 Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://sustainability.breadfinancial.com/static-files/e36c4b61-6b83-4e15-a933-f0d8cbbb074b",
+    "title": "2022 ESG Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://sustainability.breadfinancial.com/static-files/274124bb-ee78-47c8-84d1-5f72c46f9301",
+    "title": "2021 ESG Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://sustainability.breadfinancial.com/static-files/c758bade-cfa2-446b-8767-45001828ecbe",
+    "title": "Alliance Data 2020 ESG Performance Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://sustainability.breadfinancial.com/static-files/d072acdf-8579-4744-ad49-008f7e3be0c2",
+    "title": "Alliance Data 2019 ESG Performance Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://sustainability.breadfinancial.com/static-files/44f69d14-3344-482f-8684-cad5c9501831",
+    "title": "Alliance Data 2018 Sustainability Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://sustainability.breadfinancial.com/static-files/3aab90ab-da54-403a-b419-523116ee8bc4",
+    "title": "Alliance Data 2017 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://sustainability.breadfinancial.com/static-files/d51b08c5-064a-41e9-8720-2799ae4c9ea1",
+    "title": "Alliance Data 2016 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://sustainability.breadfinancial.com/static-files/5049d57e-26b5-422f-ac69-6515f3072129",
+    "title": "Alliance Data 2015 Corporate Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 27029,
+  "output_tokens": 1565,
+  "web_search_calls": 5
+ },
+ "seconds": 30.9,
+ "error": "",
+ "at": "2026-11-19T07:18:48+00:00"
+}

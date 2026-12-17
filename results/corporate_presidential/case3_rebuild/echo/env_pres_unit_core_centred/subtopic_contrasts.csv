@@ -1,0 +1,463 @@
+label,contrast,passages,trump_minus_other,lo95,hi95,set,source
+climate,lean: trump - other,319,0.01537,0.00339,0.02738,company,calls_answers
+climate,lean_within: trump - other,319,0.02191,0.00482,0.03867,company,calls_answers
+climate,dem_timing: biden - obama,191,0.00715,-0.00209,0.01579,company,calls_answers
+climate,rep_timing: trump_2 - trump_1,128,-0.00702,-0.0162,0.00274,company,calls_answers
+air,lean: trump - other,35,0.0297,0.0102,0.04886,company,calls_answers
+air,lean_within: trump - other,35,0.01226,-0.01344,0.03837,company,calls_answers
+air,dem_timing: biden - obama,19,0.00766,-0.01373,0.02585,company,calls_answers
+air,rep_timing: trump_2 - trump_1,16,-0.00581,-0.02939,0.02726,company,calls_answers
+water,lean: trump - other,58,-0.00844,-0.03491,0.01713,company,calls_answers
+water,lean_within: trump - other,58,-0.00392,-0.03448,0.02225,company,calls_answers
+water,dem_timing: biden - obama,35,-0.00402,-0.0147,0.01066,company,calls_answers
+water,rep_timing: trump_2 - trump_1,23,-0.00624,-0.03188,0.02763,company,calls_answers
+waste_toxics_cleanup,lean: trump - other,118,0.00688,-0.00698,0.01984,company,calls_answers
+waste_toxics_cleanup,lean_within: trump - other,118,0.01538,-0.01156,0.0368,company,calls_answers
+waste_toxics_cleanup,dem_timing: biden - obama,52,0.00598,-0.01123,0.02382,company,calls_answers
+waste_toxics_cleanup,rep_timing: trump_2 - trump_1,66,0.00782,-0.00606,0.0207,company,calls_answers
+land_nature,lean: trump - other,7,0.0062,-0.04616,0.07717,company,calls_answers
+land_nature,lean_within: trump - other,7,-0.00236,-0.07714,0.05211,company,calls_answers
+land_nature,dem_timing: biden - obama,4,-0.03089,-0.09312,-0.00517,company,calls_answers
+land_nature,rep_timing: trump_2 - trump_1,3,0.00712,0.00712,0.00712,company,calls_answers
+environmental_justice,lean: trump - other,5,0.08595,0.06334,0.10871,company,calls_answers
+environmental_justice,lean_within: trump - other,5,0.12929,0.0868,0.17053,company,calls_answers
+environmental_justice,dem_timing: biden - obama,4,,,,company,calls_answers
+environmental_justice,rep_timing: trump_2 - trump_1,1,,,,company,calls_answers
+regulation_compliance,lean: trump - other,63,0.0103,-0.00531,0.02507,company,calls_answers
+regulation_compliance,lean_within: trump - other,63,0.01217,-0.0056,0.02984,company,calls_answers
+regulation_compliance,dem_timing: biden - obama,35,0.00533,-0.0087,0.02201,company,calls_answers
+regulation_compliance,rep_timing: trump_2 - trump_1,28,-0.01165,-0.03062,0.00541,company,calls_answers
+sustainability_esg,lean: trump - other,131,0.00085,-0.01583,0.01779,company,calls_answers
+sustainability_esg,lean_within: trump - other,48,-0.00014,-0.04819,0.05194,company,calls_answers
+sustainability_esg,dem_timing: biden - obama,86,0.01634,0.00491,0.02731,company,calls_answers
+sustainability_esg,rep_timing: trump_2 - trump_1,45,0.00126,-0.01539,0.02767,company,calls_answers
+environmental and energy,lean: trump - other,336,0.01785,0.00549,0.02911,company,calls_answers
+environmental and energy,lean_within: trump - other,327,0.02371,0.00765,0.04056,company,calls_answers
+environmental and energy,dem_timing: biden - obama,205,0.00751,0.00049,0.01423,company,calls_answers
+environmental and energy,rep_timing: trump_2 - trump_1,131,-0.00288,-0.01108,0.00624,company,calls_answers
+energy only,lean: trump - other,2397,-0.0019,-0.00905,0.00581,company,calls_answers
+energy only,lean_within: trump - other,2397,-0.0034,-0.01177,0.00519,company,calls_answers
+energy only,dem_timing: biden - obama,1245,0.00518,0.00066,0.00948,company,calls_answers
+energy only,rep_timing: trump_2 - trump_1,1152,-0.00505,-0.01248,0.00132,company,calls_answers
+climate,lean: trump - other,524,0.00563,-0.00108,0.01215,company,calls_prepared
+climate,lean_within: trump - other,524,0.00615,-0.00185,0.01386,company,calls_prepared
+climate,dem_timing: biden - obama,296,0.01005,0.00059,0.01987,company,calls_prepared
+climate,rep_timing: trump_2 - trump_1,228,0.00037,-0.00598,0.00678,company,calls_prepared
+air,lean: trump - other,33,0.00935,-0.01194,0.03112,company,calls_prepared
+air,lean_within: trump - other,33,0.02662,0.00356,0.05232,company,calls_prepared
+air,dem_timing: biden - obama,19,0.01555,-0.02098,0.05957,company,calls_prepared
+air,rep_timing: trump_2 - trump_1,14,-0.02565,-0.06969,0.0233,company,calls_prepared
+water,lean: trump - other,74,0.01113,-0.00662,0.02758,company,calls_prepared
+water,lean_within: trump - other,74,0.01423,-0.0091,0.03505,company,calls_prepared
+water,dem_timing: biden - obama,35,-0.00417,-0.02036,0.00934,company,calls_prepared
+water,rep_timing: trump_2 - trump_1,39,7e-05,-0.01653,0.02703,company,calls_prepared
+waste_toxics_cleanup,lean: trump - other,147,0.00661,-0.00489,0.01755,company,calls_prepared
+waste_toxics_cleanup,lean_within: trump - other,147,0.00257,-0.01712,0.02126,company,calls_prepared
+waste_toxics_cleanup,dem_timing: biden - obama,75,-0.01994,-0.0307,-0.00747,company,calls_prepared
+waste_toxics_cleanup,rep_timing: trump_2 - trump_1,72,0.0095,-0.00391,0.02247,company,calls_prepared
+land_nature,lean: trump - other,11,0.02596,-0.01292,0.06523,company,calls_prepared
+land_nature,lean_within: trump - other,11,0.02955,-0.00768,0.06948,company,calls_prepared
+land_nature,dem_timing: biden - obama,6,,,,company,calls_prepared
+land_nature,rep_timing: trump_2 - trump_1,5,-0.0045,-0.01205,0.0064,company,calls_prepared
+environmental_justice,lean: trump - other,10,0.02651,0.01318,0.04045,company,calls_prepared
+environmental_justice,lean_within: trump - other,10,0.01286,-0.02462,0.0492,company,calls_prepared
+environmental_justice,dem_timing: biden - obama,8,,,,company,calls_prepared
+environmental_justice,rep_timing: trump_2 - trump_1,2,,,,company,calls_prepared
+regulation_compliance,lean: trump - other,53,0.01866,-0.00156,0.03887,company,calls_prepared
+regulation_compliance,lean_within: trump - other,53,0.01376,-0.00732,0.03713,company,calls_prepared
+regulation_compliance,dem_timing: biden - obama,25,0.00493,-0.00721,0.01612,company,calls_prepared
+regulation_compliance,rep_timing: trump_2 - trump_1,28,0.00088,-0.01738,0.02191,company,calls_prepared
+sustainability_esg,lean: trump - other,314,0.00575,-1e-05,0.01161,company,calls_prepared
+sustainability_esg,lean_within: trump - other,141,0.00525,-0.013,0.02526,company,calls_prepared
+sustainability_esg,dem_timing: biden - obama,194,-0.00781,-0.01614,8e-05,company,calls_prepared
+sustainability_esg,rep_timing: trump_2 - trump_1,120,-0.00052,-0.01053,0.00876,company,calls_prepared
+environmental and energy,lean: trump - other,540,0.00555,-0.00213,0.01289,company,calls_prepared
+environmental and energy,lean_within: trump - other,513,0.00637,-0.00183,0.01514,company,calls_prepared
+environmental and energy,dem_timing: biden - obama,298,0.00733,0.00067,0.01408,company,calls_prepared
+environmental and energy,rep_timing: trump_2 - trump_1,242,0.00139,-0.0045,0.00775,company,calls_prepared
+energy only,lean: trump - other,2141,-0.00166,-0.0058,0.00275,company,calls_prepared
+energy only,lean_within: trump - other,2141,-0.00444,-0.00971,0.00117,company,calls_prepared
+energy only,dem_timing: biden - obama,1055,0.01294,0.00907,0.01651,company,calls_prepared
+energy only,rep_timing: trump_2 - trump_1,1086,0.01511,0.00847,0.02198,company,calls_prepared
+climate,lean: trump - other,109,0.00822,-0.00545,0.02175,company,calls_questions
+climate,lean_within: trump - other,109,0.00592,-0.00992,0.02441,company,calls_questions
+climate,dem_timing: biden - obama,69,0.01579,0.00222,0.03356,company,calls_questions
+climate,rep_timing: trump_2 - trump_1,40,0.01049,-0.00365,0.02583,company,calls_questions
+air,lean: trump - other,12,0.00225,-0.02781,0.03683,company,calls_questions
+air,lean_within: trump - other,12,0.00927,-0.02097,0.04368,company,calls_questions
+air,dem_timing: biden - obama,4,-0.02385,-0.034,-0.01566,company,calls_questions
+air,rep_timing: trump_2 - trump_1,8,0.04471,0.02829,0.07301,company,calls_questions
+water,lean: trump - other,18,-0.01751,-0.04828,0.01672,company,calls_questions
+water,lean_within: trump - other,18,-0.02419,-0.06451,0.00727,company,calls_questions
+water,dem_timing: biden - obama,11,0.01662,-0.00667,0.03739,company,calls_questions
+water,rep_timing: trump_2 - trump_1,7,0.00876,-0.03649,0.03915,company,calls_questions
+waste_toxics_cleanup,lean: trump - other,43,0.01765,0.0017,0.03351,company,calls_questions
+waste_toxics_cleanup,lean_within: trump - other,43,0.03228,-0.0078,0.06865,company,calls_questions
+waste_toxics_cleanup,dem_timing: biden - obama,17,0.00087,-0.01279,0.01789,company,calls_questions
+waste_toxics_cleanup,rep_timing: trump_2 - trump_1,26,0.00367,-0.02511,0.01926,company,calls_questions
+land_nature,lean: trump - other,1,,,,company,calls_questions
+land_nature,lean_within: trump - other,1,,,,company,calls_questions
+land_nature,dem_timing: biden - obama,1,,,,company,calls_questions
+land_nature,rep_timing: trump_2 - trump_1,0,,,,company,calls_questions
+environmental_justice,dem_timing: biden - obama,0,,,,company,calls_questions
+environmental_justice,rep_timing: trump_2 - trump_1,0,,,,company,calls_questions
+regulation_compliance,lean: trump - other,22,0.0107,-0.00809,0.03013,company,calls_questions
+regulation_compliance,lean_within: trump - other,22,0.00887,-0.01483,0.03242,company,calls_questions
+regulation_compliance,dem_timing: biden - obama,8,0.03293,0.00942,0.06937,company,calls_questions
+regulation_compliance,rep_timing: trump_2 - trump_1,14,-0.00404,-0.05022,0.0183,company,calls_questions
+sustainability_esg,lean: trump - other,36,0.01794,0.00039,0.03445,company,calls_questions
+sustainability_esg,lean_within: trump - other,8,,,,company,calls_questions
+sustainability_esg,dem_timing: biden - obama,24,0.00127,-0.00522,0.00736,company,calls_questions
+sustainability_esg,rep_timing: trump_2 - trump_1,12,-0.00665,-0.02559,0.04054,company,calls_questions
+environmental and energy,lean: trump - other,104,0.00365,-0.01019,0.01781,company,calls_questions
+environmental and energy,lean_within: trump - other,103,0.00451,-0.01169,0.02337,company,calls_questions
+environmental and energy,dem_timing: biden - obama,64,0.0156,0.00403,0.03113,company,calls_questions
+environmental and energy,rep_timing: trump_2 - trump_1,40,0.01016,-0.00514,0.02701,company,calls_questions
+energy only,lean: trump - other,1173,-0.00436,-0.01124,0.0026,company,calls_questions
+energy only,lean_within: trump - other,1173,-0.00549,-0.01138,0.00035,company,calls_questions
+energy only,dem_timing: biden - obama,647,0.00231,-0.00319,0.00858,company,calls_questions
+energy only,rep_timing: trump_2 - trump_1,526,0.00057,-0.00431,0.00592,company,calls_questions
+climate,lean: trump - other,843,0.00935,0.00258,0.01591,company,company speech (prepared remarks and answers)
+climate,lean_within: trump - other,843,0.01217,0.00359,0.02057,company,company speech (prepared remarks and answers)
+climate,dem_timing: biden - obama,487,0.00912,0.00115,0.0163,company,company speech (prepared remarks and answers)
+climate,rep_timing: trump_2 - trump_1,356,-0.00235,-0.00775,0.00364,company,company speech (prepared remarks and answers)
+air,lean: trump - other,68,0.02055,0.00651,0.03449,company,company speech (prepared remarks and answers)
+air,lean_within: trump - other,68,0.01937,0.00083,0.03687,company,company speech (prepared remarks and answers)
+air,dem_timing: biden - obama,38,0.01156,-0.00751,0.03406,company,company speech (prepared remarks and answers)
+air,rep_timing: trump_2 - trump_1,30,-0.01377,-0.03722,0.02213,company,company speech (prepared remarks and answers)
+water,lean: trump - other,132,0.00146,-0.01603,0.01729,company,company speech (prepared remarks and answers)
+water,lean_within: trump - other,132,0.00505,-0.01326,0.02337,company,company speech (prepared remarks and answers)
+water,dem_timing: biden - obama,70,-0.0042,-0.01215,0.00424,company,company speech (prepared remarks and answers)
+water,rep_timing: trump_2 - trump_1,62,-0.00285,-0.01554,0.01721,company,company speech (prepared remarks and answers)
+waste_toxics_cleanup,lean: trump - other,265,0.00883,-0.00281,0.01844,company,company speech (prepared remarks and answers)
+waste_toxics_cleanup,lean_within: trump - other,265,0.01087,-0.00762,0.02957,company,company speech (prepared remarks and answers)
+waste_toxics_cleanup,dem_timing: biden - obama,127,-0.0081,-0.01884,0.00358,company,company speech (prepared remarks and answers)
+waste_toxics_cleanup,rep_timing: trump_2 - trump_1,138,0.00893,-0.00209,0.01848,company,company speech (prepared remarks and answers)
+land_nature,lean: trump - other,18,0.01907,-0.01436,0.05542,company,company speech (prepared remarks and answers)
+land_nature,lean_within: trump - other,18,0.01844,-0.02107,0.05262,company,company speech (prepared remarks and answers)
+land_nature,dem_timing: biden - obama,10,-0.03224,-0.08447,-0.01431,company,company speech (prepared remarks and answers)
+land_nature,rep_timing: trump_2 - trump_1,8,-0.00066,-0.00858,0.01307,company,company speech (prepared remarks and answers)
+environmental_justice,lean: trump - other,15,0.06603,0.01781,0.08343,company,company speech (prepared remarks and answers)
+environmental_justice,lean_within: trump - other,15,0.09107,-0.00616,0.12394,company,company speech (prepared remarks and answers)
+environmental_justice,dem_timing: biden - obama,12,,,,company,company speech (prepared remarks and answers)
+environmental_justice,rep_timing: trump_2 - trump_1,3,0.0257,0.01554,0.03587,company,company speech (prepared remarks and answers)
+regulation_compliance,lean: trump - other,116,0.01382,-0.00101,0.02652,company,company speech (prepared remarks and answers)
+regulation_compliance,lean_within: trump - other,116,0.01281,-0.003,0.02972,company,company speech (prepared remarks and answers)
+regulation_compliance,dem_timing: biden - obama,60,0.00449,-0.00326,0.01551,company,company speech (prepared remarks and answers)
+regulation_compliance,rep_timing: trump_2 - trump_1,56,-0.0043,-0.01674,0.00826,company,company speech (prepared remarks and answers)
+sustainability_esg,lean: trump - other,445,0.00426,-0.0028,0.01204,company,company speech (prepared remarks and answers)
+sustainability_esg,lean_within: trump - other,189,0.00391,-0.01623,0.02665,company,company speech (prepared remarks and answers)
+sustainability_esg,dem_timing: biden - obama,280,0.00168,-0.00728,0.01051,company,company speech (prepared remarks and answers)
+sustainability_esg,rep_timing: trump_2 - trump_1,165,2e-05,-0.00894,0.00942,company,company speech (prepared remarks and answers)
+environmental and energy,lean: trump - other,876,0.01028,0.00348,0.01721,company,company speech (prepared remarks and answers)
+environmental and energy,lean_within: trump - other,840,0.01313,0.00411,0.02212,company,company speech (prepared remarks and answers)
+environmental and energy,dem_timing: biden - obama,503,0.00753,0.00186,0.01295,company,company speech (prepared remarks and answers)
+environmental and energy,rep_timing: trump_2 - trump_1,373,-0.0002,-0.00578,0.0058,company,company speech (prepared remarks and answers)
+energy only,lean: trump - other,4538,-0.00116,-0.00612,0.00429,company,company speech (prepared remarks and answers)
+energy only,lean_within: trump - other,4538,-0.00298,-0.00804,0.00253,company,company speech (prepared remarks and answers)
+energy only,dem_timing: biden - obama,2300,0.00822,0.00496,0.01146,company,company speech (prepared remarks and answers)
+energy only,rep_timing: trump_2 - trump_1,2238,0.00365,-0.0018,0.00935,company,company speech (prepared remarks and answers)
+climate,lean: trump - other,423,0.01474,0.00519,0.0241,company,company speech (prepared remarks and answers) | energy and utilities
+climate,lean_within: trump - other,423,0.0188,0.00871,0.02797,company,company speech (prepared remarks and answers) | energy and utilities
+climate,dem_timing: biden - obama,227,0.01514,0.00709,0.02412,company,company speech (prepared remarks and answers) | energy and utilities
+climate,rep_timing: trump_2 - trump_1,196,-0.00452,-0.01162,0.0028,company,company speech (prepared remarks and answers) | energy and utilities
+air,lean: trump - other,21,0.03236,0.01652,0.05702,company,company speech (prepared remarks and answers) | energy and utilities
+air,lean_within: trump - other,21,0.02454,-0.0106,0.07279,company,company speech (prepared remarks and answers) | energy and utilities
+air,dem_timing: biden - obama,14,0.02802,0.00148,0.06551,company,company speech (prepared remarks and answers) | energy and utilities
+air,rep_timing: trump_2 - trump_1,7,0.00333,-0.00699,0.01305,company,company speech (prepared remarks and answers) | energy and utilities
+water,lean: trump - other,37,0.0061,-0.03433,0.05067,company,company speech (prepared remarks and answers) | energy and utilities
+water,lean_within: trump - other,37,0.00331,-0.04329,0.06256,company,company speech (prepared remarks and answers) | energy and utilities
+water,dem_timing: biden - obama,25,-0.00707,-0.01943,-0.00071,company,company speech (prepared remarks and answers) | energy and utilities
+water,rep_timing: trump_2 - trump_1,12,-0.00589,-0.02221,0.0649,company,company speech (prepared remarks and answers) | energy and utilities
+waste_toxics_cleanup,lean: trump - other,40,-0.00931,-0.03403,0.00775,company,company speech (prepared remarks and answers) | energy and utilities
+waste_toxics_cleanup,lean_within: trump - other,40,-0.01349,-0.04439,0.00555,company,company speech (prepared remarks and answers) | energy and utilities
+waste_toxics_cleanup,dem_timing: biden - obama,22,-0.00946,-0.02831,0.0262,company,company speech (prepared remarks and answers) | energy and utilities
+waste_toxics_cleanup,rep_timing: trump_2 - trump_1,18,-0.00262,-0.01916,0.02229,company,company speech (prepared remarks and answers) | energy and utilities
+land_nature,lean: trump - other,8,-0.02129,-0.05124,0.00688,company,company speech (prepared remarks and answers) | energy and utilities
+land_nature,lean_within: trump - other,8,-0.02446,-0.07758,0.00099,company,company speech (prepared remarks and answers) | energy and utilities
+land_nature,dem_timing: biden - obama,4,-0.00698,-0.05853,0.00807,company,company speech (prepared remarks and answers) | energy and utilities
+land_nature,rep_timing: trump_2 - trump_1,4,0.00609,0.00609,0.00609,company,company speech (prepared remarks and answers) | energy and utilities
+environmental_justice,lean: trump - other,14,0.06981,0.01401,0.08558,company,company speech (prepared remarks and answers) | energy and utilities
+environmental_justice,lean_within: trump - other,14,0.09866,-0.01534,0.13183,company,company speech (prepared remarks and answers) | energy and utilities
+environmental_justice,dem_timing: biden - obama,12,,,,company,company speech (prepared remarks and answers) | energy and utilities
+environmental_justice,rep_timing: trump_2 - trump_1,2,0.03587,0.03587,0.03587,company,company speech (prepared remarks and answers) | energy and utilities
+regulation_compliance,lean: trump - other,74,0.01676,-0.00097,0.03264,company,company speech (prepared remarks and answers) | energy and utilities
+regulation_compliance,lean_within: trump - other,74,0.01808,-0.00164,0.04014,company,company speech (prepared remarks and answers) | energy and utilities
+regulation_compliance,dem_timing: biden - obama,41,0.00351,-0.00468,0.01745,company,company speech (prepared remarks and answers) | energy and utilities
+regulation_compliance,rep_timing: trump_2 - trump_1,33,0.00205,-0.01386,0.02603,company,company speech (prepared remarks and answers) | energy and utilities
+sustainability_esg,lean: trump - other,47,-0.00185,-0.02472,0.01525,company,company speech (prepared remarks and answers) | energy and utilities
+sustainability_esg,lean_within: trump - other,27,0.01401,-0.03038,0.05727,company,company speech (prepared remarks and answers) | energy and utilities
+sustainability_esg,dem_timing: biden - obama,31,-0.00645,-0.02508,0.01281,company,company speech (prepared remarks and answers) | energy and utilities
+sustainability_esg,rep_timing: trump_2 - trump_1,16,0.00767,-0.01644,0.02984,company,company speech (prepared remarks and answers) | energy and utilities
+environmental and energy,lean: trump - other,476,0.01299,0.00353,0.0228,company,company speech (prepared remarks and answers) | energy and utilities
+environmental and energy,lean_within: trump - other,457,0.0164,0.00664,0.02611,company,company speech (prepared remarks and answers) | energy and utilities
+environmental and energy,dem_timing: biden - obama,264,0.01074,0.00545,0.01579,company,company speech (prepared remarks and answers) | energy and utilities
+environmental and energy,rep_timing: trump_2 - trump_1,212,-0.004,-0.01147,0.00346,company,company speech (prepared remarks and answers) | energy and utilities
+energy only,lean: trump - other,2364,-0.00026,-0.00789,0.0075,company,company speech (prepared remarks and answers) | energy and utilities
+energy only,lean_within: trump - other,2364,-0.00185,-0.01008,0.00678,company,company speech (prepared remarks and answers) | energy and utilities
+energy only,dem_timing: biden - obama,1121,0.00759,0.00334,0.01181,company,company speech (prepared remarks and answers) | energy and utilities
+energy only,rep_timing: trump_2 - trump_1,1243,0.0032,-0.0041,0.0091,company,company speech (prepared remarks and answers) | energy and utilities
+climate,lean: trump - other,420,0.00361,-0.00831,0.01333,company,company speech (prepared remarks and answers) | other sectors
+climate,lean_within: trump - other,420,0.00901,-0.00271,0.02127,company,company speech (prepared remarks and answers) | other sectors
+climate,dem_timing: biden - obama,260,-0.0017,-0.02019,0.01265,company,company speech (prepared remarks and answers) | other sectors
+climate,rep_timing: trump_2 - trump_1,160,0.0,-0.00847,0.00906,company,company speech (prepared remarks and answers) | other sectors
+air,lean: trump - other,47,0.01106,-0.00782,0.02755,company,company speech (prepared remarks and answers) | other sectors
+air,lean_within: trump - other,47,0.01195,-0.00891,0.03264,company,company speech (prepared remarks and answers) | other sectors
+air,dem_timing: biden - obama,24,0.00066,-0.01832,0.02351,company,company speech (prepared remarks and answers) | other sectors
+air,rep_timing: trump_2 - trump_1,23,-0.01716,-0.04346,0.02764,company,company speech (prepared remarks and answers) | other sectors
+water,lean: trump - other,95,-0.00204,-0.01921,0.01447,company,company speech (prepared remarks and answers) | other sectors
+water,lean_within: trump - other,95,0.00352,-0.01403,0.02187,company,company speech (prepared remarks and answers) | other sectors
+water,dem_timing: biden - obama,45,-0.00362,-0.01624,0.00628,company,company speech (prepared remarks and answers) | other sectors
+water,rep_timing: trump_2 - trump_1,50,-0.00263,-0.01871,0.02245,company,company speech (prepared remarks and answers) | other sectors
+waste_toxics_cleanup,lean: trump - other,225,0.01255,0.00055,0.0234,company,company speech (prepared remarks and answers) | other sectors
+waste_toxics_cleanup,lean_within: trump - other,225,0.01513,-0.00277,0.03065,company,company speech (prepared remarks and answers) | other sectors
+waste_toxics_cleanup,dem_timing: biden - obama,105,-0.0077,-0.02239,0.0065,company,company speech (prepared remarks and answers) | other sectors
+waste_toxics_cleanup,rep_timing: trump_2 - trump_1,120,0.01088,-0.00181,0.02185,company,company speech (prepared remarks and answers) | other sectors
+land_nature,lean: trump - other,10,0.04311,-0.00116,0.0843,company,company speech (prepared remarks and answers) | other sectors
+land_nature,lean_within: trump - other,10,0.0424,-0.00251,0.08019,company,company speech (prepared remarks and answers) | other sectors
+land_nature,dem_timing: biden - obama,6,,,,company,company speech (prepared remarks and answers) | other sectors
+land_nature,rep_timing: trump_2 - trump_1,4,-0.00277,-0.01227,0.00665,company,company speech (prepared remarks and answers) | other sectors
+environmental_justice,lean: trump - other,1,,,,company,company speech (prepared remarks and answers) | other sectors
+environmental_justice,lean_within: trump - other,1,,,,company,company speech (prepared remarks and answers) | other sectors
+environmental_justice,dem_timing: biden - obama,0,,,,company,company speech (prepared remarks and answers) | other sectors
+environmental_justice,rep_timing: trump_2 - trump_1,1,,,,company,company speech (prepared remarks and answers) | other sectors
+regulation_compliance,lean: trump - other,42,0.00566,-0.01815,0.02667,company,company speech (prepared remarks and answers) | other sectors
+regulation_compliance,lean_within: trump - other,42,0.00075,-0.02458,0.02358,company,company speech (prepared remarks and answers) | other sectors
+regulation_compliance,dem_timing: biden - obama,19,0.01168,-0.00609,0.02767,company,company speech (prepared remarks and answers) | other sectors
+regulation_compliance,rep_timing: trump_2 - trump_1,23,-0.00523,-0.02324,0.01449,company,company speech (prepared remarks and answers) | other sectors
+sustainability_esg,lean: trump - other,398,0.00505,-0.00339,0.01351,company,company speech (prepared remarks and answers) | other sectors
+sustainability_esg,lean_within: trump - other,162,0.00311,-0.02011,0.02794,company,company speech (prepared remarks and answers) | other sectors
+sustainability_esg,dem_timing: biden - obama,249,0.00559,-0.00454,0.01527,company,company speech (prepared remarks and answers) | other sectors
+sustainability_esg,rep_timing: trump_2 - trump_1,149,0.0001,-0.00965,0.01021,company,company speech (prepared remarks and answers) | other sectors
+environmental and energy,lean: trump - other,400,0.00744,-0.00308,0.01685,company,company speech (prepared remarks and answers) | other sectors
+environmental and energy,lean_within: trump - other,383,0.01223,0.00041,0.02484,company,company speech (prepared remarks and answers) | other sectors
+environmental and energy,dem_timing: biden - obama,239,0.00384,-0.00764,0.01589,company,company speech (prepared remarks and answers) | other sectors
+environmental and energy,rep_timing: trump_2 - trump_1,161,0.00454,-0.00283,0.01351,company,company speech (prepared remarks and answers) | other sectors
+energy only,lean: trump - other,2174,-0.00237,-0.00707,0.00301,company,company speech (prepared remarks and answers) | other sectors
+energy only,lean_within: trump - other,2174,-0.00454,-0.0113,0.00179,company,company speech (prepared remarks and answers) | other sectors
+energy only,dem_timing: biden - obama,1179,0.01,0.00598,0.01384,company,company speech (prepared remarks and answers) | other sectors
+energy only,rep_timing: trump_2 - trump_1,995,0.00347,-0.00422,0.011,company,company speech (prepared remarks and answers) | other sectors
+climate,lean: trump - other,7157,0.00054,-0.00198,0.00319,company,reports
+climate,lean_within: trump - other,7157,0.00099,-0.00226,0.00411,company,reports
+climate,dem_timing: biden - obama,3508,0.00907,0.00578,0.01259,company,reports
+climate,rep_timing: trump_2 - trump_1,3649,0.00406,0.00137,0.00662,company,reports
+air,lean: trump - other,350,-0.00363,-0.01157,0.0047,company,reports
+air,lean_within: trump - other,350,-0.00912,-0.01731,-0.00112,company,reports
+air,dem_timing: biden - obama,165,0.00149,-0.00803,0.01169,company,reports
+air,rep_timing: trump_2 - trump_1,185,-0.00334,-0.01202,0.00455,company,reports
+water,lean: trump - other,2326,0.00195,-0.0019,0.0057,company,reports
+water,lean_within: trump - other,2326,0.00145,-0.00224,0.0053,company,reports
+water,dem_timing: biden - obama,1086,0.00651,0.00273,0.00986,company,reports
+water,rep_timing: trump_2 - trump_1,1240,0.00252,-0.00071,0.006,company,reports
+waste_toxics_cleanup,lean: trump - other,3399,0.00147,-0.00165,0.00427,company,reports
+waste_toxics_cleanup,lean_within: trump - other,3399,0.00264,-0.00311,0.00784,company,reports
+waste_toxics_cleanup,dem_timing: biden - obama,1598,0.00817,0.00498,0.01123,company,reports
+waste_toxics_cleanup,rep_timing: trump_2 - trump_1,1801,0.00714,0.00355,0.01098,company,reports
+land_nature,lean: trump - other,1509,0.00025,-0.00394,0.00431,company,reports
+land_nature,lean_within: trump - other,1509,6e-05,-0.00419,0.00386,company,reports
+land_nature,dem_timing: biden - obama,728,0.00384,-0.0007,0.00897,company,reports
+land_nature,rep_timing: trump_2 - trump_1,781,-0.00011,-0.00439,0.00405,company,reports
+environmental_justice,lean: trump - other,231,0.00876,-0.00547,0.02151,company,reports
+environmental_justice,lean_within: trump - other,215,0.00815,-0.0054,0.0211,company,reports
+environmental_justice,dem_timing: biden - obama,132,0.00344,-0.00536,0.01685,company,reports
+environmental_justice,rep_timing: trump_2 - trump_1,99,-0.00059,-0.0122,0.01032,company,reports
+regulation_compliance,lean: trump - other,1083,0.00212,-0.00237,0.00679,company,reports
+regulation_compliance,lean_within: trump - other,1083,-6e-05,-0.00406,0.00387,company,reports
+regulation_compliance,dem_timing: biden - obama,521,0.00434,-0.00296,0.01079,company,reports
+regulation_compliance,rep_timing: trump_2 - trump_1,562,0.0005,-0.00348,0.00457,company,reports
+sustainability_esg,lean: trump - other,6122,0.00193,-0.00045,0.00444,company,reports
+sustainability_esg,lean_within: trump - other,3778,0.00299,-0.00084,0.00708,company,reports
+sustainability_esg,dem_timing: biden - obama,3004,0.00852,0.00568,0.01115,company,reports
+sustainability_esg,rep_timing: trump_2 - trump_1,3118,0.00508,0.00277,0.00747,company,reports
+environmental and energy,lean: trump - other,5147,0.00245,-0.0006,0.00535,company,reports
+environmental and energy,lean_within: trump - other,5029,0.00286,-0.00069,0.00666,company,reports
+environmental and energy,dem_timing: biden - obama,2498,0.00999,0.00654,0.01377,company,reports
+environmental and energy,rep_timing: trump_2 - trump_1,2649,0.00549,0.00216,0.00848,company,reports
+energy only,lean: trump - other,725,-0.00325,-0.009,0.00266,company,reports
+energy only,lean_within: trump - other,725,-0.00739,-0.01541,0.00081,company,reports
+energy only,dem_timing: biden - obama,324,0.00708,0.00098,0.01335,company,reports
+energy only,rep_timing: trump_2 - trump_1,401,0.00505,-0.00156,0.01192,company,reports
+climate,lean: trump - other,1175,0.00137,-0.00485,0.00789,company,reports | energy and utilities
+climate,lean_within: trump - other,1175,0.00087,-0.00509,0.00778,company,reports | energy and utilities
+climate,dem_timing: biden - obama,577,0.00886,0.00015,0.01794,company,reports | energy and utilities
+climate,rep_timing: trump_2 - trump_1,598,0.00733,0.00157,0.01342,company,reports | energy and utilities
+air,lean: trump - other,73,0.00655,-0.01282,0.02477,company,reports | energy and utilities
+air,lean_within: trump - other,73,0.00378,-0.01046,0.01843,company,reports | energy and utilities
+air,dem_timing: biden - obama,39,-0.00176,-0.01486,0.01242,company,reports | energy and utilities
+air,rep_timing: trump_2 - trump_1,34,0.01052,-0.0077,0.02623,company,reports | energy and utilities
+water,lean: trump - other,335,0.00164,-0.00934,0.01254,company,reports | energy and utilities
+water,lean_within: trump - other,335,0.00305,-0.00675,0.01239,company,reports | energy and utilities
+water,dem_timing: biden - obama,155,0.00279,-0.00726,0.01272,company,reports | energy and utilities
+water,rep_timing: trump_2 - trump_1,180,0.00061,-0.00996,0.01183,company,reports | energy and utilities
+waste_toxics_cleanup,lean: trump - other,274,0.00156,-0.00736,0.01008,company,reports | energy and utilities
+waste_toxics_cleanup,lean_within: trump - other,274,0.00551,-0.00564,0.01773,company,reports | energy and utilities
+waste_toxics_cleanup,dem_timing: biden - obama,140,0.00187,-0.00687,0.00915,company,reports | energy and utilities
+waste_toxics_cleanup,rep_timing: trump_2 - trump_1,134,0.00563,-0.00142,0.01185,company,reports | energy and utilities
+land_nature,lean: trump - other,268,-0.00088,-0.00884,0.00665,company,reports | energy and utilities
+land_nature,lean_within: trump - other,268,0.00178,-0.00577,0.00866,company,reports | energy and utilities
+land_nature,dem_timing: biden - obama,135,0.0019,-0.0056,0.00978,company,reports | energy and utilities
+land_nature,rep_timing: trump_2 - trump_1,133,0.00334,-0.00528,0.0106,company,reports | energy and utilities
+environmental_justice,lean: trump - other,100,0.00697,-0.00918,0.02022,company,reports | energy and utilities
+environmental_justice,lean_within: trump - other,94,0.00986,-0.00525,0.02805,company,reports | energy and utilities
+environmental_justice,dem_timing: biden - obama,60,0.01039,-0.00594,0.03088,company,reports | energy and utilities
+environmental_justice,rep_timing: trump_2 - trump_1,40,-0.00487,-0.02347,0.0105,company,reports | energy and utilities
+regulation_compliance,lean: trump - other,286,0.00328,-0.00483,0.01089,company,reports | energy and utilities
+regulation_compliance,lean_within: trump - other,286,0.00172,-0.00372,0.00747,company,reports | energy and utilities
+regulation_compliance,dem_timing: biden - obama,134,0.00291,-0.00743,0.01173,company,reports | energy and utilities
+regulation_compliance,rep_timing: trump_2 - trump_1,152,0.00413,-0.00319,0.01015,company,reports | energy and utilities
+sustainability_esg,lean: trump - other,603,-0.00287,-0.00806,0.00253,company,reports | energy and utilities
+sustainability_esg,lean_within: trump - other,385,-0.00284,-0.01191,0.00712,company,reports | energy and utilities
+sustainability_esg,dem_timing: biden - obama,271,0.00536,-0.00176,0.01288,company,reports | energy and utilities
+sustainability_esg,rep_timing: trump_2 - trump_1,332,0.00659,-0.00064,0.01321,company,reports | energy and utilities
+environmental and energy,lean: trump - other,1268,0.00176,-0.00517,0.00808,company,reports | energy and utilities
+environmental and energy,lean_within: trump - other,1204,0.00251,-0.00338,0.00904,company,reports | energy and utilities
+environmental and energy,dem_timing: biden - obama,633,0.00723,0.00085,0.01325,company,reports | energy and utilities
+environmental and energy,rep_timing: trump_2 - trump_1,635,0.00661,0.00112,0.01208,company,reports | energy and utilities
+energy only,lean: trump - other,477,-0.00717,-0.01319,-0.00024,company,reports | energy and utilities
+energy only,lean_within: trump - other,477,-0.01298,-0.02144,-0.00319,company,reports | energy and utilities
+energy only,dem_timing: biden - obama,218,0.0037,-0.00305,0.01024,company,reports | energy and utilities
+energy only,rep_timing: trump_2 - trump_1,259,0.00636,-0.0018,0.01378,company,reports | energy and utilities
+climate,lean: trump - other,5982,0.00038,-0.00253,0.00313,company,reports | other sectors
+climate,lean_within: trump - other,5982,0.0009,-0.00293,0.0043,company,reports | other sectors
+climate,dem_timing: biden - obama,2931,0.00907,0.00526,0.01289,company,reports | other sectors
+climate,rep_timing: trump_2 - trump_1,3051,0.0034,0.00074,0.0062,company,reports | other sectors
+air,lean: trump - other,277,-0.00651,-0.01543,0.00189,company,reports | other sectors
+air,lean_within: trump - other,277,-0.01299,-0.02263,-0.00289,company,reports | other sectors
+air,dem_timing: biden - obama,126,0.00254,-0.00914,0.01622,company,reports | other sectors
+air,rep_timing: trump_2 - trump_1,151,-0.00689,-0.01621,0.00196,company,reports | other sectors
+water,lean: trump - other,1991,0.002,-0.00196,0.00622,company,reports | other sectors
+water,lean_within: trump - other,1991,0.00117,-0.00289,0.00568,company,reports | other sectors
+water,dem_timing: biden - obama,931,0.00712,0.00284,0.01098,company,reports | other sectors
+water,rep_timing: trump_2 - trump_1,1060,0.00294,-0.00033,0.00646,company,reports | other sectors
+waste_toxics_cleanup,lean: trump - other,3125,0.0015,-0.00226,0.00475,company,reports | other sectors
+waste_toxics_cleanup,lean_within: trump - other,3125,0.00192,-0.00358,0.00769,company,reports | other sectors
+waste_toxics_cleanup,dem_timing: biden - obama,1458,0.0088,0.00526,0.01198,company,reports | other sectors
+waste_toxics_cleanup,rep_timing: trump_2 - trump_1,1667,0.00742,0.00335,0.01116,company,reports | other sectors
+land_nature,lean: trump - other,1241,0.00018,-0.00467,0.00451,company,reports | other sectors
+land_nature,lean_within: trump - other,1241,-0.00046,-0.00498,0.00406,company,reports | other sectors
+land_nature,dem_timing: biden - obama,593,0.00431,-0.00146,0.01034,company,reports | other sectors
+land_nature,rep_timing: trump_2 - trump_1,648,-0.00075,-0.00578,0.004,company,reports | other sectors
+environmental_justice,lean: trump - other,131,0.00699,-0.01143,0.02457,company,reports | other sectors
+environmental_justice,lean_within: trump - other,121,0.00402,-0.01614,0.02148,company,reports | other sectors
+environmental_justice,dem_timing: biden - obama,72,-0.00129,-0.012,0.01412,company,reports | other sectors
+environmental_justice,rep_timing: trump_2 - trump_1,59,-0.00015,-0.01512,0.01364,company,reports | other sectors
+regulation_compliance,lean: trump - other,797,0.00164,-0.00389,0.0071,company,reports | other sectors
+regulation_compliance,lean_within: trump - other,797,-0.00094,-0.00587,0.00357,company,reports | other sectors
+regulation_compliance,dem_timing: biden - obama,387,0.0046,-0.00406,0.01183,company,reports | other sectors
+regulation_compliance,rep_timing: trump_2 - trump_1,410,-0.00116,-0.00544,0.00354,company,reports | other sectors
+sustainability_esg,lean: trump - other,5519,0.00245,-0.00022,0.00503,company,reports | other sectors
+sustainability_esg,lean_within: trump - other,3393,0.00376,-0.00065,0.00796,company,reports | other sectors
+sustainability_esg,dem_timing: biden - obama,2733,0.00883,0.00614,0.01194,company,reports | other sectors
+sustainability_esg,rep_timing: trump_2 - trump_1,2786,0.00484,0.0024,0.00725,company,reports | other sectors
+environmental and energy,lean: trump - other,3879,0.00283,-0.00068,0.00636,company,reports | other sectors
+environmental and energy,lean_within: trump - other,3825,0.00263,-0.00156,0.00704,company,reports | other sectors
+environmental and energy,dem_timing: biden - obama,1865,0.01097,0.00668,0.01534,company,reports | other sectors
+environmental and energy,rep_timing: trump_2 - trump_1,2014,0.00501,0.0014,0.00868,company,reports | other sectors
+energy only,lean: trump - other,248,0.00098,-0.00921,0.01098,company,reports | other sectors
+energy only,lean_within: trump - other,248,-0.00113,-0.01416,0.01227,company,reports | other sectors
+energy only,dem_timing: biden - obama,106,0.01388,0.00291,0.02491,company,reports | other sectors
+energy only,rep_timing: trump_2 - trump_1,142,0.00307,-0.00521,0.01193,company,reports | other sectors
+climate,lean: trump - other,7157,0.00177,-0.00108,0.0045,company,"reports, dated by publication"
+climate,lean_within: trump - other,7157,0.00169,-0.00146,0.00488,company,"reports, dated by publication"
+climate,dem_timing: biden - obama,3203,0.0097,0.00565,0.01421,company,"reports, dated by publication"
+climate,rep_timing: trump_2 - trump_1,3929,0.00692,0.00367,0.00998,company,"reports, dated by publication"
+air,lean: trump - other,350,0.00286,-0.00542,0.0112,company,"reports, dated by publication"
+air,lean_within: trump - other,350,-0.00534,-0.01343,0.00306,company,"reports, dated by publication"
+air,dem_timing: biden - obama,156,0.00295,-0.01405,0.01479,company,"reports, dated by publication"
+air,rep_timing: trump_2 - trump_1,194,0.00207,-0.00672,0.01049,company,"reports, dated by publication"
+water,lean: trump - other,2326,0.00358,-0.0001,0.00739,company,"reports, dated by publication"
+water,lean_within: trump - other,2326,0.00277,-0.00111,0.00702,company,"reports, dated by publication"
+water,dem_timing: biden - obama,980,0.00535,0.00047,0.00981,company,"reports, dated by publication"
+water,rep_timing: trump_2 - trump_1,1339,0.00616,0.00229,0.01011,company,"reports, dated by publication"
+waste_toxics_cleanup,lean: trump - other,3399,0.00265,-0.00055,0.00573,company,"reports, dated by publication"
+waste_toxics_cleanup,lean_within: trump - other,3399,0.00767,0.00209,0.01275,company,"reports, dated by publication"
+waste_toxics_cleanup,dem_timing: biden - obama,1412,0.00828,0.00387,0.01258,company,"reports, dated by publication"
+waste_toxics_cleanup,rep_timing: trump_2 - trump_1,1977,0.00932,0.00552,0.01314,company,"reports, dated by publication"
+land_nature,lean: trump - other,1509,0.00108,-0.00309,0.00499,company,"reports, dated by publication"
+land_nature,lean_within: trump - other,1509,0.00015,-0.00389,0.00419,company,"reports, dated by publication"
+land_nature,dem_timing: biden - obama,628,0.00643,0.0009,0.01201,company,"reports, dated by publication"
+land_nature,rep_timing: trump_2 - trump_1,878,0.00184,-0.0029,0.00661,company,"reports, dated by publication"
+environmental_justice,lean: trump - other,231,0.001,-0.01144,0.01447,company,"reports, dated by publication"
+environmental_justice,lean_within: trump - other,215,-0.00614,-0.01844,0.0083,company,"reports, dated by publication"
+environmental_justice,dem_timing: biden - obama,116,0.00681,-0.00884,0.03076,company,"reports, dated by publication"
+environmental_justice,rep_timing: trump_2 - trump_1,115,-0.00647,-0.02113,0.00603,company,"reports, dated by publication"
+regulation_compliance,lean: trump - other,1083,-0.00127,-0.0056,0.00343,company,"reports, dated by publication"
+regulation_compliance,lean_within: trump - other,1083,-0.00191,-0.00588,0.00197,company,"reports, dated by publication"
+regulation_compliance,dem_timing: biden - obama,420,0.00559,-0.00466,0.01421,company,"reports, dated by publication"
+regulation_compliance,rep_timing: trump_2 - trump_1,659,0.00257,-0.00149,0.00639,company,"reports, dated by publication"
+sustainability_esg,lean: trump - other,6122,0.0038,0.00144,0.0062,company,"reports, dated by publication"
+sustainability_esg,lean_within: trump - other,3778,0.00505,0.00139,0.00888,company,"reports, dated by publication"
+sustainability_esg,dem_timing: biden - obama,2726,0.01056,0.00649,0.01482,company,"reports, dated by publication"
+sustainability_esg,rep_timing: trump_2 - trump_1,3369,0.00817,0.00571,0.01078,company,"reports, dated by publication"
+environmental and energy,lean: trump - other,5147,0.00301,-2e-05,0.00606,company,"reports, dated by publication"
+environmental and energy,lean_within: trump - other,5029,0.00261,-0.00089,0.00652,company,"reports, dated by publication"
+environmental and energy,dem_timing: biden - obama,2306,0.01079,0.00676,0.01494,company,"reports, dated by publication"
+environmental and energy,rep_timing: trump_2 - trump_1,2821,0.00868,0.00551,0.01161,company,"reports, dated by publication"
+energy only,lean: trump - other,725,-0.00313,-0.00981,0.00328,company,"reports, dated by publication"
+energy only,lean_within: trump - other,725,-0.00621,-0.01442,0.00151,company,"reports, dated by publication"
+energy only,dem_timing: biden - obama,277,0.00622,-0.00056,0.01333,company,"reports, dated by publication"
+energy only,rep_timing: trump_2 - trump_1,447,0.00581,-0.00096,0.01262,company,"reports, dated by publication"
+climate,lean: trump - other,569,0.16431,0.14733,0.18087,presidential_validation,pres_speech
+climate,lean_within: trump - other,569,0.18928,0.16395,0.21187,presidential_validation,pres_speech
+climate,dem_timing: biden - obama,522,0.08124,0.07214,0.09114,presidential_validation,pres_speech
+climate,rep_timing: trump_2 - trump_1,47,0.09694,0.07356,0.12077,presidential_validation,pres_speech
+air,lean: trump - other,39,0.15059,0.11609,0.18334,presidential_validation,pres_speech
+air,lean_within: trump - other,39,0.10772,0.08034,0.13334,presidential_validation,pres_speech
+air,dem_timing: biden - obama,33,0.06562,0.03184,0.10513,presidential_validation,pres_speech
+air,rep_timing: trump_2 - trump_1,6,0.1317,0.02188,0.22501,presidential_validation,pres_speech
+water,lean: trump - other,135,0.19106,0.16019,0.22486,presidential_validation,pres_speech
+water,lean_within: trump - other,135,0.21228,0.17408,0.25256,presidential_validation,pres_speech
+water,dem_timing: biden - obama,123,0.11074,0.09349,0.1292,presidential_validation,pres_speech
+water,rep_timing: trump_2 - trump_1,12,0.07388,-0.00185,0.14524,presidential_validation,pres_speech
+waste_toxics_cleanup,lean: trump - other,72,0.14853,0.09985,0.19388,presidential_validation,pres_speech
+waste_toxics_cleanup,lean_within: trump - other,72,0.16029,0.10411,0.21206,presidential_validation,pres_speech
+waste_toxics_cleanup,dem_timing: biden - obama,60,0.13375,0.11195,0.15468,presidential_validation,pres_speech
+waste_toxics_cleanup,rep_timing: trump_2 - trump_1,12,0.02503,-0.00779,0.05499,presidential_validation,pres_speech
+land_nature,lean: trump - other,48,0.08444,0.04879,0.11866,presidential_validation,pres_speech
+land_nature,lean_within: trump - other,48,0.08318,0.04045,0.12316,presidential_validation,pres_speech
+land_nature,dem_timing: biden - obama,32,0.04248,0.0144,0.0708,presidential_validation,pres_speech
+land_nature,rep_timing: trump_2 - trump_1,16,0.03779,-0.02522,0.0914,presidential_validation,pres_speech
+environmental_justice,lean: trump - other,18,,,,presidential_validation,pres_speech
+environmental_justice,lean_within: trump - other,16,,,,presidential_validation,pres_speech
+environmental_justice,dem_timing: biden - obama,18,0.08147,0.04574,0.10644,presidential_validation,pres_speech
+environmental_justice,rep_timing: trump_2 - trump_1,0,,,,presidential_validation,pres_speech
+regulation_compliance,lean: trump - other,91,0.11665,0.09818,0.13565,presidential_validation,pres_speech
+regulation_compliance,lean_within: trump - other,91,0.1555,0.13573,0.175,presidential_validation,pres_speech
+regulation_compliance,dem_timing: biden - obama,50,0.05509,0.0414,0.06725,presidential_validation,pres_speech
+regulation_compliance,rep_timing: trump_2 - trump_1,41,-0.00456,-0.02448,0.01761,presidential_validation,pres_speech
+sustainability_esg,lean: trump - other,32,0.11064,0.07613,0.14401,presidential_validation,pres_speech
+sustainability_esg,lean_within: trump - other,6,0.16041,0.10705,0.21265,presidential_validation,pres_speech
+sustainability_esg,dem_timing: biden - obama,25,0.03945,0.01557,0.06217,presidential_validation,pres_speech
+sustainability_esg,rep_timing: trump_2 - trump_1,7,0.12737,0.07014,0.17609,presidential_validation,pres_speech
+climate,lean: trump - other,69,0.10258,0.06739,0.14865,presidential_validation,pres_written
+climate,lean_within: trump - other,69,0.08249,0.02468,0.12722,presidential_validation,pres_written
+climate,dem_timing: biden - obama,63,0.04736,0.0106,0.0771,presidential_validation,pres_written
+climate,rep_timing: trump_2 - trump_1,6,0.06405,-0.00955,0.13837,presidential_validation,pres_written
+air,lean: trump - other,6,0.16084,0.12466,0.19708,presidential_validation,pres_written
+air,lean_within: trump - other,6,0.09636,0.06433,0.11873,presidential_validation,pres_written
+air,dem_timing: biden - obama,5,-0.00903,-0.04164,0.04227,presidential_validation,pres_written
+air,rep_timing: trump_2 - trump_1,1,,,,presidential_validation,pres_written
+water,lean: trump - other,29,0.05862,0.00557,0.10114,presidential_validation,pres_written
+water,lean_within: trump - other,29,0.08897,0.0297,0.1369,presidential_validation,pres_written
+water,dem_timing: biden - obama,18,0.03489,-0.02432,0.09335,presidential_validation,pres_written
+water,rep_timing: trump_2 - trump_1,11,,,,presidential_validation,pres_written
+waste_toxics_cleanup,lean: trump - other,10,0.07108,-0.02437,0.15028,presidential_validation,pres_written
+waste_toxics_cleanup,lean_within: trump - other,10,0.06195,0.00038,0.12735,presidential_validation,pres_written
+waste_toxics_cleanup,dem_timing: biden - obama,4,,,,presidential_validation,pres_written
+waste_toxics_cleanup,rep_timing: trump_2 - trump_1,6,-0.00037,-0.06137,0.06501,presidential_validation,pres_written
+land_nature,lean: trump - other,55,0.10076,0.04557,0.13898,presidential_validation,pres_written
+land_nature,lean_within: trump - other,55,0.11412,0.05346,0.15495,presidential_validation,pres_written
+land_nature,dem_timing: biden - obama,39,0.04567,-0.0041,0.06686,presidential_validation,pres_written
+land_nature,rep_timing: trump_2 - trump_1,16,-0.00075,-0.04283,0.03997,presidential_validation,pres_written
+environmental_justice,lean: trump - other,16,0.05411,0.01892,0.0854,presidential_validation,pres_written
+environmental_justice,lean_within: trump - other,6,,,,presidential_validation,pres_written
+environmental_justice,dem_timing: biden - obama,12,,,,presidential_validation,pres_written
+environmental_justice,rep_timing: trump_2 - trump_1,4,,,,presidential_validation,pres_written
+regulation_compliance,lean: trump - other,27,0.05455,0.01694,0.1033,presidential_validation,pres_written
+regulation_compliance,lean_within: trump - other,27,0.04495,0.00405,0.1048,presidential_validation,pres_written
+regulation_compliance,dem_timing: biden - obama,12,0.01122,-0.02305,0.06024,presidential_validation,pres_written
+regulation_compliance,rep_timing: trump_2 - trump_1,15,-0.01107,-0.05391,0.03373,presidential_validation,pres_written
+sustainability_esg,lean: trump - other,15,0.06453,0.02756,0.0983,presidential_validation,pres_written
+sustainability_esg,lean_within: trump - other,4,,,,presidential_validation,pres_written
+sustainability_esg,dem_timing: biden - obama,10,0.04675,0.01395,0.07451,presidential_validation,pres_written
+sustainability_esg,rep_timing: trump_2 - trump_1,5,-0.03345,-0.05865,0.01513,presidential_validation,pres_written

@@ -1,0 +1,39 @@
+{
+ "company_id": "IPGP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.ipgphotonics.com/company/social-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://cdn.ipgphotonics.com/c5ed164d-b337-46b6-83bb-b17601045587/IPG_CSR-Report-2022_EN_LTR.pdf",
+    "title": "2022 Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://cdn.ipgphotonics.com/ecd090b0-93d4-43ba-9390-b01c01060f6b/IPG_CSR-Guide-2023_BR_EN_LTR.pdf",
+    "title": "2023 Sustainability Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://cdn.ipgphotonics.com/940394f7-0408-4a49-a76d-b1760142aecd/IPG_Photonics_2024_CSR.pdf",
+    "title": "2024 Sustainability Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://cdn.ipgphotonics.com/a1c86f5e-bb22-4191-8003-b2cf0148a04f/IPG_Photonics_2025_CSR.pdf",
+    "title": "2025 Sustainability Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 66643,
+  "output_tokens": 1795,
+  "web_search_calls": 10
+ },
+ "seconds": 53.3,
+ "error": "",
+ "at": "2026-11-19T17:01:39+00:00"
+}

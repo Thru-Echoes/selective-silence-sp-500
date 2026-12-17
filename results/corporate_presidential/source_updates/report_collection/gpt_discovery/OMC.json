@@ -1,0 +1,65 @@
+{
+ "company_id": "OMC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.omc.com/about/corporate-governance/",
+   "https://investor.omc.com/financials/annual-reports/default.aspx"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://www.omc.com/wp-content/uploads/2025/12/OmnicomReport_2024-CSR-Report.pdf",
+    "title": "Working in Concert: 2024 Corporate Responsibility Report — newest main report found; no qualifying 2025 main report found. ([omc.com](https://www.omc.com/about/corporate-governance/))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.omnicomgroup.com/wp-content/uploads/2025/02/Omnicom-2023-CSR-Report.pdf",
+    "title": "Ambition. Action. Achievement.: 2023 Corporate Responsibility Report ([omnicomgroup.com](https://www.omnicomgroup.com/wp-content/uploads/2025/02/Omnicom-2023-CSR-Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.omnicomgroup.com/wp-content/uploads/2023/06/NYSE_OMC_2022.pdf",
+    "title": "Individual Acts. Global Impact.: 2022 Corporate Responsibility Report ([omnicomgroup.com](https://www.omnicomgroup.com/wp-content/uploads/2023/06/NYSE_OMC_2022.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/o/NYSE_OMC_2021.pdf",
+    "title": "Responsibly Relentless: Progress at Scale — 2021 Corporate Responsibility Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/o/NYSE_OMC_2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.omnicomgroup.com/wp-content/uploads/2024/06/NYSE_OMC_CRReport_2020.pdf",
+    "title": "Forward Together: 2020 Corporate Responsibility Report ([omnicomgroup.com](https://www.omnicomgroup.com/wp-content/uploads/2024/06/NYSE_OMC_CRReport_2020.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.omc.com/wp-content/uploads/2020/12/Final-2019-CSR-Report.pdf",
+    "title": "2019 Corporate Responsibility Report ([omc.com](https://www.omc.com/wp-content/uploads/2020/12/Final-2019-CSR-Report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/o/NYSE_OMC_2018.pdf",
+    "title": "2018 Corporate Responsibility Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/o/NYSE_OMC_2018.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/o/NYSE_OMC_2017.pdf",
+    "title": "2017 Corporate Responsibility Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/o/NYSE_OMC_2017.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/o/NYSE_OMC_2016.pdf",
+    "title": "2016 Corporate Responsibility Report — no qualifying full 2015 report found; the 2015 highlights document was excluded as a summary. ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/o/NYSE_OMC_2016.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 72351,
+  "output_tokens": 2178,
+  "web_search_calls": 10
+ },
+ "seconds": 54.5,
+ "error": "",
+ "at": "2026-11-19T04:16:50+00:00"
+}

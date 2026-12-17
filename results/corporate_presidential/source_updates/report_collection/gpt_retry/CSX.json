@@ -1,0 +1,18 @@
+{
+ "company_id": "CSX",
+ "model": "gpt-6.2-sol",
+ "answer": {
+  "archive_pages": [
+   "https://investors.csx.com/financials/annual-reports/default.aspx"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 51082,
+  "output_tokens": 1114,
+  "web_search_calls": 7
+ },
+ "seconds": 31.6,
+ "error": "",
+ "at": "2026-11-19T05:42:33+00:00"
+}

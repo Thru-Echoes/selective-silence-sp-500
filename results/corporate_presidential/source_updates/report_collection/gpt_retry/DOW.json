@@ -1,0 +1,44 @@
+{
+ "company_id": "DOW",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.dow.com/en-us/about-dow/corporate-reporting.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://corporate.dow.com/content/dam/corp/documents/science-sustainability/233-01228-01-dow-2016-annual-sustainability-report.pdf",
+    "title": "Dow 2016 Annual Sustainability Report ([corporate.dow.com](https://corporate.dow.com/content/dam/corp/documents/science-sustainability/233-01228-01-dow-2016-annual-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://corporate.dow.com/content/dam/corp/documents/science-sustainability/910-00002-01-annual-sustainability-report-2017.pdf",
+    "title": "Dow 2017 Annual Sustainability Report ([corporate.dow.com](https://corporate.dow.com/en-us/about-dow/corporate-reporting.html))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://corporate.dow.com/content/dam/corp/documents/science-sustainability/910-00008-01-dow-2018-annual-sustainability-report.pdf",
+    "title": "Dow 2018 Annual Sustainability Report ([corporate.dow.com](https://corporate.dow.com/content/dam/corp/documents/science-sustainability/910-00008-01-dow-2018-annual-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://nshosting.dow.com/sustainability-2019",
+    "title": "Dow 2019 Sustainability Report ([nshosting.dow.com](https://nshosting.dow.com/sustainability-2019))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://corporate.dow.com/content/dam/corp/documents/about/066-00397-01-2021-esg-report.pdf",
+    "title": "Dow 2021 INtersections Environmental, Social and Governance Report ([corporate.dow.com](https://corporate.dow.com/content/dam/corp/documents/about/066-00397-01-2021-esg-report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 33928,
+  "output_tokens": 1024,
+  "web_search_calls": 4
+ },
+ "seconds": 20.5,
+ "error": "",
+ "at": "2026-11-19T10:15:41+00:00"
+}

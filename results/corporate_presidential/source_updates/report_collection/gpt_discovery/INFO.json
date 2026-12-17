@@ -1,0 +1,29 @@
+{
+ "company_id": "INFO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.spglobal.com/en/who-we-are/corporate-responsibility/reports-commitments"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://cdn.ihsmarkit.com/www/pdf/IHS-Markit-Corporate-Sustainability-Report-2016.pdf",
+    "title": "2016 Sustainability Report — latest standalone IHS Markit report located. No standalone reports for 2017–2025 were found. IHS Markit became an S&P Global subsidiary on February 28, 2022; the archive page above lists S&P Global reports, not an IHS Markit archive. ([cdn.ihsmarkit.com](https://cdn.ihsmarkit.com/www/pdf/IHS-Markit-Corporate-Sustainability-Report-2016.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://cdn.ihs.com/www/pdf/IHS-Corporate-Sustainability-Report-2015.pdf",
+    "title": "2015 IHS Sustainability Report — published by IHS Inc., a predecessor of IHS Markit. ([cdn.ihs.com](https://cdn.ihs.com/www/pdf/IHS-Corporate-Sustainability-Report-2015.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54209,
+  "output_tokens": 1453,
+  "web_search_calls": 7
+ },
+ "seconds": 37.2,
+ "error": "",
+ "at": "2026-11-19T06:33:15+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "company_id": "COO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.coopercos.com/sustainability/reports/",
+   "https://www.coopercos.com/sustainability/report-archive/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.coopercos.com/wp-content/uploads/2022/05/CooperCompanies-2021-ESG-Report5.11.22.pdf",
+    "title": "2021 Environmental, Social, and Governance Highlights Report ([coopercos.com](https://www.coopercos.com/wp-content/uploads/2022/05/CooperCompanies-2021-ESG-Report5.11.22.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29923,
+  "output_tokens": 680,
+  "web_search_calls": 3
+ },
+ "seconds": 19.4,
+ "error": "",
+ "at": "2026-11-19T16:50:06+00:00"
+}

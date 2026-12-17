@@ -1,0 +1,59 @@
+{
+ "company_id": "SEDG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.solaredge.com/en/sustainability/esg-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://knowledge-center.solaredge.com/sites/kc/files/se-sustainability-report-2025.pdf",
+    "title": "2025 Sustainability Report — newest available ([corporate.solaredge.com](https://corporate.solaredge.com/en/sustainability/esg-reports))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://knowledge-center.solaredge.com/sites/kc/files/se-sustainability-report-2024.pdf",
+    "title": "2024 Sustainability Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://knowledge-center.solaredge.com/sites/kc/files/se-2023-sustainability-report-nam.pdf",
+    "title": "2023 Sustainability Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://knowledge-center.solaredge.com/sites/kc/files/se-solaredge-2022-sustainability-report-nam.pdf",
+    "title": "2022 Sustainability Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://knowledge-center.solaredge.com/sites/kc/files/annual_sustainability_report_2021.pdf",
+    "title": "2021 Sustainability Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://knowledge-center.solaredge.com/sites/kc/files/annual_sustainability_report.pdf",
+    "title": "2020 Sustainability Report ([knowledge-center.solaredge.com](https://knowledge-center.solaredge.com/sites/kc/files/annual_sustainability_report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://knowledge-center.solaredge.com/sites/kc/files/SolarEdge-2019-sustainability-report.pdf",
+    "title": "2019 Sustainability Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://knowledge-center.solaredge.com/sites/kc/files/se_sustainability_report_2018_eng.pdf",
+    "title": "Sustainability and Social Responsibility Report 2018 ([knowledge-center.solaredge.com](https://knowledge-center.solaredge.com/sites/kc/files/se_sustainability_report_2018_eng.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 39305,
+  "output_tokens": 1257,
+  "web_search_calls": 6
+ },
+ "seconds": 28.1,
+ "error": "",
+ "at": "2026-11-19T07:26:51+00:00"
+}

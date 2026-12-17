@@ -1,0 +1,59 @@
+{
+ "company_id": "MKC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.mccormickcorporation.com/responsibility/governance-and-approach/governance-and-reporting/plp-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2014,
+    "url": "https://ir.mccormick.com/static-files/8b059d76-5777-4ffd-8ce2-db01cb08eecb",
+    "title": "2015 Corporate Social Responsibility Report — published in 2015 but covers calendar year 2014. ([ir.mccormick.com](https://ir.mccormick.com/static-files/8b059d76-5777-4ffd-8ce2-db01cb08eecb))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://aim.be/wp-content/uploads/2018/01/PLP_2017_Report_US_English.pdf",
+    "title": "2017 Purpose-led Performance Report — performance data principally covers fiscal 2016. ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/m/NYSE_MKC_2017.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/30330/2021/RNS/30330_rns_2021-10-15_32f962ce-24c4-4407-a1af-46f9872771fd.pdf",
+    "title": "2019 Purpose-led Performance Progress Report — covers fiscal 2018–2019; this updated copy also includes a 2020 interim update. ([financialfilings.com](https://financialfilings.com/filings/mccormick-co-inc/environmental-social-information/2021/74216890/))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.sustainabilityreports.com/mccormick-and/2021/purpose-led-performance-progress-report",
+    "title": "2021 Purpose-led Performance Progress Report — covers fiscal 2020–2021. The link is a report page rather than a direct PDF. ([sustainabilityreports.com](https://www.sustainabilityreports.com/mccormick-and/2021/purpose-led-performance-progress-report))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://companiesmarketcap.com/sustainability-reports/291.sar.en.2022.pdf",
+    "title": "2022 Purpose-led Performance Progress Report. ([ir.mccormick.com](https://ir.mccormick.com/news-releases/news-release-details/mccormick-releases-2022-purpose-led-performance-progress-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://companiesmarketcap.com/sustainability-reports/291.sar.en.2023.pdf",
+    "title": "2023 Purpose-led Performance Progress Report. ([mccormickcorporation.com](https://www.mccormickcorporation.com/responsibility/governance-and-approach/governance-and-reporting/plp-reports))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://mccormick.widen.net/content/982b8jjho5/original/PLP_2024_Report_Final.pdf?download=true&u=efwc8f&use=iybmj",
+    "title": "2024 Purpose-led Performance Progress Report. ([mccormickcorporation.com](https://www.mccormickcorporation.com/responsibility/governance-and-approach/governance-and-reporting/plp-reports))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://mccormick.widen.net/content/hpwce6tcdp/original/2025_PLP_Report_Final.pdf?download=true&u=xyoww5&use=txlyu",
+    "title": "2025 Purpose-led Performance Progress Report — newest available, published June 5, 2026. ([mccormickcorporation.com](https://www.mccormickcorporation.com/responsibility/governance-and-approach/governance-and-reporting/plp-reports))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 87728,
+  "output_tokens": 3294,
+  "web_search_calls": 16
+ },
+ "seconds": 89.9,
+ "error": "",
+ "at": "2026-11-19T05:58:47+00:00"
+}

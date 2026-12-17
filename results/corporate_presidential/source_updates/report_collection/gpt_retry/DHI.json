@@ -1,0 +1,18 @@
+{
+ "company_id": "DHI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.drhorton.com/sustainability/sustainability-reporting"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 21610,
+  "output_tokens": 446,
+  "web_search_calls": 2
+ },
+ "seconds": 11.1,
+ "error": "",
+ "at": "2026-11-19T10:33:06+00:00"
+}

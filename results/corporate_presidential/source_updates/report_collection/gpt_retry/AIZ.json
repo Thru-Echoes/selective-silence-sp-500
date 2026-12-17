@@ -1,0 +1,45 @@
+{
+ "company_id": "AIZ",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.assurant.com/sustainability/reporting-hub",
+   "https://socialresponsibility.assurant.com/our-story/corporate-responsibility/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://www.assurant.com/documents/assurant/featured-news/assurant_csrreport_r6_2.pdf?sfvrsn=9619804_8",
+    "title": "Corporate Social Responsibility Report (published 2018; original PDF link currently returns 404) ([assurant.com](https://www.assurant.com/documents/assurant/featured-news/assurant_csrreport_r6_2.pdf?sfvrsn=9619804_8&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.assurant.com/documents/assurant/csr/aiz-09329-2021-assurant-social-responsibility-report_031521_final.pdf?sfvrsn=acd94205_5",
+    "title": "2021 Social Responsibility Report (original PDF link currently returns 404) ([assurant.com](https://www.assurant.com/documents/assurant/csr/aiz-09329-2021-assurant-social-responsibility-report_031521_final.pdf?sfvrsn=acd94205_5&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.assurant.com/documents/assurant/csr/2022-assurant-esg.pdf?sfvrsn=2c9d4d05_19",
+    "title": "2022 Sustainability Report (original PDF link currently returns 404) ([assurant.com](https://www.assurant.com/documents/assurant/csr/2022-assurant-esg.pdf?sfvrsn=2c9d4d05_19&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.assurant.com/documents/assurant/csr/2023-assurant-sustainability-report.pdf",
+    "title": "2023 Sustainability Report ([assurant.com](https://www.assurant.com/documents/assurant/csr/2023-assurant-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.assurant.com/documents/assurant/csr/2024-assurant-sustainability-report.pdf",
+    "title": "2024 Sustainability Report (original PDF link currently returns 404) ([assurant.com](https://www.assurant.com/documents/assurant/csr/2024-assurant-sustainability-report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 75063,
+  "output_tokens": 2949,
+  "web_search_calls": 12
+ },
+ "seconds": 65.5,
+ "error": "",
+ "at": "2026-11-19T10:34:54+00:00"
+}

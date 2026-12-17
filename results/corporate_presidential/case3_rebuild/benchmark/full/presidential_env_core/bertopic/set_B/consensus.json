@@ -1,0 +1,39 @@
+{
+  "method": "bertopic",
+  "description": "BERTopic default pipeline (single-seed UMAP + HDBSCAN + c-TF-IDF)",
+  "n_seeds": 30,
+  "runtime_seconds": 130.23252620873973,
+  "peak_memory_mb": 158.96846675872803,
+  "consensus": {
+    "k": 12,
+    "silhouette_cell_D": 0.45944347874367486,
+    "trustworthiness": 0.9548031901751979,
+    "continuity": 0.9281612240856716,
+    "davies_bouldin": 0.7898413820346589,
+    "calinski_harabasz": 2068.6974688001073
+  },
+  "headline_summary": {
+    "silhouette": 0.45944347874367486,
+    "silhouette_std": 0.0,
+    "trustworthiness": 0.9548031901751979,
+    "trustworthiness_std": 0.0,
+    "best_k": 12,
+    "best_k_std": 0.0
+  },
+  "s2s_summary": {
+    "ari_mean": 0.8360724863122777,
+    "ari_std": 0.08615615384292633,
+    "ami_mean": 0.8766257650895785,
+    "ami_std": 0.04756968044181519,
+    "nmi_mean": 0.8777071692659392,
+    "nmi_std": 0.047257840539448245
+  },
+  "s2c_summary": {
+    "ari_mean": 0.8289246431269108,
+    "ari_std": 0.08359076136021722,
+    "ami_mean": 0.8731333845009285,
+    "ami_std": 0.05166164952523962,
+    "nmi_mean": 0.8744077545389204,
+    "nmi_std": 0.05130119159465778
+  }
+}

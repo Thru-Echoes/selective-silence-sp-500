@@ -1,0 +1,17 @@
+part,term,passages,matched
+calls,biden,23091,6953
+calls,obama,27211,6800
+calls,trump_1,26919,6835
+calls,trump_2,21598,7072
+pres_speech,biden,13003,4110
+pres_speech,obama,9538,3410
+pres_speech,trump_1,23995,3067
+pres_speech,trump_2,21472,3278
+pres_written,biden,3892,1809
+pres_written,obama,2296,1063
+pres_written,trump_1,3168,1098
+pres_written,trump_2,2643,1097
+reports,biden,66491,54872
+reports,obama,18541,14330
+reports,trump_1,42431,33588
+reports,trump_2,47127,39833

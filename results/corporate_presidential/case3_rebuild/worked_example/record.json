@@ -1,0 +1,75 @@
+{
+ "schema_id": "source-combinations-record/1.0",
+ "step": "chapter2_case3_worked_example_candidates",
+ "citability": "exploratory",
+ "script": "scripts/get_chapter2_case3_worked_example.py",
+ "code_commit": "68f0e8ac5246d694374b4387591687b3ab30dfcd",
+ "code_dirty": false,
+ "inputs": [
+  {
+   "role": "placement",
+   "path": "results/corporate_presidential/case3_rebuild/placement/env_pres_unit_core_centred/placed.csv.gz",
+   "sha256": "762b10ec40263a1ef7c2742874a06bf1222258c8aa5cf8919600e54cf21706d2",
+   "n_rows": null
+  },
+  {
+   "role": "cut_exploration",
+   "path": "results/corporate_presidential/case3_rebuild/cut_exploration/placed.csv.gz",
+   "sha256": "678d52a1c1738cca8bb108b120c49a5403a2943e22b81d7dee3a9edc8cc56f8d",
+   "n_rows": null
+  },
+  {
+   "role": "labels",
+   "path": "results/corporate_presidential/case3_rebuild/label_review/chapter_labels.json",
+   "sha256": "32daa84b1f9a8073c21db3b27f4698e6967c2d6e58c4f463155166706ce418e2",
+   "n_rows": null
+  }
+ ],
+ "outputs": [
+  {
+   "role": "candidates",
+   "path": "results/corporate_presidential/case3_rebuild/worked_example/candidates.csv",
+   "sha256": "9b16751d8bdeb69acc241ab3d9a8508e1ae88307de77b50c0342875a3471a54b",
+   "n_rows": null
+  },
+  {
+   "role": "local_text",
+   "path": "$REAP_DATA/chapter2_additions/worked_example/case3_candidates.md",
+   "sha256": "e60c6ac9bfa62bba67ec2226f54628808deb5918d02588fdd503a8de48655bd2",
+   "n_rows": null
+  }
+ ],
+ "seeds": {
+  "manifest": "seeds/analysis_seed_manifest_v2.json",
+  "positions": {
+   "draw": 76
+  },
+  "values": {
+   "draw": 1973996203
+  }
+ },
+ "parameters": {
+  "clusters": [
+   0,
+   2
+  ],
+  "cut": "chapter's k-means at K 12",
+  "head": "reap_1024_256_d0.1",
+  "reject_share": 0.95
+ },
+ "environment": {
+  "python": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "scikit-learn": "1.8.0",
+  "sentence-transformers": "5.4.0",
+  "torch": "2.11.0",
+  "openai": "2.31.0",
+  "pydantic": "2.12.5"
+ },
+ "created_at_utc": "2026-11-25T23:42:37+00:00",
+ "notes": [
+  "Oliver chooses among the candidates. Cluster names are the chapter's, pending the cluster label review."
+ ]
+}

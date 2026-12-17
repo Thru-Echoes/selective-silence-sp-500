@@ -1,0 +1,49 @@
+{
+ "company_id": "BIO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.bio-rad.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://www.bio-rad.com/sites/default/files/2021-10/Bio-Rad-CSR-2020.pdf",
+    "title": "Advancing Discovery and Improving Lives: 2020 Corporate Social Responsibility ([bio-rad.com](https://www.bio-rad.com/sites/default/files/2021-10/Bio-Rad-CSR-2020.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.bio-rad.com/sites/default/files/2022-06/Bio-Rad-CSR-2021.pdf",
+    "title": "Embracing Change: 2021 Corporate Sustainability Report ([bio-rad.com](https://www.bio-rad.com/sites/default/files/2022-06/Bio-Rad-CSR-2021.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.bio-rad.com/sites/default/files/2023-07/2022-Bio-Rad-Sustainability-Report.pdf",
+    "title": "Growing with Purpose: 2022 Corporate Sustainability Report ([bio-rad.com](https://www.bio-rad.com/sites/default/files/2023-07/2022-Bio-Rad-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.bio-rad.com/sites/default/files/2024-12/2023_BioRad_SustainabilityReport.pdf",
+    "title": "2023 Bio-Rad Laboratories Sustainability Report ([bio-rad.com](https://www.bio-rad.com/sites/default/files/2024-12/2023_BioRad_SustainabilityReport.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.bio-rad.com/sites/default/files/2026-01/2024_BioRad_SustainabilityReport.pdf",
+    "title": "Advancing Together: 2024 Sustainability Report ([bio-rad.com](https://www.bio-rad.com/sites/default/files/2026-01/2024_BioRad_SustainabilityReport.pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.bio-rad.com/sites/default/files/2026-07/2025_BioRad_SustainabilityReport.pdf",
+    "title": "2025 Sustainability Report ([bio-rad.com](https://www.bio-rad.com/sites/default/files/2026-07/2025_BioRad_SustainabilityReport.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38252,
+  "output_tokens": 1082,
+  "web_search_calls": 5
+ },
+ "seconds": 27.1,
+ "error": "",
+ "at": "2026-11-19T16:56:04+00:00"
+}

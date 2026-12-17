@@ -1,0 +1,70 @@
+{
+ "company_id": "BF.B",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.brown-forman.com/resources-reporting-index",
+   "https://investors.brown-forman.com/investors/financial-reports-filings/annual-reports/default.aspx?KeyGenPage=421412"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://www.brown-forman.com/sites/default/files/team_resources/2026-06/BFB-010_2026%20Integrated%20AR_v4a_wLinks_ADA_sprds_10K-compressed%C2%A0.pdf",
+    "title": "2026 Integrated Annual Report — newest available; outside the requested range. ([brown-forman.com](https://www.brown-forman.com/resources-reporting-index))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.brown-forman.com/sites/default/files/team_resources/2025-06/BFB-2025%20IR_10K-POST_V8_ADA_REV2%20%281%29-compressed.pdf",
+    "title": "2025 Integrated Annual Report — includes Form 10-K. ([brown-forman.com](https://www.brown-forman.com/sites/default/files/team_resources/2025-06/BFB-2025%20IR_10K-POST_V8_ADA_REV2%20%281%29-compressed.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.brown-forman.com/sites/default/files/team_resources/2024-06/Brown-Forman_2024_Integrated_Annual_Report.pdf",
+    "title": "2024 Integrated Annual Report — includes Form 10-K. ([brown-forman.com](https://www.brown-forman.com/sites/default/files/team_resources/2024-06/Brown-Forman_2024_Integrated_Annual_Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.brown-forman.com/sites/default/files/team_resources/2023-07/Brown-Forman_Fiscal_2023_Integrated_Annual_Report_ADA_0.pdf",
+    "title": "2023 Integrated Annual Report — includes Form 10-K. ([brown-forman.com](https://www.brown-forman.com/sites/default/files/team_resources/2023-07/Brown-Forman_Fiscal_2023_Integrated_Annual_Report_ADA_0.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.brown-forman.com/sites/default/files/team_resources/2022-07/Brown-Forman%202022%20Integrated%20Report_ADA_1_0.pdf",
+    "title": "2022 Integrated Annual Report — includes Form 10-K. ([brown-forman.com](https://www.brown-forman.com/sites/default/files/team_resources/2022-07/Brown-Forman%202022%20Integrated%20Report_ADA_1_0.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.brown-forman.com/sites/default/files/team_resources/2021-07/BFB_AR2021-Integrated-Annual-Report-Final-ADA_0.pdf",
+    "title": "2021 Integrated Annual Report — includes Form 10-K. ([brown-forman.com](https://www.brown-forman.com/sites/default/files/team_resources/2021-07/BFB_AR2021-Integrated-Annual-Report-Final-ADA_0.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://s28.q4cdn.com/657950427/files/doc_financials/2020/ar/2020-Annual-Report.pdf",
+    "title": "2020 Integrated Annual Report — hosted by Brown-Forman’s investor-relations provider. ([s28.q4cdn.com](https://s28.q4cdn.com/657950427/files/doc_financials/2020/ar/2020-Annual-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://static.brown-forman.com/wp-content/uploads/2019/06/25152744/B-F-2019-Annual-Report-non-ADA.pdf",
+    "title": "2019 Integrated Annual and Corporate Responsibility Report — includes Form 10-K. ([static.brown-forman.com](https://static.brown-forman.com/wp-content/uploads/2019/06/25152744/B-F-2019-Annual-Report-non-ADA.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://static.brown-forman.com/wp-content/uploads/2017/07/BF_CR_Report_2017-18.pdf",
+    "title": "2017–2018 Corporate Responsibility Report — covers fiscal 2016 and 2017; data is generally for fiscal 2017. ([static.brown-forman.com](https://static.brown-forman.com/wp-content/uploads/2017/07/BF_CR_Report_2017-18.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://static.brown-forman.com/wp-content/uploads/scorecards/BF_CR_Report_2015-16_scorecard2015.pdf",
+    "title": "2015–2016 Corporate Responsibility Report — covers fiscal 2014 and 2015; data is generally for fiscal 2015. ([static.brown-forman.com](https://static.brown-forman.com/wp-content/uploads/scorecards/BF_CR_Report_2015-16_scorecard2015.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46533,
+  "output_tokens": 2925,
+  "web_search_calls": 6
+ },
+ "seconds": 53.4,
+ "error": "",
+ "at": "2026-11-19T06:06:18+00:00"
+}

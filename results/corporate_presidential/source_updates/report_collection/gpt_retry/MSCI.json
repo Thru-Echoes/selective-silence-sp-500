@@ -1,0 +1,49 @@
+{
+ "company_id": "MSCI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.msci.com/discover-msci/corporate-responsibility/sustainability-reports-and-policies"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.msci.com/downloads/web/msci-com/discover-msci/corporate-responsbility/sustainability-reports-and-policies/CDP%20Survey%202019.pdf",
+    "title": "MSCI CDP Climate Change Questionnaire 2019 ([msci.com](https://www.msci.com/documents/1296102/16941458/MSCI-CDP-Climate-Change-Questionnaire-2019.pdf/c9e6a1f5-b2cc-f66a-224c-d69dce5f3c38?t=1580469103760))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.msci.com/downloads/web/msci-com/discover-msci/corporate-responsbility/sustainability-reports-and-policies/TCFD_Report_2020.pdf",
+    "title": "MSCI’s TCFD Report — December 2020 ([msci.com](https://www.msci.com/documents/1296102/22325053/TCFD_Report_12_17_20_Rev2.pdf/613325e5-3c13-f115-8841-6c2488b9bcc3?t=1608242173691&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.msci.com/documents/1296102/26934824/MSCI_-_CDP_Climate_Change_Questionnaire_2021_final%2B%28002%29.pdf",
+    "title": "MSCI CDP Climate Change Questionnaire 2021 ([msci.com](https://www.msci.com/documents/1296102/26934824/MSCI_-_CDP_Climate_Change_Questionnaire_2021_final%2B%28002%29.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.msci.com/downloads/web/msci-com/discover-msci/corporate-responsbility/sustainability-reports-and-policies/MSCI%20TCFD%20Report%2722.pdf",
+    "title": "MSCI: Committed to Climate Action — 2022 TCFD Report ([msci.com](https://www.msci.com/documents/1296102/32918722/MSCI%2BTCFD%2BReport%2722.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.msci.com/downloads/web/msci-com/discover-msci/corporate-responsbility/sustainability-reports-and-policies/MSCI_CDP%20Climate_2023.pdf",
+    "title": "MSCI CDP Climate Change Questionnaire 2023 ([msci.com](https://www.msci.com/downloads/web/msci-com/discover-msci/corporate-responsbility/sustainability-reports-and-policies/MSCI_CDP%20Climate_2023.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.msci.com/downloads/web/msci-com/discover-msci/corporate-responsbility/sustainability-reports-and-policies/msci-2025-cdp-corporate-questionnaire-2025.pdf",
+    "title": "MSCI 2025 CDP Corporate Questionnaire ([msci.com](https://www.msci.com/downloads/web/msci-com/discover-msci/corporate-responsbility/sustainability-reports-and-policies/msci-2025-cdp-corporate-questionnaire-2025.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 75061,
+  "output_tokens": 2061,
+  "web_search_calls": 9
+ },
+ "seconds": 50.3,
+ "error": "",
+ "at": "2026-11-19T10:30:44+00:00"
+}

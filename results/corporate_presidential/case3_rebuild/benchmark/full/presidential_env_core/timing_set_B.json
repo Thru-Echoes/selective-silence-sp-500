@@ -1,0 +1,13 @@
+{
+ "seconds": 3759.0,
+ "peak_memory_mb": 1032.1,
+ "methods": [
+  "single_seed",
+  "best_of_n",
+  "naive_average",
+  "procrustes",
+  "reap",
+  "bertopic"
+ ],
+ "seeds": 30
+}

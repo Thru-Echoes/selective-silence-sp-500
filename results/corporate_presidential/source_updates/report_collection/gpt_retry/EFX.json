@@ -1,0 +1,24 @@
+{
+ "company_id": "EFX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.equifax.com/about-equifax/annual-responsible-business-reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://assets.equifax.com/assets/corp/equifax_2025_climate_report",
+    "title": "2025 Climate Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54556,
+  "output_tokens": 1061,
+  "web_search_calls": 6
+ },
+ "seconds": 32.7,
+ "error": "",
+ "at": "2026-11-19T10:17:05+00:00"
+}

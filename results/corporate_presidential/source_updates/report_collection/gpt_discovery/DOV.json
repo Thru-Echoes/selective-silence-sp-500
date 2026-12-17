@@ -1,0 +1,60 @@
+{
+ "company_id": "DOV",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.dovercorporation.com/sustainability/reports-and-disclosures",
+   "https://www.dovercorporation.com/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.dovercorporation.com/docs/libraries/esg/cdp-response-2026.pdf",
+    "title": "CDP Corporate Questionnaire 2026 — newest available environmental response ([dovercorporation.com](https://www.dovercorporation.com/docs/libraries/esg/cdp-response-2026.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.dovercorporation.com/docs/libraries/esg/cdp-response-2025.pdf",
+    "title": "CDP Response 2025 ([dovercorporation.com](https://www.dovercorporation.com/docs/libraries/esg/cdp-response-2025.pdf?sfvrsn=3e8e65ef_1))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.dovercorporation.com/docs/libraries/esg/CDP-Response-2024.pdf",
+    "title": "CDP Response 2024 ([dovercorporation.com](https://www.dovercorporation.com/docs/libraries/esg/CDP-Response-2024.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.dovercorporation.com/docs/libraries/esg/Dover-CDP-Climate-Change-Response-2023.pdf",
+    "title": "CDP Climate Change Response 2023 ([dovercorporation.com](https://www.dovercorporation.com/docs/libraries/esg/Dover-CDP-Climate-Change-Response-2023.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.dovercorporation.com/docs/libraries/esg/dover-cdp-climate-change-response-2022.pdf",
+    "title": "CDP Climate Change Response 2022 ([dovercorporation.com](https://www.dovercorporation.com/docs/libraries/esg/dover-cdp-climate-change-response-2022.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.dovercorporation.com/docs/libraries/esg/dover-cdp-climate-change-response-2021.pdf",
+    "title": "CDP Climate Change Response 2021 ([dovercorporation.com](https://www.dovercorporation.com/docs/libraries/esg/dover-cdp-climate-change-response-2021.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.dovercorporation.com/docs/libraries/esg/2020-dover-cdp-climate-change-full-response.pdf?sfvrsn=284d6e5f_6",
+    "title": "CDP Climate Change Response 2020 ([dovercorporation.com](https://www.dovercorporation.com/docs/libraries/esg/2020-dover-cdp-climate-change-full-response.pdf?sfvrsn=284d6e5f_6))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.dovercorporation.com/docs/libraries/esg/2019-dover-cdp-climate-change-full-response.pdf?sfvrsn=c9bfa06e_4",
+    "title": "CDP Climate Change Response 2019 — earliest qualifying report located; none found for reporting years 2015–2017 ([dovercorporation.com](https://www.dovercorporation.com/docs/libraries/esg/2019-dover-cdp-climate-change-full-response.pdf?sfvrsn=c9bfa06e_4))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 53001,
+  "output_tokens": 1928,
+  "web_search_calls": 7
+ },
+ "seconds": 39.0,
+ "error": "",
+ "at": "2026-11-19T06:14:08+00:00"
+}

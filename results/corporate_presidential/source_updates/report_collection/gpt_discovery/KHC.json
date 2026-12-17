@@ -1,0 +1,54 @@
+{
+ "company_id": "KHC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.kraftheinzcompany.com/sustainability/verifications.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://www.kraftheinzcompany.com/sustainability/pdf/KraftHeinz-2025-ESG-Report.pdf",
+    "title": "Together at the Table: 2025 ESG Report — newest available; covers fiscal 2024. ([kraftheinzcompany.com](https://www.kraftheinzcompany.com/sustainability/pdf/KraftHeinz-2025-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.kraftheinzcompany.com/ESG/pdf/KraftHeinz-2024-ESG-Report.pdf",
+    "title": "Together at the Table: 2024 ESG Report. ([kraftheinzcompany.com](https://www.kraftheinzcompany.com/ESG/pdf/KraftHeinz-2024-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.kraftheinzcompany.com/ESG/pdf/KraftHeinz-2023-ESG-Report.pdf",
+    "title": "Together at the Table: 2023 ESG Report. ([news.kraftheinzcompany.com](https://news.kraftheinzcompany.com/press-releases-details/2023/Kraft-Heinz-Releases-2023-Environmental-Social-Governance-Report-Revealing-Continued-Progress-Toward-Goals-Across-Three-Priority-Pillars/default.aspx?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.kraftheinzcompany.com/sustainability/pdf/KraftHeinz-2022-ESG-Report.pdf",
+    "title": "Together at the Table: 2022 ESG Report. ([kraftheinzcompany.com](https://www.kraftheinzcompany.com/sustainability/pdf/KraftHeinz-2022-ESG-Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.kraftheinzcompany.com/sustainability/pdf/KraftHeinz-2021-ESG-Report.pdf",
+    "title": "Stepping Up to the Plate: 2021 ESG Report. ([kraftheinzcompany.com](https://www.kraftheinzcompany.com/sustainability/pdf/KraftHeinz-2021-ESG-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.kraftheinzcompany.com/sustainability/pdf/KraftHeinz-ESG-Report-2020.pdf",
+    "title": "Growing Sustainably: 2020 ESG Report — principally covers 2019; also discusses progress during 2017–2018. ([kraftheinzcompany.com](https://www.kraftheinzcompany.com/sustainability/pdf/KraftHeinz-ESG-Report-2020.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.kraftheinzcompany.com/sustainability/pdf/KHC_CSR_2017_Full.pdf",
+    "title": "Growing a Better World: 2017 Corporate Social Responsibility Report — the company's first CSR report. ([kraftheinzcompany.com](https://www.kraftheinzcompany.com/sustainability/pdf/KHC_CSR_2017_Full.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 56198,
+  "output_tokens": 1816,
+  "web_search_calls": 7
+ },
+ "seconds": 52.1,
+ "error": "",
+ "at": "2026-11-19T06:18:16+00:00"
+}

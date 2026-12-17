@@ -1,0 +1,39 @@
+{
+ "company_id": "UAL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporateimpact.united.com/downloads/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.financialreports.eu/financialreports/media/filings/30113/2026/RNS/30113_rns_2026-07-20_5b96cabf-5c9c-4ede-bca9-b32def8660d5.pdf",
+    "title": "2025 United Airlines Corporate Impact Report ([financialfilings.com](https://financialfilings.com/filings/united-airlines-holdings-inc/environmental-social-information/2026/74207967/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://corporateimpact.united.com/pdfs/2024-cr-report-interactive.pdf",
+    "title": "2024 United Airlines Corporate Impact Report ([corporateimpact.united.com](https://corporateimpact.united.com/pdfs/2024-cr-report-interactive.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://corporateimpact.united.com/pdfs/United-2023-CR-Report.pdf",
+    "title": "2023 United Airlines Corporate Responsibility Report ([corporateimpact.united.com](https://corporateimpact.united.com/pdfs/United-2023-CR-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://corporateimpact.united.com/pdfs/United-2022-CR-Report.pdf",
+    "title": "2022 United Airlines Corporate Responsibility Report ([corporateimpact.united.com](https://corporateimpact.united.com/pdfs/United-2022-CR-Report.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 62761,
+  "output_tokens": 1608,
+  "web_search_calls": 9
+ },
+ "seconds": 44.4,
+ "error": "",
+ "at": "2026-11-19T07:28:51+00:00"
+}

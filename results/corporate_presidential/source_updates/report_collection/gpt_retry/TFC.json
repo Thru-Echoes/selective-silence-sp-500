@@ -1,0 +1,24 @@
+{
+ "company_id": "TFC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.truist.com/corporate-responsibility-and-sustainability-at-truist"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2017,
+    "url": "https://filecache.mediaroom.com/mr5mr_bbt/203176/download/BBT%202017%20Corporate%20Social%20Responsibility%20report%202017_Final.pdf",
+    "title": "BB&T 2017 Corporate Social Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 49490,
+  "output_tokens": 1230,
+  "web_search_calls": 6
+ },
+ "seconds": 31.8,
+ "error": "",
+ "at": "2026-11-19T10:03:39+00:00"
+}

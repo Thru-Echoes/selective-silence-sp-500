@@ -1,0 +1,49 @@
+{
+ "company_id": "AZO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.autozone.com/about-autozone/crr"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://about.autozone.com/static-files/69cda6ed-0d5b-460d-9271-e5cb8795f1c1",
+    "title": "2026 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://about.autozone.com/static-files/a22835e6-bc51-457c-8add-303f5d484d92",
+    "title": "2025 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://about.autozone.com/static-files/e7f90ac6-46b2-4e01-bf47-6d9f11a21b1d",
+    "title": "2024 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://autozone.gcs-web.com/static-files/9256adb2-c188-4e88-835e-1d2125462efb",
+    "title": "2023 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://autozone.gcs-web.com/static-files/a0032aec-427c-4317-b8f7-f23b8e182e7d",
+    "title": "2022 Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://about.autozone.com/static-files/b8e3fa8c-3c23-45f6-bcad-204e07467800",
+    "title": "Corporate Social Responsibility Report 2019"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50639,
+  "output_tokens": 1607,
+  "web_search_calls": 7
+ },
+ "seconds": 31.4,
+ "error": "",
+ "at": "2026-11-19T06:42:51+00:00"
+}

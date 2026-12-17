@@ -1,0 +1,34 @@
+{
+ "company_id": "HAS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://csr.hasbro.com/en-us/reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.hasbro.com/common/documents/430e4f3f6bfd10148a8ef35124427085/B0FA079750569047F581DDAFAEEE859C.pdf",
+    "title": "2015 Corporate Social Responsibility Report Update ([hasbro.com](https://www.hasbro.com/common/documents/430e4f3f6bfd10148a8ef35124427085/B0FA079750569047F581DDAFAEEE859C.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://assets-us-01.kc-usercontent.com/500e0a65-283d-00ef-33b2-7f1f20488fe2/30fd1246-b898-4470-9c69-aea0136d5e4e/2019%20-%202020%20Corporate%20Social%20Responsibility%20Update.pdf",
+    "title": "2019–2020 Corporate Social Responsibility Update, with 2019 data ([static-asset-delivery.hasbroapps.com](https://static-asset-delivery.hasbroapps.com/d0050675881be23c4a8b966b079b45629d56fe52/fe77109c2f1eaa3dbd4123923b94aef2.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://csr.hasbro.com/en-us/downloads/esgreporting/esgreport/ESG_progress_report_21-22.pdf",
+    "title": "Playing with Purpose: ESG Progress Report 2021–2022 ([csr.hasbro.com](https://csr.hasbro.com/en-us/downloads/esgreporting/esgreport/ESG_progress_report_21-22.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 34907,
+  "output_tokens": 1474,
+  "web_search_calls": 4
+ },
+ "seconds": 38.8,
+ "error": "",
+ "at": "2026-11-19T16:44:14+00:00"
+}

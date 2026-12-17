@@ -1,0 +1,2263 @@
+{
+ "schema_version": "1.0",
+ "rule": "every passage where the audit share in scope is at least FULL_SHARE; else a random SAMPLE_RATE share; NO_ROUTE_RATE of passages no route found; presidential written text in full except no-route; reports at REPORT_RATES and REPORT_OTHER_RATE",
+ "coder": [
+  "gpt-6.1-terra",
+  "low"
+ ],
+ "selected_by_design": 95686,
+ "selected_not_yet_labelled": 0,
+ "by_group": {
+  "pres_speech": {
+   "eligible": 101946,
+   "labelled": 8357,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 6040,
+    "se": 161,
+    "found": 4997
+   },
+   "climate": {
+    "total": 2063,
+    "se": 33,
+    "found": 1959
+   },
+   "energy_only": {
+    "total": 3977,
+    "se": 158,
+    "found": 3038
+   },
+   "other_environment": {
+    "total": 3575,
+    "se": 229,
+    "found": 1075
+   },
+   "central": {
+    "total": 1946,
+    "se": 128,
+    "found": 1506
+   },
+   "part": {
+    "total": 1773,
+    "se": 41,
+    "found": 1612
+   },
+   "passing": {
+    "total": 2320,
+    "se": 92,
+    "found": 1879
+   },
+   "commitment": {
+    "total": 584,
+    "se": 28,
+    "found": 508
+   },
+   "action": {
+    "total": 1509,
+    "se": 31,
+    "found": 1414
+   },
+   "claim": {
+    "total": 3814,
+    "se": 148,
+    "found": 3011
+   },
+   "question": {
+    "total": 133,
+    "se": 52,
+    "found": 64
+   },
+   "boilerplate": {
+    "total": 314,
+    "se": 123,
+    "found": 7
+   }
+  },
+  "pres_written": {
+   "eligible": 17898,
+   "labelled": 5856,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 1179,
+    "se": 16,
+    "found": 1152
+   },
+   "climate": {
+    "total": 375,
+    "se": 0,
+    "found": 375
+   },
+   "energy_only": {
+    "total": 804,
+    "se": 16,
+    "found": 777
+   },
+   "other_environment": {
+    "total": 1351,
+    "se": 37,
+    "found": 1215
+   },
+   "central": {
+    "total": 484,
+    "se": 0,
+    "found": 484
+   },
+   "part": {
+    "total": 251,
+    "se": 0,
+    "found": 251
+   },
+   "passing": {
+    "total": 444,
+    "se": 16,
+    "found": 417
+   },
+   "commitment": {
+    "total": 117,
+    "se": 0,
+    "found": 117
+   },
+   "action": {
+    "total": 702,
+    "se": 10,
+    "found": 693
+   },
+   "claim": {
+    "total": 360,
+    "se": 13,
+    "found": 342
+   },
+   "question": {
+    "total": 0,
+    "se": 0,
+    "found": 0
+   },
+   "boilerplate": {
+    "total": 4335,
+    "se": 157,
+    "found": 875
+   }
+  },
+  "calls_prepared": {
+   "eligible": 72622,
+   "labelled": 24617,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 17261,
+    "se": 189,
+    "found": 15681
+   },
+   "climate": {
+    "total": 2506,
+    "se": 16,
+    "found": 2479
+   },
+   "energy_only": {
+    "total": 14756,
+    "se": 189,
+    "found": 13202
+   },
+   "other_environment": {
+    "total": 6496,
+    "se": 170,
+    "found": 4431
+   },
+   "central": {
+    "total": 4927,
+    "se": 63,
+    "found": 4744
+   },
+   "part": {
+    "total": 6425,
+    "se": 122,
+    "found": 5769
+   },
+   "passing": {
+    "total": 5910,
+    "se": 133,
+    "found": 5168
+   },
+   "commitment": {
+    "total": 1517,
+    "se": 93,
+    "found": 1273
+   },
+   "action": {
+    "total": 5709,
+    "se": 52,
+    "found": 5444
+   },
+   "claim": {
+    "total": 10011,
+    "se": 158,
+    "found": 8940
+   },
+   "question": {
+    "total": 24,
+    "se": 0,
+    "found": 24
+   },
+   "boilerplate": {
+    "total": 6674,
+    "se": 499,
+    "found": 604
+   }
+  },
+  "calls_answers": {
+   "eligible": 194173,
+   "labelled": 30751,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 19735,
+    "se": 403,
+    "found": 15961
+   },
+   "climate": {
+    "total": 1416,
+    "se": 54,
+    "found": 1338
+   },
+   "energy_only": {
+    "total": 18319,
+    "se": 399,
+    "found": 14623
+   },
+   "other_environment": {
+    "total": 6188,
+    "se": 275,
+    "found": 2211
+   },
+   "central": {
+    "total": 11446,
+    "se": 325,
+    "found": 9122
+   },
+   "part": {
+    "total": 4278,
+    "se": 182,
+    "found": 3478
+   },
+   "passing": {
+    "total": 4011,
+    "se": 159,
+    "found": 3361
+   },
+   "commitment": {
+    "total": 1019,
+    "se": 74,
+    "found": 890
+   },
+   "action": {
+    "total": 3063,
+    "se": 141,
+    "found": 2533
+   },
+   "claim": {
+    "total": 15305,
+    "se": 361,
+    "found": 12350
+   },
+   "question": {
+    "total": 349,
+    "se": 89,
+    "found": 188
+   },
+   "boilerplate": {
+    "total": 5308,
+    "se": 506,
+    "found": 160
+   }
+  },
+  "calls_questions": {
+   "eligible": 139778,
+   "labelled": 19037,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 9637,
+    "se": 282,
+    "found": 7858
+   },
+   "climate": {
+    "total": 408,
+    "se": 51,
+    "found": 349
+   },
+   "energy_only": {
+    "total": 9229,
+    "se": 278,
+    "found": 7509
+   },
+   "other_environment": {
+    "total": 2577,
+    "se": 144,
+    "found": 736
+   },
+   "central": {
+    "total": 7118,
+    "se": 255,
+    "found": 5681
+   },
+   "part": {
+    "total": 1105,
+    "se": 100,
+    "found": 899
+   },
+   "passing": {
+    "total": 1414,
+    "se": 73,
+    "found": 1278
+   },
+   "commitment": {
+    "total": 2,
+    "se": 0,
+    "found": 2
+   },
+   "action": {
+    "total": 4,
+    "se": 0,
+    "found": 4
+   },
+   "claim": {
+    "total": 625,
+    "se": 86,
+    "found": 468
+   },
+   "question": {
+    "total": 9006,
+    "se": 269,
+    "found": 7384
+   },
+   "boilerplate": {
+    "total": 152,
+    "se": 86,
+    "found": 5
+   }
+  },
+  "reports": {
+   "eligible": 122998,
+   "labelled": 7068,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 42635,
+    "se": 366,
+    "found": 4098
+   },
+   "climate": {
+    "total": 30382,
+    "se": 342,
+    "found": 3018
+   },
+   "energy_only": {
+    "total": 12252,
+    "se": 363,
+    "found": 1080
+   },
+   "other_environment": {
+    "total": 31121,
+    "se": 637,
+    "found": 2202
+   },
+   "central": {
+    "total": 22493,
+    "se": 369,
+    "found": 2193
+   },
+   "part": {
+    "total": 9663,
+    "se": 290,
+    "found": 931
+   },
+   "passing": {
+    "total": 10479,
+    "se": 319,
+    "found": 974
+   },
+   "commitment": {
+    "total": 5251,
+    "se": 207,
+    "found": 525
+   },
+   "action": {
+    "total": 19439,
+    "se": 375,
+    "found": 1862
+   },
+   "claim": {
+    "total": 17755,
+    "se": 370,
+    "found": 1692
+   },
+   "question": {
+    "total": 189,
+    "se": 41,
+    "found": 19
+   },
+   "boilerplate": {
+    "total": 23050,
+    "se": 652,
+    "found": 1345
+   }
+  }
+ },
+ "by_group_term": {
+  "pres_speech|biden": {
+   "eligible": 19128,
+   "labelled": 2552,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 2029,
+    "se": 42,
+    "found": 1826
+   },
+   "climate": {
+    "total": 1112,
+    "se": 21,
+    "found": 1066
+   },
+   "energy_only": {
+    "total": 918,
+    "se": 37,
+    "found": 760
+   },
+   "other_environment": {
+    "total": 1412,
+    "se": 127,
+    "found": 559
+   },
+   "central": {
+    "total": 573,
+    "se": 13,
+    "found": 555
+   },
+   "part": {
+    "total": 661,
+    "se": 24,
+    "found": 606
+   },
+   "passing": {
+    "total": 795,
+    "se": 35,
+    "found": 665
+   },
+   "commitment": {
+    "total": 312,
+    "se": 19,
+    "found": 276
+   },
+   "action": {
+    "total": 683,
+    "se": 19,
+    "found": 647
+   },
+   "claim": {
+    "total": 1010,
+    "se": 34,
+    "found": 878
+   },
+   "question": {
+    "total": 25,
+    "se": 0,
+    "found": 25
+   },
+   "boilerplate": {
+    "total": 0,
+    "se": 0,
+    "found": 0
+   }
+  },
+  "pres_speech|obama": {
+   "eligible": 14107,
+   "labelled": 1843,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 1279,
+    "se": 28,
+    "found": 1196
+   },
+   "climate": {
+    "total": 774,
+    "se": 18,
+    "found": 740
+   },
+   "energy_only": {
+    "total": 505,
+    "se": 22,
+    "found": 456
+   },
+   "other_environment": {
+    "total": 904,
+    "se": 118,
+    "found": 243
+   },
+   "central": {
+    "total": 305,
+    "se": 0,
+    "found": 305
+   },
+   "part": {
+    "total": 375,
+    "se": 21,
+    "found": 331
+   },
+   "passing": {
+    "total": 599,
+    "se": 20,
+    "found": 560
+   },
+   "commitment": {
+    "total": 113,
+    "se": 0,
+    "found": 113
+   },
+   "action": {
+    "total": 316,
+    "se": 9,
+    "found": 308
+   },
+   "claim": {
+    "total": 836,
+    "se": 27,
+    "found": 761
+   },
+   "question": {
+    "total": 14,
+    "se": 0,
+    "found": 14
+   },
+   "boilerplate": {
+    "total": 147,
+    "se": 79,
+    "found": 4
+   }
+  },
+  "pres_speech|trump_1": {
+   "eligible": 36392,
+   "labelled": 1746,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 1006,
+    "se": 97,
+    "found": 698
+   },
+   "climate": {
+    "total": 103,
+    "se": 14,
+    "found": 84
+   },
+   "energy_only": {
+    "total": 903,
+    "se": 96,
+    "found": 614
+   },
+   "other_environment": {
+    "total": 810,
+    "se": 117,
+    "found": 167
+   },
+   "central": {
+    "total": 376,
+    "se": 76,
+    "found": 227
+   },
+   "part": {
+    "total": 259,
+    "se": 16,
+    "found": 232
+   },
+   "passing": {
+    "total": 372,
+    "se": 59,
+    "found": 239
+   },
+   "commitment": {
+    "total": 43,
+    "se": 0,
+    "found": 43
+   },
+   "action": {
+    "total": 258,
+    "se": 19,
+    "found": 221
+   },
+   "claim": {
+    "total": 624,
+    "se": 79,
+    "found": 422
+   },
+   "question": {
+    "total": 82,
+    "se": 53,
+    "found": 12
+   },
+   "boilerplate": {
+    "total": 156,
+    "se": 89,
+    "found": 3
+   }
+  },
+  "pres_speech|trump_2": {
+   "eligible": 32319,
+   "labelled": 2216,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 1731,
+    "se": 121,
+    "found": 1277
+   },
+   "climate": {
+    "total": 69,
+    "se": 0,
+    "found": 69
+   },
+   "energy_only": {
+    "total": 1662,
+    "se": 121,
+    "found": 1208
+   },
+   "other_environment": {
+    "total": 425,
+    "se": 82,
+    "found": 106
+   },
+   "central": {
+    "total": 697,
+    "se": 104,
+    "found": 419
+   },
+   "part": {
+    "total": 474,
+    "se": 18,
+    "found": 443
+   },
+   "passing": {
+    "total": 560,
+    "se": 60,
+    "found": 415
+   },
+   "commitment": {
+    "total": 116,
+    "se": 21,
+    "found": 76
+   },
+   "action": {
+    "total": 248,
+    "se": 10,
+    "found": 238
+   },
+   "claim": {
+    "total": 1354,
+    "se": 119,
+    "found": 950
+   },
+   "question": {
+    "total": 13,
+    "se": 0,
+    "found": 13
+   },
+   "boilerplate": {
+    "total": 0,
+    "se": 0,
+    "found": 0
+   }
+  },
+  "pres_written|biden": {
+   "eligible": 5595,
+   "labelled": 1994,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 489,
+    "se": 0,
+    "found": 489
+   },
+   "climate": {
+    "total": 255,
+    "se": 0,
+    "found": 255
+   },
+   "energy_only": {
+    "total": 234,
+    "se": 0,
+    "found": 234
+   },
+   "other_environment": {
+    "total": 476,
+    "se": 22,
+    "found": 429
+   },
+   "central": {
+    "total": 154,
+    "se": 0,
+    "found": 154
+   },
+   "part": {
+    "total": 114,
+    "se": 0,
+    "found": 114
+   },
+   "passing": {
+    "total": 221,
+    "se": 0,
+    "found": 221
+   },
+   "commitment": {
+    "total": 73,
+    "se": 0,
+    "found": 73
+   },
+   "action": {
+    "total": 253,
+    "se": 0,
+    "found": 253
+   },
+   "claim": {
+    "total": 163,
+    "se": 0,
+    "found": 163
+   },
+   "question": {
+    "total": 0,
+    "se": 0,
+    "found": 0
+   },
+   "boilerplate": {
+    "total": 967,
+    "se": 79,
+    "found": 213
+   }
+  },
+  "pres_written|obama": {
+   "eligible": 3596,
+   "labelled": 1267,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 210,
+    "se": 0,
+    "found": 210
+   },
+   "climate": {
+    "total": 87,
+    "se": 0,
+    "found": 87
+   },
+   "energy_only": {
+    "total": 123,
+    "se": 0,
+    "found": 123
+   },
+   "other_environment": {
+    "total": 394,
+    "se": 18,
+    "found": 359
+   },
+   "central": {
+    "total": 92,
+    "se": 0,
+    "found": 92
+   },
+   "part": {
+    "total": 48,
+    "se": 0,
+    "found": 48
+   },
+   "passing": {
+    "total": 70,
+    "se": 0,
+    "found": 70
+   },
+   "commitment": {
+    "total": 12,
+    "se": 0,
+    "found": 12
+   },
+   "action": {
+    "total": 144,
+    "se": 0,
+    "found": 144
+   },
+   "claim": {
+    "total": 54,
+    "se": 0,
+    "found": 54
+   },
+   "question": {
+    "total": 0,
+    "se": 0,
+    "found": 0
+   },
+   "boilerplate": {
+    "total": 826,
+    "se": 67,
+    "found": 187
+   }
+  },
+  "pres_written|trump_1": {
+   "eligible": 4836,
+   "labelled": 1284,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 222,
+    "se": 13,
+    "found": 205
+   },
+   "climate": {
+    "total": 14,
+    "se": 0,
+    "found": 14
+   },
+   "energy_only": {
+    "total": 208,
+    "se": 13,
+    "found": 191
+   },
+   "other_environment": {
+    "total": 188,
+    "se": 9,
+    "found": 179
+   },
+   "central": {
+    "total": 111,
+    "se": 0,
+    "found": 111
+   },
+   "part": {
+    "total": 40,
+    "se": 0,
+    "found": 40
+   },
+   "passing": {
+    "total": 71,
+    "se": 13,
+    "found": 54
+   },
+   "commitment": {
+    "total": 18,
+    "se": 0,
+    "found": 18
+   },
+   "action": {
+    "total": 144,
+    "se": 9,
+    "found": 135
+   },
+   "claim": {
+    "total": 61,
+    "se": 9,
+    "found": 52
+   },
+   "question": {
+    "total": 0,
+    "se": 0,
+    "found": 0
+   },
+   "boilerplate": {
+    "total": 1436,
+    "se": 87,
+    "found": 255
+   }
+  },
+  "pres_written|trump_2": {
+   "eligible": 3871,
+   "labelled": 1311,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 257,
+    "se": 10,
+    "found": 248
+   },
+   "climate": {
+    "total": 19,
+    "se": 0,
+    "found": 19
+   },
+   "energy_only": {
+    "total": 238,
+    "se": 10,
+    "found": 229
+   },
+   "other_environment": {
+    "total": 294,
+    "se": 22,
+    "found": 248
+   },
+   "central": {
+    "total": 127,
+    "se": 0,
+    "found": 127
+   },
+   "part": {
+    "total": 49,
+    "se": 0,
+    "found": 49
+   },
+   "passing": {
+    "total": 81,
+    "se": 10,
+    "found": 72
+   },
+   "commitment": {
+    "total": 14,
+    "se": 0,
+    "found": 14
+   },
+   "action": {
+    "total": 161,
+    "se": 0,
+    "found": 161
+   },
+   "claim": {
+    "total": 82,
+    "se": 10,
+    "found": 73
+   },
+   "question": {
+    "total": 0,
+    "se": 0,
+    "found": 0
+   },
+   "boilerplate": {
+    "total": 1092,
+    "se": 77,
+    "found": 220
+   }
+  },
+  "calls_prepared|biden": {
+   "eligible": 22915,
+   "labelled": 7981,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 5503,
+    "se": 61,
+    "found": 5126
+   },
+   "climate": {
+    "total": 1641,
+    "se": 9,
+    "found": 1632
+   },
+   "energy_only": {
+    "total": 3863,
+    "se": 60,
+    "found": 3494
+   },
+   "other_environment": {
+    "total": 2119,
+    "se": 89,
+    "found": 1479
+   },
+   "central": {
+    "total": 1405,
+    "se": 19,
+    "found": 1368
+   },
+   "part": {
+    "total": 2148,
+    "se": 40,
+    "found": 1990
+   },
+   "passing": {
+    "total": 1951,
+    "se": 43,
+    "found": 1768
+   },
+   "commitment": {
+    "total": 581,
+    "se": 16,
+    "found": 554
+   },
+   "action": {
+    "total": 1992,
+    "se": 36,
+    "found": 1866
+   },
+   "claim": {
+    "total": 2925,
+    "se": 48,
+    "found": 2700
+   },
+   "question": {
+    "total": 6,
+    "se": 0,
+    "found": 6
+   },
+   "boilerplate": {
+    "total": 2311,
+    "se": 291,
+    "found": 179
+   }
+  },
+  "calls_prepared|obama": {
+   "eligible": 20202,
+   "labelled": 7123,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 5342,
+    "se": 122,
+    "found": 4812
+   },
+   "climate": {
+    "total": 194,
+    "se": 10,
+    "found": 184
+   },
+   "energy_only": {
+    "total": 5149,
+    "se": 121,
+    "found": 4628
+   },
+   "other_environment": {
+    "total": 1850,
+    "se": 101,
+    "found": 1276
+   },
+   "central": {
+    "total": 1738,
+    "se": 49,
+    "found": 1658
+   },
+   "part": {
+    "total": 1947,
+    "se": 86,
+    "found": 1705
+   },
+   "passing": {
+    "total": 1658,
+    "se": 73,
+    "found": 1449
+   },
+   "commitment": {
+    "total": 297,
+    "se": 17,
+    "found": 269
+   },
+   "action": {
+    "total": 1599,
+    "se": 19,
+    "found": 1562
+   },
+   "claim": {
+    "total": 3440,
+    "se": 119,
+    "found": 2974
+   },
+   "question": {
+    "total": 7,
+    "se": 0,
+    "found": 7
+   },
+   "boilerplate": {
+    "total": 1967,
+    "se": 257,
+    "found": 180
+   }
+  },
+  "calls_prepared|trump_1": {
+   "eligible": 23663,
+   "labelled": 7474,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 5025,
+    "se": 100,
+    "found": 4536
+   },
+   "climate": {
+    "total": 546,
+    "se": 9,
+    "found": 537
+   },
+   "energy_only": {
+    "total": 4479,
+    "se": 100,
+    "found": 3999
+   },
+   "other_environment": {
+    "total": 2047,
+    "se": 95,
+    "found": 1357
+   },
+   "central": {
+    "total": 1421,
+    "se": 26,
+    "found": 1360
+   },
+   "part": {
+    "total": 1900,
+    "se": 73,
+    "found": 1639
+   },
+   "passing": {
+    "total": 1704,
+    "se": 66,
+    "found": 1537
+   },
+   "commitment": {
+    "total": 498,
+    "se": 81,
+    "found": 358
+   },
+   "action": {
+    "total": 1618,
+    "se": 28,
+    "found": 1551
+   },
+   "claim": {
+    "total": 2898,
+    "se": 54,
+    "found": 2617
+   },
+   "question": {
+    "total": 10,
+    "se": 0,
+    "found": 10
+   },
+   "boilerplate": {
+    "total": 2123,
+    "se": 294,
+    "found": 222
+   }
+  },
+  "calls_prepared|trump_2": {
+   "eligible": 5842,
+   "labelled": 2039,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 1384,
+    "se": 78,
+    "found": 1207
+   },
+   "climate": {
+    "total": 126,
+    "se": 0,
+    "found": 126
+   },
+   "energy_only": {
+    "total": 1258,
+    "se": 78,
+    "found": 1081
+   },
+   "other_environment": {
+    "total": 478,
+    "se": 34,
+    "found": 319
+   },
+   "central": {
+    "total": 358,
+    "se": 0,
+    "found": 358
+   },
+   "part": {
+    "total": 445,
+    "se": 10,
+    "found": 435
+   },
+   "passing": {
+    "total": 581,
+    "se": 77,
+    "found": 414
+   },
+   "commitment": {
+    "total": 151,
+    "se": 53,
+    "found": 92
+   },
+   "action": {
+    "total": 500,
+    "se": 16,
+    "found": 465
+   },
+   "claim": {
+    "total": 732,
+    "se": 55,
+    "found": 649
+   },
+   "question": {
+    "total": 1,
+    "se": 0,
+    "found": 1
+   },
+   "boilerplate": {
+    "total": 239,
+    "se": 103,
+    "found": 23
+   }
+  },
+  "calls_answers|biden": {
+   "eligible": 56633,
+   "labelled": 9984,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 6330,
+    "se": 203,
+    "found": 5307
+   },
+   "climate": {
+    "total": 897,
+    "se": 51,
+    "found": 839
+   },
+   "energy_only": {
+    "total": 5433,
+    "se": 197,
+    "found": 4468
+   },
+   "other_environment": {
+    "total": 2070,
+    "se": 162,
+    "found": 758
+   },
+   "central": {
+    "total": 3457,
+    "se": 143,
+    "found": 2970
+   },
+   "part": {
+    "total": 1380,
+    "se": 89,
+    "found": 1179
+   },
+   "passing": {
+    "total": 1493,
+    "se": 115,
+    "found": 1158
+   },
+   "commitment": {
+    "total": 442,
+    "se": 52,
+    "found": 374
+   },
+   "action": {
+    "total": 1092,
+    "se": 75,
+    "found": 924
+   },
+   "claim": {
+    "total": 4686,
+    "se": 175,
+    "found": 3957
+   },
+   "question": {
+    "total": 110,
+    "se": 51,
+    "found": 52
+   },
+   "boilerplate": {
+    "total": 1735,
+    "se": 285,
+    "found": 57
+   }
+  },
+  "calls_answers|obama": {
+   "eligible": 59008,
+   "labelled": 8985,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 6147,
+    "se": 241,
+    "found": 4880
+   },
+   "climate": {
+    "total": 146,
+    "se": 11,
+    "found": 136
+   },
+   "energy_only": {
+    "total": 6000,
+    "se": 241,
+    "found": 4744
+   },
+   "other_environment": {
+    "total": 1414,
+    "se": 141,
+    "found": 514
+   },
+   "central": {
+    "total": 3604,
+    "se": 187,
+    "found": 2885
+   },
+   "part": {
+    "total": 1313,
+    "se": 112,
+    "found": 1008
+   },
+   "passing": {
+    "total": 1229,
+    "se": 108,
+    "found": 987
+   },
+   "commitment": {
+    "total": 233,
+    "se": 54,
+    "found": 180
+   },
+   "action": {
+    "total": 753,
+    "se": 57,
+    "found": 669
+   },
+   "claim": {
+    "total": 5050,
+    "se": 223,
+    "found": 3973
+   },
+   "question": {
+    "total": 111,
+    "se": 54,
+    "found": 58
+   },
+   "boilerplate": {
+    "total": 1689,
+    "se": 293,
+    "found": 45
+   }
+  },
+  "calls_answers|trump_1": {
+   "eligible": 64527,
+   "labelled": 9294,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 5721,
+    "se": 237,
+    "found": 4453
+   },
+   "climate": {
+    "total": 305,
+    "se": 10,
+    "found": 295
+   },
+   "energy_only": {
+    "total": 5417,
+    "se": 237,
+    "found": 4158
+   },
+   "other_environment": {
+    "total": 2118,
+    "se": 158,
+    "found": 701
+   },
+   "central": {
+    "total": 3509,
+    "se": 213,
+    "found": 2546
+   },
+   "part": {
+    "total": 1234,
+    "se": 103,
+    "found": 987
+   },
+   "passing": {
+    "total": 978,
+    "se": 25,
+    "found": 920
+   },
+   "commitment": {
+    "total": 265,
+    "se": 10,
+    "found": 255
+   },
+   "action": {
+    "total": 952,
+    "se": 103,
+    "found": 695
+   },
+   "claim": {
+    "total": 4401,
+    "se": 208,
+    "found": 3449
+   },
+   "question": {
+    "total": 104,
+    "se": 50,
+    "found": 54
+   },
+   "boilerplate": {
+    "total": 1645,
+    "se": 280,
+    "found": 53
+   }
+  },
+  "calls_answers|trump_2": {
+   "eligible": 14005,
+   "labelled": 2488,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 1543,
+    "se": 87,
+    "found": 1321
+   },
+   "climate": {
+    "total": 68,
+    "se": 0,
+    "found": 68
+   },
+   "energy_only": {
+    "total": 1475,
+    "se": 87,
+    "found": 1253
+   },
+   "other_environment": {
+    "total": 577,
+    "se": 66,
+    "found": 238
+   },
+   "central": {
+    "total": 872,
+    "se": 72,
+    "found": 721
+   },
+   "part": {
+    "total": 360,
+    "se": 49,
+    "found": 304
+   },
+   "passing": {
+    "total": 312,
+    "se": 12,
+    "found": 296
+   },
+   "commitment": {
+    "total": 81,
+    "se": 0,
+    "found": 81
+   },
+   "action": {
+    "total": 261,
+    "se": 12,
+    "found": 245
+   },
+   "claim": {
+    "total": 1178,
+    "se": 87,
+    "found": 971
+   },
+   "question": {
+    "total": 24,
+    "se": 0,
+    "found": 24
+   },
+   "boilerplate": {
+    "total": 245,
+    "se": 107,
+    "found": 5
+   }
+  },
+  "calls_questions|biden": {
+   "eligible": 38927,
+   "labelled": 5704,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 2797,
+    "se": 141,
+    "found": 2358
+   },
+   "climate": {
+    "total": 218,
+    "se": 0,
+    "found": 218
+   },
+   "energy_only": {
+    "total": 2579,
+    "se": 141,
+    "found": 2140
+   },
+   "other_environment": {
+    "total": 825,
+    "se": 76,
+    "found": 224
+   },
+   "central": {
+    "total": 2046,
+    "se": 132,
+    "found": 1656
+   },
+   "part": {
+    "total": 336,
+    "se": 0,
+    "found": 336
+   },
+   "passing": {
+    "total": 415,
+    "se": 50,
+    "found": 366
+   },
+   "commitment": {
+    "total": 1,
+    "se": 0,
+    "found": 1
+   },
+   "action": {
+    "total": 0,
+    "se": 0,
+    "found": 0
+   },
+   "claim": {
+    "total": 162,
+    "se": 50,
+    "found": 113
+   },
+   "question": {
+    "total": 2634,
+    "se": 132,
+    "found": 2244
+   },
+   "boilerplate": {
+    "total": 0,
+    "se": 0,
+    "found": 0
+   }
+  },
+  "calls_questions|obama": {
+   "eligible": 44675,
+   "labelled": 6136,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 3226,
+    "se": 152,
+    "found": 2707
+   },
+   "climate": {
+    "total": 64,
+    "se": 10,
+    "found": 54
+   },
+   "energy_only": {
+    "total": 3163,
+    "se": 152,
+    "found": 2653
+   },
+   "other_environment": {
+    "total": 600,
+    "se": 71,
+    "found": 185
+   },
+   "central": {
+    "total": 2431,
+    "se": 143,
+    "found": 1991
+   },
+   "part": {
+    "total": 297,
+    "se": 50,
+    "found": 247
+   },
+   "passing": {
+    "total": 498,
+    "se": 18,
+    "found": 469
+   },
+   "commitment": {
+    "total": 1,
+    "se": 0,
+    "found": 1
+   },
+   "action": {
+    "total": 0,
+    "se": 0,
+    "found": 0
+   },
+   "claim": {
+    "total": 255,
+    "se": 51,
+    "found": 195
+   },
+   "question": {
+    "total": 2971,
+    "se": 144,
+    "found": 2511
+   },
+   "boilerplate": {
+    "total": 51,
+    "se": 50,
+    "found": 1
+   }
+  },
+  "calls_questions|trump_1": {
+   "eligible": 46598,
+   "labelled": 5838,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 2899,
+    "se": 173,
+    "found": 2237
+   },
+   "climate": {
+    "total": 115,
+    "se": 50,
+    "found": 66
+   },
+   "energy_only": {
+    "total": 2784,
+    "se": 166,
+    "found": 2171
+   },
+   "other_environment": {
+    "total": 972,
+    "se": 93,
+    "found": 261
+   },
+   "central": {
+    "total": 2202,
+    "se": 158,
+    "found": 1656
+   },
+   "part": {
+    "total": 349,
+    "se": 71,
+    "found": 241
+   },
+   "passing": {
+    "total": 349,
+    "se": 10,
+    "found": 340
+   },
+   "commitment": {
+    "total": 0,
+    "se": 0,
+    "found": 0
+   },
+   "action": {
+    "total": 3,
+    "se": 0,
+    "found": 3
+   },
+   "claim": {
+    "total": 170,
+    "se": 50,
+    "found": 121
+   },
+   "question": {
+    "total": 2726,
+    "se": 166,
+    "found": 2113
+   },
+   "boilerplate": {
+    "total": 51,
+    "se": 50,
+    "found": 2
+   }
+  },
+  "calls_questions|trump_2": {
+   "eligible": 9578,
+   "labelled": 1359,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 711,
+    "se": 81,
+    "found": 556
+   },
+   "climate": {
+    "total": 11,
+    "se": 0,
+    "found": 11
+   },
+   "energy_only": {
+    "total": 700,
+    "se": 81,
+    "found": 545
+   },
+   "other_environment": {
+    "total": 205,
+    "se": 33,
+    "found": 66
+   },
+   "central": {
+    "total": 441,
+    "se": 48,
+    "found": 378
+   },
+   "part": {
+    "total": 121,
+    "se": 46,
+    "found": 75
+   },
+   "passing": {
+    "total": 149,
+    "se": 46,
+    "found": 103
+   },
+   "commitment": {
+    "total": 0,
+    "se": 0,
+    "found": 0
+   },
+   "action": {
+    "total": 1,
+    "se": 0,
+    "found": 1
+   },
+   "claim": {
+    "total": 39,
+    "se": 0,
+    "found": 39
+   },
+   "question": {
+    "total": 671,
+    "se": 81,
+    "found": 516
+   },
+   "boilerplate": {
+    "total": 48,
+    "se": 46,
+    "found": 2
+   }
+  },
+  "reports|biden": {
+   "eligible": 63675,
+   "labelled": 3845,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 24123,
+    "se": 268,
+    "found": 2348
+   },
+   "climate": {
+    "total": 18239,
+    "se": 252,
+    "found": 1825
+   },
+   "energy_only": {
+    "total": 5883,
+    "se": 257,
+    "found": 523
+   },
+   "other_environment": {
+    "total": 15765,
+    "se": 456,
+    "found": 1125
+   },
+   "central": {
+    "total": 13236,
+    "se": 276,
+    "found": 1304
+   },
+   "part": {
+    "total": 5451,
+    "se": 217,
+    "found": 529
+   },
+   "passing": {
+    "total": 5436,
+    "se": 227,
+    "found": 515
+   },
+   "commitment": {
+    "total": 3132,
+    "se": 157,
+    "found": 317
+   },
+   "action": {
+    "total": 10808,
+    "se": 273,
+    "found": 1054
+   },
+   "claim": {
+    "total": 10054,
+    "se": 279,
+    "found": 964
+   },
+   "question": {
+    "total": 128,
+    "se": 34,
+    "found": 13
+   },
+   "boilerplate": {
+    "total": 13437,
+    "se": 484,
+    "found": 802
+   }
+  },
+  "reports|obama": {
+   "eligible": 11750,
+   "labelled": 562,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 3447,
+    "se": 131,
+    "found": 303
+   },
+   "climate": {
+    "total": 1746,
+    "se": 102,
+    "found": 163
+   },
+   "energy_only": {
+    "total": 1700,
+    "se": 137,
+    "found": 140
+   },
+   "other_environment": {
+    "total": 2823,
+    "se": 197,
+    "found": 189
+   },
+   "central": {
+    "total": 1593,
+    "se": 114,
+    "found": 144
+   },
+   "part": {
+    "total": 839,
+    "se": 91,
+    "found": 76
+   },
+   "passing": {
+    "total": 1015,
+    "se": 117,
+    "found": 83
+   },
+   "commitment": {
+    "total": 274,
+    "se": 49,
+    "found": 26
+   },
+   "action": {
+    "total": 1732,
+    "se": 128,
+    "found": 151
+   },
+   "claim": {
+    "total": 1441,
+    "se": 120,
+    "found": 126
+   },
+   "question": {
+    "total": 0,
+    "se": 0,
+    "found": 0
+   },
+   "boilerplate": {
+    "total": 1942,
+    "se": 224,
+    "found": 79
+   }
+  },
+  "reports|trump_1": {
+   "eligible": 34514,
+   "labelled": 1900,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 10124,
+    "se": 180,
+    "found": 999
+   },
+   "climate": {
+    "total": 6495,
+    "se": 157,
+    "found": 673
+   },
+   "energy_only": {
+    "total": 3628,
+    "se": 191,
+    "found": 326
+   },
+   "other_environment": {
+    "total": 9138,
+    "se": 339,
+    "found": 652
+   },
+   "central": {
+    "total": 4877,
+    "se": 177,
+    "found": 488
+   },
+   "part": {
+    "total": 2360,
+    "se": 144,
+    "found": 232
+   },
+   "passing": {
+    "total": 2886,
+    "se": 160,
+    "found": 279
+   },
+   "commitment": {
+    "total": 1298,
+    "se": 104,
+    "found": 132
+   },
+   "action": {
+    "total": 4624,
+    "se": 183,
+    "found": 454
+   },
+   "claim": {
+    "total": 4163,
+    "se": 177,
+    "found": 409
+   },
+   "question": {
+    "total": 39,
+    "se": 18,
+    "found": 4
+   },
+   "boilerplate": {
+    "total": 5101,
+    "se": 313,
+    "found": 302
+   }
+  },
+  "reports|trump_2": {
+   "eligible": 13059,
+   "labelled": 761,
+   "unlabelled_strata": [],
+   "in_scope": {
+    "total": 4950,
+    "se": 117,
+    "found": 448
+   },
+   "climate": {
+    "total": 3883,
+    "se": 123,
+    "found": 357
+   },
+   "energy_only": {
+    "total": 1067,
+    "se": 105,
+    "found": 91
+   },
+   "other_environment": {
+    "total": 3378,
+    "se": 207,
+    "found": 236
+   },
+   "central": {
+    "total": 2796,
+    "se": 125,
+    "found": 257
+   },
+   "part": {
+    "total": 1016,
+    "se": 92,
+    "found": 94
+   },
+   "passing": {
+    "total": 1138,
+    "se": 110,
+    "found": 97
+   },
+   "commitment": {
+    "total": 532,
+    "se": 68,
+    "found": 50
+   },
+   "action": {
+    "total": 2277,
+    "se": 131,
+    "found": 203
+   },
+   "claim": {
+    "total": 2119,
+    "se": 123,
+    "found": 193
+   },
+   "question": {
+    "total": 21,
+    "se": 14,
+    "found": 2
+   },
+   "boilerplate": {
+    "total": 2622,
+    "se": 209,
+    "found": 162
+   }
+  }
+ },
+ "by_route": {
+  "calls_answers|keyword": {
+   "eligible": 11027,
+   "labelled": 11027,
+   "in_scope": 9563,
+   "climate": 1231,
+   "rate": 1.0
+  },
+  "calls_answers|next_to_a_match": {
+   "eligible": 4578,
+   "labelled": 4578,
+   "in_scope": 1544,
+   "climate": 76,
+   "rate": 1.0
+  },
+  "calls_answers|no_route": {
+   "eligible": 155247,
+   "labelled": 3016,
+   "in_scope": 61,
+   "climate": 1,
+   "rate": 0.02
+  },
+  "calls_answers|other_environment": {
+   "eligible": 2666,
+   "labelled": 248,
+   "in_scope": 7,
+   "climate": 0,
+   "rate": 0.1
+  },
+  "calls_answers|wider_energy": {
+   "eligible": 10931,
+   "labelled": 10931,
+   "in_scope": 4718,
+   "climate": 27,
+   "rate": 1.0
+  },
+  "calls_answers|wider_other": {
+   "eligible": 9724,
+   "labelled": 951,
+   "in_scope": 68,
+   "climate": 3,
+   "rate": 0.1
+  },
+  "calls_prepared|keyword": {
+   "eligible": 13742,
+   "labelled": 13742,
+   "in_scope": 12106,
+   "climate": 2450,
+   "rate": 1.0
+  },
+  "calls_prepared|next_to_a_match": {
+   "eligible": 3693,
+   "labelled": 335,
+   "in_scope": 40,
+   "climate": 0,
+   "rate": 0.1
+  },
+  "calls_prepared|no_route": {
+   "eligible": 32861,
+   "labelled": 639,
+   "in_scope": 10,
+   "climate": 0,
+   "rate": 0.02
+  },
+  "calls_prepared|other_environment": {
+   "eligible": 1128,
+   "labelled": 103,
+   "in_scope": 5,
+   "climate": 0,
+   "rate": 0.1
+  },
+  "calls_prepared|wider_energy": {
+   "eligible": 8522,
+   "labelled": 8522,
+   "in_scope": 3450,
+   "climate": 26,
+   "rate": 1.0
+  },
+  "calls_prepared|wider_other": {
+   "eligible": 12676,
+   "labelled": 1276,
+   "in_scope": 70,
+   "climate": 3,
+   "rate": 0.1
+  },
+  "calls_questions|keyword": {
+   "eligible": 5091,
+   "labelled": 5091,
+   "in_scope": 4455,
+   "climate": 324,
+   "rate": 1.0
+  },
+  "calls_questions|next_to_a_match": {
+   "eligible": 4697,
+   "labelled": 4697,
+   "in_scope": 586,
+   "climate": 17,
+   "rate": 1.0
+  },
+  "calls_questions|no_route": {
+   "eligible": 117575,
+   "labelled": 2347,
+   "in_scope": 32,
+   "climate": 1,
+   "rate": 0.02
+  },
+  "calls_questions|other_environment": {
+   "eligible": 1185,
+   "labelled": 113,
+   "in_scope": 4,
+   "climate": 0,
+   "rate": 0.1
+  },
+  "calls_questions|wider_energy": {
+   "eligible": 6318,
+   "labelled": 6318,
+   "in_scope": 2763,
+   "climate": 6,
+   "rate": 1.0
+  },
+  "calls_questions|wider_other": {
+   "eligible": 4912,
+   "labelled": 471,
+   "in_scope": 18,
+   "climate": 1,
+   "rate": 0.1
+  },
+  "pres_speech|keyword": {
+   "eligible": 5567,
+   "labelled": 5567,
+   "in_scope": 4921,
+   "climate": 1948,
+   "rate": 1.0
+  },
+  "pres_speech|next_to_a_match": {
+   "eligible": 4062,
+   "labelled": 392,
+   "in_scope": 14,
+   "climate": 6,
+   "rate": 0.1
+  },
+  "pres_speech|no_route": {
+   "eligible": 84768,
+   "labelled": 1675,
+   "in_scope": 8,
+   "climate": 0,
+   "rate": 0.02
+  },
+  "pres_speech|other_environment": {
+   "eligible": 1194,
+   "labelled": 120,
+   "in_scope": 0,
+   "climate": 0,
+   "rate": 0.1
+  },
+  "pres_speech|wider_energy": {
+   "eligible": 3094,
+   "labelled": 294,
+   "in_scope": 44,
+   "climate": 1,
+   "rate": 0.1
+  },
+  "pres_speech|wider_other": {
+   "eligible": 3261,
+   "labelled": 309,
+   "in_scope": 10,
+   "climate": 4,
+   "rate": 0.1
+  },
+  "pres_written|keyword": {
+   "eligible": 1476,
+   "labelled": 1476,
+   "in_scope": 1015,
+   "climate": 370,
+   "rate": 1.0
+  },
+  "pres_written|next_to_a_match": {
+   "eligible": 890,
+   "labelled": 890,
+   "in_scope": 37,
+   "climate": 3,
+   "rate": 1.0
+  },
+  "pres_written|no_route": {
+   "eligible": 13375,
+   "labelled": 1333,
+   "in_scope": 3,
+   "climate": 0,
+   "rate": 0.1
+  },
+  "pres_written|other_environment": {
+   "eligible": 504,
+   "labelled": 504,
+   "in_scope": 4,
+   "climate": 1,
+   "rate": 1.0
+  },
+  "pres_written|wider_energy": {
+   "eligible": 435,
+   "labelled": 435,
+   "in_scope": 85,
+   "climate": 1,
+   "rate": 1.0
+  },
+  "pres_written|wider_other": {
+   "eligible": 1218,
+   "labelled": 1218,
+   "in_scope": 8,
+   "climate": 0,
+   "rate": 1.0
+  },
+  "reports|keyword": {
+   "eligible": 48097,
+   "labelled": 4832,
+   "in_scope": 4022,
+   "climate": 3003,
+   "rate": 0.1
+  },
+  "reports|next_to_a_match": {
+   "eligible": 6285,
+   "labelled": 197,
+   "in_scope": 11,
+   "climate": 7,
+   "rate": 0.03
+  },
+  "reports|no_route": {
+   "eligible": 28558,
+   "labelled": 837,
+   "in_scope": 5,
+   "climate": 0,
+   "rate": 0.03
+  },
+  "reports|other_environment": {
+   "eligible": 2772,
+   "labelled": 83,
+   "in_scope": 1,
+   "climate": 0,
+   "rate": 0.03
+  },
+  "reports|wider_energy": {
+   "eligible": 7386,
+   "labelled": 210,
+   "in_scope": 46,
+   "climate": 2,
+   "rate": 0.03
+  },
+  "reports|wider_other": {
+   "eligible": 29900,
+   "labelled": 909,
+   "in_scope": 13,
+   "climate": 6,
+   "rate": 0.03
+  }
+ },
+ "documents": {
+  "calls": {
+   "parents": 4781,
+   "with_in_scope": 3120,
+   "with_climate": 1151,
+   "with_central_or_part": 2392
+  },
+  "pres_speech": {
+   "parents": 3892,
+   "with_in_scope": 1569,
+   "with_climate": 784,
+   "with_central_or_part": 1084
+  },
+  "pres_written": {
+   "parents": 4279,
+   "with_in_scope": 496,
+   "with_climate": 172,
+   "with_central_or_part": 262
+  }
+ },
+ "questions": {
+  "question_turns": 139580,
+  "on_subject": 7849,
+  "on_subject_with_answer": 7814,
+  "on_subject_answer_fully_labelled": 6137,
+  "on_subject_answered_in_scope": 6115,
+  "on_climate": 349,
+  "on_climate_answered_on_climate": 264
+ },
+ "companies": {
+  "in_scope": {
+   "passages": 39500,
+   "companies": 99,
+   "companies_holding_half": 13,
+   "share_of_top_ten": 0.4102
+  },
+  "climate": {
+   "passages": 4166,
+   "companies": 83,
+   "companies_holding_half": 9,
+   "share_of_top_ten": 0.5442
+  }
+ },
+ "built_at_utc": "2026-11-21T22:24:49+00:00",
+ "code_commit": "610064512045c5f4895f6a6cf2dfe1fa14fff32e"
+}

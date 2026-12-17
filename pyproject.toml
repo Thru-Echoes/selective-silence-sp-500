@@ -1,0 +1,33 @@
+# Code and results of the third case study of REAP: the environmental language of US presidents and S&P 500
+# companies. The REAP package itself is the public release v0.2.0. Versions are pinned to the environment the
+# results were produced in, because several tests compare regenerated tables and figures byte for byte.
+[project]
+name = "selective-silence-sp-500"
+version = "0.1.0"
+description = "Environmental language of US presidents and S&P 500 companies, measured on a REAP reference map"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "reap-topics @ git+https://github.com/Thru-Echoes/REAP@v0.2.0",
+    "numpy==2.4.4",
+    "pandas==3.0.2",
+    "scipy==1.17.1",
+    "scikit-learn==1.8.0",
+    "umap-learn==0.5.12",
+    "pydantic==2.12.5",
+    "pyyaml==6.0.3",
+    "matplotlib==3.10.9",
+    "openpyxl==3.1.5",
+    "pyarrow==26.0.1",
+    "statsmodels==0.15.0",
+    "requests==2.34.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.0.3"]
+# Encoding passages and training projection heads.
+models = ["torch==2.11.0", "sentence-transformers==5.4.0", "transformers==5.5.4"]
+# Collecting reports and calling language models.
+collect = ["pymupdf==1.27.2.2", "openai==2.31.0"]
+
+[tool.uv]
+package = false

@@ -1,0 +1,19 @@
+{
+ "company_id": "CRWD",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.crowdstrike.com/en-us/about-us/sustainability/",
+   "https://www.crowdstrike.com/en-gb/about-us/sustainability/"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 49296,
+  "output_tokens": 1895,
+  "web_search_calls": 9
+ },
+ "seconds": 54.9,
+ "error": "",
+ "at": "2026-11-19T16:54:58+00:00"
+}

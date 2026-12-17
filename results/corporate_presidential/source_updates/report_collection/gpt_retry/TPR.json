@@ -1,0 +1,39 @@
+{
+ "company_id": "TPR",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.tapestry.com/responsibility/resources/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://tapestry.gcs-web.com/static-files/4192dd39-bea7-40ad-8520-c9b2561e8b23",
+    "title": "Coach, Inc. 2015 Sustainability Report ([tapestry.gcs-web.com](https://tapestry.gcs-web.com/static-files/4192dd39-bea7-40ad-8520-c9b2561e8b23?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://tapestry.gcs-web.com/static-files/d7c6f4ff-5b73-432e-9d11-9b4080adc883",
+    "title": "Coach, Inc. 2016 Corporate Responsibility Report ([tapestry.gcs-web.com](https://tapestry.gcs-web.com/static-files/d7c6f4ff-5b73-432e-9d11-9b4080adc883))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://tapestry.gcs-web.com/static-files/5afb2a16-462b-466f-b91d-1aa175ed9d07",
+    "title": "Tapestry 2017 Corporate Responsibility Report ([tapestry.gcs-web.com](https://tapestry.gcs-web.com/static-files/5afb2a16-462b-466f-b91d-1aa175ed9d07?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://tapestry.gcs-web.com/static-files/5dcac72f-a410-4524-9e22-e29e9973126c",
+    "title": "Tapestry 2018 Corporate Responsibility Report ([tapestry.gcs-web.com](https://tapestry.gcs-web.com/static-files/5dcac72f-a410-4524-9e22-e29e9973126c?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 56690,
+  "output_tokens": 1653,
+  "web_search_calls": 7
+ },
+ "seconds": 35.0,
+ "error": "",
+ "at": "2026-11-19T10:34:05+00:00"
+}

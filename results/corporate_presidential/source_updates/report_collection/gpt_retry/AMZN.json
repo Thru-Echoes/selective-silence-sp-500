@@ -1,0 +1,24 @@
+{
+ "company_id": "AMZN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://sustainability.aboutamazon.com/reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://sustainability.aboutamazon.com/2018-sustainability-report.pdf",
+    "title": "Sustainability: Thinking Big (September 2019)"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 34671,
+  "output_tokens": 651,
+  "web_search_calls": 3
+ },
+ "seconds": 19.2,
+ "error": "",
+ "at": "2026-11-19T10:38:41+00:00"
+}

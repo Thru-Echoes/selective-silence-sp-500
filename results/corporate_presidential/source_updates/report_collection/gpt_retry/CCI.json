@@ -1,0 +1,24 @@
+{
+ "company_id": "CCI",
+ "model": "gpt-6.2-sol",
+ "answer": {
+  "archive_pages": [
+   "https://www.crowncastle.com/sustainability/resources/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://www.crowncastle.com/sustainability/resources/2021-environmental-social-governance-report.pdf",
+    "title": "2021 Environmental, Social & Governance Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30750,
+  "output_tokens": 711,
+  "web_search_calls": 4
+ },
+ "seconds": 17.3,
+ "error": "",
+ "at": "2026-11-19T05:32:23+00:00"
+}

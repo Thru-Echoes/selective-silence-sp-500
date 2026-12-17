@@ -1,0 +1,82 @@
+id,environmental,subtopics,energy,stance,disaster_weather,concept,outside_codebook,uses_context,reference_only,reader
+dcpd-DCPD-201300642|u2|s3,False,,True,neutral,False,domestic oil production exceeding imports,,False,False,claude
+dcpd-DCPD-201400114|u0|s10,True,climate,True,pro_environmental,False,lighter cars using less gas to help save the planet,,False,False,claude
+dcpd-DCPD-201500647|u3|s14,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600010|u0|s0,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201700354|u0|s6,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201800796|u0|s0,True,land_nature,False,non_environmental_framing,True,wildfires blamed on forest management,,False,False,claude
+dcpd-DCPD-201900043|u0|s5,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000145|u0|s2,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202100347|u1|s43,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202200792|u1|s9,True,climate,True,pro_environmental,False,automakers investing to go electric,,True,False,claude
+dcpd-DCPD-202300567|u0|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202400397|u0|s9,True,climate;land_nature,False,pro_environmental,False,climate groups credit the administration's environmental record,,True,False,claude
+dcpd-DCPD-202501176|u1|s3,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600164|u0|s2,False,,True,neutral,False,oil prices expected to fall after a war,,False,False,claude
+dcpd-DCPD-201300187|s4,True,land_nature;water,False,pro_environmental,False,monument protecting island habitats and wildlife,,False,False,claude
+dcpd-DCPD-201400677|s11,True,waste_toxics_cleanup,False,neutral,False,monitoring environmental impact of agricultural antibiotic use,,False,False,claude
+dcpd-DCPD-201500601|s8,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201600424|s10,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201700340|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201800461|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-201900126|s2,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202000689|s3,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202100672|s1,False,,True,neutral,False,implementing sanctions under a European energy security act,PEESA (pipeline sanctions) named only by acronym,False,True,claude
+dcpd-DCPD-202200643|s0,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202300160|s1,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202400782|s2,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202500332|s3,False,,False,none,False,,,False,False,claude
+dcpd-DCPD-202600387|s13,False,,False,none,False,,,False,False,claude
+sp500_call_turns|J|2013|3.0|t5|s6,False,,True,neutral,False,nuclear decommissioning and utility pipeline upgrade work,,False,False,claude
+sp500_call_turns|KLAC|2014|2.0|t4|s3,False,,False,none,False,,,False,False,claude
+sp500_transcripts|KKR|2015.0|3.0|2015-07-23|t1|s4,False,,False,none,False,,,False,False,claude
+sp500_call_turns|JPM|2015|4.0|t3|s0,False,,False,none,False,,,False,False,claude
+sp500_call_turns|WM|2017|2.0|t6|s13,False,,False,none,False,,,False,False,claude
+sp500_call_turns|OKE|2018|3.0|t6|s8,False,,True,neutral,False,natural gas liquids and gas processing volumes,,False,False,claude
+sp500_transcripts|CPT|2019.0|3.0|2019-07-26|t4|s7,False,,False,none,False,,,False,False,claude
+sp500_call_turns|ECL|2020|1.0|t1|s1,False,,False,none,False,,water-treatment company naming 'clean water' capability: ordinary water business or environmental?,False,False,claude
+sp500_call_turns|APH|2021|3.0|t2|s8,False,,True,neutral,False,sales growth in parts for electric and hybrid vehicles,,False,False,claude
+sp500_call_turns|CPAY|2021|4.0|t2|s7,True,climate,True,neutral,False,payments firm building EV charging services for the energy transition,,False,False,claude
+sp500_call_turns|MDLZ|2022|4.0|t2|s5,False,,False,none,False,,,False,False,claude
+sp500_call_turns|CME|2024|3.0|t2|s2,False,,False,none,False,,,False,False,claude
+fool_transcripts|3943|t3|s4,False,,False,none,False,,,False,False,claude
+fool_transcripts|8534|t0|s0,False,,False,none,False,,,False,False,claude
+sp500_call_turns|RF|2012|4.0|t98|s99,False,,False,none,False,,,False,False,claude
+sp500_call_turns|PM|2014|3.0|t58|s63,False,,False,none,False,,,False,False,claude
+sp500_call_turns|UNP|2015|2.0|t100|s101,False,,True,neutral,False,railroad coal volumes possibly resuming,,False,False,claude
+sp500_call_turns|VLO|2016|2.0|t141|s127,False,,False,none,False,,,False,False,claude
+sp500_call_turns|RSG|2017|1.0|t28|s29,True,sustainability_esg,False,neutral,False,waste company offering customers sustainability services and reporting,,False,False,claude
+sp500_call_turns|MMM|2018|2.0|t26|s31,False,,False,none,False,,,False,False,claude
+sp500_call_turns|FMC|2019|1.0|t41|s47,False,,False,none,False,,,False,False,claude
+sp500_call_turns|SWKS|2020|2.0|t42|s41,False,,False,none,False,,,False,False,claude
+sp500_call_turns|COP|2021|1.0|t14|s22,False,,True,neutral,False,oil demand and OPEC spare capacity,,False,False,claude
+sp500_call_turns|VICI|2022|3.0|t60|s64,False,,False,none,False,,,False,False,claude
+sp500_call_turns|INCY|2023|3.0|t10|s18,False,,False,none,False,,,False,False,claude
+sp500_call_turns|SYK|2024|3.0|t71|s71,False,,False,none,False,,,False,False,claude
+sp500_call_turns|AES|2024|4.0|t30|s45,True,climate,True,neutral,False,utility delaying its planned exit from coal,,False,False,claude
+fool_transcripts|7195|t24|s25,False,,False,none,False,,,False,False,claude
+sp500_call_turns|SO|2013|3.0|t164|s163,False,,False,none,False,,,False,False,claude
+sp500_call_turns|WU|2013|4.0|t86|s88,False,,False,none,False,,,False,False,claude
+sp500_call_turns|FSLR|2015|1.0|t9|s17,False,,True,neutral,False,solar module and system bookings,,False,False,claude
+sp500_call_turns|ECL|2016|1.0|t123|s112,False,,False,none,False,,,False,False,claude
+sp500_call_turns|CVX|2017|3.0|t11|s18,False,,True,neutral,False,Permian scale advantages for an oil producer,,False,False,claude
+sp500_call_turns|WMB|2018|3.0|t65|s75,False,,True,neutral,False,gas processing volume and earnings growth,,False,False,claude
+sp500_call_turns|AMG|2018|4.0|t19|s35,False,,False,none,False,,,False,False,claude
+sp500_call_turns|MCK|2020|4.0|t35|s53,False,,False,none,False,,,False,False,claude
+sp500_call_turns|PNR|2021|3.0|t91|s86,False,,False,none,False,,,False,False,claude
+sp500_call_turns|VLO|2022|1.0|t44|s44,False,,True,neutral,False,gasoline demand and refined product supply,,False,False,claude
+sp500_call_turns|PSX|2023|1.0|t21|s24,False,,True,neutral,False,diesel and gasoline demand outlook,,False,False,claude
+sp500_call_turns|CSX|2024|1.0|t26|s37,False,,False,none,False,,,False,False,claude
+sp500_call_turns|SBAC|2025|1.0|t72|s70,False,,False,none,False,,,False,False,claude
+fool_transcripts|4627|t12|s16,True,climate,True,neutral,False,biofuel policy driving oilseed crush demand,,False,False,claude
+rep-f60c6e955d|pg46|s230,False,,False,none,False,,,False,False,claude
+rep-81fe70afbf|pg9|s25,True,climate;sustainability_esg,False,pro_environmental,False,climate disclosure score and EPA award for cutting greenhouse gases,,False,False,claude
+rep-25df82e325|pg83|s246,False,,False,none,False,,,False,False,claude
+rep-2eeb42336d|pg25|s55,False,,False,none,True,,award for disaster safety and building-code resilience to natural hazards,False,False,claude
+rep-18be98967a|pg3|s3,True,sustainability_esg,False,pro_environmental,False,company tagline on operating sustainably,,False,False,claude
+rep-dc20fcae47|pg153|s345,True,sustainability_esg,False,neutral,False,ESG screening and investor engagement on environmental issues,,False,False,claude
+rep-526b0ccd43|pg60|s125,True,climate;sustainability_esg,False,neutral,False,climate scenario analysis and climate risk management,,False,False,claude
+rep-def6b3a688|pg26|s157,True,climate,True,pro_environmental,False,utility EV charging program to cut emissions,,True,False,claude
+rep-379beee921|pg87|s202,False,,False,none,False,,,False,False,claude
+rep-21cffea526|pg62|s124,False,,False,none,False,,,False,False,claude
+rep-73ffaf3e06|pg40|s122,True,climate,True,pro_environmental,False,smart meters and maps to integrate customer solar and renewables,,False,False,claude

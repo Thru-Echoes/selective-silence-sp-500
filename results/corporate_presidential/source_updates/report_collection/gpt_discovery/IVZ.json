@@ -1,0 +1,54 @@
+{
+ "company_id": "IVZ",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.invesco.com/apac/en/institutional/insights/sustainable-investing/invesco-approach-to-environmental-and-climate-risk-management.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.invesco.com/content/dam/invesco/hk/zh/pdf/2025/ivz_global-tcfd-report.pdf",
+    "title": "Task Force on Climate-related Financial Disclosures Report ([invesco.com](https://www.invesco.com/content/dam/invesco/hk/zh/pdf/2025/ivz_global-tcfd-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.invesco.com/content/dam/invesco/corporate/en/pdfs/reports/Global_Stewardship_Report.pdf",
+    "title": "2024 Global Stewardship Investment Report ([invesco.com](https://www.invesco.com/content/dam/invesco/corporate/en/pdfs/reports/Global_Stewardship_Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.invesco.com/content/dam/invesco/corporate/en/pdfs/reports/2023_ESG_Investment_Stewardship_Report.pdf",
+    "title": "2023 Stewardship Report ([invesco.com](https://www.invesco.com/content/dam/invesco/corporate/en/pdfs/reports/2023_ESG_Investment_Stewardship_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.invesco.com/content/dam/invesco/crr/en/pdfs/invesco-2022-corporate-responsibility-report.pdf",
+    "title": "2022 Corporate Responsibility Report ([invesco.com](https://www.invesco.com/content/dam/invesco/crr/en/pdfs/invesco-2022-corporate-responsibility-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/19583465/48799448.pdf",
+    "title": "2021 Corporate Responsibility Report — third-party copy ([wikirate-production-storage.fra1.cdn.digitaloceanspaces.com](https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/19583465/48799448.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.corporatereport.com/invesco/2020/crr/_pdf/invesco_2020_crr.pdf",
+    "title": "2020 Corporate Responsibility Report ([corporatereport.com](https://www.corporatereport.com/invesco/2020/crr/_pdf/invesco_2020_crr.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.invesco.com/content/dam/invesco/emea/en/pdf/Invesco-climate-change-report-2019.pdf",
+    "title": "2019 Invesco Climate Change Report — base period March 2019–March 2020 ([invesco.com](https://www.invesco.com/content/dam/invesco/emea/en/pdf/Invesco-climate-change-report-2019.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 79496,
+  "output_tokens": 2368,
+  "web_search_calls": 11
+ },
+ "seconds": 57.9,
+ "error": "",
+ "at": "2026-11-19T07:21:01+00:00"
+}

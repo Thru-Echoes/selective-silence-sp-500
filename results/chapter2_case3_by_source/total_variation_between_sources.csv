@@ -1,0 +1,12 @@
+a,b,total_variation
+Earnings calls,Sustainability reports,0.19649544271486838
+Earnings calls,"Presidential units, all",0.2703411277468317
+Earnings calls,Presidential speech,0.17780757054232033
+Earnings calls,Presidential written documents,0.7219447219447219
+Sustainability reports,"Presidential units, all",0.13883153189045497
+Sustainability reports,Presidential speech,0.2673888059895127
+Sustainability reports,Presidential written documents,0.5430076672540894
+Calls and reports together,"Presidential units, all",0.14230062639177446
+Calls and reports together,Presidential speech,0.2504680436843217
+Calls and reports together,Presidential written documents,0.5613689038720238
+Presidential speech,Presidential written documents,0.7748807737841323

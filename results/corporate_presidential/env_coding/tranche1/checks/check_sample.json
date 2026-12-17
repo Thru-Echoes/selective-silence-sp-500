@@ -1,0 +1,16 @@
+{
+ "seed_position": 64,
+ "allocation": {
+  "sol": {
+   "True": 100,
+   "False": 25
+  },
+  "claude": {
+   "True": 25,
+   "False": 6
+  }
+ },
+ "sol": 2000,
+ "claude": 496,
+ "code_commit": "a4fd00c230a5da70dd67962a4a4e7d1d3092332d"
+}

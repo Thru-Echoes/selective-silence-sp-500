@@ -1,0 +1,75 @@
+{
+ "company_id": "HPQ",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.hp.com/us-en/sustainability-progress/document-reports.html",
+   "https://h20195.www2.hp.com/v2/getpdf.aspx/c09284021.pdf"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www8.hp.com/h20195/v2/GetPDF.aspx/c05154920.pdf",
+    "title": "2015 Sustainability Report ([lidsen.com](https://www.lidsen.com/journals/aeer/aeer-03-02-016?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www8.hp.com/h20195/v2/GetPDF.aspx/c05507473.pdf",
+    "title": "2016 Sustainability Report ([press.hp.com](https://press.hp.com/content/dam/hpi/press/press-releases/2019/hp-outlines-sustainable-impact-agenda-/Close%20the%20loop%20with%20HP.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www8.hp.com/h20195/v2/GetPDF.aspx/c05968415.pdf",
+    "title": "2017 Sustainable Impact Report ([hp.com](https://www.hp.com/us-en/newsroom/press-releases/2019/hp-global-study-establishes-sustainability-as-a-new-workplace-st.html?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www8.hp.com/h20195/v2/GetPDF.aspx/c06293935.pdf",
+    "title": "2018 Sustainable Impact Report ([3blmedia.com](https://www.3blmedia.com/news/hp-sets-industry-leading-recycled-content-target-drives-progress-create-lasting-sustainable?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www8.hp.com/h20195/v2/GetPDF.aspx/c06601778.pdf",
+    "title": "2019 Sustainable Impact Report ([hp.com](https://www.hp.com/us-en/newsroom/press-releases/2020/hp-expands-planet-partners-program.html?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://h20195.www2.hp.com/v2/getpdf.aspx/c07539064.pdf",
+    "title": "2020 Sustainable Impact Report ([h20195.www2.hp.com](https://h20195.www2.hp.com/v2/getpdf.aspx/c07539064.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www8.hp.com/h20195/v2/GetPDF.aspx/c08228880.pdf",
+    "title": "2021 Sustainable Impact Report ([h20195.www2.hp.com](https://h20195.www2.hp.com/v2/getpdf.aspx/c08954944.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www8.hp.com/h20195/v2/GetPDF.aspx/c08636600.pdf",
+    "title": "2022 Sustainable Impact Report ([hp.com](https://www.hp.com/us-en/newsroom/press-kits/2023/hp-sustainable-impact-report-2022.html))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www8.hp.com/h20195/v2/GetPDF.aspx/c08980815.pdf",
+    "title": "2023 Sustainable Impact Report ([hp.com](https://www.hp.com/us-en/newsroom/press-kits/2024/hp-sustainable-impact-report-2023.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://h20195.www2.hp.com/v2/getpdf.aspx/c09205260.pdf",
+    "title": "2024 Sustainable Impact Report ([h20195.www2.hp.com](https://h20195.www2.hp.com/v2/getpdf.aspx/c09205260.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c09282379",
+    "title": "2025 Sustainability Progress Report ([hp.com](https://www.hp.com/us-en/sustainability-progress/document-reports.html))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 49050,
+  "output_tokens": 2117,
+  "web_search_calls": 7
+ },
+ "seconds": 54.8,
+ "error": "",
+ "at": "2026-11-19T16:50:45+00:00"
+}

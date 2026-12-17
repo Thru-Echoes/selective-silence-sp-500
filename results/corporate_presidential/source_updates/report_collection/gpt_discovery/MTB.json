@@ -1,0 +1,49 @@
+{
+ "company_id": "MTB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.mtb.com/sustainability/esg-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.mtb.com/content/dam/mtb-web/pdfs/sustainability-report-2025.pdf",
+    "title": "2025 Sustainability Report — newest available ([mtb.com](https://www.mtb.com/homepage/about-us/sustainability/report))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://ir.mtb.com/static-files/6fd9a1a4-6034-46e3-a12c-b279905755ab",
+    "title": "2024 Sustainability Report ([ir.mtb.com](https://ir.mtb.com/static-files/6fd9a1a4-6034-46e3-a12c-b279905755ab?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://ir.mtb.com/static-files/0ea51755-84dd-4821-9fd2-2798fd57a789",
+    "title": "2023 Sustainability Report ([ir.mtb.com](https://ir.mtb.com/static-files/0ea51755-84dd-4821-9fd2-2798fd57a789?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.sustainabilityreports.com/m-and-t-bank/2022/esg-and-sustainability-report",
+    "title": "2022 ESG and Sustainability Report — third-party report page ([sustainabilityreports.com](https://www.sustainabilityreports.com/m-and-t-bank/2022/esg-and-sustainability-report))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.sustainabilityreports.com/m-and-t-bank/2021/esg-report",
+    "title": "2021 Environmental, Social and Governance Report — third-party report page ([sustainabilityreports.com](https://www.sustainabilityreports.com/m-and-t-bank/2021/esg-report))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.sustainabilityreports.com/m-and-t-bank/2020/esg-report",
+    "title": "2020 Environmental, Social and Governance Report — inaugural report; third-party report page ([sustainabilityreports.com](https://www.sustainabilityreports.com/m-and-t-bank/2020/esg-report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 73251,
+  "output_tokens": 2049,
+  "web_search_calls": 9
+ },
+ "seconds": 47.2,
+ "error": "",
+ "at": "2026-11-19T06:10:41+00:00"
+}

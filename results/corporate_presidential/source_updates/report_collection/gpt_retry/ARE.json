@@ -1,0 +1,18 @@
+{
+ "company_id": "ARE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.are.com/corporate-responsibility"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 29974,
+  "output_tokens": 1003,
+  "web_search_calls": 3
+ },
+ "seconds": 24.4,
+ "error": "",
+ "at": "2026-11-19T10:07:28+00:00"
+}

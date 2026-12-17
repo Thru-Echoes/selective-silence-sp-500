@@ -1,0 +1,243 @@
+id,environmental,subtopics,energy,stance,concept,outside_codebook,uses_context,reader
+dcpd-DCPD-201300216|u1|s10,True,climate;efficiency,True,pro_environmental,climate science and clean energy as economic growth,,False,claude
+dcpd-DCPD-201300791|u0|s5,False,,False,none,,,False,claude
+dcpd-DCPD-201400345|u18|s26,False,,False,none,,,False,claude
+dcpd-DCPD-201400114|u0|s9,False,,False,none,,,False,claude
+dcpd-DCPD-201400556|u0|s9,False,,False,none,,,False,claude
+dcpd-DCPD-201400532|u7|s22,False,,False,none,,,False,claude
+dcpd-DCPD-201500546|u1|s6,True,climate;regulation_compliance,True,pro_environmental,first carbon pollution standards for power plants,,False,claude
+dcpd-DCPD-201500119|u0|s3,False,,False,none,,,False,claude
+dcpd-DCPD-201600760|u6|s13,False,,False,none,,,False,claude
+dcpd-DCPD-201600685|u13|s17,False,,False,none,,,False,claude
+dcpd-DCPD-201600563|u2|s7,False,,False,none,,,False,claude
+dcpd-DCPD-201600270|u14|s18,False,,False,none,,,False,claude
+dcpd-DCPD-201700517|u5|s8,False,,True,neutral,pipelines built with American steel,,False,claude
+dcpd-DCPD-201700202|u0|s0,False,,False,none,,,False,claude
+dcpd-DCPD-201800117|u27|s57,False,,False,none,,,False,claude
+dcpd-DCPD-201800064|u0|s10,False,,False,none,,"general permitting delays for infrastructure (environmental review implied, not named)",False,claude
+dcpd-DCPD-201800273|u20|s23,False,,False,none,,,False,claude
+dcpd-DCPD-201800699|u32|s34,False,,False,none,,,False,claude
+dcpd-DCPD-201900440|u95|s131,False,,False,none,,,False,claude
+dcpd-DCPD-201900308|u2|s7,False,,False,none,,,False,claude
+dcpd-DCPD-202000278|u51|s69,False,,True,neutral,buying oil to fill the strategic reserve,,False,claude
+dcpd-DCPD-202000721|u1|s21,False,,False,none,,,False,claude
+dcpd-DCPD-202000036|u0|s8,False,,False,none,,,False,claude
+dcpd-DCPD-202000499|u44|s48,False,,False,none,,,False,claude
+dcpd-DCPD-202100906|u2|s6,True,climate,False,pro_environmental,Glasgow climate summit commitments,,False,claude
+dcpd-DCPD-202100867|u88|s111,False,,False,none,,,False,claude
+dcpd-DCPD-202200079|u16|s25,False,,True,neutral,jobs in battery storage manufacturing,,True,claude
+dcpd-DCPD-202200839|u0|s4,False,,False,none,,hurricane disaster response with no stated climate link,False,claude
+dcpd-DCPD-202200340|u0|s12,False,,False,none,,,False,claude
+dcpd-DCPD-202200492|u0|s8,False,,False,none,,,False,claude
+dcpd-DCPD-202301010|u0|s3,True,climate,False,pro_environmental,climate change as existential threat shown by disasters,,False,claude
+dcpd-DCPD-202300089|u2|s2,False,,False,none,,,False,claude
+dcpd-DCPD-202400309|u1|s7,False,,False,none,,,False,claude
+dcpd-DCPD-202400214|u0|s9,False,,True,neutral,decline of coal in his hometown,,False,claude
+dcpd-DCPD-202400300|u4|s30,False,,False,none,,,False,claude
+dcpd-DCPD-202400468|u2|s7,False,,False,none,,,False,claude
+dcpd-DCPD-202500266|u138|s147,False,,False,none,,,False,claude
+dcpd-DCPD-202500895|u10|s14,False,,False,none,,,False,claude
+dcpd-DCPD-202600391|u83|s111,False,,True,neutral,taking Venezuelan oil after military action,,False,claude
+dcpd-DCPD-202600165|u5|s23,True,climate,True,anti_environmental,"coal praised as clean, wind power mocked as a scam",,True,claude
+dcpd-DCPD-202600469|u0|s6,False,,False,none,,,False,claude
+dcpd-DCPD-202600182|u42|s52,False,,False,none,,,False,claude
+dcpd-DCPD-201300868|s0,False,,True,neutral,civil nuclear energy cooperation agreement with Taiwan,,False,claude
+dcpd-DCPD-201300648|s0,False,,False,none,,,False,claude
+dcpd-DCPD-201400113|s1,False,,False,none,,,False,claude
+dcpd-DCPD-201400147|s3,False,,False,none,,,False,claude
+dcpd-DCPD-201400043|s0,False,,False,none,,,False,claude
+dcpd-DCPD-201400171|s10,False,,False,none,,,False,claude
+dcpd-DCPD-201500340|s2,False,,False,none,,,False,claude
+dcpd-DCPD-201500165|s6,False,,False,none,,,False,claude
+dcpd-DCPD-201600414|s2,False,,False,none,,,False,claude
+dcpd-DCPD-201600535|s5,True,land_nature;water,False,pro_environmental,marine monument protecting a unique ocean ecosystem,,True,claude
+dcpd-DCPD-201600840|s1,False,,False,none,,,False,claude
+dcpd-DCPD-201600441|s12,False,,False,none,,,False,claude
+dcpd-DCPD-201700033|s0,False,,False,none,,,False,claude
+dcpd-DCPD-201700207|s7,False,,False,none,,,False,claude
+dcpd-DCPD-201800714|s7,True,water;land_nature;regulation_compliance,True,non_environmental_framing,speeding river-basin environmental review as removing burdens on water and hydropower,,False,claude
+dcpd-DCPD-201800560|s10,False,,False,none,,,False,claude
+dcpd-DCPD-201800078|s0,False,,False,none,,,False,claude
+dcpd-DCPD-201800147|s7,False,,False,none,,,False,claude
+dcpd-DCPD-201900584|s2,False,,False,none,,,False,claude
+dcpd-DCPD-201900707|s4,False,,False,none,,,False,claude
+dcpd-DCPD-202000888|s2,False,,False,none,,,False,claude
+dcpd-DCPD-202000282|s1,True,air;water;climate;land_nature,False,pro_environmental,"administration claims leadership in clean air, water and lower CO2",,False,claude
+dcpd-DCPD-202000242|s10,False,,False,none,,,False,claude
+dcpd-DCPD-202000884|s52,False,,False,none,,,False,claude
+dcpd-DCPD-202100137|s0,False,,False,none,,,False,claude
+dcpd-DCPD-202100080|s1,False,,False,none,,,False,claude
+dcpd-DCPD-202200669|s0,False,,False,none,,,False,claude
+dcpd-DCPD-202200310|s1,False,,False,none,,,False,claude
+dcpd-DCPD-202200054|s0,False,,False,none,,,False,claude
+dcpd-DCPD-202200578|s0,False,,False,none,,,False,claude
+dcpd-DCPD-202300678|s12,True,water;land_nature,False,pro_environmental,"monument protecting aquifers, springs and biodiverse habitat",,False,claude
+dcpd-DCPD-202300949|s81,False,,False,none,,,False,claude
+dcpd-DCPD-202400066|s1,False,,False,none,,,False,claude
+dcpd-DCPD-202401073|s2,False,,False,none,,,False,claude
+dcpd-DCPD-202400477|s11,False,,False,none,,,False,claude
+dcpd-DCPD-202400222|s1,False,,False,none,,,False,claude
+dcpd-DCPD-202500054|s19,True,land_nature,True,pro_environmental,monument lands withdrawn from mining and energy leasing,,False,claude
+dcpd-DCPD-202500149|s0,False,,False,none,,,False,claude
+dcpd-DCPD-202600026|s12,False,,False,none,,,False,claude
+dcpd-DCPD-202600472|s1,False,,False,none,,,False,claude
+dcpd-DCPD-202600529|s5,False,,False,none,,,False,claude
+dcpd-DCPD-202600027|s0,False,,False,none,,,False,claude
+sp500_call_turns|APA|2013|1.0|t5|s11,False,,True,neutral,oil well drilling and production results,,False,claude
+sp500_call_turns|MCO|2013|3.0|t5|s8,False,,False,none,,,False,claude
+sp500_transcripts|CDW|2014.0|2.0|2014-05-08|t3|s4,False,,False,none,,,False,claude
+sp500_call_turns|CCI|2014|3.0|t5|s13,False,,False,none,,,False,claude
+sp500_call_turns|DHI|2014|1.0|t6|s3,False,,False,none,,,False,claude
+sp500_call_turns|XRX|2014|1.0|t3|s0,False,,False,none,,,False,claude
+sp500_call_turns|LEN|2015|3.0|t5|s3,False,,False,none,,,False,claude
+sp500_call_turns|CBRE|2014|4.0|t4|s16,False,,False,none,,,False,claude
+sp500_transcripts|TRGP|2016.0|2.0|2016-04-29|t3|s14,False,,True,neutral,gas processing plants and pipeline growth projects,,False,claude
+sp500_call_turns|NEM|2016|1.0|t4|s4,False,,False,none,,,False,claude
+sp500_call_turns|BR|2016|3.0|t3|s0,False,,False,none,,,False,claude
+sp500_call_turns|ACGL|2016|1.0|t4|s8,False,,False,none,,,False,claude
+sp500_call_turns|CME|2017|2.0|t4|s3,False,,False,none,,,False,claude
+sp500_call_turns|UA|2017|1.0|t2|s12,False,,False,none,,,False,claude
+sp500_call_turns|WMB|2018|3.0|t4|s2,False,,True,neutral,natural gas demand growth as companion to renewables,,False,claude
+sp500_call_turns|RF|2018|1.0|t4|s2,False,,False,none,,,False,claude
+sp500_transcripts|PTC|2018.0|3.0|2018-07-18|t1|s3,False,,False,none,,,False,claude
+sp500_call_turns|ISRG|2018|2.0|t4|s6,False,,False,none,,,False,claude
+sp500_call_turns|GE|2019|3.0|t3|s10,False,,False,none,,,False,claude
+sp500_call_turns|META|2018|4.0|t2|s7,False,,False,none,,,False,claude
+sp500_call_turns|PKG|2020|1.0|t5|s10,False,,False,none,,,False,claude
+sp500_call_turns|ILMN|2020|3.0|t3|s10,False,,False,none,,,False,claude
+sp500_call_turns|MPWR|2020|1.0|t1|s6,False,,False,none,,,False,claude
+sp500_call_turns|FTNT|2020|1.0|t3|s6,False,,False,none,,,False,claude
+sp500_call_turns|TRGP|2021|1.0|t2|s3,False,,True,neutral,NGL fractionation and LPG export volumes after a winter storm,,False,claude
+sp500_call_turns|MCD|2020|4.0|t2|s9,False,,False,none,,,False,claude
+sp500_call_turns|ALB|2022|3.0|t1|s0,False,,False,none,,,False,claude
+sp500_call_turns|MSCI|2022|3.0|t2|s2,False,,False,none,,,False,claude
+sp500_call_turns|T|2022|3.0|t3|s11,False,,False,none,,,False,claude
+sp500_call_turns|KLAC|2022|2.0|t1|s0,False,,False,none,,,False,claude
+sp500_call_turns|HIG|2023|3.0|t3|s7,False,,False,none,,,False,claude
+sp500_call_turns|KLAC|2023|3.0|t4|s10,False,,False,none,,,False,claude
+sp500_call_turns|BK|2024|2.0|t3|s8,False,,False,none,,,False,claude
+sp500_call_turns|EQIX|2023|4.0|t2|s7,False,,False,none,,,False,claude
+sp500_call_turns|STX|2025|1.0|t3|s9,False,,False,none,,,False,claude
+sp500_call_turns|BAC|2023|4.0|t2|s6,False,,False,none,,,False,claude
+sp500_call_turns|F|2025|1.0|t4|s7,False,,True,neutral,electric vehicle volumes and battery investment,,True,claude
+sp500_call_turns|SMCI|2025|3.0|t2|s2,False,,False,none,,,False,claude
+fool_transcripts|4472|t0|s3,False,,False,none,,,False,claude
+fool_transcripts|6734|t2|s16,False,,False,none,,,False,claude
+fool_transcripts|5170|t37|s38,False,,False,none,,,False,claude
+fool_transcripts|4483|t1|s20,False,,False,none,,,False,claude
+sp500_call_turns|VTRS|2013|3.0|t47|s49,False,,False,none,,,False,claude
+sp500_call_turns|MDT|2014|2.0|t24|s46,False,,False,none,,,False,claude
+sp500_call_turns|CNX|2014|3.0|t46|s55,False,,True,neutral,optimizing an oil and gas drilling plan,,False,claude
+sp500_call_turns|NOV|2014|1.0|t32|s48,False,,False,none,,,False,claude
+sp500_call_turns|JPM|2014|3.0|t9|s20,False,,False,none,,,False,claude
+sp500_call_turns|ZION|2013|4.0|t58|s61,False,,False,none,,,False,claude
+sp500_call_turns|APA|2014|4.0|t113|s107,False,,True,neutral,timing of oil well completions and production,,False,claude
+sp500_call_turns|CNP|2015|1.0|t23|s30,False,,False,none,,,False,claude
+sp500_call_turns|ALK|2016|2.0|t12|s20,False,,False,none,,,False,claude
+sp500_call_turns|EMR|2016|2.0|t45|s51,False,,False,none,,,False,claude
+sp500_call_turns|NFLX|2015|4.0|t50|s48,False,,False,none,,,False,claude
+sp500_call_turns|APA|2016|3.0|t47|s61,False,,False,none,,,False,claude
+sp500_call_turns|SJM|2018|1.0|t42|s49,False,,False,none,,,False,claude
+sp500_transcripts|CPT|2017.0|3.0|2017-07-28|t42|s50,False,,False,none,,,False,claude
+sp500_call_turns|ELV|2018|1.0|t42|s52,False,,False,none,,,False,claude
+sp500_call_turns|APA|2017|4.0|t36|s65,False,,True,neutral,shale gas well pad results,,False,claude
+sp500_call_turns|MTD|2018|2.0|t80|s80,False,,False,none,,,False,claude
+sp500_call_turns|CSX|2017|4.0|t110|s107,False,,False,none,,,False,claude
+sp500_call_turns|AEP|2018|4.0|t39|s52,False,,False,none,,,False,claude
+sp500_call_turns|JPM|2018|4.0|t16|s25,False,,False,none,,,False,claude
+sp500_call_turns|NCLH|2019|4.0|t63|s60,True,air,True,neutral,ship exhaust scrubbers and marine fuel mix,,False,claude
+sp500_call_turns|EQIX|2020|2.0|t27|s41,False,,False,none,,,False,claude
+sp500_call_turns|MDLZ|2020|1.0|t11|s29,False,,False,none,,,False,claude
+sp500_call_turns|KIM|2019|4.0|t111|s105,False,,False,none,,,False,claude
+sp500_call_turns|CNP|2020|4.0|t21|s39,False,,True,neutral,gas utility recovering storm fuel costs from customer bills,,True,claude
+sp500_call_turns|VZ|2021|2.0|t39|s48,False,,False,none,,,False,claude
+sp500_call_turns|MOS|2021|4.0|t10|s19,False,,False,none,,,False,claude
+sp500_call_turns|FTNT|2022|2.0|t59|s61,False,,False,none,,,False,claude
+sp500_call_turns|EOG|2022|1.0|t27|s38,False,,False,none,,,False,claude
+sp500_call_turns|ROST|2022|1.0|t71|s62,False,,False,none,,,False,claude
+sp500_call_turns|RL|2023|3.0|t6|s20,False,,False,none,,,False,claude
+sp500_call_turns|REG|2023|3.0|t72|s70,False,,False,none,,,False,claude
+sp500_call_turns|LII|2024|1.0|t98|s98,False,,False,none,,"heat pumps as an ordinary HVAC product line: energy, efficiency or neither?",False,claude
+sp500_call_turns|NKE|2024|4.0|t11|s25,False,,False,none,,,False,claude
+sp500_call_turns|SW|2024|3.0|t7|s15,False,,False,none,,,False,claude
+sp500_call_turns|ALGN|2024|2.0|t38|s46,False,,False,none,,,False,claude
+sp500_call_turns|BR|2025|3.0|t30|s42,False,,False,none,,,False,claude
+sp500_call_turns|AEE|2024|4.0|t39|s52,False,,False,none,,,False,claude
+fool_transcripts|7458|t28|s34,False,,False,none,,,False,claude
+fool_transcripts|5785|t46|s56,False,,False,none,,,False,claude
+fool_transcripts|6829|t16|s32,False,,False,none,,,False,claude
+fool_transcripts|5212|t61|s72,False,,False,none,,,False,claude
+sp500_call_turns|DUK|2013|3.0|t77|s84,False,,True,neutral,possible acquisition of nuclear generation,,False,claude
+sp500_call_turns|VAL|2012|4.0|t45|s51,False,,False,none,,,False,claude
+sp500_call_turns|LNC|2014|1.0|t5|s16,False,,False,none,,,False,claude
+sp500_call_turns|JNJ|2014|3.0|t90|s96,False,,False,none,,,False,claude
+sp500_call_turns|JNJ|2014|2.0|t89|s116,False,,False,none,,,False,claude
+sp500_call_turns|AMGN|2014|2.0|t19|s26,False,,False,none,,,False,claude
+sp500_call_turns|TPR|2015|3.0|t44|s61,False,,False,none,,,False,claude
+sp500_call_turns|FMC|2014|4.0|t25|s34,False,,False,none,,agricultural biologicals versus GMO acceptance: environmental angle not stated,False,claude
+sp500_call_turns|GE|2016|1.0|t52|s64,False,,False,none,,,False,claude
+sp500_call_turns|TRV|2015|4.0|t12|s24,False,,True,neutral,lower energy prices hitting investment income,,False,claude
+sp500_call_turns|ACGL|2016|2.0|t74|s80,False,,False,none,,,False,claude
+sp500_call_turns|SPG|2016|1.0|t44|s42,False,,False,none,,,False,claude
+sp500_call_turns|BALL|2017|3.0|t113|s110,False,,False,none,,,False,claude
+sp500_call_turns|ALGN|2017|2.0|t47|s50,False,,False,none,,,False,claude
+sp500_call_turns|LUV|2018|2.0|t62|s69,False,,False,none,,,False,claude
+sp500_call_turns|BG|2018|3.0|t69|s79,False,,False,none,,,False,claude
+sp500_call_turns|ROST|2017|4.0|t44|s40,False,,False,none,,,False,claude
+sp500_call_turns|CNP|2017|4.0|t46|s47,False,,False,none,,,False,claude
+sp500_call_turns|ZBH|2018|4.0|t48|s50,False,,False,none,,,False,claude
+sp500_call_turns|IT|2019|2.0|t38|s50,False,,False,none,,,False,claude
+sp500_call_turns|MU|2020|2.0|t13|s26,False,,False,none,,,False,claude
+sp500_call_turns|LIN|2020|1.0|t56|s62,False,,False,none,,,False,claude
+sp500_call_turns|APD|2020|3.0|t48|s53,False,,False,none,,,False,claude
+sp500_call_turns|BWA|2020|1.0|t13|s20,False,,False,none,,,False,claude
+sp500_call_turns|LYV|2021|1.0|t27|s30,False,,False,none,,,False,claude
+sp500_call_turns|MSCI|2021|2.0|t33|s40,False,,False,none,,,False,claude
+sp500_call_turns|MGM|2022|1.0|t6|s13,False,,True,neutral,higher gasoline prices weighing on consumers,,False,claude
+sp500_call_turns|FTV|2021|4.0|t61|s70,False,,False,none,,,False,claude
+sp500_call_turns|ZTS|2022|2.0|t9|s19,False,,False,none,,,False,claude
+sp500_call_turns|CTVA|2021|4.0|t42|s48,False,,False,none,,,False,claude
+sp500_call_turns|MET|2023|1.0|t22|s36,False,,False,none,,,False,claude
+sp500_call_turns|HLT|2023|3.0|t37|s42,False,,False,none,,,False,claude
+sp500_call_turns|SLB|2023|4.0|t36|s43,False,,True,neutral,progress toward a new energy revenue target,"'new energy' business lines (carbon capture, hydrogen, geothermal) sit between energy and climate transition",False,claude
+sp500_call_turns|LOW|2024|3.0|t39|s48,False,,False,none,,,False,claude
+sp500_call_turns|WAB|2024|3.0|t49|s52,False,,False,none,,,False,claude
+sp500_call_turns|PNR|2024|1.0|t61|s58,False,,False,none,,,False,claude
+sp500_call_turns|TDG|2025|1.0|t8|s19,False,,False,none,,,False,claude
+sp500_call_turns|APTV|2024|4.0|t20|s26,False,,False,none,,,False,claude
+fool_transcripts|7696|t8|s14,False,,True,neutral,power plant contracts and data-center demand for gas generation,,False,claude
+fool_transcripts|8126|t10|s17,False,,False,none,,,False,claude
+fool_transcripts|4386|t12|s20,False,,False,none,,,False,claude
+fool_transcripts|7509|t6|s18,False,,False,none,,,False,claude
+rep-2165b38ee5|pg108|s247,False,,False,none,,,False,claude
+rep-c5697ef69b|pg10|s33,False,,False,none,,,False,claude
+rep-50fad9efe6|pg56|s201,True,land_nature;waste_toxics_cleanup,False,pro_environmental,"pollinator decline, pesticides and a company funding partnership",,False,claude
+rep-d7f35be102|pg59|s137,False,,False,none,,,False,claude
+rep-87ec091f2c|pg11|s24,False,,False,none,,,False,claude
+rep-68d3a957b1|pg59|s128,False,,False,none,,,False,claude
+rep-1187aa0458|pg23|s66,False,,True,neutral,replacing old natural gas distribution pipes,,False,claude
+rep-778f83c383|pg69|s141,False,,False,none,,,False,claude
+rep-ce1f4abc2a|pg18|s36,False,,False,none,,catalogue of water-treatment product lines with no statement: counts or not?,False,claude
+rep-7e55561491|pg24|s43,True,climate;sustainability_esg,True,pro_environmental,bank financing renewable energy for sustainable communities,,False,claude
+rep-d2f84388fe|pg11|s20,False,,False,none,,,False,claude
+rep-d3e9021f9c|pg12|s32,False,,False,none,,,False,claude
+rep-6b213c58f6|pg172|s416,True,water;sustainability_esg,False,pro_environmental,water security as business risk; CDP water A list,,True,claude
+rep-31d73f87ad|pg54|s142,False,,False,none,,,False,claude
+rep-59afd90d32|pg124|s427,True,regulation_compliance;waste_toxics_cleanup,False,neutral,environmental fines at a mine for closure and spill prevention failures,,False,claude
+rep-7e242a4510|pg55|s138,True,climate;sustainability_esg,False,neutral,climate-risk disclosure metrics and greenhouse gas reporting,,False,claude
+rep-830b23fd80|pg0|s0,False,,False,none,,non-English report text (French title page),False,claude
+rep-19678f0191|pg68|s195,False,,False,none,,,False,claude
+rep-33b27971ab|pg38|s101,False,,False,none,,,False,claude
+rep-2d36bcc010|pg20|s81,False,,False,none,,,False,claude
+rep-def6b3a688|pg24|s134,True,regulation_compliance,False,neutral,environmental management team handling compliance and permits,,False,claude
+rep-f549ede445|pg23|s49,False,,False,none,,,False,claude
+rep-fc77519f1a|pg28|s50,False,,False,none,,,False,claude
+rep-4031853862|pg11|s21,False,,False,none,,,False,claude
+rep-803cdc4ec1|pg93|s254,False,,False,none,,,False,claude
+rep-292590e5b0|pg80|s193,False,,False,none,,,False,claude
+rep-597676e8b4|pg28|s83,True,climate;sustainability_esg,True,pro_environmental,funding community renewable projects while keeping their environmental attributes,,False,claude
+rep-71fb50bc84|pg52|s131,False,,False,none,,,False,claude
+rep-8c8a90b1ce|pg61|s148,False,,False,none,,,False,claude
+rep-d2cb82ff10|pg53|s116,False,,False,none,,,False,claude
+rep-d67df32b9a|pg63|s204,False,,False,none,,report index line naming a nature-disclosure framework (TNFD) with no statement,False,claude
+rep-ccfc677cea|pg74|s164,False,,False,none,,,False,claude

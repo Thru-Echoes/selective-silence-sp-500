@@ -1,0 +1,55 @@
+{
+ "company_id": "CMG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.chipotle.com/sustainability",
+   "https://www.chipotle.com/sustainability/sustainability-report-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.chipotle.fr/content/dam/chipotle/pages/sustainability/uk/2019/sustainability-report-032818.pdf",
+    "title": "2016 Sustainability Report ([chipotle.fr](https://www.chipotle.fr/content/dam/chipotle/pages/sustainability/uk/2019/sustainability-report-032818.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.chipotle.co.uk/content/dam/chipotle/pages/sustainability/uk/2019/sustainability-report-update-20180820.pdf",
+    "title": "2017 Sustainability Report Update ([chipotle.co.uk](https://www.chipotle.co.uk/content/dam/chipotle/pages/sustainability/uk/2019/sustainability-report-update-20180820.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.chipotle.com/content/dam/chipotle/pages/sustainability/us/2023/updated-2021-annual-cmg-report-update-11-17-22.pdf",
+    "title": "2021 Sustainability Report ([chipotle.com](https://www.chipotle.com/content/dam/chipotle/pages/sustainability/us/2023/updated-2021-annual-cmg-report-update-11-17-22.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.chipotle.com/content/dam/chipotle/pages/sustainability/us/2023/Chipotle_2022_SustainabilityReport.pdf",
+    "title": "2022 Sustainability Report ([chipotle.com](https://www.chipotle.com/sustainability/sustainability-report-archive))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.chipotle.com/content/dam/chipotle/pages/sustainability/us/2025/2023-Annual-Sustainability-Report-Update-w-Appx-2025.pdf",
+    "title": "2023 Sustainability Report ([chipotle.com](https://www.chipotle.com/content/dam/chipotle/pages/sustainability/us/2025/2023-Annual-Sustainability-Report-Update-w-Appx-2025.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.chipotle.com/content/dam/chipotle/pages/sustainability/us/2025/2024-Sustainability-Report-Final.pdf",
+    "title": "2024 Sustainability Report ([chipotle.com](https://www.chipotle.com/sustainability))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.chipotle.com/content/dam/chipotle/pages/sustainability/reports/2025_Sustainability_Report_FINAL%20%281%29.pdf",
+    "title": "2025 Sustainability Report Update ([chipotle.com](https://www.chipotle.com/content/dam/chipotle/pages/sustainability/reports/2025_Sustainability_Report_FINAL%20%281%29.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 37944,
+  "output_tokens": 1582,
+  "web_search_calls": 5
+ },
+ "seconds": 30.5,
+ "error": "",
+ "at": "2026-11-19T10:30:24+00:00"
+}

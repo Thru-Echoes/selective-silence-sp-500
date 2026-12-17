@@ -1,0 +1,74 @@
+{
+ "company_id": "TMO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.thermofisher.com/csr/csr-report/csr-reporting-hub"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/Thermo-Fisher-Scientific-2026-CDP-Disclosure.pdf",
+    "title": "2026 Climate Change and Water Security CDP Report ([corporate.thermofisher.com](https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/Thermo-Fisher-Scientific-2026-CDP-Disclosure.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/Thermo-Fisher-Scientific-2025-CDP-Disclosure.pdf",
+    "title": "2025 CDP Corporate Questionnaire ([corporate.thermofisher.com](https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/Thermo-Fisher-Scientific-2025-CDP-Disclosure.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/annual-reports/2023_Thermo-Fisher-CSR-Report.pdf",
+    "title": "2023 Corporate Social Responsibility Report ([corporate.thermofisher.com](https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/annual-reports/2023_Thermo-Fisher-CSR-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/2022%20Corporate%20Social%20Responsibility%20Report.pdf",
+    "title": "2022 Corporate Social Responsibility Report ([corporate.thermofisher.com](https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/2022%20Corporate%20Social%20Responsibility%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/2021-CSR-Report%20Thermo%20Fisher%20Scientific.pdf",
+    "title": "2021 Corporate Social Responsibility Report ([corporate.thermofisher.com](https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/2021-CSR-Report%20Thermo%20Fisher%20Scientific.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/2020-CSR-Report%20Serving%20Science%20Serving%20Society.pdf",
+    "title": "2020 Corporate Social Responsibility Report: Serving Science, Serving Society ([corporate.thermofisher.com](https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/2020-CSR-Report%20Serving%20Science%20Serving%20Society.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/2019%20Corporate%20Social%20Responsiblity%20Report%20V2.pdf",
+    "title": "2019 Corporate Social Responsibility Report ([corporate.thermofisher.com](https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/2019%20Corporate%20Social%20Responsiblity%20Report%20V2.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/csr-reports/2018%20CSR%20Report.pdf",
+    "title": "2018 Corporate Social Responsibility Report ([corporate.thermofisher.com](https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/csr-reports/2018%20CSR%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/csr-reports/2017%20CSR%20Report%20FLR.pdf",
+    "title": "2017 Corporate Social Responsibility Report ([corporate.thermofisher.com](https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/csr-reports/2017%20CSR%20Report%20FLR.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/csr-reports/2016-CSR-Report.pdf",
+    "title": "2016 Corporate Social Responsibility Report ([corporate.thermofisher.com](https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/csr-reports/2016-CSR-Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/csr-reports/2015%20CSR%20Report%20Final.compressed.pdf",
+    "title": "2015 Corporate Social Responsibility Report ([corporate.thermofisher.com](https://corporate.thermofisher.com/content/dam/tfcorpsite/documents/corporate-social-responsibility/csr-reports/2015%20CSR%20Report%20Final.compressed.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 54038,
+  "output_tokens": 2028,
+  "web_search_calls": 6
+ },
+ "seconds": 36.3,
+ "error": "",
+ "at": "2026-11-19T06:43:29+00:00"
+}

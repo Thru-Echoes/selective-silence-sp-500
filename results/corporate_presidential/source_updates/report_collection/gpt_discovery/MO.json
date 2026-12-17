@@ -1,0 +1,74 @@
+{
+ "company_id": "MO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.altria.com/responsibility/esg-reporting-and-data/all-reports-and-snapshots"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/documents/responsibility/2025-CR-Progress-Report.pdf?sc_lang=en",
+    "title": "2025 Corporate Responsibility Report ([altria.com](https://www.altria.com/responsibility/esg-reporting-and-data/all-reports-and-snapshots?src=topnav))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/documents/responsibility/2024-CR-Progress-Report.pdf?sc_lang=en",
+    "title": "2024 Corporate Responsibility Progress Report ([edge.sitecorecloud.io](https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/documents/responsibility/2024-CR-Progress-Report.pdf?sc_lang=en&utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/documents/responsibility/2023-Engage-and-Lead-Report.pdf?sc_lang=en",
+    "title": "2023 Corporate Responsibility Progress Report: Engage & Lead Responsibly ([edge.sitecorecloud.io](https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/documents/responsibility/2023-Engage-and-Lead-Report.pdf?sc_lang=en))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/responsibility/esg-reporting-and-data/Engage-Lead-2022-Report.pdf?sc_lang=en",
+    "title": "2022 Corporate Responsibility Progress Report: Engage & Lead Responsibly ([edge.sitecorecloud.io](https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/responsibility/esg-reporting-and-data/Engage-Lead-2022-Report.pdf?sc_lang=en))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/responsibility/esg-reporting-and-data/engage-and-lead-responsibly-2021.pdf?sc_lang=en",
+    "title": "2021 Corporate Responsibility Progress Report: Engage & Lead Responsibly ([edge.sitecorecloud.io](https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/responsibility/esg-reporting-and-data/engage-and-lead-responsibly-2021.pdf?sc_lang=en))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/responsibility/at-a-glance/focus-areas-and-goals/2020-2021-cr-engage-and-lead-responsibly-report.pdf?sc_lang=en",
+    "title": "Corporate Responsibility Progress: Engage and Lead Responsibly, 2020–2021 ([edge.sitecorecloud.io](https://edge.sitecorecloud.io/altriaclien9c5f-altriaclien2f33-prod0b41-3d12/media/Project/Altria/Altria/responsibility/at-a-glance/focus-areas-and-goals/2020-2021-cr-engage-and-lead-responsibly-report.pdf?sc_lang=en))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://ddd.uab.cat/pub/infanu/45880/irsALTRIAa2019ieng.pdf",
+    "title": "2019 Corporate Responsibility Progress Report ([ddd.uab.cat](https://ddd.uab.cat/pub/infanu/45880/irsALTRIAa2019ieng.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://ddd.uab.cat/pub/infanu/45880/irsALTRIAa2018ieng.pdf",
+    "title": "2018 Corporate Responsibility Progress Report ([sustainabilityreports.com](https://www.sustainabilityreports.com/altria-group/2018/corporate-responsibility-progress-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sustainabilityreports.com/altria-group/2017/corporate-responsibility-progress-report",
+    "title": "2017 Corporate Responsibility Progress Report — report page ([sustainabilityreports.com](https://www.sustainabilityreports.com/altria-group/2017/corporate-responsibility-progress-report))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://fliphtml5.com/ygbod/iwrt/2016_Corporate_Responsibility_Progress_Report_-_Altria/",
+    "title": "2016 Corporate Responsibility Progress Report — online copy ([fliphtml5.com](https://fliphtml5.com/ygbod/iwrt/2016_Corporate_Responsibility_Progress_Report_-_Altria/))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://ddd.uab.cat/pub/infanu/45880/irsALTRIAa2015ieng.pdf",
+    "title": "2015 Corporate Responsibility Progress Report ([reportscout.app](https://www.reportscout.app/companies/altria))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 48074,
+  "output_tokens": 2182,
+  "web_search_calls": 6
+ },
+ "seconds": 43.4,
+ "error": "",
+ "at": "2026-11-19T06:13:15+00:00"
+}

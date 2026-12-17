@@ -1,0 +1,27 @@
+{
+ "company_id": "EPAM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2022,
+    "url": "https://cop.unglobalcompact.org/2023/view/2885",
+    "title": "2023 UN Global Compact Communication on Progress — covers January–December 2022 ([cop.unglobalcompact.org](https://cop.unglobalcompact.org/2023/view/2885?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://unglobalcompact.org/participation/report/cop/active/422611",
+    "title": "EPAM Communication on Progress 2018 — covers November 2017–November 2018 ([unglobalcompact.org](https://unglobalcompact.org/participation/report/cop/active/422611?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50099,
+  "output_tokens": 1314,
+  "web_search_calls": 6
+ },
+ "seconds": 32.6,
+ "error": "",
+ "at": "2026-11-19T06:39:06+00:00"
+}

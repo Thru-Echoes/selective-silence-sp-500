@@ -1,0 +1,29 @@
+{
+ "company_id": "OMC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.omc.com/about/corporate-governance/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2021,
+    "url": "https://web.archive.org/web/20230419190823/https://www.omnicomgroup.com/wp-content/uploads/2023/03/Omnicom-Group-2022-CSR-Report.pdf",
+    "title": "2021 Corporate Responsibility Report: Responsibly Relentless — Progress at Scale ([desmog.com](https://www.desmog.com/gsdm/))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.omnicomgroup.com/wp-content/uploads/2023/06/NYSE_OMC_2022.pdf",
+    "title": "2022 Corporate Responsibility Report: Individual Acts. Global Impact. ([omnicomgroup.com](https://www.omnicomgroup.com/wp-content/uploads/2023/06/NYSE_OMC_2022.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 75801,
+  "output_tokens": 2665,
+  "web_search_calls": 15
+ },
+ "seconds": 70.0,
+ "error": "",
+ "at": "2026-11-19T10:12:20+00:00"
+}

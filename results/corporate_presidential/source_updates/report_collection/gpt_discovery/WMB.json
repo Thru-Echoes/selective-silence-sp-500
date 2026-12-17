@@ -1,0 +1,59 @@
+{
+ "company_id": "WMB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.williams.com/sustainability/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.williams.com/file-manager/2025-sustainability-report/",
+    "title": "Williams 2025 Sustainability Report — newest available ([williams.com](https://www.williams.com/sustainability/))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.williams.com/wp-content/uploads/sites/14/2025/07/Williams_2024SustainabilityReport_Updated.pdf",
+    "title": "Williams 2024 Sustainability Report ([williams.com](https://www.williams.com/wp-content/uploads/sites/14/2025/07/Williams_2024SustainabilityReport_Updated.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.williams.com/wp-content/uploads/sites/8/2024/07/Williams_2023SR_073124.pdf",
+    "title": "Williams 2023 Sustainability Report ([williams.com](https://www.williams.com/wp-content/uploads/sites/8/2024/07/Williams_2023SR_073124.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.williams.com/wp-content/uploads/sites/14/2023/07/Williams_2022SustainabilityReport_DigitallyAccessible_Update.pdf",
+    "title": "Williams 2022 Sustainability Report ([williams.com](https://www.williams.com/sustainability/))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.williams.com/wp-content/uploads/sites/14/2022/07/Williams_2021SustainabilityReport.pdf",
+    "title": "Williams 2021 Sustainability Report ([williams.com](https://www.williams.com/wp-content/uploads/sites/14/2022/07/Williams_2021SustainabilityReport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.williams.com/wp-content/uploads/sites/14/2021/07/Williams_2020SustainabilityReport_Pages-2.pdf",
+    "title": "Williams 2020 Sustainability Report ([williams.com](https://www.williams.com/wp-content/uploads/sites/14/2021/07/Williams_2020SustainabilityReport_Pages-2.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.williams.com/wp-content/uploads/sites/14/2020/07/Williams_2019SustainabilityReport_pages.pdf",
+    "title": "Williams 2019 Sustainability Report ([williams.com](https://www.williams.com/wp-content/uploads/sites/14/2020/07/Williams_2019SustainabilityReport_pages.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.williams.com/wp-content/uploads/sites/8/2019/11/Williams_SustainabilityReport_2018-1.pdf-Updated.pdf",
+    "title": "Williams 2018 Sustainability Report ([williams.com](https://www.williams.com/wp-content/uploads/sites/8/2019/11/Williams_SustainabilityReport_2018-1.pdf-Updated.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 46452,
+  "output_tokens": 1476,
+  "web_search_calls": 5
+ },
+ "seconds": 31.4,
+ "error": "",
+ "at": "2026-11-19T05:59:18+00:00"
+}

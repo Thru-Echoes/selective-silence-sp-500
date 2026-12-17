@@ -1,0 +1,24 @@
+{
+ "company_id": "ILMN",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.illumina.com/company/about-us/corporate-social-responsibility/environmental-social-governance.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://www.illumina.com/content/dam/illumina-marketing/documents/company/illumina-csr-report-2020.pdf",
+    "title": "Illumina Corporate Social Responsibility Report 2020 ([illumina.com](https://www.illumina.com/content/dam/illumina-marketing/documents/company/illumina-csr-report-2020.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 25850,
+  "output_tokens": 802,
+  "web_search_calls": 3
+ },
+ "seconds": 18.5,
+ "error": "",
+ "at": "2026-11-19T10:28:40+00:00"
+}

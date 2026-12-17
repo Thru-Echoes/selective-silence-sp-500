@@ -1,0 +1,29 @@
+{
+ "company_id": "LNC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.lincolnfinancial.com/public/aboutus/companyoverview/ourvalues/corporateresponsibility/esg-data-center"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://visit.lfg.com/LincolnCSRReport2023",
+    "title": "The Power of Us: 2023 Corporate Social Responsibility Report — company-issued link; current access could not be verified. ([businesswire.com](https://www.businesswire.com/news/home/20240606449533/en/))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://visit.lfg.com/44XVida",
+    "title": "2025 Corporate Responsibility Report — company link redirects to the PDF. ([linkedin.com](https://www.linkedin.com/posts/meghan-wright-2893b0152_teamlincoln-corporateresponsibility-csr-activity-7490444458602459136-sZz1?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 70592,
+  "output_tokens": 1826,
+  "web_search_calls": 11
+ },
+ "seconds": 54.8,
+ "error": "",
+ "at": "2026-11-19T10:04:31+00:00"
+}

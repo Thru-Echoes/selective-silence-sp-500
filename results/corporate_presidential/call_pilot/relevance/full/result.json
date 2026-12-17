@@ -1,0 +1,22 @@
+{
+  "batches": 1,
+  "carried_over_from_earlier_run": 26082,
+  "failed_batches": [],
+  "label_counts": {
+    "gpt-6.1-terra": {
+      "both": 727,
+      "cannot_tell": 475,
+      "climate": 682,
+      "energy": 12840,
+      "neither": 11408
+    }
+  },
+  "labelled_in_this_run": 50,
+  "passages": 26132,
+  "seconds": 10.6,
+  "stage": "full",
+  "tokens": {
+    "gpt-6.1-terra": 13440
+  },
+  "unlabelled": 0
+}

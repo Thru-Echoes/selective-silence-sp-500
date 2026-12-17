@@ -1,0 +1,74 @@
+{
+ "company_id": "STZ",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.cbrands.com/pages/reporting-resources"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2026,
+    "url": "https://cdn.shopify.com/s/files/1/0614/2797/4201/files/2026_ESG_Impact_Report.pdf?v=1790181049",
+    "title": "2026 ESG Impact Report — newest available ([cbrands.com](https://www.cbrands.com/pages/reporting-resources))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://cdn.shopify.com/s/files/1/0614/2797/4201/files/Constellation_Brands_FY25_Impact_Report_7.18.25.pdf?v=1753123951",
+    "title": "2025 ESG Impact Report ([cdn.shopify.com](https://cdn.shopify.com/s/files/1/0614/2797/4201/files/Constellation_Brands_FY25_Impact_Report_7.18.25.pdf?v=1753123951))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://cdn.shopify.com/s/files/1/0614/2797/4201/files/2023-ESG-Impact-Report.pdf?v=1697660798",
+    "title": "2023 ESG Impact Report ([cdn.shopify.com](https://cdn.shopify.com/s/files/1/0614/2797/4201/files/2023-ESG-Impact-Report.pdf?v=1697660798))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://cdn.shopify.com/s/files/1/0614/2797/4201/files/2022-ESG-Impact-Report_3.pdf?v=1667906064",
+    "title": "2022 ESG Impact Report ([cbrands.com](https://www.cbrands.com/pages/reporting-resources))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://cdn.shopify.com/s/files/1/0614/2797/4201/files/2021-CSR-Report-English_be630e0c-e442-46df-a090-c9a20bde26a8.pdf",
+    "title": "2021 Corporate Social Responsibility Report ([cdn.shopify.com](https://cdn.shopify.com/s/files/1/0614/2797/4201/files/2021-CSR-Report-English_be630e0c-e442-46df-a090-c9a20bde26a8.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://cdn.shopify.com/s/files/1/0614/2797/4201/files/20_CB_CSR_PDF_R2V1_Interactive_FINAL_52f1d29c-e99a-4667-9bb2-0a0ef88e58ef.pdf",
+    "title": "2020 Corporate Social Responsibility Report ([cdn.shopify.com](https://cdn.shopify.com/s/files/1/0614/2797/4201/files/20_CB_CSR_PDF_R2V1_Interactive_FINAL_52f1d29c-e99a-4667-9bb2-0a0ef88e58ef.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://cdn.shopify.com/s/files/1/0614/2797/4201/files/FY19-CSR-Report.pdf?v=1743187372",
+    "title": "FY19 Corporate Social Responsibility Report ([cdn.shopify.com](https://cdn.shopify.com/s/files/1/0614/2797/4201/files/FY19-CSR-Report.pdf?v=1743187372))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://cdn.shopify.com/s/files/1/0614/2797/4201/files/FY18-CSR-Report.pdf?v=1743187374",
+    "title": "FY18 Corporate Social Responsibility Report ([cdn.shopify.com](https://cdn.shopify.com/s/files/1/0614/2797/4201/files/FY18-CSR-Report.pdf?v=1743187374))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_STZ_2017.pdf",
+    "title": "2017 Corporate Social Responsibility Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_STZ_2017.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_STZ_2016.pdf",
+    "title": "2016 Corporate Social Responsibility Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_STZ_2016.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_STZ_2015.pdf",
+    "title": "2015 Corporate Social Responsibility Report ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_STZ_2015.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 40857,
+  "output_tokens": 1840,
+  "web_search_calls": 6
+ },
+ "seconds": 34.7,
+ "error": "",
+ "at": "2026-11-19T04:19:21+00:00"
+}

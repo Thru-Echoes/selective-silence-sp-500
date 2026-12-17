@@ -1,0 +1,34 @@
+{
+ "company_id": "DG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.dollargeneral.com/about-us/corporate-social-responsibility"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://www.dollargeneral.com/content/dam/footer-images/DG-Serving-Others-Report.pdf",
+    "title": "Serving Others Report, as of June 2020 ([dollargeneral.com](https://www.dollargeneral.com/content/dam/footer-images/DG-Serving-Others-Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.dollargeneral.com/content/dam/footer-images/Serving-Others-Report-2020.pdf",
+    "title": "Serving Others Report 2020 ([dollargeneral.com](https://www.dollargeneral.com/content/dam/footer-images/Serving-Others-Report-2020.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.dollargeneral.com/content/dam/webvisualassets/sitedownloads/Serving%20Others%20FY2021.pdf",
+    "title": "2021 Serving Others Report — original company link; current accessibility could not be verified ([investor.dollargeneral.com](https://investor.dollargeneral.com/download/companies/dollargeneral/Annual%20Reports/DG%20Annual%20Report%202022%20Final.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 52626,
+  "output_tokens": 1824,
+  "web_search_calls": 8
+ },
+ "seconds": 44.4,
+ "error": "",
+ "at": "2026-11-19T10:31:09+00:00"
+}

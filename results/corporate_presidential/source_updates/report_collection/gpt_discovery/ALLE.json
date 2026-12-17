@@ -1,0 +1,25 @@
+{
+ "company_id": "ALLE",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.allegion.com/corp/en/about/ESG.html",
+   "https://www.allegion.com/corp/en/about/ESG/environmental.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://www.allegion.com/content/dam/allegion-corp/migration/esg/Allegion%20Sustainability%20Update%20-%20August%202024.pdf",
+    "title": "Sustainability Update — published August 2024, primarily covering 2023. ([allegion.com](https://www.allegion.com/content/dam/allegion-corp/migration/esg/Allegion%20Sustainability%20Update%20-%20August%202024.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 45839,
+  "output_tokens": 1205,
+  "web_search_calls": 5
+ },
+ "seconds": 26.9,
+ "error": "",
+ "at": "2026-11-19T07:33:18+00:00"
+}

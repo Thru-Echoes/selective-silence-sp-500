@@ -1,0 +1,69 @@
+{
+ "company_id": "TFC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.truist.com/corporate-responsibility-and-sustainability-at-truist"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://ir.truist.com/image/Truist2025CorporateResponsibilityReport.pdf",
+    "title": "Truist 2025 Corporate Responsibility Report ([ir.truist.com](https://ir.truist.com/corporate-responsibility-and-sustainability-at-truist))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://filecache.investorroom.com/mr5ir_truist/1037/Truist2024CorporateResponsibilityAndSustainability.pdf",
+    "title": "Truist 2024 Corporate Responsibility & Sustainability Report ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_truist/1037/Truist2024CorporateResponsibilityAndSustainability.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.truist.com/content/dam/truist-bank/us/en/documents/disclosures/non-lob/truist-2023-corporate-responsibility.pdf",
+    "title": "Truist 2023 Corporate Responsibility & Sustainability Report ([truist.com](https://www.truist.com/content/dam/truist-bank/us/en/documents/disclosures/non-lob/truist-2023-corporate-responsibility.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.truist.com/content/dam/truist/us/en/documents/truist-corporate-social-responsibility-report.pdf",
+    "title": "Truist 2022 Corporate Responsibility Report ([truist.com](https://www.truist.com/content/dam/truist/us/en/documents/truist-corporate-social-responsibility-report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://filecache.investorroom.com/mr5ir_truist/601/Truist%202021%20ESG%20and%20CSR%20Report.pdf",
+    "title": "Truist 2021 ESG and CSR Report ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_truist/601/Truist%202021%20ESG%20and%20CSR%20Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://filecache.investorroom.com/mr5ir_truist/474/Truist%202020%20CSR%20and%20ESG%20Report%2009022021.pdf",
+    "title": "Truist 2020 CSR and ESG Report ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_truist/474/Truist%202020%20CSR%20and%20ESG%20Report%2009022021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://filecache.investorroom.com/mr5ir_truist/320/Truist_CSR_Report-03Sep2020.pdf",
+    "title": "Truist 2019 Corporate Social Responsibility Report; also discusses early 2020 ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_truist/320/Truist_CSR_Report-03Sep2020.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://filecache.investorroom.com/mr5ir_truist/121/download/BBT%20Corporate%20Social%20Responsibility%20Report%202018%20%5BFor%20Distribution%5D%20%281%29.pdf",
+    "title": "BB&T 2018 Corporate Social Responsibility Report ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_truist/121/download/BBT%20Corporate%20Social%20Responsibility%20Report%202018%20%5BFor%20Distribution%5D%20%281%29.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://filecache.mediaroom.com/mr5mr_bbt/203176/download/BBT%202017%20Corporate%20Social%20Responsibility%20report%202017_Final.pdf",
+    "title": "BB&T 2017 Corporate Social Responsibility Report ([filecache.mediaroom.com](https://filecache.mediaroom.com/mr5mr_bbt/203176/download/BBT%202017%20Corporate%20Social%20Responsibility%20report%202017_Final.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://filecache.investorroom.com/mr5ir_bbt/464/download/BBT%20Corporate%20Social%20Responsibility%20Report%202016_Final.pdf",
+    "title": "BB&T 2016 Corporate Social Responsibility Report ([filecache.investorroom.com](https://filecache.investorroom.com/mr5ir_bbt/464/download/BBT%20Corporate%20Social%20Responsibility%20Report%202016_Final.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 50590,
+  "output_tokens": 2001,
+  "web_search_calls": 6
+ },
+ "seconds": 39.9,
+ "error": "",
+ "at": "2026-11-19T05:56:19+00:00"
+}

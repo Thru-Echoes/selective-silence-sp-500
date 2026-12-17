@@ -1,0 +1,44 @@
+{
+ "company_id": "MTCH",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://s203.q4cdn.com/993464185/files/doc_downloads/2026/Sep/Impact-Sustainability-Responsibility-Hub_Web.pdf"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://s203.q4cdn.com/993464185/files/doc_downloads/2026/Match-Group-TCFD-Aligned-SB-261-Disclosure.pdf",
+    "title": "2025 TCFD-Aligned Climate Risk Disclosure ([s203.q4cdn.com](https://s203.q4cdn.com/993464185/files/doc_downloads/2026/Match-Group-TCFD-Aligned-SB-261-Disclosure.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.sustainabilityreports.com/match-group/2023/impact-report",
+    "title": "Impact Report 2024 — third-party download page ([sustainabilityreports.com](https://www.sustainabilityreports.com/match-group/2023/impact-report?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://media.business-humanrights.org/media/documents/5BD8c7EsN8WLsfEt9cAkPA2ZV0S30Wt3FDQkHDiO.pdf",
+    "title": "Impact Report 2023 — third-party PDF ([media.business-humanrights.org](https://media.business-humanrights.org/media/documents/5BD8c7EsN8WLsfEt9cAkPA2ZV0S30Wt3FDQkHDiO.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.readkong.com/page/creating-meaningful-connections-impact-report-2022-2259089",
+    "title": "Impact Report 2022 — third-party HTML copy ([readkong.com](https://www.readkong.com/page/creating-meaningful-connections-impact-report-2022-2259089?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://d1sud0deeo84nn.cloudfront.net/WCrxplt63uNCw4hJxqckDJRDN6jH5h41k1BqB3nf.pdf",
+    "title": "Impact Report 2021 — PDF link found but accessibility could not be verified ([sokolovelaw.com](https://www.sokolovelaw.com/personal-injury/sexual-abuse/dating-apps/?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 71920,
+  "output_tokens": 2200,
+  "web_search_calls": 9
+ },
+ "seconds": 52.6,
+ "error": "",
+ "at": "2026-11-19T06:02:13+00:00"
+}

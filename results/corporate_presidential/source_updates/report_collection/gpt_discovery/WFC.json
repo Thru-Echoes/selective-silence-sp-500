@@ -1,0 +1,49 @@
+{
+ "company_id": "WFC",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.wellsfargo.com/about/responsibility-and-impact/reporting-and-resources/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.wellsfargo.com/about/responsibility-and-impact/sustainability/",
+    "title": "Sustainability — web-based disclosure published August 2026; no main PDF report identified ([wellsfargo.com](https://www.wellsfargo.com/about/responsibility-and-impact/sustainability/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.banktrack.org/download/sustainability_governance_report_1/240808_wells_fargo_sustainabilityandgovernancereport.pdf",
+    "title": "Sustainability & Governance Report, published August 2024 ([banktrack.org](https://www.banktrack.org/download/sustainability_governance_report_1/240808_wells_fargo_sustainabilityandgovernancereport.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.wellsfargo.com/assets/pdf/about/corporate/2022-sustainability-and-governance-report.pdf",
+    "title": "Sustainability & Governance Report, published July 2023 ([wellsfargo.com](https://www.wellsfargo.com/assets/pdf/about/corporate/2022-sustainability-and-governance-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www08.wellsfargomedia.com/assets/pdf/about/corporate-responsibility/environmental-social-governance-report.pdf",
+    "title": "Environmental, Social, and Governance Report 2022 ([www08.wellsfargomedia.com](https://www08.wellsfargomedia.com/assets/pdf/about/corporate-responsibility/environmental-social-governance-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.wellsfargo.com/assets/pdf/about/corporate-responsibility/2020-environmental-social-governance-report.pdf",
+    "title": "Environmental, Social, and Governance Report, published July 2021 ([wellsfargo.com](https://www.wellsfargo.com/assets/pdf/about/corporate-responsibility/2020-environmental-social-governance-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.banktrack.org/download/csr_report_2019_61/210107_environmentalsocialgovernancereport2019.pdf",
+    "title": "Environmental, Social, and Governance Report, published August 2020 ([banktrack.org](https://www.banktrack.org/download/csr_report_2019_61/210107_environmentalsocialgovernancereport2019.pdf?utm_source=openai))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 63425,
+  "output_tokens": 2381,
+  "web_search_calls": 9
+ },
+ "seconds": 54.4,
+ "error": "",
+ "at": "2026-11-19T07:27:37+00:00"
+}

@@ -1,0 +1,61 @@
+{
+ "what": "production labels (rule c3-relevance-v2.1) against the human selection audit, 300 passages",
+ "in_scope_crosstab_production_by_human": {
+  "False": {
+   "False": 232,
+   "True": 4
+  },
+  "True": {
+   "False": 3,
+   "True": 61
+  }
+ },
+ "by_group": {
+  "calls_answers": {
+   "n": 50,
+   "in_scope_agreement": 0.96,
+   "human_in_scope": 13,
+   "production_in_scope": 11
+  },
+  "calls_prepared": {
+   "n": 50,
+   "in_scope_agreement": 0.96,
+   "human_in_scope": 12,
+   "production_in_scope": 14
+  },
+  "calls_questions": {
+   "n": 50,
+   "in_scope_agreement": 0.96,
+   "human_in_scope": 14,
+   "production_in_scope": 12
+  },
+  "pres_speech": {
+   "n": 50,
+   "in_scope_agreement": 1.0,
+   "human_in_scope": 10,
+   "production_in_scope": 10
+  },
+  "pres_written": {
+   "n": 50,
+   "in_scope_agreement": 0.98,
+   "human_in_scope": 5,
+   "production_in_scope": 6
+  },
+  "reports": {
+   "n": 50,
+   "in_scope_agreement": 1.0,
+   "human_in_scope": 11,
+   "production_in_scope": 11
+  }
+ },
+ "other_environment_crosstab_production_by_human": {
+  "False": {
+   "False": 237,
+   "True": 2
+  },
+  "True": {
+   "False": 8,
+   "True": 53
+  }
+ }
+}

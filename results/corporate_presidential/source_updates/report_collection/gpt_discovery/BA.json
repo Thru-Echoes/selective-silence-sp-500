@@ -1,0 +1,74 @@
+{
+ "company_id": "BA",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.boeing.com/innovation/sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2026-boeing-sustainability-report.pdf",
+    "title": "2026 Global Sustainability Report — newest available, published July 2026 ([boeing.com](https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2026-boeing-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2025-boeing-sustainability-report.pdf",
+    "title": "2025 Global Sustainability Report ([boeing.com](https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2025-boeing-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.boeing.com/content/dam/boeing/boeingdotcom/sustainability/pdf/2024-boeing-sustainability-socialImpact-report.pdf?v=07",
+    "title": "2024 Sustainability & Social Impact Report ([boeing.com](https://www.boeing.com/content/dam/boeing/boeingdotcom/sustainability/pdf/2024-boeing-sustainability-socialImpact-report.pdf?v=07))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2023-Boeing-Sustainability-Report.pdf",
+    "title": "2023 Sustainability Report ([boeing.com](https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2023-Boeing-Sustainability-Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2022-boeing-sustainability-report.pdf",
+    "title": "2022 Sustainability Report ([boeing.com](https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2022-boeing-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2021-boeing-sustainability-report.pdf",
+    "title": "2021 Sustainability Report ([boeing.com](https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2021-boeing-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2020-environment-report.pdf",
+    "title": "2020 Global Environment Report ([boeing.com](https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2020-environment-report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2019_environment_report.pdf",
+    "title": "2019 Global Environment Report ([boeing.com](https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2019_environment_report.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2018_environment_report.pdf",
+    "title": "2018 Environment Report ([boeing.com](https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2018_environment_report.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2017_environment_report.pdf",
+    "title": "2017 Environment Report ([boeing.com](https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2017_environment_report.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2016_environment_report.pdf",
+    "title": "2016 Environment Report ([boeing.com](https://www.boeing.com/content/dam/boeing/v2/company/sustainability/documents/2016_environment_report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 38595,
+  "output_tokens": 1969,
+  "web_search_calls": 5
+ },
+ "seconds": 36.3,
+ "error": "",
+ "at": "2026-11-19T06:46:09+00:00"
+}

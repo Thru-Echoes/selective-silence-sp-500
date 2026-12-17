@@ -1,0 +1,22 @@
+{
+ "company_id": "AVGO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://docs.broadcom.com/docs/corporate-responsibility-report",
+    "title": "2025 Corporate Responsibility Report ([broadcom.com](https://www.broadcom.com/company/corporate-responsibility?source=top))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 76547,
+  "output_tokens": 1871,
+  "web_search_calls": 11
+ },
+ "seconds": 47.0,
+ "error": "",
+ "at": "2026-11-19T10:29:25+00:00"
+}

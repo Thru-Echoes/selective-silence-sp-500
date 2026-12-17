@@ -1,0 +1,18 @@
+{
+ "company_id": "DRI",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investor.darden.com/governance/impact-report/default.aspx"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 44572,
+  "output_tokens": 1122,
+  "web_search_calls": 5
+ },
+ "seconds": 28.5,
+ "error": "",
+ "at": "2026-11-19T10:32:49+00:00"
+}

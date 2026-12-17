@@ -1,0 +1,45 @@
+{
+ "company_id": "T",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://sustainability.att.com/reports",
+   "https://sustainability.att.com/reports/reporting-archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://sustainability.att.com/Media/2025SustainabilityUpdate.pdf",
+    "title": "2025 Sustainability Update ([sustainability.att.com](https://sustainability.att.com/Media/2025SustainabilityUpdate.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://sustainability.att.com/Media/AT%26TSustainabilityUpdatereport.pdf",
+    "title": "2024 Sustainability Update ([sustainability.att.com](https://sustainability.att.com/Media/AT%26TSustainabilityUpdatereport.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.labs.att.com/ecms/dam/csr/2019/library/corporate-responsibility/2017-Update.pdf",
+    "title": "2017 Corporate Responsibility Update ([labs.att.com](https://www.labs.att.com/ecms/dam/csr/2019/library/corporate-responsibility/2017-Update.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_T_2016.pdf",
+    "title": "2016 Annual Sustainability Update ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_T_2016.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_T_2015.pdf",
+    "title": "2015 Annual Sustainability Update ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NYSE_T_2015.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 66134,
+  "output_tokens": 2259,
+  "web_search_calls": 10
+ },
+ "seconds": 46.3,
+ "error": "",
+ "at": "2026-11-19T04:21:14+00:00"
+}

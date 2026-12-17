@@ -1,0 +1,69 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "P0-sample",
+  "run_id": "corporate_presidential/call_pilot/p0_sample_company",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "a963e7ecca5befaf7b80dceda564336f953bc5f7",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "eligibility",
+      "path": "results/corporate_presidential/call_pilot/p0_registry/eligibility.csv",
+      "sha256": "45bf2c91776628b44e541e430a4a64414d4f1d096f3f15a75d5f57a1c23f0a18",
+      "n_rows": 622
+    }
+  ],
+  "outputs": [
+    {
+      "role": "sample",
+      "path": "results/corporate_presidential/call_pilot/p0_sample_company/sample.csv",
+      "sha256": "c6704b24df88e50896eab1d9de38dc18c6bac2e5e9cf12e3dac29f9828976fe8",
+      "n_rows": 50
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/p0_sample_company/README.md",
+      "sha256": "4c99d78731a991c07dfb4ad86525b009103699a41c58016f3a504ddd28eadaa0",
+      "n_rows": null
+    }
+  ],
+  "config": {
+    "option": "company",
+    "n_per_stratum": 5,
+    "n_per_stratum_stage2": 25,
+    "min_fool_overlap_companies": 3,
+    "sample_rule": {
+      "min_events_per_term": 4,
+      "min_terms": 3,
+      "min_reports": 3,
+      "require_call_after_15_may_2025": true
+    },
+    "eligible_by_stratum": {
+      "high_exposure": 56,
+      "other": 133
+    }
+  },
+  "seeds": [
+    20261119
+  ],
+  "models": [],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T01:05:01.405183Z",
+  "finished_at": "2026-11-20T01:05:01.449271Z"
+}

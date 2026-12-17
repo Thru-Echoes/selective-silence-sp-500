@@ -1,0 +1,13 @@
+cluster,kind,president_of_the_cluster,words,passages,share_climate,share_environmental_other,pres_speech,pres_written,calls_prepared,calls_answers,calls_questions,reports,presidential_obama,presidential_trump_1,presidential_biden,presidential_trump_2,company_obama,company_trump_1,company_biden,company_trump_2,companies,largest_sectors
+0,shared,biden,"energy, clean, electric, jobs, clean energy, climate, america",3093,0.802,0.198,436,118,202,102,27,2208,48,9,493,4,293,627,1000,619,339,Industrials 515; Utilities 479; Consumer Cyclical 386
+1,presidents,trump,"water, clean, air, environmental, beautiful, country, california",2389,0.37,0.63,484,13,103,134,51,1604,58,188,74,177,312,502,627,451,307,Consumer Cyclical 308; Basic Materials 284; Industrials 270
+2,presidents,obama,"climate, energy, change, climate change, world, countries, carbon",3798,0.787,0.213,735,45,281,171,59,2507,480,6,293,1,233,663,1321,801,359,Financial Services 443; Industrials 426; Consumer Cyclical 417
+3,companies,,"area, canyon, species, mountains, including, landscape, desert",430,0.326,0.674,0,140,4,1,0,285,38,5,95,2,49,72,96,73,134,Utilities 52; Consumer Cyclical 38; Basic Materials 38
+4,shared,biden,"national, lands, forests, protect, parks, today, nation",1012,0.303,0.697,150,50,36,15,1,760,37,32,111,20,73,238,301,200,235,Consumer Cyclical 198; Consumer Defensive 139; Basic Materials 114
+5,companies,,"shall, environmental, agencies, order, federal, secretary, agency",2339,0.599,0.401,7,362,58,28,10,1874,100,62,128,79,135,380,775,680,335,Financial Services 271; Consumer Cyclical 257; Industrials 254
+6,companies,,"monument, proclamation, management, objects, shall, marine, act",248,0.121,0.879,1,115,4,1,1,126,40,12,42,22,20,29,50,33,68,Consumer Cyclical 32; Basic Materials 24; Energy 19
+7,presidents,biden,"lead, pipes, water, lead pipes, america, lakes, drinking",297,0.165,0.835,111,4,21,4,1,156,8,1,99,7,26,51,58,47,83,Industrials 45; Utilities 33; Consumer Defensive 26
+8,presidents,biden,"climate, state, burned, extreme, weather, jersey, communities",360,0.792,0.208,128,3,20,5,3,201,17,0,114,0,11,50,91,77,133,Utilities 54; Financial Services 38; Real Estate 35
+9,shared,biden,"pits, burn, burn pits, veterans, toxic, iraq, cancer",74,0.122,0.878,36,4,6,4,2,22,2,1,37,0,8,7,12,7,27,Energy 8; Utilities 6; Basic Materials 4
+10,companies,,"iceland, trade, whaling, cites, convention, whale, totoaba",73,0.192,0.808,0,26,0,1,0,46,13,3,8,2,11,10,24,2,36,Consumer Cyclical 17; Consumer Defensive 17; Healthcare 5
+11,presidents,obama,"water, flint, filter, lead, safe, need, child",95,0.053,0.947,22,0,3,5,1,64,20,0,1,1,10,17,22,24,42,Industrials 17; Basic Materials 15; Utilities 11

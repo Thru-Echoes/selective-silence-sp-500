@@ -1,0 +1,74 @@
+{
+ "company_id": "SBUX",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://about.starbucks.com/annual-impact-report/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://about.starbucks.com/uploads/2026/09/Starbucks-FY-2025-Global-Impact-Report.pdf",
+    "title": "2025 Global Impact Report — newest available; published July 1, 2026, updated September 22, 2026 ([about.starbucks.com](https://about.starbucks.com/uploads/2026/09/Starbucks-FY-2025-Global-Impact-Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://docs.publicnow.com/viewDoc?filename=45882%5CEXT%5C3E9F972FD404C6DEE0A219A8279944AFAACE436D_CFCDEA0CF363C39B4EF96A6593AA64441BE6AE57.PDF",
+    "title": "2024 Global Impact Report — third-party copy ([docs.publicnow.com](https://docs.publicnow.com/viewDoc?filename=45882%5CEXT%5C3E9F972FD404C6DEE0A219A8279944AFAACE436D_CFCDEA0CF363C39B4EF96A6593AA64441BE6AE57.PDF))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://about.starbucks.com/uploads/2024/12/FY2023-Starbucks-Global-Impact-Report.pdf",
+    "title": "2023 Global Impact Report ([about.starbucks.com](https://about.starbucks.com/uploads/2024/12/FY2023-Starbucks-Global-Impact-Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://about.starbucks.com/uploads/2023/04/2022-Starbucks-Global-Environmental-Social-Impact-Report.pdf",
+    "title": "2022 Global Environmental & Social Impact Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://about.starbucks.com/uploads/2022/04/Starbucks-2021-Global-Environmental-and-Social-Impact-Report.pdf",
+    "title": "2021 Global Environmental & Social Impact Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://stories.starbucks.com/uploads/2021/04/Starbucks-2020-Global-Environmental-and-Social-Impact-Report.pdf",
+    "title": "2020 Global Environmental & Social Impact Report ([stories.starbucks.com](https://stories.starbucks.com/uploads/2021/04/Starbucks-2020-Global-Environmental-and-Social-Impact-Report.pdf))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://stories.starbucks.com/uploads/2020/06/2019-Starbucks-Global-Social-Impact-Report.pdf",
+    "title": "2019 Global Social Impact Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/s/NASDAQ_SBUX_2018.pdf",
+    "title": "2018 Global Social Impact Report — third-party copy ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/s/NASDAQ_SBUX_2018.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/s/NASDAQ_SBUX_2017.pdf",
+    "title": "2017 Global Social Impact Performance Report — third-party copy"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.starbucks.com.cn/files/2016-responsibility.pdf",
+    "title": "2016 Global Social Impact Performance ([starbucks.com.cn](https://www.starbucks.com.cn/files/2016-responsibility.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/s/NASDAQ_SBUX_2015.pdf",
+    "title": "2015 Global Responsibility Report — third-party copy ([responsibilityreports.com](https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/s/NASDAQ_SBUX_2015.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 67666,
+  "output_tokens": 2404,
+  "web_search_calls": 10
+ },
+ "seconds": 54.5,
+ "error": "",
+ "at": "2026-11-19T04:16:50+00:00"
+}

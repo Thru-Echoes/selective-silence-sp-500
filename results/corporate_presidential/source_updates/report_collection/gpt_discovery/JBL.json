@@ -1,0 +1,59 @@
+{
+ "company_id": "JBL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.jabil.com/about-us/sustainability.html"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://jabil.com/dam/jcr%3A6437dea3-e6e3-4f38-ae36-085b0aade185/2025%20Sustainability%20Report_Final_May%2028%2C%202026%20Update.pdf",
+    "title": "2025 Sustainability Progress Report — newest available ([jabil.com](https://jabil.com/about-us/sustainability.html))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://jabil.com/dam/jcr%3A2d6c84ce-c0c9-46ba-8a1a-205f79296fcf/2024%20Sustainability%20Report_Jabil.pdf",
+    "title": "2024 Sustainability Progress Report ([jabil.com](https://jabil.com/about-us/sustainability.html))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://jabil.com/dam/jcr%3Acccaa892-e8b2-40e2-b38c-cb5c078bb45e/jabil-fiscal-year-2023-sustainability-report.pdf",
+    "title": "2023 Sustainability Progress Report ([jabil.com](https://jabil.com/dam/jcr%3Acccaa892-e8b2-40e2-b38c-cb5c078bb45e/jabil-fiscal-year-2023-sustainability-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://jabil.com/dam/jcr%3A5deab0f4-280f-46f6-b0f1-3a55b5f8887e/jabil-fy22-sustainability-report.pdf",
+    "title": "2022 Sustainability Progress Report ([jabil.com](https://jabil.com/dam/jcr:5deab0f4-280f-46f6-b0f1-3a55b5f8887e/jabil-fy22-sustainability-report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://jabil.com/dam/jcr%3A2b238f0d-883e-47f8-8a8d-1f9692d17fc3/Jabil%20FY21%20Sustainability%20Report_Updated.pdf",
+    "title": "2021 Sustainability Report — also covers fiscal 2020 ([jabil.com](https://www.jabil.com/dam/jcr%3Aaf1b474f-1338-44b9-bbc5-08c715b58268/Jabil%20FY21%20Sustainability%20Report_Updated.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://jabil.com/dam/jcr%3A4b21cfb7-a431-40ff-9e6a-a83b4a216098/jabil-ser-report-2019.pdf",
+    "title": "2019 Sustainability Report — no separate fiscal 2018 report found. Jabil’s fiscal 2017 archive link leads only to a community chapter, not the full report. ([jabil.com](https://jabil.com/dam/jcr%3A4b21cfb7-a431-40ff-9e6a-a83b4a216098/jabil-ser-report-2019.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://careers.jabil.com/dam/jcr%3Aba18cb78-6ba2-4d89-9c48-81c7060d7fdf/jabil-ser-report-2016.pdf",
+    "title": "2016 Corporate Social and Environmental Responsibility Update Report ([careers.jabil.com](https://careers.jabil.com/dam/jcr:ba18cb78-6ba2-4d89-9c48-81c7060d7fdf/jabil-ser-report-2016.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://jabil.com/dam/jcr%3A2d06e615-cedc-4309-9a42-da50ba60ee5b/jabil-ser-report-2015.pdf",
+    "title": "2015 Corporate Social and Environmental Responsibility Report ([jabil.com](https://jabil.com/dam/jcr:2d06e615-cedc-4309-9a42-da50ba60ee5b/jabil-ser-report-2015.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 53249,
+  "output_tokens": 2128,
+  "web_search_calls": 8
+ },
+ "seconds": 44.5,
+ "error": "",
+ "at": "2026-11-19T06:40:32+00:00"
+}

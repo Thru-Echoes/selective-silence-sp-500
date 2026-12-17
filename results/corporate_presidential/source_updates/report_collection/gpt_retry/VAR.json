@@ -1,0 +1,45 @@
+{
+ "company_id": "VAR",
+ "model": "gpt-6.2-sol",
+ "answer": {
+  "archive_pages": [
+   "https://www.sustainabilityreports.com/varian-medical-systems",
+   "https://www.varian.com/en-gb/about-varian/corporate-citizenship/sustainability-varian/reporting-our-progress"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2015,
+    "url": "https://www.sustainabilityreports.com/varian-medical-systems/2015/sustainability-report",
+    "title": "Varian Sustainability Report 2016: Extending Care Globally, Growing Sustainably"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://www.sustainabilityreports.com/varian-medical-systems/2016/sustainability-report",
+    "title": "Varian Sustainability Report 2017: Extending Care, Saving Lives, Protecting Resources"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.sustainabilityreports.com/varian-medical-systems/2017/sustainability-report",
+    "title": "Varian Sustainability Report 2018: People Powering Victories"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.sustainabilityreports.com/varian-medical-systems/2018/sustainability-report",
+    "title": "Varian Sustainability Report 2019: Imagine a World Without Fear of Cancer"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.sustainabilityreports.com/varian-medical-systems/2019/sustainability",
+    "title": "Sustainability at Varian"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 75558,
+  "output_tokens": 3008,
+  "web_search_calls": 11
+ },
+ "seconds": 71.4,
+ "error": "",
+ "at": "2026-11-19T05:38:42+00:00"
+}

@@ -1,0 +1,39 @@
+{
+ "company_id": "AME",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.ametek.com/financial-information/sustainability-reports"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://investors.ametek.com/static-files/20a8b84f-91e3-477e-8abf-35597617bce9",
+    "title": "2025 Sustainability Report (latest; includes 2024 metrics) ([investors.ametek.com](https://investors.ametek.com/static-files/20a8b84f-91e3-477e-8abf-35597617bce9))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.ametek.com/-/media/project/oneweb/oneweb/ametek/sustainability/documents/ametek_sustainability_report-2023.pdf",
+    "title": "2023 Sustainability Report ([ametek.com](https://www.ametek.com/-/media/project/oneweb/oneweb/ametek/sustainability/documents/ametek_sustainability_report-2023.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.ametek.com/-/media/project/oneweb/oneweb/ametek/overview/documents/ametek_sustainabilityreport_2021.pdf?hash=D77E175A32110852A8980DDEE6D8039C&la=en&revision=aa5694cb-71bc-4c85-af74-c7123b50b5e8",
+    "title": "2021 Sustainability Report ([ametek.com](https://www.ametek.com/-/media/project/oneweb/oneweb/ametek/overview/documents/ametek_sustainabilityreport_2021.pdf?hash=D77E175A32110852A8980DDEE6D8039C&la=en&revision=aa5694cb-71bc-4c85-af74-c7123b50b5e8))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://investors.ametek.com/static-files/86f51b22-fde1-4f26-afc9-5a60c2a24431",
+    "title": "2019 Sustainability Report ([investors.ametek.com](https://investors.ametek.com/financial-information/sustainability-reports))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 37778,
+  "output_tokens": 1032,
+  "web_search_calls": 5
+ },
+ "seconds": 22.0,
+ "error": "",
+ "at": "2026-11-19T07:19:10+00:00"
+}

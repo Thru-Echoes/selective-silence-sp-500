@@ -1,0 +1,34 @@
+{
+ "company_id": "CRL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.criver.com/about-us/about-us-overview/corporate-citizenship/esg-library-reports-disclosures-and-statements"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2019,
+    "url": "https://assets.www.criver.com/storage-account-container/noindex/corporate-citizenship-report.pdf",
+    "title": "2019 Corporate Citizenship Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://assets.www.criver.com/storage-account-container/noindex/corporate/CR-2021-corporate-citizenship-report.pdf",
+    "title": "2021 Corporate Citizenship Report"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://ir.criver.com/static-files/0b42cebe-32fd-4e66-a4c1-8e6510901076",
+    "title": "2025 Corporate Citizenship Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 30344,
+  "output_tokens": 1216,
+  "web_search_calls": 3
+ },
+ "seconds": 30.1,
+ "error": "",
+ "at": "2026-11-19T16:47:53+00:00"
+}

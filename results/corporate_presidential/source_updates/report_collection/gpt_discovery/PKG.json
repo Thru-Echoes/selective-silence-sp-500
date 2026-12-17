@@ -1,0 +1,64 @@
+{
+ "company_id": "PKG",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.packagingcorp.com/sustainability/responsibility-reports/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2025_Responsibility-Report.pdf",
+    "title": "2025 Responsibility Report — newest available ([packagingcorp.com](https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2025_Responsibility-Report.pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2024_Responsibility_Report.pdf",
+    "title": "2024 Responsibility Report ([packagingcorp.com](https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2024_Responsibility_Report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2023_Responsibility_Report.pdf",
+    "title": "2023 Responsibility Report ([packagingcorp.com](https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2023_Responsibility_Report.pdf))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2022_Responsibility_Report.pdf",
+    "title": "2022 Responsibility Report ([packagingcorp.com](https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2022_Responsibility_Report.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2021_Responsibility_Report.pdf",
+    "title": "2021 Responsibility Report ([packagingcorp.com](https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2021_Responsibility_Report.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2020_Responsibility_Report.pdf",
+    "title": "2020 Responsibility Report ([packagingcorp.com](https://www.packagingcorp.com/filebin/pdf/ResponsibilityReports/PCA_2020_Responsibility_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.packagingcorp.com/filebin/pdf/PCA_2019_Responsibility_Report.pdf",
+    "title": "2019 Responsibility Report ([packagingcorp.com](https://www.packagingcorp.com/filebin/pdf/PCA_2019_Responsibility_Report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.packagingcorp.com/filebin/pdf/PCA_2018_Responsibility_Report_v1.2.pdf",
+    "title": "2018 Responsibility Report ([packagingcorp.com](https://www.packagingcorp.com/filebin/pdf/PCA_2018_Responsibility_Report_v1.2.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://www.packagingcorp.com/filebin/pdf/PCA_2017_Responsibility_Report_GRI.pdf",
+    "title": "2017 Responsibility Report — PCA's first annual Responsibility Report; no qualifying 2015 or 2016 report was found ([packagingcorp.com](https://www.packagingcorp.com/filebin/pdf/PCA_2017_Responsibility_Report_GRI.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 26846,
+  "output_tokens": 1404,
+  "web_search_calls": 4
+ },
+ "seconds": 22.4,
+ "error": "",
+ "at": "2026-11-19T06:14:55+00:00"
+}

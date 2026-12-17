@@ -1,0 +1,55 @@
+{
+ "company_id": "CNP",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://origin-hmong.centerpointenergy.com/en-us/corporate/about-us/corporate-responsibility",
+   "https://sustainability.centerpointenergy.com/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://origin-hmong.centerpointenergy.com/en-us/Documents/2016%20Corporate%20Responsibility%20Report.pdf",
+    "title": "2016 Corporate Responsibility Report ([origin-hmong.centerpointenergy.com](https://origin-hmong.centerpointenergy.com/en-us/Documents/2016%20Corporate%20Responsibility%20Report.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://origin-hmong.centerpointenergy.com/en-us/Documents/2017-Corporate-Responsibility-Report.pdf",
+    "title": "2017 Corporate Responsibility Report ([origin-hmong.centerpointenergy.com](https://origin-hmong.centerpointenergy.com/en-us/Documents/2017-Corporate-Responsibility-Report.pdf))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://sustainability.centerpointenergy.com/wp-content/uploads/2021/09/CNP-Corporate-Responsbility-Report-2018.pdf",
+    "title": "2018 Corporate Responsibility Report ([sustainability.centerpointenergy.com](https://sustainability.centerpointenergy.com/wp-content/uploads/2021/09/CNP-Corporate-Responsbility-Report-2018.pdf))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://sustainability.centerpointenergy.com/wp-content/uploads/2021/09/CNP-Corporate-Responsbility-Report-2020.pdf",
+    "title": "2020 Corporate Responsibility Report ([sustainability.centerpointenergy.com](https://sustainability.centerpointenergy.com/wp-content/uploads/2021/09/CNP-Corporate-Responsbility-Report-2020.pdf))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://sustainability.centerpointenergy.com/wp-content/uploads/2022/08/CenterPoint-Energy-2022-Corporate-Sustainability-Report.pdf",
+    "title": "2022 Corporate Sustainability Report, for 2021 ([investors.centerpointenergy.com](https://investors.centerpointenergy.com/static-files/a9c5153a-adde-419c-b033-72d10718ee78?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://sustainability.centerpointenergy.com/wp-content/uploads/2025/02/CenterPoint-Energy-2024-CSR-01-28-25.pdf",
+    "title": "2024 Corporate Sustainability Report; published January 28, 2025, with a stated reporting period of 2023 ([marketscreener.com](https://www.marketscreener.com/quote/stock/CENTERPOINT-ENERGY-INC-12964/news/CenterPoint-Energy-2024-Corporate-Sustainability-Report-CenterPoint-Energy-2024-CSR-01-28-25-49129251/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://sustainability.centerpointenergy.com/wp-content/uploads/2026/03/2025-CenterPoint-Energy-Sustainability-Report.pdf",
+    "title": "2025 Corporate Sustainability Report; published March 27, 2026, with data generally covering 2024 ([sustainability.centerpointenergy.com](https://sustainability.centerpointenergy.com/wp-content/uploads/2026/03/2025-CenterPoint-Energy-Sustainability-Report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 66572,
+  "output_tokens": 2517,
+  "web_search_calls": 11
+ },
+ "seconds": 56.3,
+ "error": "",
+ "at": "2026-11-19T10:24:46+00:00"
+}

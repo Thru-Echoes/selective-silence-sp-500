@@ -1,0 +1,34 @@
+{
+ "company_id": "LDOS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.leidos.com/company/responsibility-and-sustainability"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2018,
+    "url": "https://www.leidos.com/sites/leidos/files/2020-07/REPORT-CR-Leidos-2018.pdf",
+    "title": "2018 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.leidos.com/sites/leidos/files/2021-03/REPORT-CR-Leidos-2019.pdf",
+    "title": "2019 Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.leidos.com/sites/leidos/files/2022-03/REPORT-CR-Leidos-2020.pdf",
+    "title": "2020 Corporate Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 73912,
+  "output_tokens": 2455,
+  "web_search_calls": 11
+ },
+ "seconds": 73.1,
+ "error": "",
+ "at": "2026-11-19T16:52:11+00:00"
+}

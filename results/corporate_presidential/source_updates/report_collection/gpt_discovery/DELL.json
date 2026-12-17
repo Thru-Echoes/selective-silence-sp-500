@@ -1,0 +1,69 @@
+{
+ "company_id": "DELL",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.dell.com/en-us/learn/corporate-impact/lp/reports-and-resources"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://www.delltechnologies.com/asset/en-ca/solutions/business-solutions/briefs-summaries/delltechnologies-fy24-esg-report.pdf",
+    "title": "FY24 Environmental, Social and Governance Report — newest full ESG report found. Dell lists FY25 and FY26 Impact by the Numbers documents, but they are excluded here as data summaries. ([delltechnologies.com](https://www.delltechnologies.com/asset/en-ca/solutions/business-solutions/briefs-summaries/delltechnologies-fy24-esg-report.pdf))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://www.delltechnologies.com/asset/en-us/solutions/business-solutions/briefs-summaries/delltechnologies-fy23-esg-report.pdf",
+    "title": "FY23 Environmental, Social and Governance Report ([dell.com](https://www.dell.com/en-us/learn/corporate-impact/lp/reports-and-resources))"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://www.delltechnologies.com/assetlink/doc/en-us/delltechnologies-fy22-esg-report-en-dl1kdps-original.pdf",
+    "title": "FY22 Environmental, Social and Governance Report ([dell.com](https://www.dell.com/en-us/learn/corporate-impact/lp/reports-and-resources))"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://www.delltechnologies.com/asset/en-us/solutions/business-solutions/briefs-summaries/delltechnologies-fy21-progress-made-real-report.pdf",
+    "title": "FY21 Progress Made Real Report ([dell.com](https://www.dell.com/en-us/learn/corporate-impact/lp/reports-and-resources))"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://www.dell.com/content/dam/delltechnologies/assets/corporate/pdf/progress-made-real-reports/delltechnologies-fy20-progress-made-real-report.pdf",
+    "title": "FY20 Progress Made Real Report ([dell.com](https://www.dell.com/content/dam/delltechnologies/assets/corporate/pdf/progress-made-real-reports/delltechnologies-fy20-progress-made-real-report.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://www.dell.com/content/dam/delltechnologies/assets/corporate/pdf/progress-made-real-reports/dell-fy19-csr-report.pdf",
+    "title": "FY19 Corporate Social Responsibility Report ([financialfilings.com](https://financialfilings.com/filings/dell-technologies-inc/environmental-social-information/2019/74213058/))"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://www.dell.com/content/dam/delltechnologies/assets/corporate/pdf/progress-made-real-reports/Dell-FY18%20Legacy%20of%20Good%20Annual%20Update.pdf",
+    "title": "FY18 Legacy of Good Annual Update ([dell.com](https://www.dell.com/content/dam/delltechnologies/assets/corporate/pdf/progress-made-real-reports/Dell-FY18%20Legacy%20of%20Good%20Annual%20Update.pdf))"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://si.cdn.dell.com/sites/doccontent/corporate/corp-comm/en/Documents/fy17-cr-report.pdf",
+    "title": "FY17 Corporate Social Responsibility Report ([si.cdn.dell.com](https://si.cdn.dell.com/sites/doccontent/corporate/corp-comm/en/Documents/fy17-cr-report.pdf))"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://i.dell.com/sites/doccontent/corporate/corp-comm/en/Documents/fy16-cr-report.pdf",
+    "title": "FY16 Corporate Social Responsibility Report ([i.dell.com](https://i.dell.com/sites/doccontent/corporate/corp-comm/en/Documents/fy16-cr-report.pdf))"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://i.dell.com/sites/csdocuments/Corporate_corp-Comm_Documents/en/fy15-cr-report.pdf",
+    "title": "FY15 Corporate Social Responsibility Report ([i.dell.com](https://i.dell.com/sites/csdocuments/Corporate_corp-Comm_Documents/en/fy15-cr-report.pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 51951,
+  "output_tokens": 2292,
+  "web_search_calls": 8
+ },
+ "seconds": 49.2,
+ "error": "",
+ "at": "2026-11-19T06:29:00+00:00"
+}

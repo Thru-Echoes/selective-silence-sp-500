@@ -1,0 +1,32 @@
+{
+ "company_id": "LYV",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2023,
+    "url": "https://find-and-update.company-information.service.gov.uk/company/02409911/filing-history/MzQ0MjU2Mzc0NmFkaXF6a2N4/document?download=0&format=pdf",
+    "title": "Climate-related financial report, included in the UK subsidiary’s annual accounts ([s3.eu-west-2.amazonaws.com](https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/0bUQzBeTxGYHLshMDaiA54MNbq81iORMJhHA8tIG2Xk/application-pdf))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://find-and-update.company-information.service.gov.uk/company/02409911/filing-history/MzQ4MjM1NDE0OWFkaXF6a2N4/document?download=0&format=pdf",
+    "title": "Climate-related financial report, included in the UK subsidiary’s annual accounts ([s3.eu-west-2.amazonaws.com](https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/9dwHdeE-aOiqpIx0iXB_VxZCeyygvJKJgvlImIhKpJI/application-pdf))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://find-and-update.company-information.service.gov.uk/company/02409911/filing-history/MzU0ODAwNjcxMGFkaXF6a2N4/document?download=0&format=pdf",
+    "title": "Climate-related financial report, included in the UK subsidiary’s annual accounts ([s3.eu-west-2.amazonaws.com](https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/vtv-wu-ikfhWNbTSm-366x5wQBDqz4tY6Ql5yq9MXyY/application-pdf))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 42401,
+  "output_tokens": 1525,
+  "web_search_calls": 5
+ },
+ "seconds": 32.0,
+ "error": "",
+ "at": "2026-11-19T10:05:27+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "files": {
+    "BRIEF.md": "36c0dc7f2fb1701eee03970fd17ecb7d7e37b8ee6db500f7e53919c0adb1dd30",
+    "INSTRUCTIONS.md": "6b0f26482fbbb592a60b0ac099c8ed93642991b9e2985b24328c5702c4c6d020",
+    "diagnostics.json": "41c325bbadf84572f511207309f2bac4f1fe454e5c49af1771773adcc771a0c8",
+    "eda.json": "5cb15b55984e73df88ab6df5b364f9e159ea2a431b37465ef54ee3262471174a",
+    "excerpts.jsonl": "4a103b8373ac66a63a95d2d4e716791f7fec3c0801de765f9d1b826522e2bb57",
+    "exploration.json": "4040c59212ae98804718594de12cac52a8f49e84b1e24c6265898449406ee774",
+    "profile.json": "d38c1bd9b2e863c0aa5eb26cbf3fa629498150611420b6cd1f386fcd099c56ea",
+    "repeated_runs.json": "9aa8d4234f6039e87c06e80487722a1a991fcfb89b6b70cf4484f7182c6d89c6",
+    "sample.jsonl": "c85f15ba18a26b3dcdceb3a399063c22efe1beb72e0bc5a7858ec8057003e89f",
+    "schema.json": "6bfcebab828ec3df3f84496533c2d20e636d8a3817e6daec1de6dff6d5047079"
+  },
+  "folder": "developer:reap-blind-c5-prep-review-v2"
+}

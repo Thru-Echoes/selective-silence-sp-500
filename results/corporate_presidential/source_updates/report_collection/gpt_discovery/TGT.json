@@ -1,0 +1,74 @@
+{
+ "company_id": "TGT",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://corporate.target.com/sustainability-governance/governance-and-reporting/reporting-progress/archive"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2025,
+    "url": "https://corporate.target.com/getmedia/effd34b8-94e8-4269-9718-1c5e675fe143/2026-Sustainability-and-Governance-Report.pdf",
+    "title": "2026 Sustainability & Governance Report"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://corporate.target.com/getmedia/391e0902-54da-4a88-9325-4fa0098c2665/2025-Sustainability-and-Governance-Report.pdf",
+    "title": "2025 Sustainability and Governance Report"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://corporate.target.com/getmedia/e2d80340-eb9f-43a7-a84c-219280aa5ba4/2024-Sustainability-and-Governance-Report.pdf",
+    "title": "2024 Sustainability and Governance Report"
+   },
+   {
+    "reporting_year": 2022,
+    "url": "https://corporate.target.com/getmedia/e4f81467-57ab-4787-a5a7-ab6efb7dd05c/Target-2023-Sustainability-and-Governance-Report.pdf",
+    "title": "2023 Sustainability and Governance Report"
+   },
+   {
+    "reporting_year": 2021,
+    "url": "https://corporate.target.com/getmedia/6fa88845-4341-4654-a554-5d58c553e88c/2022_Target_ESG_Report.pdf",
+    "title": "2022 Target Environmental, Social and Governance Report"
+   },
+   {
+    "reporting_year": 2020,
+    "url": "https://corporate.target.com/getmedia/f522b0eb-065b-410c-9c1c-07a2244bfdb2/2021_Target_Corporate-Responsibility-Report.pdf",
+    "title": "2021 Target Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2019,
+    "url": "https://corporate.target.com/getmedia/5703b228-030d-4f69-8a37-afc8225c57e3/2020_Target_Corporate-Responsibility-Report.pdf",
+    "title": "2020 Target Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2018,
+    "url": "https://corporate.target.com/getmedia/2280ca61-697f-4593-84f1-6e5ab796c2ee/2019_Target_Corporate-Responsibility-Report.pdf",
+    "title": "2019 Target Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2017,
+    "url": "https://corporate.target.com/getmedia/852f49ac-d4cd-4275-aeb5-574f85c417dc/2018_Target_Corporate-Responsibility-Report.pdf",
+    "title": "2018 Target Corporate Responsibility Report"
+   },
+   {
+    "reporting_year": 2016,
+    "url": "https://corporate.target.com/getmedia/524de081-2866-4b33-bb1c-3578b9b1a287/2016_Target_Corporate-Responsibility-Report.pdf",
+    "title": "2016 Target Corporate Social Responsibility Report"
+   },
+   {
+    "reporting_year": 2015,
+    "url": "https://corporate.target.com/getmedia/cbb8bce3-393e-4b8d-9f3f-4166779537e6/2015_Target_Corporate-Responsibility-Report.pdf",
+    "title": "2015 Target Corporate Social Responsibility Report"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 29461,
+  "output_tokens": 1527,
+  "web_search_calls": 4
+ },
+ "seconds": 29.1,
+ "error": "",
+ "at": "2026-11-19T06:13:39+00:00"
+}

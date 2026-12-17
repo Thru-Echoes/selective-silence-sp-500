@@ -1,0 +1,205 @@
+{
+  "schema_id": "call-pilot-record/1.0",
+  "step": "PREP",
+  "run_id": "corporate_presidential/call_pilot/prep_review",
+  "citability": "exploratory",
+  "script": "scripts/run_call_pilot.py",
+  "code": {
+    "repository": "REAP-research",
+    "commit": "c90a4129b20cd1e57fa4b15ddd2fcdcb1109e8c4",
+    "dirty": false
+  },
+  "inputs": [
+    {
+      "role": "p0_registry",
+      "path": "results/corporate_presidential/call_pilot/p0_registry/registry.csv.gz",
+      "sha256": "6f8c4cac308182b41582815860c52a57b61d9d6cc39e8dd3c5d872e3a94102ae",
+      "n_rows": null
+    },
+    {
+      "role": "p0_sample",
+      "path": "results/corporate_presidential/call_pilot/p0_sample_company/sample.csv",
+      "sha256": "c6704b24df88e50896eab1d9de38dc18c6bac2e5e9cf12e3dac29f9828976fe8",
+      "n_rows": null
+    },
+    {
+      "role": "existing_reserve_split",
+      "path": "results/corporate_presidential/label_exploration/e0_reserve/split.json",
+      "sha256": "c327e692e1170ba1d5b5e92790d6d28be2d90a74ff9005f0624d91bab1b12ec4",
+      "n_rows": null
+    },
+    {
+      "role": "passage_pool",
+      "path": "results/corporate_presidential/label_discovery/d0_passage_pool/pool.jsonl.gz",
+      "sha256": "3e64e77bdf91a33ece305b92f902368996a09aee1873f68b458add4d6c6944ff",
+      "n_rows": null
+    },
+    {
+      "role": "call_text:fool_transcripts",
+      "path": "external_datasets:Rogersurf__earnings-call-transcripts/transcripts_clean.parquet",
+      "sha256": "1bb1353baaaea418e17d36ea5a31248bd1babfa8e7194d83d19b5cddfd405873",
+      "n_rows": null
+    },
+    {
+      "role": "call_text:sp500_call_turns",
+      "path": "external_datasets:zcyeee__sp500-earnings-call-turns/data/train-00001-of-00004.parquet",
+      "sha256": "69ac7096a51dd37f66213245701a4d67c52459fe7bc4d3c5c39cb0b24acbf853",
+      "n_rows": null
+    },
+    {
+      "role": "call_text:sp500_call_turns",
+      "path": "external_datasets:zcyeee__sp500-earnings-call-turns/data/train-00002-of-00004.parquet",
+      "sha256": "24701da9e3bb74a80257ebd84301e05531fa4f2fb15d37333e793fc6cec55a88",
+      "n_rows": null
+    },
+    {
+      "role": "call_text:sp500_call_turns",
+      "path": "external_datasets:zcyeee__sp500-earnings-call-turns/data/train-00003-of-00004.parquet",
+      "sha256": "c0a1107eae8150c25e5dd416fe033e7202dfc20a1ea5930cc08ec98d86c1d27b",
+      "n_rows": null
+    },
+    {
+      "role": "call_text:sp500_transcripts",
+      "path": "external_datasets:glopardo__sp500-earnings-transcripts/data/train-00000-of-00003.parquet",
+      "sha256": "e668855e0379ad4de1d20243b5d94f007f7d36e01977600801ed9db8e76d268d",
+      "n_rows": null
+    },
+    {
+      "role": "call_text:sp500_transcripts",
+      "path": "external_datasets:glopardo__sp500-earnings-transcripts/data/train-00001-of-00003.parquet",
+      "sha256": "e39286b10f25cac408301ac482f44e4d681881901f4d7a2f24aca1a5a60be452",
+      "n_rows": null
+    },
+    {
+      "role": "call_text:sp500_transcripts",
+      "path": "external_datasets:glopardo__sp500-earnings-transcripts/data/train-00002-of-00003.parquet",
+      "sha256": "d5234c93575f08470c6d77d93f724f820b6dc8d5088e0dceac91cceda935119e",
+      "n_rows": null
+    }
+  ],
+  "outputs": [
+    {
+      "role": "profile",
+      "path": "results/corporate_presidential/call_pilot/prep_review/profile.json",
+      "sha256": "5cf68bb606f13b26ff64d0092307eaa08829b3be632d349d8bde654f3d0caa34",
+      "n_rows": null
+    },
+    {
+      "role": "sample",
+      "path": "results/corporate_presidential/call_pilot/prep_review/sample.csv",
+      "sha256": "65cfe62e91f78df6ca385fc1440da8d659c44128a2894b65e256a237ab3e0bab",
+      "n_rows": 150
+    },
+    {
+      "role": "excerpt_rows",
+      "path": "results/corporate_presidential/call_pilot/prep_review/excerpt_rows.csv",
+      "sha256": "fd21d653f98d7b251c1cc3fae2c9981e6424cd21d858ca6611a3a3011a3f1ab3",
+      "n_rows": 9
+    },
+    {
+      "role": "readme",
+      "path": "results/corporate_presidential/call_pilot/prep_review/README.md",
+      "sha256": "467c162dec609c925df129ffdfe295821945a69b3133075f1c37fd1327cccd58",
+      "n_rows": null
+    },
+    {
+      "role": "packet:BRIEF.md",
+      "path": "reap_data:call_pilot/prep_review/packet/BRIEF.md",
+      "sha256": "b20507ef0b065785acdb79f09783fe5ddddf0d7091d7a54c08f938d5ecedd905",
+      "n_rows": null
+    },
+    {
+      "role": "packet:excerpts.jsonl",
+      "path": "reap_data:call_pilot/prep_review/packet/excerpts.jsonl",
+      "sha256": "4a103b8373ac66a63a95d2d4e716791f7fec3c0801de765f9d1b826522e2bb57",
+      "n_rows": null
+    },
+    {
+      "role": "packet:profile.json",
+      "path": "reap_data:call_pilot/prep_review/packet/profile.json",
+      "sha256": "4591c5b7e5471788a04df44572d87f75769d206bc5b1315d38f2c923e36697f5",
+      "n_rows": null
+    },
+    {
+      "role": "packet:repeated_runs.json",
+      "path": "reap_data:call_pilot/prep_review/packet/repeated_runs.json",
+      "sha256": "9aa8d4234f6039e87c06e80487722a1a991fcfb89b6b70cf4484f7182c6d89c6",
+      "n_rows": null
+    },
+    {
+      "role": "packet:sample.jsonl",
+      "path": "reap_data:call_pilot/prep_review/packet/sample.jsonl",
+      "sha256": "ff13a0b2e7d873a9bcc236c6fbc7799e78cb985beb09761b254be90ed81e9cb5",
+      "n_rows": null
+    },
+    {
+      "role": "packet:schema.json",
+      "path": "reap_data:call_pilot/prep_review/packet/schema.json",
+      "sha256": "6bfcebab828ec3df3f84496533c2d20e636d8a3817e6daec1de6dff6d5047079",
+      "n_rows": null
+    },
+    {
+      "role": "claude_packet",
+      "path": "results/corporate_presidential/call_pilot/prep_review/claude_packet.json",
+      "sha256": "45ecbf47767ff53f0d9287e21c06f14cf25467d8e1964adafe2352a63427fef6",
+      "n_rows": null
+    }
+  ],
+  "config": {
+    "quotas": {
+      "presidential|obama": 15,
+      "presidential|trump_1": 15,
+      "presidential|biden": 15,
+      "presidential|trump_2": 15,
+      "call|management_prepared": 30,
+      "call|management_answer": 30,
+      "call|analyst_question": 30
+    },
+    "max_per_parent": 2,
+    "excerpts_per_dataset": 3,
+    "salts": [
+      "prep-sample-v0",
+      "prep-excerpt-v0"
+    ],
+    "chunking_rule": {
+      "rule_id": "cp-chunk-v1",
+      "max_words": 250,
+      "max_paragraphs": 3,
+      "min_words": 40,
+      "heading_max_words": 8
+    },
+    "encoders": {
+      "intfloat/e5-large-v2": {
+        "prefix": "query: ",
+        "max_length": 512
+      },
+      "sentence-transformers/all-MiniLM-L6-v2": {
+        "prefix": "",
+        "max_length": 256
+      },
+      "sentence-transformers/all-mpnet-base-v2": {
+        "prefix": "",
+        "max_length": 384
+      }
+    },
+    "ngram": 8,
+    "stage": 10
+  },
+  "seeds": [],
+  "models": [],
+  "python_version": "3.12.13",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "openai": "2.31.0",
+    "pydantic": "2.12.5"
+  },
+  "run_status": "completed",
+  "failure_reason": null,
+  "started_at": "2026-11-20T03:52:34.520401Z",
+  "finished_at": "2026-11-20T03:52:51.255378Z"
+}

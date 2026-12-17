@@ -1,0 +1,27 @@
+{
+ "company_id": "BRO",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [],
+  "reports": [
+   {
+    "reporting_year": 2024,
+    "url": "https://fliphtml5.com/tdoli/xqgh/Brown_%26amp%3B_Brown%2C_Inc._2025_Global_Impact_Report/",
+    "title": "2025 Global Impact Report — company-linked flipbook, covering fiscal 2024 ([bbrown.com](https://bbrown.com/ie/insight/2024-annual-report-2025-global-impact-report/?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://investor.bbrown.com/static-files/f5c65a89-8bda-4465-b8f9-9715c104d749",
+    "title": "2025 Global Impact Report — PDF, covering fiscal 2025 ([investor.bbrown.com](https://investor.bbrown.com/static-files/f5c65a89-8bda-4465-b8f9-9715c104d749))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 65049,
+  "output_tokens": 2724,
+  "web_search_calls": 9
+ },
+ "seconds": 67.0,
+ "error": "",
+ "at": "2026-11-19T16:45:03+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "company_id": "HWM",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.howmet.com/esg-report/",
+   "https://www.arconic.com/sustainability-report/"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2016,
+    "url": "https://www.arconic.com/documents/d/arconic/2016-sustainability-report",
+    "title": "Arconic 2016 Sustainability Report: Shaping the Future"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 44321,
+  "output_tokens": 1336,
+  "web_search_calls": 6
+ },
+ "seconds": 33.2,
+ "error": "",
+ "at": "2026-11-19T10:25:45+00:00"
+}

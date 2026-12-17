@@ -1,0 +1,18 @@
+{
+ "company_id": "INTU",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://investors.intuit.com/stakeholder-impact/stakeholder-impact-reports"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 38699,
+  "output_tokens": 726,
+  "web_search_calls": 4
+ },
+ "seconds": 23.7,
+ "error": "",
+ "at": "2026-11-19T16:42:22+00:00"
+}

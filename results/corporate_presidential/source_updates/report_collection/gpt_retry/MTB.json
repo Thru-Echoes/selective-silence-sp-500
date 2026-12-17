@@ -1,0 +1,39 @@
+{
+ "company_id": "MTB",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://ir.mtb.com/sustainability/esg-report"
+  ],
+  "reports": [
+   {
+    "reporting_year": 2020,
+    "url": "https://www3.mtb.com/content/dam/mtb-web/pdfs/2020-esg-report.pdf",
+    "title": "Environmental, Social, and Governance Report: A Bank for Communities & Making a Difference — original link found, current availability unverified ([portal.ct.gov](https://portal.ct.gov/-/media/AG/Press_Releases/2021/AG-Tong-CT-August-5-2021.pdf?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2023,
+    "url": "https://ir.mtb.com/static-files/0ea51755-84dd-4821-9fd2-2798fd57a789",
+    "title": "2023 Sustainability Report: Committed to Our Communities ([ir.mtb.com](https://ir.mtb.com/static-files/0ea51755-84dd-4821-9fd2-2798fd57a789?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2024,
+    "url": "https://ir.mtb.com/static-files/6fd9a1a4-6034-46e3-a12c-b279905755ab",
+    "title": "2024 Sustainability Report: Driven by Our Purpose ([ir.mtb.com](https://ir.mtb.com/static-files/6fd9a1a4-6034-46e3-a12c-b279905755ab?utm_source=openai))"
+   },
+   {
+    "reporting_year": 2025,
+    "url": "https://www.mtb.com/content/dam/mtb-web/pdfs/sustainability-report-2025.pdf",
+    "title": "2025 Sustainability Report: Sustained Focus ([mtb.com](https://www.mtb.com/homepage/about-us/sustainability/report))"
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 58856,
+  "output_tokens": 2251,
+  "web_search_calls": 9
+ },
+ "seconds": 48.3,
+ "error": "",
+ "at": "2026-11-19T10:15:32+00:00"
+}

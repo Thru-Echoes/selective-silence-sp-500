@@ -1,0 +1,18 @@
+{
+ "company_id": "AOS",
+ "model": "gpt-6.1-terra",
+ "answer": {
+  "archive_pages": [
+   "https://www.aosmith.com/sustainability/sustainability-reports.html"
+  ],
+  "reports": []
+ },
+ "usage": {
+  "input_tokens": 34200,
+  "output_tokens": 1064,
+  "web_search_calls": 4
+ },
+ "seconds": 25.6,
+ "error": "",
+ "at": "2026-11-19T10:20:21+00:00"
+}
